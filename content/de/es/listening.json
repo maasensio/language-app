@@ -1,0 +1,905 @@
+{
+  "audios": [
+    {
+      "id": "de-l01",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "Das Picknick zieht um",
+      "situation": "Una amiga te deja un mensaje de voz sobre los planes del sábado.",
+      "can": "Puedo entender un cambio de planes en un mensaje de voz.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hallo, hier ist Jule! Es geht um unser Picknick am Samstag. Ich habe gerade den Wetterbericht gesehen, und leider soll es den ganzen Nachmittag regnen."
+        },
+        {
+          "speaker": "A",
+          "text": "Aber keine Sorge, wir sagen nichts ab! Mein Onkel hat eine große Garage, und die dürfen wir benutzen. Er stellt sein Auto auf die Straße, dann ist genug Platz. Wir legen die Decken einfach auf den Boden."
+        },
+        {
+          "speaker": "A",
+          "text": "Wir treffen uns also nicht am See, sondern bei meinem Onkel, in der Gartenstraße acht. Komm bitte erst um vier, nicht schon um drei, denn ich muss vorher noch putzen."
+        },
+        {
+          "speaker": "A",
+          "text": "Den Salat mache ich selbst. Kannst du vielleicht deine Gitarre mitbringen? Ruf mich bitte kurz zurück. Bis dann!"
+        }
+      ],
+      "glossary": [
+        { "word": "der Wetterbericht", "translation": "el parte meteorológico" },
+        { "word": "absagen", "translation": "cancelar" },
+        { "word": "die Decke", "translation": "la manta" },
+        { "word": "der Boden", "translation": "el suelo" },
+        { "word": "zurückrufen", "translation": "devolver la llamada" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum ändert Jule den Plan?",
+          "options": [ "Der See ist geschlossen.", "Es soll regnen.", "Ihr Onkel hat Geburtstag." ],
+          "correct": 1,
+          "why": "Al principio menciona el parte meteorológico: *leider soll es den ganzen Nachmittag regnen*."
+        },
+        {
+          "type": "choice",
+          "question": "Wo findet das Picknick jetzt statt?",
+          "options": [ "In einer Garage", "In einem Garten", "Am See", "In Jules Wohnung" ],
+          "correct": 0,
+          "why": "El tío les deja la *Garage*. *Gartenstraße* es solo el nombre de la calle."
+        },
+        {
+          "type": "choice",
+          "question": "Wann sollen die Gäste kommen?",
+          "options": [ "Um drei Uhr", "Um acht Uhr", "Um vier Uhr" ],
+          "correct": 2,
+          "why": "Dice *erst um vier, nicht schon um drei*. El ocho es el número de la casa."
+        },
+        {
+          "type": "choice",
+          "question": "Was soll die angerufene Person mitbringen?",
+          "options": [ "Einen Salat", "Ein paar Decken", "Ein Instrument" ],
+          "correct": 2,
+          "why": "Pregunta: *Kannst du vielleicht deine Gitarre mitbringen?* La ensalada la hace Jule."
+        },
+        {
+          "type": "choice",
+          "question": "Was muss Jule vor dem Treffen noch machen?",
+          "options": [ "Sauber machen", "Einkaufen", "Das Auto waschen" ],
+          "correct": 0,
+          "why": "Pide llegar a las cuatro *denn ich muss vorher noch putzen*."
+        }
+      ],
+      "dictation": [
+        "Wir legen die Decken einfach auf den Boden.",
+        "Den Salat mache ich selbst.",
+        "Kannst du vielleicht deine Gitarre mitbringen?"
+      ]
+    },
+    {
+      "id": "de-l02",
+      "level": "B1",
+      "topic": "city",
+      "title": "Im Fundbüro",
+      "situation": "Una persona acude a la oficina de objetos perdidos.",
+      "can": "Puedo describir un objeto perdido y entender las preguntas sobre él.",
+      "lines": [
+        { "speaker": "A", "text": "Guten Tag, was kann ich für Sie tun?" },
+        {
+          "speaker": "B",
+          "text": "Guten Tag. Ich habe gestern Abend in der Straßenbahn einen Koffer vergessen. Er ist klein, schwarz und ziemlich alt."
+        },
+        { "speaker": "A", "text": "Schwarze Koffer haben wir heute fünf Stück. Was war denn drin?" },
+        { "speaker": "B", "text": "Das klingt jetzt vielleicht komisch: ein Kostüm. Ein grünes Krokodil." },
+        { "speaker": "A", "text": "Ein Krokodil? Sind Sie Schauspieler?" },
+        {
+          "speaker": "B",
+          "text": "Nein, ich bin Zahnarzt. Morgen besuche ich einen Kindergarten. Dort zeige ich den Kindern, wie man richtig Zähne putzt."
+        },
+        {
+          "speaker": "A",
+          "text": "Ach, wie schön! Einen Moment bitte. Ja, hier ist er. Meine Kollegin hat sich heute Morgen ganz schön erschreckt, als sie den Koffer geöffnet hat."
+        },
+        { "speaker": "B", "text": "Das tut mir leid! Was muss ich bezahlen?" },
+        { "speaker": "A", "text": "Fünf Euro. Und ich brauche bitte Ihren Ausweis." }
+      ],
+      "glossary": [
+        { "word": "das Fundbüro", "translation": "la oficina de objetos perdidos" },
+        { "word": "der Koffer", "translation": "la maleta" },
+        { "word": "das Kostüm", "translation": "el disfraz" },
+        { "word": "sich erschrecken", "translation": "asustarse" },
+        { "word": "der Ausweis", "translation": "el documento de identidad" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Wo ist der Koffer liegen geblieben?",
+          "options": [ "Im Theater", "In der Straßenbahn", "Im Kindergarten" ],
+          "correct": 1,
+          "why": "Dice: *Ich habe gestern Abend in der Straßenbahn einen Koffer vergessen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was ist in dem Koffer?",
+          "options": [ "Alte Kleidung", "Ein Tierkostüm", "Zahnbürsten für Kinder" ],
+          "correct": 1,
+          "why": "Dentro hay *ein Kostüm. Ein grünes Krokodil.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was ist der Mann mit dem Koffer von Beruf?",
+          "options": [ "Schauspieler", "Erzieher", "Zahnarzt" ],
+          "correct": 2,
+          "why": "Responde *Nein, ich bin Zahnarzt* cuando le preguntan si es actor."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat die Kollegin im Fundbüro gemacht?",
+          "options": [
+            "Sie hat den Koffer aufgemacht.",
+            "Sie hat das Kostüm angezogen.",
+            "Sie hat den Besitzer angerufen."
+          ],
+          "correct": 0,
+          "why": "Se asustó *als sie den Koffer geöffnet hat*."
+        },
+        {
+          "type": "choice",
+          "question": "Was braucht der Mann, um den Koffer zu bekommen?",
+          "options": [ "Fünf Euro und seinen Ausweis", "Nur seinen Ausweis", "Seine Fahrkarte und fünf Euro" ],
+          "correct": 0,
+          "why": "Al final le piden *fünf Euro* y *Ihren Ausweis*."
+        }
+      ],
+      "dictation": [
+        "Was war denn drin?",
+        "Morgen besuche ich einen Kindergarten.",
+        "Und ich brauche bitte Ihren Ausweis."
+      ]
+    },
+    {
+      "id": "de-l03",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Durchsage auf der Fähre",
+      "situation": "Viajas en barco hacia una isla y escuchas un aviso por megafonía.",
+      "can": "Puedo entender los datos importantes de un aviso durante un viaje.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Liebe Fahrgäste, hier spricht Ihre Kapitänin. Herzlich willkommen an Bord!"
+        },
+        {
+          "speaker": "A",
+          "text": "Wegen des starken Windes fahren wir heute etwas langsamer. Wir erreichen die Insel deshalb ungefähr zwanzig Minuten später als geplant. Der Bus zum Leuchtturm wartet auf Sie. Sie müssen sich also nicht beeilen."
+        },
+        {
+          "speaker": "A",
+          "text": "Das obere Deck bleibt während der ganzen Fahrt geschlossen. Warme Getränke bekommen Sie im Restaurant in der Mitte des Schiffes."
+        },
+        {
+          "speaker": "A",
+          "text": "Und noch etwas: Auf der rechten Seite können Sie gleich eine Sandbank mit etwa dreißig Seehunden sehen. Bitte bleiben Sie leise, denn die Tiere haben gerade Junge."
+        },
+        {
+          "speaker": "A",
+          "text": "Am Hafen steigen zuerst die Personen mit Fahrrädern aus. Vielen Dank und gute Fahrt!"
+        }
+      ],
+      "glossary": [
+        { "word": "die Fähre", "translation": "el ferri" },
+        { "word": "die Kapitänin", "translation": "la capitana" },
+        { "word": "der Leuchtturm", "translation": "el faro" },
+        { "word": "das Deck", "translation": "la cubierta" },
+        { "word": "die Sandbank", "translation": "el banco de arena" },
+        { "word": "der Seehund", "translation": "la foca" },
+        { "word": "die Jungen", "translation": "las crías" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum kommt das Schiff später an?",
+          "options": [ "Es ist zu spät abgefahren.", "Es gibt ein technisches Problem.", "Es ist sehr windig." ],
+          "correct": 2,
+          "why": "*Wegen des starken Windes fahren wir heute etwas langsamer.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was sagt die Kapitänin über den Bus?",
+          "options": [
+            "Er fährt heute leider nicht.",
+            "Er fährt erst los, wenn die Fahrgäste da sind.",
+            "Er fährt alle zwanzig Minuten zum Leuchtturm."
+          ],
+          "correct": 1,
+          "why": "*Der Bus zum Leuchtturm wartet auf Sie.* Los veinte minutos son el retraso del barco."
+        },
+        {
+          "type": "choice",
+          "question": "Welcher Teil des Schiffes ist geschlossen?",
+          "options": [ "Das obere Deck", "Das Restaurant", "Die rechte Seite" ],
+          "correct": 0,
+          "why": "*Das obere Deck bleibt während der ganzen Fahrt geschlossen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Warum sollen die Leute leise sein?",
+          "options": [
+            "Weil andere Fahrgäste schlafen",
+            "Weil die Kapitänin sich konzentrieren muss",
+            "Weil die Seehunde Junge haben"
+          ],
+          "correct": 2,
+          "why": "Lo pide *denn die Tiere haben gerade Junge*."
+        },
+        {
+          "type": "choice",
+          "question": "Wer darf im Hafen zuerst aussteigen?",
+          "options": [ "Personen mit Fahrrad", "Familien mit Kindern", "Personen, die den Bus nehmen" ],
+          "correct": 0,
+          "why": "Al final: *Am Hafen steigen zuerst die Personen mit Fahrrädern aus.*"
+        }
+      ],
+      "dictation": [
+        "Wegen des starken Windes fahren wir heute etwas langsamer.",
+        "Der Bus zum Leuchtturm wartet auf Sie.",
+        "Bitte bleiben Sie leise, denn die Tiere haben gerade Junge."
+      ]
+    },
+    {
+      "id": "de-l04",
+      "level": "B1",
+      "topic": "health",
+      "title": "Frau Kerner kann nicht schlafen",
+      "situation": "Daniel se encuentra en la escalera con su vecina, Frau Kerner.",
+      "can": "Puedo entender una conversación sobre problemas para dormir y consejos.",
+      "lines": [
+        { "speaker": "A", "text": "Guten Morgen, Frau Kerner! Sie sehen müde aus. Geht es Ihnen nicht gut?" },
+        {
+          "speaker": "B",
+          "text": "Ach, Daniel, ich schlafe seit einer Woche so schlecht. Ich liege im Bett und denke an tausend Dinge."
+        },
+        { "speaker": "A", "text": "Trinken Sie abends vielleicht zu viel Kaffee?" },
+        {
+          "speaker": "B",
+          "text": "Nein, nur morgens eine Tasse. Meine Ärztin sagt, ich soll abends spazieren gehen. Aber allein macht mir das keinen Spaß."
+        },
+        {
+          "speaker": "A",
+          "text": "Dann habe ich eine Idee. Ich muss jeden Abend um neun mit meinem Hund raus. Kommen Sie doch einfach mit!"
+        },
+        { "speaker": "B", "text": "Meinen Sie das ernst? Ihr Hund ist aber sehr groß." },
+        { "speaker": "A", "text": "Ja, aber er hat Angst vor Katzen. Sie müssten ihn also beschützen." },
+        { "speaker": "B", "text": "Na gut, das kann ich. Dann bis heute Abend!" }
+      ],
+      "glossary": [
+        { "word": "aussehen", "translation": "tener aspecto" },
+        { "word": "spazieren gehen", "translation": "pasear" },
+        { "word": "Spaß machen", "translation": "ser divertido" },
+        { "word": "ernst meinen", "translation": "decir en serio" },
+        { "word": "beschützen", "translation": "proteger" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum kann Frau Kerner nicht schlafen?",
+          "options": [ "Sie trinkt abends Kaffee.", "Sie denkt an zu viele Dinge.", "Der Hund von Daniel ist zu laut." ],
+          "correct": 1,
+          "why": "Lo cuenta ella: *Ich liege im Bett und denke an tausend Dinge.* Café solo toma por la mañana."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat die Ärztin empfohlen?",
+          "options": [ "Abends spazieren zu gehen", "Morgens keinen Kaffee zu trinken", "Früher ins Bett zu gehen" ],
+          "correct": 0,
+          "why": "*Meine Ärztin sagt, ich soll abends spazieren gehen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Warum hat Frau Kerner den Rat noch nicht befolgt?",
+          "options": [ "Sie hat abends keine Zeit.", "Sie geht nicht gern allein.", "Sie hat Angst im Dunkeln." ],
+          "correct": 1,
+          "why": "Explica: *Aber allein macht mir das keinen Spaß.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was schlägt Daniel vor?",
+          "options": [
+            "Zusammen mit dem Hund rauszugehen",
+            "Eine andere Ärztin zu fragen",
+            "Dass Frau Kerner sich einen Hund kauft"
+          ],
+          "correct": 0,
+          "why": "Él sale cada noche con su perro y dice: *Kommen Sie doch einfach mit!*"
+        },
+        {
+          "type": "choice",
+          "question": "Der große Hund hat vor manchen Tieren Angst.",
+          "options": [ "Richtig", "Falsch" ],
+          "correct": 0,
+          "why": "Daniel bromea: *er hat Angst vor Katzen*, y por eso ella tendría que protegerlo."
+        }
+      ],
+      "dictation": [
+        "Ich liege im Bett und denke an tausend Dinge.",
+        "Aber allein macht mir das keinen Spaß.",
+        "Ihr Hund ist aber sehr groß."
+      ]
+    },
+    {
+      "id": "de-l05",
+      "level": "B1",
+      "topic": "sport",
+      "title": "Zum ersten Mal in der Kletterhalle",
+      "situation": "Samira habla con Leo después de probar un deporte nuevo.",
+      "can": "Puedo entender cómo alguien cuenta una experiencia nueva.",
+      "lines": [
+        { "speaker": "A", "text": "Und, Samira? Wie war dein erster Tag in der Kletterhalle?" },
+        {
+          "speaker": "B",
+          "text": "Anstrengend! Ich kann kaum meine Tasse halten, so weh tun mir die Finger."
+        },
+        { "speaker": "A", "text": "Hattest du keine Angst vor der Höhe?" },
+        {
+          "speaker": "B",
+          "text": "Doch, natürlich. Beim ersten Versuch bin ich nur zwei Meter hochgekommen. Dann wollte ich sofort wieder runter."
+        },
+        { "speaker": "A", "text": "Und dann hast du aufgehört?" },
+        {
+          "speaker": "B",
+          "text": "Nein. Neben mir kletterte ein Mädchen, vielleicht acht Jahre alt. Sie hat gesagt: Schau nicht nach unten, such einfach den nächsten bunten Stein. Das hat geholfen!"
+        },
+        { "speaker": "A", "text": "Bist du dann bis nach oben gekommen?" },
+        { "speaker": "B", "text": "Fast. Beim nächsten Mal schaffe ich es. Kommst du am Donnerstag mit?" },
+        { "speaker": "A", "text": "Gern, aber nur, wenn das Mädchen auch da ist." }
+      ],
+      "glossary": [
+        { "word": "die Kletterhalle", "translation": "el rocódromo" },
+        { "word": "anstrengend", "translation": "agotador" },
+        { "word": "wehtun", "translation": "doler" },
+        { "word": "der Versuch", "translation": "el intento" },
+        { "word": "bunt", "translation": "de colores" },
+        { "word": "schaffen", "translation": "conseguir" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was tut Samira weh?",
+          "options": [ "Die Beine", "Der Rücken", "Die Finger" ],
+          "correct": 2,
+          "why": "Casi no puede sujetar la taza: *so weh tun mir die Finger*."
+        },
+        {
+          "type": "choice",
+          "question": "Was passierte beim ersten Versuch?",
+          "options": [ "Samira kam ohne Pause nach oben.", "Samira fiel auf den Boden.", "Samira kam nicht sehr hoch." ],
+          "correct": 2,
+          "why": "*Beim ersten Versuch bin ich nur zwei Meter hochgekommen.* Luego quiso bajar."
+        },
+        {
+          "type": "choice",
+          "question": "Welchen Rat gab das Mädchen?",
+          "options": [
+            "Nur auf den nächsten Stein zu achten",
+            "Langsam nach unten zu schauen",
+            "Vorher eine Pause zu machen"
+          ],
+          "correct": 0,
+          "why": "Le dijo: *Schau nicht nach unten, such einfach den nächsten bunten Stein.*"
+        },
+        {
+          "type": "choice",
+          "question": "Samira hat an diesem Tag das Ziel ganz oben erreicht.",
+          "options": [ "Richtig", "Falsch" ],
+          "correct": 1,
+          "why": "Responde *Fast* («casi») y espera lograrlo la próxima vez."
+        },
+        {
+          "type": "choice",
+          "question": "Was sagt Leo zum Vorschlag für Donnerstag?",
+          "options": [
+            "Er hat am Donnerstag leider keine Zeit.",
+            "Er kommt gern mit, stellt aber im Spaß eine Bedingung.",
+            "Er möchte lieber mit Samira einen anderen Sport ausprobieren."
+          ],
+          "correct": 1,
+          "why": "*Gern, aber nur, wenn das Mädchen auch da ist*: es una condición en broma."
+        }
+      ],
+      "dictation": [
+        "Neben mir kletterte ein Mädchen, vielleicht acht Jahre alt.",
+        "Hattest du keine Angst vor der Höhe?",
+        "Beim nächsten Mal schaffe ich es."
+      ]
+    },
+    {
+      "id": "de-l06",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Die Uhr, die falsch gehen darf",
+      "situation": "Escuchas en la radio la historia del reloj de un pueblo inventado.",
+      "can": "Puedo seguir una historia contada en la radio y entender su desenlace.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Wer nach Oberlinden kommt, wundert sich zuerst über die Kirchturmuhr. Sie geht genau sieben Minuten vor, und zwar seit mehr als vierzig Jahren."
+        },
+        {
+          "speaker": "A",
+          "text": "Schuld daran war der frühere Busfahrer, Herr Pohl. Er fuhr jeden Morgen pünktlich ab, und jeden Morgen rannte jemand schimpfend hinter dem Bus her. Eines Nachts stieg der Uhrmacher des Dorfes deshalb heimlich auf den Turm und stellte die Uhr vor. Am nächsten Tag saßen alle rechtzeitig im Bus."
+        },
+        {
+          "speaker": "A",
+          "text": "Das Geheimnis hielt genau eine Woche. Böse war ihm aber niemand, im Gegenteil: Die sieben Minuten gefielen den Leuten."
+        },
+        {
+          "speaker": "A",
+          "text": "Als die Uhr vor drei Jahren repariert werden musste, wollte eine Firma sie richtig einstellen. Das Dorf stimmte ab, und nur vier Personen waren dafür."
+        },
+        {
+          "speaker": "A",
+          "text": "Den Bus gibt es übrigens längst nicht mehr. Die Minuten nutzt man heute anders: Man trifft sich vor der Kirche und plaudert. Man hat ja noch Zeit."
+        }
+      ],
+      "glossary": [
+        { "word": "vorgehen (Uhr)", "translation": "ir adelantado (reloj)" },
+        { "word": "schimpfen", "translation": "protestar, refunfuñar" },
+        { "word": "heimlich", "translation": "en secreto" },
+        { "word": "rechtzeitig", "translation": "a tiempo" },
+        { "word": "im Gegenteil", "translation": "al contrario" },
+        { "word": "abstimmen", "translation": "votar" },
+        { "word": "plaudern", "translation": "charlar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was ist das Besondere an der Uhr?",
+          "options": [
+            "Sie bleibt jeden Tag sieben Minuten stehen.",
+            "Sie zeigt eine spätere Zeit als die richtige.",
+            "Sie wurde von einem Busfahrer gebaut."
+          ],
+          "correct": 1,
+          "why": "*Sie geht genau sieben Minuten vor*: va adelantada, así que marca una hora posterior."
+        },
+        {
+          "type": "choice",
+          "question": "Warum hat der Uhrmacher die Uhr verändert?",
+          "options": [
+            "Damit der Bus später abfährt",
+            "Weil er sich über Herrn Pohl ärgerte",
+            "Damit niemand mehr den Bus verpasst"
+          ],
+          "correct": 2,
+          "why": "Cada mañana alguien corría tras el autobús. Tras el cambio, *saßen alle rechtzeitig im Bus*."
+        },
+        {
+          "type": "choice",
+          "question": "Wie reagierte das Dorf, als es davon erfuhr?",
+          "options": [
+            "Die Leute freuten sich darüber.",
+            "Die Leute waren wütend auf ihn.",
+            "Die Leute bemerkten kaum einen Unterschied."
+          ],
+          "correct": 0,
+          "why": "*Böse war ihm aber niemand, im Gegenteil*: los siete minutos gustaron."
+        },
+        {
+          "type": "choice",
+          "question": "Was ergab die Abstimmung?",
+          "options": [
+            "Die Uhr sollte weiter falsch gehen.",
+            "Die Uhr sollte die richtige Zeit zeigen.",
+            "Die Uhr sollte abgebaut werden."
+          ],
+          "correct": 0,
+          "why": "Solo cuatro personas querían ponerla en hora: *nur vier Personen waren dafür*."
+        },
+        {
+          "type": "choice",
+          "question": "Wozu dienen die sieben Minuten heute?",
+          "options": [ "Zum Warten auf den Bus", "Zum Besuch der Kirche", "Zum Reden mit anderen" ],
+          "correct": 2,
+          "why": "El autobús ya no existe; ahora *man trifft sich vor der Kirche und plaudert*."
+        }
+      ],
+      "dictation": [
+        "Das Geheimnis hielt genau eine Woche.",
+        "Die sieben Minuten gefielen den Leuten.",
+        "Man hat ja noch Zeit."
+      ]
+    },
+    {
+      "id": "de-l07",
+      "level": "B2",
+      "topic": "home",
+      "title": "Eine Wand muss weg",
+      "situation": "Robert e Inga, que comparten piso, hablan de una idea para la cocina.",
+      "can": "Puedo seguir una conversación en la que dos personas negocian una solución.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Inga, setz dich mal kurz. Ich hatte heute Nacht eine großartige Idee. Wir reißen die Wand zwischen Küche und Flur ein!"
+        },
+        {
+          "speaker": "B",
+          "text": "Robert, das ist eine Mietwohnung. Wir dürfen nicht einmal ein Regal aufhängen, ohne vorher zu fragen."
+        },
+        {
+          "speaker": "A",
+          "text": "Man kann doch mit der Vermieterin reden. Stell dir vor, wie viel Licht wir dann hätten!"
+        },
+        {
+          "speaker": "B",
+          "text": "Und wie viel Staub. Außerdem trägt diese Wand vermutlich das halbe Haus. Was stört dich denn eigentlich an der Küche?"
+        },
+        {
+          "speaker": "A",
+          "text": "Dass wir nie zusammen dort sitzen. Jeder isst in seinem Zimmer. Früher haben wir jeden Abend gequatscht."
+        },
+        {
+          "speaker": "B",
+          "text": "Ach so. Dafür brauchen wir aber keinen Hammer, sondern einen Tisch. Der alte Schrank am Fenster ist sowieso leer."
+        },
+        { "speaker": "A", "text": "Du meinst, wenn der Schrank wegkommt, passt dort ein Tisch hin?" },
+        {
+          "speaker": "B",
+          "text": "Ein kleiner auf jeden Fall. Meine Tante verschenkt gerade einen, sogar mit zwei Stühlen."
+        },
+        { "speaker": "A", "text": "Und die Wand?" },
+        { "speaker": "B", "text": "Die streichen wir gelb. Das ist erlaubt, ich habe schon nachgesehen." }
+      ],
+      "glossary": [
+        { "word": "einreißen", "translation": "derribar" },
+        { "word": "der Flur", "translation": "el pasillo" },
+        { "word": "die Vermieterin", "translation": "la casera" },
+        { "word": "der Staub", "translation": "el polvo" },
+        { "word": "vermutlich", "translation": "probablemente" },
+        { "word": "quatschen", "translation": "charlar" },
+        { "word": "verschenken", "translation": "regalar" },
+        { "word": "streichen", "translation": "pintar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was möchte Robert zuerst machen?",
+          "options": [ "Ein Regal aufhängen", "Eine Wand entfernen", "In eine hellere Wohnung ziehen" ],
+          "correct": 1,
+          "why": "Su idea inicial es *Wir reißen die Wand zwischen Küche und Flur ein!*"
+        },
+        {
+          "type": "choice",
+          "question": "Welches Argument nennt Inga gegen den Plan?",
+          "options": [
+            "Die Wand ist wahrscheinlich wichtig für das Gebäude.",
+            "Die Vermieterin hat solche Arbeiten schon einmal verboten.",
+            "Der Umbau würde zu viel Geld kosten."
+          ],
+          "correct": 0,
+          "why": "Dice: *Außerdem trägt diese Wand vermutlich das halbe Haus.* De dinero no habla."
+        },
+        {
+          "type": "choice",
+          "question": "Was ist Roberts eigentliches Problem?",
+          "options": [
+            "Er kann in seinem Zimmer nicht essen.",
+            "Er findet die Küche zu schmutzig.",
+            "Er vermisst die gemeinsame Zeit."
+          ],
+          "correct": 2,
+          "why": "Le molesta que *wir nie zusammen dort sitzen*; antes charlaban cada noche."
+        },
+        {
+          "type": "choice",
+          "question": "Woher soll der Tisch kommen?",
+          "options": [ "Aus dem Flur", "Von der Vermieterin", "Aus einem Möbelgeschäft", "Von Ingas Tante" ],
+          "correct": 3,
+          "why": "*Meine Tante verschenkt gerade einen, sogar mit zwei Stühlen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was passiert am Ende mit der Wand?",
+          "options": [
+            "Sie wird doch eingerissen.",
+            "Sie bekommt eine neue Farbe.",
+            "Sie bleibt genau so, wie sie ist."
+          ],
+          "correct": 1,
+          "why": "Inga propone: *Die streichen wir gelb.* Ha comprobado que está permitido."
+        }
+      ],
+      "dictation": [
+        "Was stört dich denn eigentlich an der Küche?",
+        "Jeder isst in seinem Zimmer.",
+        "Die streichen wir gelb."
+      ]
+    },
+    {
+      "id": "de-l08",
+      "level": "B2",
+      "topic": "education",
+      "title": "Mit siebzig ins tiefe Wasser",
+      "situation": "En un programa de radio entrevistan a Hanna Brandt.",
+      "can": "Puedo entender una entrevista sobre motivos, miedos y aprendizaje.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Frau Brandt, Sie haben mit siebzig Jahren schwimmen gelernt. Warum gerade dann?"
+        },
+        {
+          "speaker": "B",
+          "text": "Weil mein Enkel mich gefragt hat, warum ich im Urlaub immer nur auf die Taschen aufpasse. Darauf hatte ich keine gute Antwort."
+        },
+        { "speaker": "A", "text": "Was war das Schwierigste? Die Kraft, die Technik?" },
+        {
+          "speaker": "B",
+          "text": "Weder noch. Das Schwierigste war, der Lehrerin zu vertrauen. Ich habe fünf Kinder großgezogen und bin gewohnt, dass man sich an mir festhält, nicht umgekehrt."
+        },
+        { "speaker": "A", "text": "Gab es einen Moment, in dem Sie aufgeben wollten?" },
+        {
+          "speaker": "B",
+          "text": "In der vierten Stunde. Ich habe Wasser geschluckt und bin wütend in die Umkleide gegangen. Dort saß ein junger Mann, der seit Wochen nicht ins Becken stieg. Dem habe ich so lange Mut gemacht, bis ich selbst wieder welchen hatte."
+        },
+        { "speaker": "A", "text": "Und heute?" },
+        {
+          "speaker": "B",
+          "text": "Heute schwimme ich zweimal pro Woche. Nicht schön, aber weit. Und auf die Taschen passt jetzt mein Enkel auf."
+        }
+      ],
+      "glossary": [
+        { "word": "aufpassen auf", "translation": "vigilar, cuidar" },
+        { "word": "die Kraft", "translation": "la fuerza" },
+        { "word": "vertrauen", "translation": "confiar" },
+        { "word": "sich festhalten an", "translation": "agarrarse a" },
+        { "word": "umgekehrt", "translation": "al revés" },
+        { "word": "schlucken", "translation": "tragar" },
+        { "word": "die Umkleide", "translation": "el vestuario" },
+        { "word": "das Becken", "translation": "la piscina, el vaso" },
+        { "word": "Mut machen", "translation": "dar ánimos" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was brachte Frau Brandt dazu, schwimmen zu lernen?",
+          "options": [ "Eine Frage ihres Enkels", "Ein Rat ihrer Ärztin", "Ein Unfall im Urlaub" ],
+          "correct": 0,
+          "why": "Su nieto le preguntó por qué *im Urlaub immer nur auf die Taschen aufpasse*."
+        },
+        {
+          "type": "choice",
+          "question": "Was fiel ihr am schwersten?",
+          "options": [
+            "Genug Kraft in den Armen zu haben",
+            "Sich auf eine andere Person zu verlassen",
+            "Die richtige Technik zu verstehen"
+          ],
+          "correct": 1,
+          "why": "*Das Schwierigste war, der Lehrerin zu vertrauen.* Con *weder noch* descarta fuerza y técnica."
+        },
+        {
+          "type": "choice",
+          "question": "Was geschah nach der vierten Stunde?",
+          "options": [
+            "Sie ermutigte jemanden und fand so selbst neuen Mut.",
+            "Ein junger Mann überredete sie zum Weitermachen.",
+            "Sie wechselte zu einer anderen Lehrerin."
+          ],
+          "correct": 0,
+          "why": "Fue ella quien animó al joven, *bis ich selbst wieder welchen hatte* (*Mut*)."
+        },
+        {
+          "type": "choice",
+          "question": "Wie beschreibt sie ihr Schwimmen heute?",
+          "options": [
+            "Sie schwimmt elegant und schnell, aber nur kurze Strecken.",
+            "Sie schwimmt nur zusammen mit ihrem Enkel.",
+            "Sie schafft lange Strecken, aber ohne eleganten Stil."
+          ],
+          "correct": 2,
+          "why": "Lo resume así: *Nicht schön, aber weit.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was hat sich im Urlaub verändert?",
+          "options": [
+            "Niemand nimmt mehr Taschen mit.",
+            "Frau Brandt bleibt lieber im Schatten.",
+            "Der Enkel bewacht jetzt die Sachen."
+          ],
+          "correct": 2,
+          "why": "Al final dice: *Und auf die Taschen passt jetzt mein Enkel auf.*"
+        }
+      ],
+      "dictation": [
+        "Darauf hatte ich keine gute Antwort.",
+        "Das Schwierigste war, der Lehrerin zu vertrauen.",
+        "Nicht schön, aber weit."
+      ]
+    },
+    {
+      "id": "de-l09",
+      "level": "B2",
+      "topic": "technology",
+      "title": "Zehntausend Fotos",
+      "situation": "Escuchas un episodio breve de un pódcast personal.",
+      "can": "Puedo entender una reflexión personal sobre la tecnología.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Letzten Monat fiel mein Telefon in einen Fluss. Darauf waren über zehntausend Fotos, und gesichert hatte ich keines davon. Dumm, ich weiß."
+        },
+        {
+          "speaker": "A",
+          "text": "Zuerst war ich verzweifelt. Dann nahm ich ein Blatt Papier und versuchte aufzuschreiben, welche Bilder ich wirklich vermisste. Nach einer halben Stunde standen dort elf Fotos. Elf!"
+        },
+        {
+          "speaker": "A",
+          "text": "Interessant war, was nicht auf der Liste stand: kein einziger Sonnenuntergang, kein Essen, keine Sehenswürdigkeit. Nur Menschen, meistens ein bisschen unscharf."
+        },
+        {
+          "speaker": "A",
+          "text": "Also schrieb ich an alle, die auf diesen elf Bildern zu sehen waren, und fragte, ob sie vielleicht etwas Ähnliches hätten. Neun haben geantwortet. Und statt nur ein Foto zu schicken, haben die meisten mich gleich angerufen."
+        },
+        {
+          "speaker": "A",
+          "text": "Natürlich sichere ich meine Bilder jetzt, das empfehle ich euch auch. Aber ich mache weniger. Bevor ich auf den Knopf drücke, frage ich mich: Würde das auf meiner Liste stehen?"
+        }
+      ],
+      "glossary": [
+        { "word": "sichern", "translation": "hacer copia de seguridad" },
+        { "word": "verzweifelt", "translation": "desesperado" },
+        { "word": "vermissen", "translation": "echar de menos" },
+        { "word": "die Sehenswürdigkeit", "translation": "el monumento, el lugar de interés" },
+        { "word": "unscharf", "translation": "borroso" },
+        { "word": "der Knopf", "translation": "el botón" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum waren die Fotos verloren?",
+          "options": [ "Es gab keine Kopien davon.", "Jemand hatte sie gelöscht.", "Das Telefon wurde gestohlen." ],
+          "correct": 0,
+          "why": "El móvil cayó al río y *gesichert hatte ich keines davon*."
+        },
+        {
+          "type": "choice",
+          "question": "Was enthielt die Liste?",
+          "options": [
+            "Die Namen aller Freunde",
+            "Die Fotos, die wirklich fehlten",
+            "Die schönsten Orte der letzten Reisen"
+          ],
+          "correct": 1,
+          "why": "Escribió *welche Bilder ich wirklich vermisste*: solo once."
+        },
+        {
+          "type": "choice",
+          "question": "Was hatten die elf Bilder gemeinsam?",
+          "options": [ "Sie waren technisch perfekt.", "Sie zeigten Menschen.", "Sie zeigten berühmte Orte." ],
+          "correct": 1,
+          "why": "*Nur Menschen, meistens ein bisschen unscharf.* No había monumentos, ni comida, ni puestas de sol."
+        },
+        {
+          "type": "choice",
+          "question": "Wie reagierten die meisten, die geantwortet haben?",
+          "options": [ "Sie schickten nur ein Foto.", "Sie kamen persönlich vorbei.", "Sie meldeten sich telefonisch." ],
+          "correct": 2,
+          "why": "*Statt nur ein Foto zu schicken, haben die meisten mich gleich angerufen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was macht die Person heute anders?",
+          "options": [
+            "Sie überlegt, bevor sie ein Foto macht.",
+            "Sie fotografiert gar nicht mehr.",
+            "Sie druckt alle Bilder auf Papier aus."
+          ],
+          "correct": 0,
+          "why": "Hace menos fotos y antes se pregunta: *Würde das auf meiner Liste stehen?*"
+        }
+      ],
+      "dictation": [
+        "Letzten Monat fiel mein Telefon in einen Fluss.",
+        "Nur Menschen, meistens ein bisschen unscharf.",
+        "Aber ich mache weniger."
+      ]
+    },
+    {
+      "id": "de-l10",
+      "level": "B2",
+      "topic": "work",
+      "title": "Kündigen oder bleiben?",
+      "situation": "Katrin le cuenta una duda importante a su amigo Milan.",
+      "can": "Puedo entender dudas y consejos sobre una decisión importante.",
+      "lines": [
+        { "speaker": "A", "text": "Du bist so still, Katrin. Ist etwas passiert?" },
+        {
+          "speaker": "B",
+          "text": "Ich überlege, ob ich kündigen soll. Man hat mir eine Stelle auf einem Forschungsschiff angeboten. Als Köchin, für ein halbes Jahr."
+        },
+        { "speaker": "A", "text": "Auf einem Schiff? Du wirst doch schon in der Badewanne seekrank!" },
+        {
+          "speaker": "B",
+          "text": "Sehr witzig. Das ist tatsächlich meine kleinste Sorge. Ich frage mich eher, was nach den sechs Monaten kommt."
+        },
+        { "speaker": "A", "text": "Hast du deinen Chef gefragt, ob er dir so lange frei geben würde?" },
+        { "speaker": "B", "text": "Nein. Ich dachte, dass er das sowieso ablehnt." },
+        {
+          "speaker": "A",
+          "text": "Das weißt du erst, wenn du gefragt hast. Und falls er ablehnt, was wäre dann das Schlimmste?"
+        },
+        { "speaker": "B", "text": "Dass ich mir im Herbst etwas Neues suchen müsste." },
+        { "speaker": "A", "text": "Und wenn du nicht fährst?" },
+        { "speaker": "B", "text": "Dann würde ich mich wohl jedes Mal ärgern, wenn ich ein Schiff sehe." },
+        { "speaker": "A", "text": "Wir wohnen am Hafen, Katrin." },
+        { "speaker": "B", "text": "Stimmt. Ich rufe ihn morgen an." }
+      ],
+      "glossary": [
+        { "word": "kündigen", "translation": "dejar el trabajo" },
+        { "word": "die Stelle", "translation": "el puesto" },
+        { "word": "die Forschung", "translation": "la investigación" },
+        { "word": "die Badewanne", "translation": "la bañera" },
+        { "word": "seekrank", "translation": "mareado (en un barco)" },
+        { "word": "ablehnen", "translation": "rechazar" },
+        { "word": "der Hafen", "translation": "el puerto" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was für ein Angebot hat Katrin bekommen?",
+          "options": [
+            "Für sechs Monate auf einem Schiff zu kochen",
+            "Ein halbes Jahr am Hafen zu forschen",
+            "Als Chefin in einem Restaurant zu arbeiten"
+          ],
+          "correct": 0,
+          "why": "*Eine Stelle auf einem Forschungsschiff … Als Köchin, für ein halbes Jahr.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was macht Katrin die größten Sorgen?",
+          "options": [ "Die Seekrankheit", "Die lange Trennung von ihren Freunden", "Die Zeit nach dem Ende der Stelle" ],
+          "correct": 2,
+          "why": "Marearse es su *kleinste Sorge*. Se pregunta *was nach den sechs Monaten kommt*."
+        },
+        {
+          "type": "choice",
+          "question": "Warum hat Katrin noch nicht mit ihrem Chef gesprochen?",
+          "options": [
+            "Sie konnte ihn telefonisch nicht erreichen.",
+            "Sie rechnet mit einer negativen Antwort.",
+            "Sie möchte ihn mit der Kündigung überraschen."
+          ],
+          "correct": 1,
+          "why": "*Ich dachte, dass er das sowieso ablehnt*: da por hecho que dirá que no."
+        },
+        {
+          "type": "choice",
+          "question": "Wie hilft Milan ihr?",
+          "options": [
+            "Er stellt Fragen, die ihre Gedanken ordnen.",
+            "Er bietet an, mit dem Chef zu reden.",
+            "Er rät ihr deutlich, zu Hause zu bleiben."
+          ],
+          "correct": 0,
+          "why": "No decide por ella: le pregunta por lo peor que podría pasar y por qué ocurriría si no va."
+        },
+        {
+          "type": "choice",
+          "question": "Was will Milan mit „Wir wohnen am Hafen“ sagen?",
+          "options": [
+            "Sie könnte auch zu Hause auf einem Schiff arbeiten.",
+            "Sie hat es zum Schiff nicht weit.",
+            "Sie würde ständig an die verpasste Chance erinnert."
+          ],
+          "correct": 2,
+          "why": "Ella se enfadaría cada vez que viera un barco, y en el puerto los vería a diario."
+        }
+      ],
+      "dictation": [
+        "Man hat mir eine Stelle auf einem Forschungsschiff angeboten.",
+        "Das ist tatsächlich meine kleinste Sorge.",
+        "Ich rufe ihn morgen an."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,749 @@
+{
+  "exams": [
+    {
+      "id": "de-e01",
+      "level": "B1",
+      "title": "Examen de práctica B1",
+      "minutes": 40,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Das Regal im Treppenhaus",
+            "In unserem Haus gibt es seit dem Frühling ein Regal, das niemand gekauft hat. Eines Morgens stand es einfach im Erdgeschoss, und auf einem Schild war zu lesen: „Nimm etwas mit oder stell etwas hin.“",
+            "Am Anfang war ich skeptisch. Ich dachte, dass die Leute nur ihren Müll dort abstellen würden. Das ist zum Glück nicht passiert. In der ersten Woche fand ich ein Kochbuch, eine Lampe und ein Glas mit selbst gemachter Marmelade. Ich nahm die Lampe und stellte dafür ein Puzzle mit tausend Teilen hin.",
+            "Zwei Tage später klingelte ein Mann aus dem vierten Stock bei mir. „Haben Sie das Puzzle hingestellt? Es fehlt ein Teil!“, sagte er. Ich suchte überall und fand das Teil schließlich unter meinem Sofa. Als Dank lud er mich zum Tee ein. Das fertige Puzzle hängt jetzt in seinem Flur.",
+            "Wer das Regal gebaut hat, wissen wir bis heute nicht. Vor einer Woche ist aber ein zweites Schild dazugekommen: „Bitte keine Pflanzen mehr. Ich habe schon neun.“"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Was dachte die Person zuerst über das Regal?",
+              "options": [
+                "Es würde bald wieder verschwinden.",
+                "Die Leute würden dort nur Müll abstellen.",
+                "Der Mann aus dem vierten Stock habe es gebaut."
+              ],
+              "correct": 1,
+              "why": "En el segundo párrafo: *Ich dachte, dass die Leute nur ihren Müll dort abstellen würden.*"
+            },
+            {
+              "type": "choice",
+              "question": "Was hat die Person aus dem Regal genommen?",
+              "options": [ "Eine Lampe", "Ein Kochbuch", "Ein Puzzle", "Ein Glas Marmelade" ],
+              "correct": 0,
+              "why": "*Ich nahm die Lampe und stellte dafür ein Puzzle … hin.*"
+            },
+            {
+              "type": "choice",
+              "question": "Warum klingelte der Nachbar?",
+              "options": [
+                "Er wollte das Puzzle zurückgeben.",
+                "Er suchte seine Lampe.",
+                "Etwas war nicht vollständig."
+              ],
+              "correct": 2,
+              "why": "Al puzle le faltaba una pieza: *Es fehlt ein Teil!*"
+            },
+            {
+              "type": "choice",
+              "question": "Wo war das gesuchte Teil?",
+              "options": [
+                "Im Regal im Erdgeschoss",
+                "In der Wohnung des Nachbarn",
+                "In der Wohnung der Person, die erzählt"
+              ],
+              "correct": 2,
+              "why": "Quien narra lo encontró *unter meinem Sofa*."
+            },
+            {
+              "type": "choice",
+              "question": "Das zweite Schild kommt wahrscheinlich von einer Person, die oft Pflanzen mitgenommen hat.",
+              "options": [ "Richtig", "Falsch" ],
+              "correct": 0,
+              "why": "El cartel dice: *Ich habe schon neun.* Esa persona se ha llevado nueve plantas."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2",
+          "instructions": "Lee el correo y elige la respuesta correcta.",
+          "text": [
+            "Hallo Tarek,",
+            "du wolltest wissen, wie meine Nacht im Baumhaus war. Also: Das Haus hängt sechs Meter über dem Boden, und man kommt nur über eine Leiter hinein. Deshalb durfte ich keinen Koffer mitnehmen, nur einen Rucksack.",
+            "Es gab ein Bett, eine Kerze und ein großes Fenster, aber keinen Strom. Das Frühstück wurde morgens in einem Korb nach oben gezogen. Das war lustig, nur der Kaffee war leider schon kalt.",
+            "In der Nacht bin ich plötzlich aufgewacht, weil etwas auf dem Dach lief. Ich hatte ziemlich große Angst und habe mich nicht bewegt. Am nächsten Morgen hat mir die Besitzerin erklärt, dass dort ein Eichhörnchen wohnt. So ein kleines Tier, und so ein Lärm!",
+            "Würde ich es noch einmal machen? Ja, aber im Sommer. Im Oktober ist es nachts wirklich zu kalt, auch mit drei Decken. Hast du Lust, im Juli mitzukommen? Dann müssten wir bald reservieren, denn es gibt nur zwei Baumhäuser.",
+            "Viele Grüße\nPauline"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Warum hatte Pauline nur einen Rucksack dabei?",
+              "options": [
+                "Man muss auf einer Leiter nach oben.",
+                "Im Baumhaus gibt es keinen Schrank.",
+                "Ihr Koffer war kaputt."
+              ],
+              "correct": 0,
+              "why": "Se sube solo por una escalera de mano: *Deshalb durfte ich keinen Koffer mitnehmen.*"
+            },
+            {
+              "type": "choice",
+              "question": "Was fand Pauline am Frühstück nicht gut?",
+              "options": [
+                "Es kam viel zu spät nach oben.",
+                "Der Kaffee war nicht mehr warm.",
+                "Sie musste es selbst holen."
+              ],
+              "correct": 1,
+              "why": "*Nur der Kaffee war leider schon kalt.* El sistema de la cesta le pareció divertido."
+            },
+            {
+              "type": "choice",
+              "question": "Warum ist Pauline nachts aufgewacht?",
+              "options": [ "Der Wind war sehr stark.", "Ein Tier war auf dem Dach.", "Das Bett war unbequem." ],
+              "correct": 1,
+              "why": "Algo corría por el tejado; la dueña le explicó que era *ein Eichhörnchen* (una ardilla)."
+            },
+            {
+              "type": "choice",
+              "question": "Was würde Pauline beim nächsten Mal anders machen?",
+              "options": [
+                "Mehr Decken mitnehmen",
+                "Einen Koffer statt eines Rucksacks mitnehmen",
+                "In einer wärmeren Jahreszeit fahren"
+              ],
+              "correct": 2,
+              "why": "Repetiría, *aber im Sommer*, porque en octubre hace demasiado frío por la noche."
+            },
+            {
+              "type": "choice",
+              "question": "Warum möchte Pauline bald reservieren?",
+              "options": [
+                "Es gibt nur wenige Baumhäuser.",
+                "Im Juli steigen die Preise.",
+                "Tarek hat nur im Juli Urlaub."
+              ],
+              "correct": 0,
+              "why": "Lo justifica al final: *denn es gibt nur zwei Baumhäuser*."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 1",
+          "instructions": "Escucha el mensaje de voz y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Guten Tag, Frau Silva, hier ist die Tierarztpraxis am Markt. Es geht um Ihren Kater Oskar."
+            },
+            {
+              "speaker": "A",
+              "text": "Ihr Termin war morgen um zehn Uhr. Leider ist unsere Ärztin krank. Wir können Ihnen aber einen neuen Termin am Donnerstag um halb neun anbieten."
+            },
+            {
+              "speaker": "A",
+              "text": "Bitte geben Sie Oskar an diesem Morgen nichts zu fressen. Wasser darf er trinken."
+            },
+            {
+              "speaker": "A",
+              "text": "Und bringen Sie bitte seinen Impfpass mit, den haben Sie beim letzten Mal vergessen."
+            },
+            {
+              "speaker": "A",
+              "text": "Wenn der Termin nicht passt, rufen Sie uns bitte heute noch bis achtzehn Uhr an. Vielen Dank und auf Wiederhören!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Warum wird der Termin verschoben?",
+              "options": [
+                "Die Ärztin ist krank.",
+                "Oskar ist noch zu schwach.",
+                "Die Praxis ist am Donnerstag geschlossen."
+              ],
+              "correct": 0,
+              "why": "El motivo es *Leider ist unsere Ärztin krank*."
+            },
+            {
+              "type": "choice",
+              "question": "Wann ist der neue Termin?",
+              "options": [ "Am Donnerstag um zehn", "Morgen um halb neun", "Am Donnerstag um halb neun" ],
+              "correct": 2,
+              "why": "Ofrecen *am Donnerstag um halb neun*, es decir, a las ocho y media. A las diez era la cita antigua."
+            },
+            {
+              "type": "choice",
+              "question": "Was gilt für Oskar am Morgen des Termins?",
+              "options": [
+                "Er darf fressen, aber nicht trinken.",
+                "Er darf trinken, aber nicht fressen.",
+                "Er darf weder fressen noch trinken."
+              ],
+              "correct": 1,
+              "why": "*Geben Sie Oskar … nichts zu fressen. Wasser darf er trinken.*"
+            },
+            {
+              "type": "choice",
+              "question": "Was soll Frau Silva mitbringen?",
+              "options": [ "Ein Dokument", "Futter für den Kater", "Eine Decke" ],
+              "correct": 0,
+              "why": "Le piden *seinen Impfpass*, la cartilla de vacunación."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 2",
+          "instructions": "Escucha la conversación entre Finn y Aylin y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Aylin, was schenken wir Opa zum achtzigsten Geburtstag?" },
+            {
+              "speaker": "B",
+              "text": "Letztes Jahr haben wir ihm Pantoffeln geschenkt, Finn. Die stehen immer noch im Karton."
+            },
+            { "speaker": "A", "text": "Vielleicht ein Buch?" },
+            {
+              "speaker": "B",
+              "text": "Er sagt, seine Augen werden beim Lesen schnell müde. Aber er erzählt doch so gern von früher, als er auf dem Zirkusplatz gearbeitet hat."
+            },
+            { "speaker": "A", "text": "Stimmt! Wir könnten seine Geschichten aufnehmen." },
+            { "speaker": "B", "text": "Schöne Idee! Und zum Geburtstag spielen wir sie allen vor." },
+            { "speaker": "A", "text": "Dann muss ich ihn aber vorher besuchen, ohne dass er etwas merkt." },
+            { "speaker": "B", "text": "Sag ihm einfach, du brauchst Hilfe bei einem Schulprojekt." },
+            { "speaker": "A", "text": "Aylin, ich bin zweiunddreißig!" },
+            { "speaker": "B", "text": "Dann eben für deinen Sohn. Das glaubt er sofort." }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Was wissen wir über das Geschenk vom letzten Jahr?",
+              "options": [ "Opa trägt es jeden Tag.", "Opa hat es weitergegeben.", "Opa benutzt es nicht." ],
+              "correct": 2,
+              "why": "Las zapatillas *stehen immer noch im Karton*: siguen en la caja."
+            },
+            {
+              "type": "choice",
+              "question": "Warum ist ein Buch keine gute Idee?",
+              "options": [
+                "Lesen strengt Opas Augen an.",
+                "Opa hat schon zu viele Bücher.",
+                "Opa findet Bücher langweilig."
+              ],
+              "correct": 0,
+              "why": "*Seine Augen werden beim Lesen schnell müde.*"
+            },
+            {
+              "type": "choice",
+              "question": "Was wollen Finn und Aylin schenken?",
+              "options": [ "Karten für einen Zirkus", "Aufnahmen von Opas Erzählungen", "Ein Buch über sein Leben" ],
+              "correct": 1,
+              "why": "Finn propone *seine Geschichten aufnehmen*, y Aylin quiere ponerlas en la fiesta."
+            },
+            {
+              "type": "choice",
+              "question": "Warum soll Finn von einem Schulprojekt sprechen?",
+              "options": [
+                "Das Geschenk soll eine Überraschung bleiben.",
+                "Er muss für die Schule wirklich etwas schreiben.",
+                "Sein Sohn möchte Opa besuchen."
+              ],
+              "correct": 0,
+              "why": "Tiene que visitarlo *ohne dass er etwas merkt*: el proyecto escolar es una excusa."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Kannst du mir sagen, ___ die Bibliothek sonntags geöffnet ist?",
+              "answers": [ "ob" ],
+              "hint": "si (duda)",
+              "why": "Es una pregunta indirecta de sí o no: *ob*."
+            },
+            {
+              "type": "choice",
+              "question": "Letzten Sommer ___ wir mit dem Boot nach Dänemark gefahren.",
+              "options": [ "haben", "sind", "hatten", "werden" ],
+              "correct": 1,
+              "why": "*Fahren* expresa movimiento hacia un lugar: Perfekt con *sein*."
+            },
+            {
+              "type": "gap",
+              "text": "Leg die Zeitung bitte auf ___ Tisch!",
+              "answers": [ "den" ],
+              "hint": "artículo definido (*der Tisch*)",
+              "why": "*Legen* implica cambio de lugar (*wohin?*): acusativo, *den Tisch*."
+            },
+            {
+              "type": "choice",
+              "question": "Zum Geburtstag wünscht sie sich einen ___ Rucksack.",
+              "options": [ "roten", "roter", "rote", "rotes" ],
+              "correct": 0,
+              "why": "*Wünschen* lleva acusativo; con *einen*, el adjetivo termina en *-en*."
+            },
+            {
+              "type": "gap",
+              "text": "Wenn ich fliegen ___, würde ich dich jeden Tag besuchen.",
+              "answers": [ "könnte" ],
+              "hint": "können, Konjunktiv II",
+              "why": "Es una condición irreal: *könnte*, con diéresis. *Konnte* sería pasado.",
+              "strict": true
+            },
+            {
+              "type": "choice",
+              "question": "Das ist der Nachbar, ___ ich meinen Schlüssel gegeben habe.",
+              "options": [ "den", "der", "dem", "dessen" ],
+              "correct": 2,
+              "why": "Se da algo **a** alguien: dativo. El relativo masculino en dativo es *dem*."
+            },
+            {
+              "type": "order",
+              "answer": "Wir freuen uns sehr auf den Urlaub.",
+              "also": [ "Wir freuen uns auf den Urlaub sehr." ],
+              "hint": "Empieza por *Wir*.",
+              "translation": "Tenemos muchas ganas de que lleguen las vacaciones.",
+              "why": "*Sich freuen auf* + acusativo se refiere a algo futuro. El reflexivo va detrás del verbo."
+            },
+            {
+              "type": "fix",
+              "text": "Er hat vergessen, das Licht auszumachen zu.",
+              "answers": [ "Er hat vergessen, das Licht auszumachen." ],
+              "why": "En *ausmachen* (separable), *zu* ya va dentro: *auszumachen*. No se repite."
+            },
+            {
+              "type": "gap",
+              "text": "Ich ziehe ___ schnell einen Mantel an.",
+              "answers": [ "mir" ],
+              "hint": "pronombre reflexivo",
+              "why": "*Einen Mantel* ya es el acusativo, así que el reflexivo va en dativo: *mir*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Une las frases con *um … zu*. Elimina *will* y empieza por *Eva*.",
+              "source": "Eva spart Geld. Sie will eine Weltreise machen.",
+              "answers": [
+                "Eva spart Geld, um eine Weltreise zu machen.",
+                "Eva spart Geld, um eine Weltreise machen zu können."
+              ],
+              "why": "El sujeto es el mismo, así que la finalidad se expresa con *um … zu* + infinitivo."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe unas 80 palabras. Después, compara tu texto con el modelo y repasa la lista.",
+          "task": "Pasaste el fin de semana en casa de tu amigo Henrik y te dejaste algo allí. Escríbele un correo.",
+          "points": [
+            "Da las gracias por el fin de semana.",
+            "Cuenta qué te gustó más.",
+            "Di qué has olvidado y cómo es.",
+            "Propón cómo recuperarlo."
+          ],
+          "model": "Lieber Henrik,\n\nvielen Dank für das schöne Wochenende! Am besten hat mir unsere Wanderung zum Wasserfall gefallen, obwohl meine Schuhe immer noch nass sind.\n\nLeider habe ich meinen grauen Schal bei dir vergessen. Er liegt wahrscheinlich auf dem Stuhl neben der Tür. Meine Schwester hat ihn selbst gestrickt, deshalb ist er mir sehr wichtig.\n\nDu musst ihn nicht mit der Post schicken. Könntest du ihn einfach mitbringen, wenn du mich nächsten Monat besuchst? Dann koche ich etwas Leckeres für uns.\n\nViele Grüße\nNoa",
+          "checklist": [
+            "¿He tratado los cuatro puntos?",
+            "¿He descrito el objeto con algún detalle?",
+            "¿He contado lo que pasó con el tiempo pasado adecuado?",
+            "¿He colocado bien el verbo en las subordinadas?",
+            "¿He usado saludo y despedida para una amistad?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-e02",
+      "level": "B2",
+      "title": "Examen de práctica B2",
+      "minutes": 50,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1",
+          "instructions": "Lee el artículo de opinión y elige la respuesta correcta.",
+          "text": [
+            "Ein Lob der Langeweile",
+            "Neulich fiel im Wartezimmer das Internet aus. Was dann geschah, war lehrreich. Ein Mann las das Etikett seiner Wasserflasche, zweimal. Eine Jugendliche starrte auf ihr Telefon, als könnte es durch reine Willenskraft wieder erwachen. Und ich? Ich zählte die Punkte an der Decke und war nach fünf Minuten beleidigt, als hätte mir jemand etwas weggenommen.",
+            "Dabei hatte ich nur etwas zurückbekommen: Zeit, die niemand für mich gefüllt hatte. Als Kind kannte ich diesen Zustand gut. An endlosen Sonntagen lag ich auf dem Teppich, jammerte und erfand schließlich ein Land mit eigener Sprache. Ohne Langeweile hätte es dieses Land nie gegeben.",
+            "Ich will die Vergangenheit nicht verklären. Es gibt eine Langeweile, die lähmt, etwa bei eintöniger Arbeit, der man nicht entkommen kann. Von ihr spreche ich nicht. Ich meine jene kurzen Pausen, in denen nichts passiert und gerade deshalb etwas entstehen kann.",
+            "Heute füllen wir jede Lücke sofort: an der Haltestelle, im Aufzug, sogar beim Zähneputzen. Ich schlage kein Verbot vor, das hielte ich selbst keine Woche durch. Aber vielleicht lassen wir ab und zu eine Lücke offen.",
+            "Nach zwanzig Minuten kamen der Mann mit der Flasche und die Jugendliche übrigens ins Gespräch. Als das Netz zurückkehrte, bemerkten es beide nicht."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Wie reagierte die Autorin oder der Autor zuerst auf den Ausfall des Internets?",
+              "options": [ "Mit Erleichterung", "Mit Neugier", "Mit Ärger", "Mit Humor" ],
+              "correct": 2,
+              "why": "Tras cinco minutos estaba *beleidigt, als hätte mir jemand etwas weggenommen*."
+            },
+            {
+              "type": "choice",
+              "question": "Wofür steht das erfundene Land?",
+              "options": [
+                "Für die Fantasie, die aus leerer Zeit entstehen kann",
+                "Für den Wunsch, möglichst viele fremde Sprachen zu lernen",
+                "Für die Einsamkeit vieler Kinder"
+              ],
+              "correct": 0,
+              "why": "Lo inventó tras aburrirse en la alfombra: *Ohne Langeweile hätte es dieses Land nie gegeben.*"
+            },
+            {
+              "type": "choice",
+              "question": "Welche Art von Langeweile wird nicht gelobt?",
+              "options": [
+                "Die in kurzen Pausen des Alltags",
+                "Die bei einförmiger Arbeit ohne Ausweg",
+                "Die an langen Sonntagen der Kindheit"
+              ],
+              "correct": 1,
+              "why": "Distingue *eine Langeweile, die lähmt, etwa bei eintöniger Arbeit*, y aclara: *Von ihr spreche ich nicht.*"
+            },
+            {
+              "type": "choice",
+              "question": "Was wird den Lesenden vorgeschlagen?",
+              "options": [
+                "Eine Woche ohne Telefon zu leben",
+                "Manchmal eine Pause nicht zu füllen",
+                "Handys in Wartezimmern zu verbieten"
+              ],
+              "correct": 1,
+              "why": "*Ich schlage kein Verbot vor*, pero sí *ab und zu eine Lücke offen* lassen."
+            },
+            {
+              "type": "choice",
+              "question": "Warum bemerkten die beiden am Ende nicht, dass das Netz zurück war?",
+              "options": [
+                "Ihre Telefone waren inzwischen ausgeschaltet.",
+                "Sie waren schon aufgerufen worden.",
+                "Sie waren in eine Unterhaltung vertieft."
+              ],
+              "correct": 2,
+              "why": "*Kamen … ins Gespräch*: hablaban entre sí y ya no les hacía falta la conexión."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2",
+          "instructions": "Lee el relato y elige la respuesta correcta.",
+          "text": [
+            "Post aus dem Jahr 2001",
+            "Als die alte Grundschule umgebaut wurde, stießen die Arbeiter hinter einer Wand auf eine Blechdose. Darin lagen zweiundzwanzig Briefe, verfasst von einer vierten Klasse und adressiert an „mich, in fünfundzwanzig Jahren“. Die Lehrerin von damals, Frau Tomić, hatte die Dose längst vergessen. Nun machte sie es sich zur Aufgabe, alle Briefe persönlich zu übergeben.",
+            "Das erwies sich als schwieriger als gedacht. Manche hatten geheiratet und trugen einen anderen Namen, einer lebte inzwischen in Neuseeland. Neunzehn Briefe konnte sie dennoch innerhalb eines Jahres zustellen.",
+            "Die Reaktionen waren sehr verschieden. Eine Tierärztin lachte Tränen, weil sie als Kind geschrieben hatte: „Hoffentlich musst du nie wieder Tiere anfassen, der Hamster hat gebissen.“ Ein Busfahrer hingegen legte den Brief ungelesen in eine Schublade. Er wolle, so erklärte er, zuerst in Ruhe überlegen, was er dem Jungen von damals antworten würde.",
+            "Am längsten sprach Frau Tomić mit einem Mann namens Viktor. Auf seinem Blatt stand nur ein einziger Satz: „Ich hoffe, du hast jetzt jemanden, mit dem du in der Pause redest.“ Sie hatte davon nichts gewusst. „Ich hätte es sehen müssen“, sagte sie. Viktor schüttelte den Kopf und zeigte auf die drei Tassen, die auf seinem Küchentisch standen. „Die Antwort lautet ja“, sagte er.",
+            "Drei Briefe liegen noch bei ihr zu Hause. Sie sucht weiter."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Wie kamen die Briefe ans Licht?",
+              "options": [
+                "Durch Bauarbeiten in der Schule",
+                "Durch einen Umzug der Lehrerin",
+                "Durch die Suche ehemaliger Schüler"
+              ],
+              "correct": 0,
+              "why": "Los obreros encontraron la caja *als die alte Grundschule umgebaut wurde*."
+            },
+            {
+              "type": "choice",
+              "question": "Was machte das Zustellen schwierig?",
+              "options": [
+                "Namen und Wohnorte hatten sich geändert.",
+                "Die Adressen auf den Briefen waren unlesbar.",
+                "Viele wollten ihren Brief nicht annehmen."
+              ],
+              "correct": 0,
+              "why": "*Manche … trugen einen anderen Namen, einer lebte inzwischen in Neuseeland.*"
+            },
+            {
+              "type": "choice",
+              "question": "Warum lachte die Tierärztin?",
+              "options": [
+                "Sie erinnerte sich plötzlich an einen alten Witz ihrer Lehrerin.",
+                "Sie hatte ihren alten Hamster wiedererkannt.",
+                "Ihr Leben verlief anders, als sie es als Kind gehofft hatte."
+              ],
+              "correct": 2,
+              "why": "De niña esperaba no volver a tocar animales, y hoy trabaja precisamente con ellos."
+            },
+            {
+              "type": "choice",
+              "question": "Was tat der Busfahrer mit seinem Brief?",
+              "options": [
+                "Er warf ihn sofort weg.",
+                "Er verschob das Lesen auf später.",
+                "Er schrieb gleich eine Antwort."
+              ],
+              "correct": 1,
+              "why": "Lo guardó *ungelesen in eine Schublade*, porque *zuerst* quería pensar con calma."
+            },
+            {
+              "type": "choice",
+              "question": "Was bedeuten die drei Tassen bei Viktor?",
+              "options": [
+                "Er ist heute nicht mehr allein.",
+                "Er hat den Besuch der Lehrerin vergessen.",
+                "Er trinkt gern verschiedene Sorten Tee."
+              ],
+              "correct": 0,
+              "why": "Son la respuesta a su deseo de niño de tener con quién hablar: *„Die Antwort lautet ja.“*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 1",
+          "instructions": "Escucha la entrevista con Jannis Ott, que trabaja en un faro, y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Herr Ott, Sie verbringen jeden Winter drei Monate allein in einem Leuchtturm. Was tun Sie dort?"
+            },
+            {
+              "speaker": "B",
+              "text": "Ich passe auf das Gebäude auf. Das Licht selbst wird längst von einem Computer gesteuert. Aber Fenster gehen kaputt, Rohre frieren ein, und darum kümmert sich kein Computer."
+            },
+            { "speaker": "A", "text": "Fühlen Sie sich nicht einsam?" },
+            {
+              "speaker": "B",
+              "text": "Seltsamerweise erst, wenn ich zurückkomme. In der Stadt reden alle gleichzeitig. Dort draußen telefoniere ich jeden Sonntag mit meiner Tochter, und dann hören wir einander wirklich zu."
+            },
+            { "speaker": "A", "text": "Was vermissen Sie am meisten?" },
+            { "speaker": "B", "text": "Frisches Obst. Im Februar würde ich für eine Birne sehr weit rudern." },
+            { "speaker": "A", "text": "Und was haben Sie dort gelernt?" },
+            {
+              "speaker": "B",
+              "text": "Dass man das Wetter nicht überreden kann. Anfangs hat es mich wütend gemacht, wenn das Boot nicht kommen konnte. Heute backe ich dann ein Brot und warte."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Was ist Herr Otts Aufgabe im Leuchtturm?",
+              "options": [
+                "Er schaltet abends das Licht ein.",
+                "Er programmiert die Computer für das Licht.",
+                "Er kümmert sich um Schäden am Gebäude."
+              ],
+              "correct": 2,
+              "why": "*Ich passe auf das Gebäude auf*: ventanas, tuberías… La luz la controla un ordenador."
+            },
+            {
+              "type": "choice",
+              "question": "Wann fühlt er sich einsam?",
+              "options": [
+                "Nach seiner Rückkehr in die Stadt",
+                "An den Sonntagen im Leuchtturm",
+                "Während der Winterstürme"
+              ],
+              "correct": 0,
+              "why": "Responde *erst, wenn ich zurückkomme*, porque en la ciudad todo el mundo habla a la vez."
+            },
+            {
+              "type": "choice",
+              "question": "Was sagt er über die Gespräche mit seiner Tochter?",
+              "options": [
+                "Sie sind leider viel zu kurz.",
+                "Sie sind besonders aufmerksam.",
+                "Sie finden nur im Februar statt."
+              ],
+              "correct": 1,
+              "why": "*Dann hören wir einander wirklich zu*: se escuchan de verdad."
+            },
+            {
+              "type": "choice",
+              "question": "Wie geht er heute damit um, wenn das Boot nicht kommt?",
+              "options": [ "Er bleibt gelassen.", "Er wird wütend.", "Er rudert selbst an Land." ],
+              "correct": 0,
+              "why": "Antes se enfadaba; *heute backe ich dann ein Brot und warte*."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 2",
+          "instructions": "Escucha a una persona contar en la radio un proyecto de su barrio y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "In unserem Viertel gibt es seit einem Jahr eine Bibliothek ohne Bücher. Ausgeliehen werden Dinge, die man nur selten braucht: eine Bohrmaschine, ein Zelt, eine riesige Pfanne."
+            },
+            {
+              "speaker": "A",
+              "text": "Auf die Idee kam meine Nachbarin, als sie im selben Monat drei Leitern im Keller entdeckte. Alle gehörten verschiedenen Leuten, und keine war in den letzten zwei Jahren benutzt worden."
+            },
+            {
+              "speaker": "A",
+              "text": "Geld verlangen wir nicht. Wer etwas ausleiht, muss aber beim Zurückgeben kurz erzählen, wofür er es gebraucht hat. Das schreiben wir in ein Heft."
+            },
+            {
+              "speaker": "A",
+              "text": "Manche Einträge sind wunderbar. Mit der großen Pfanne wurden zum Beispiel vierzig Pfannkuchen für eine Hochzeit gebacken, weil der Koch nicht erschienen war."
+            },
+            {
+              "speaker": "A",
+              "text": "Verloren gegangen ist bisher nur ein Hammer. Dafür haben wir inzwischen vier Akkordeons, und niemand weiß, woher sie kommen. Falls Sie also Akkordeon spielen: Besuchen Sie uns!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Welche Gegenstände kann man ausleihen?",
+              "options": [
+                "Solche, die besonders teuer sind",
+                "Solche, die man nicht oft benötigt",
+                "Solche, die jemand repariert hat"
+              ],
+              "correct": 1,
+              "why": "*Dinge, die man nur selten braucht*, como un taladro o una tienda de campaña."
+            },
+            {
+              "type": "choice",
+              "question": "Wie entstand die Idee?",
+              "options": [
+                "Mehrere Leute besaßen das Gleiche, ohne es zu benutzen.",
+                "Eine Nachbarin konnte keine Leiter finden.",
+                "Die alte Bibliothek des Viertels wurde geschlossen."
+              ],
+              "correct": 0,
+              "why": "La vecina encontró tres escaleras de personas distintas, y ninguna se había usado en dos años."
+            },
+            {
+              "type": "choice",
+              "question": "Was wird von den Leuten beim Zurückgeben erwartet?",
+              "options": [ "Eine kleine Spende", "Ein anderer Gegenstand", "Ein kurzer Bericht" ],
+              "correct": 2,
+              "why": "No cobran, pero hay que *kurz erzählen, wofür er es gebraucht hat*."
+            },
+            {
+              "type": "choice",
+              "question": "Warum werden die Akkordeons erwähnt?",
+              "options": [
+                "Sie werden von allen Dingen am häufigsten ausgeliehen.",
+                "Sie sind leider verloren gegangen.",
+                "Sie sind auf rätselhafte Weise dazugekommen."
+              ],
+              "correct": 2,
+              "why": "Tienen cuatro *und niemand weiß, woher sie kommen*. Lo perdido fue un martillo."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o transforma las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Die Ergebnisse müssen noch einmal geprüft ___.",
+              "answers": [ "werden" ],
+              "hint": "pasiva con modal",
+              "why": "Pasiva con modal: participio + infinitivo *werden*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Pasa la frase a pasiva en Präteritum, sin decir quién actúa. Empieza por *Das Fenster*.",
+              "source": "Jemand öffnete das Fenster.",
+              "answers": [ "Das Fenster wurde geöffnet." ],
+              "why": "El objeto pasa a sujeto y el verbo se forma con *wurde* + participio."
+            },
+            {
+              "type": "choice",
+              "question": "Nachdem sie den Brief ___, rief sie sofort ihre Schwester an.",
+              "options": [ "gelesen hatte", "gelesen habe", "hatte gelesen", "las hatte" ],
+              "correct": 0,
+              "why": "Leer fue anterior a llamar: Plusquamperfekt, con el auxiliar al final."
+            },
+            {
+              "type": "gap",
+              "text": "Je mehr ich darüber lese, ___ interessanter finde ich das Thema.",
+              "answers": [ "desto", "umso" ],
+              "hint": "cuanto más…, más…",
+              "why": "*Je* + comparativo se completa con *desto* (o *umso*) + comparativo."
+            },
+            {
+              "type": "choice",
+              "question": "Das Hotel war zwar einfach, ___.",
+              "options": [
+                "sondern sehr gemütlich",
+                "aber sehr gemütlich",
+                "als auch sehr gemütlich",
+                "noch sehr gemütlich"
+              ],
+              "correct": 1,
+              "why": "*Zwar* admite algo y *aber* introduce el contraste."
+            },
+            {
+              "type": "gap",
+              "text": "Wegen ___ schlechten Wetters wurde das Spiel abgesagt.",
+              "answers": [ "des" ],
+              "hint": "artículo definido (*das Wetter*)",
+              "why": "*Wegen* pide genitivo en la lengua cuidada; la *-s* de *Wetters* lo confirma: *des*."
+            },
+            {
+              "type": "fix",
+              "text": "Wir haben unserem Kollege eine Karte geschrieben.",
+              "answers": [ "Wir haben unserem Kollegen eine Karte geschrieben." ],
+              "why": "*Kollege* sigue la declinación en *-n*: en dativo, *unserem Kollegen*."
+            },
+            {
+              "type": "choice",
+              "question": "Ein ___ meiner Mutter arbeitet am Theater.",
+              "options": [ "Verwandte", "Verwandter", "Verwandten", "Verwandtes" ],
+              "correct": 1,
+              "why": "Es un adjetivo sustantivado masculino en nominativo. Detrás de *ein*, la terminación es *-er*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Pasa a estilo indirecto con Konjunktiv I. Empieza por *Die Forscherin sagt, sie*.",
+              "source": "Die Forscherin sagt: „Ich habe eine neue Art entdeckt.“",
+              "answers": [ "Die Forscherin sagt, sie habe eine neue Art entdeckt." ],
+              "why": "*Ich* pasa a *sie* y *habe* es aquí la tercera persona del Konjunktiv I (en indicativo sería *hat*)."
+            },
+            {
+              "type": "order",
+              "answer": "Trotz der Kälte schwammen sie im See.",
+              "hint": "Empieza por *Trotz*.",
+              "translation": "A pesar del frío, nadaron en el lago.",
+              "why": "*Trotz* + genitivo ocupa la primera posición; el verbo va en la segunda."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe unas 130 palabras. Después, compara tu texto con el modelo y repasa la lista.",
+          "task": "Tu ciudad quiere cerrar la pequeña biblioteca de tu barrio porque la visita poca gente. Escribe una carta al periódico local con tu opinión.",
+          "points": [
+            "Di por qué escribes y cuál es tu postura.",
+            "Explica para qué sirve la biblioteca, con un ejemplo.",
+            "Reconoce un argumento a favor del cierre y responde.",
+            "Propón una alternativa."
+          ],
+          "model": "Sehr geehrte Redaktion,\n\nmit Bedauern habe ich gelesen, dass die Bibliothek in unserem Viertel geschlossen werden soll. Ich halte diese Entscheidung für einen Fehler.\n\nEine Bibliothek ist mehr als ein Raum voller Bücher. Mein Nachbar, der allein lebt, liest dort jeden Vormittag Zeitung und trifft Bekannte. Nachmittags machen Kinder an den großen Tischen ihre Hausaufgaben, weil sie zu Hause kaum Platz haben.\n\nEs stimmt zwar, dass die Zahl der Besucher gesunken ist, aber das liegt auch an den Öffnungszeiten. Wer bis achtzehn Uhr arbeitet, steht meistens vor verschlossener Tür.\n\nStatt das Gebäude aufzugeben, könnte man es abends öffnen und auch für Sprachkurse oder Spieleabende nutzen. Je vielfältiger das Angebot ist, desto mehr Menschen werden kommen. Ich selbst wäre gern bereit, einmal pro Woche mitzuhelfen.\n\nMit freundlichen Grüßen\nKim Navarro",
+          "checklist": [
+            "¿Queda claro por qué escribo y qué opino?",
+            "¿He incluido un ejemplo concreto?",
+            "¿He respondido a un argumento contrario?",
+            "¿He usado estructuras variadas: pasiva, *je … desto*, *statt … zu*?",
+            "¿Es formal el tono, con saludo y despedida?"
+          ]
+        }
+      ]
+    }
+  ]
+}

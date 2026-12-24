@@ -1,0 +1,69 @@
+// Decides what goes in the guided session of each day. It only calculates.
+import { buildSession } from "./schedule.js";
+
+export const MAX_REVIEWS = 12;
+export const MAX_MISTAKES = 3;
+export const PASS = 0.8; // From this score on, an activity counts as learned.
+
+// Kinds of activity and the part of the course they come from, in order of preference.
+export const ACTIVITIES = ["grammar", "listening", "reading", "writing"];
+
+const MINUTES = { review: 0.35, fresh: 0.6, mistake: 0.4, grammar: 4, listening: 4, reading: 5, writing: 6 };
+
+// How to ask for a card. Known cards alternate recognising the whole sentence and writing the word.
+export function cardMode(card, record) {
+  return record?.step >= 1 && record.step % 2 === 1 && clozeOf(card) ? "write" : "flip";
+}
+
+// The sentence with a gap instead of the noun, or null if the noun appears in another form.
+export function clozeOf({ sentence, noun }) {
+  const escaped = noun.singular.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const match = sentence.match(new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})`, "iu"));
+  if (!match) return null;
+  return `${sentence.slice(0, match.index)}___${sentence.slice(match.index + match[0].length)}`;
+}
+
+// Next lesson of one kind: first the chosen level, first the ones not learned, first the oldest.
+export function nextLesson(lessons, results, level) {
+  const rank = ({ id, level: own }) => [
+    results[id]?.best >= PASS ? 1 : 0,
+    own === level ? 0 : 1,
+    results[id]?.day ?? "",
+  ];
+  return [...lessons].sort((a, b) => {
+    const [x, y] = [rank(a), rank(b)];
+    return x[0] - y[0] || x[1] - y[1] || x[2].localeCompare(y[2]);
+  })[0];
+}
+
+// The kind practised the longest ago, so that all skills get their turn.
+export function pickActivity(course, results, level) {
+  const lastDay = (kind) => course[kind].map(({ id }) => results[id]?.day ?? "").sort().at(-1) ?? "";
+  const kind = ACTIVITIES.filter((name) => course[name].length > 0)
+    .sort((a, b) => lastDay(a).localeCompare(lastDay(b)))[0];
+  return kind ? { kind, id: nextLesson(course[kind], results, level).id } : null;
+}
+
+export function planToday(course, progress, level, today) {
+  const cards = buildSession(course.cards, progress.cards, today, level);
+  const due = cards.filter(({ id }) => progress.cards[id]);
+  const saved = progress.today?.day === today ? progress.today : null;
+  const exists = saved?.activity && course[saved.activity.kind]?.some(({ id }) => id === saved.activity.id);
+  const activity = exists ? saved.activity : pickActivity(course, progress.results, level);
+  const activityDone = Boolean(exists && saved.activityDone);
+  const plan = {
+    reviews: due.slice(0, MAX_REVIEWS),
+    moreReviews: Math.max(0, due.length - MAX_REVIEWS),
+    // Mistakes from earlier days: repeating them at once would only test short-term memory.
+    mistakes: Object.keys(progress.mistakes).filter((key) => progress.mistakes[key] < today).slice(0, MAX_MISTAKES),
+    fresh: cards.filter(({ id }) => !progress.cards[id]),
+    activity,
+    activityDone,
+    finished: Boolean(saved?.finished),
+  };
+  plan.minutes = Math.max(1, Math.round(
+    plan.reviews.length * MINUTES.review + plan.mistakes.length * MINUTES.mistake +
+    plan.fresh.length * MINUTES.fresh + (activity && !activityDone ? MINUTES[activity.kind] : 0),
+  ));
+  return plan;
+}

@@ -2,9 +2,12 @@
   "name": "language-app",
   "private": true,
   "scripts": {
-    "test": "playwright test"
+    "build": "node tools/build.mjs",
+    "test": "playwright test",
+    "test:fast": "node tools/test-parallel.mjs"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.66.1"
   }
 }

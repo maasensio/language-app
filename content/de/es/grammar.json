@@ -1,0 +1,1357 @@
+{
+  "topics": [
+    {
+      "id": "de-g01",
+      "level": "B1",
+      "title": "El verbo al final: weil, dass, wenn, ob",
+      "can": "Puedo dar razones, opiniones y condiciones con frases subordinadas.",
+      "explanation": [
+        "Detrás de *weil* (porque), *dass* (que), *wenn* (si, cuando) y *ob* (si, en preguntas indirectas), el verbo conjugado va **al final** de su frase. Siempre hay una coma entre las dos frases.",
+        "Si la subordinada va primero, ocupa la primera posición y el verbo principal viene justo después de la coma: *Wenn es regnet, bleibe ich zu Hause.*",
+        "El español usa «si» para dos ideas. En alemán, *wenn* expresa una condición y *ob* una duda que se responde con sí o no."
+      ],
+      "table": {
+        "head": [ "Conector", "Significado", "Ejemplo" ],
+        "rows": [
+          [ "weil", "porque", "weil ich müde bin" ],
+          [ "dass", "que", "dass du kommst" ],
+          [ "wenn", "si / cuando", "wenn du Zeit hast" ],
+          [ "ob", "si (duda)", "ob er kommt" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Ich rufe dich an, weil ich eine Frage habe.",
+          "translation": "Te llamo porque tengo una pregunta."
+        },
+        { "text": "Wenn du Hunger hast, koche ich etwas.", "translation": "Si tienes hambre, cocino algo." },
+        {
+          "text": "Weißt du, ob das Museum heute offen ist?",
+          "translation": "¿Sabes si el museo está abierto hoy?"
+        }
+      ],
+      "tip": "Prueba a añadir «o no» en español: si la frase funciona («no sé si viene o no»), usa *ob*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich weiß nicht, ___ der Laden heute geöffnet ist.",
+          "answers": [ "ob" ],
+          "hint": "si (duda)",
+          "why": "Es una duda que se responde con sí o no, por eso se usa *ob* y no *wenn*."
+        },
+        {
+          "type": "gap",
+          "text": "___ du Zeit hast, können wir ins Kino gehen.",
+          "answers": [ "Wenn", "Falls", "Sofern" ],
+          "hint": "si (condición)",
+          "why": "Ir al cine depende de una condición: *wenn*. También sirve *falls* («en caso de que»)."
+        },
+        {
+          "type": "choice",
+          "question": "Ich bleibe zu Hause, weil …",
+          "options": [
+            "ich muss morgen früh aufstehen.",
+            "ich morgen früh aufstehen muss.",
+            "muss ich morgen früh aufstehen."
+          ],
+          "correct": 1,
+          "why": "Con *weil*, el verbo conjugado (*muss*) cierra la frase, detrás del infinitivo."
+        },
+        {
+          "type": "order",
+          "answer": "Ich glaube, dass der Film um acht Uhr anfängt.",
+          "also": [ "Ich glaube, dass um acht Uhr der Film anfängt." ],
+          "hint": "Empieza por *Ich glaube*.",
+          "translation": "Creo que la película empieza a las ocho.",
+          "why": "Detrás de *dass*, el verbo va al final y el separable se escribe junto: *anfängt*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las dos frases con *weil*. Empieza por *Lena*.",
+          "source": "Lena geht zum Arzt. Sie hat Kopfschmerzen.",
+          "answers": [ "Lena geht zum Arzt, weil sie Kopfschmerzen hat." ],
+          "why": "El verbo *hat* pasa al final de la frase con *weil*."
+        },
+        {
+          "type": "fix",
+          "text": "Er sagt, dass er hat keine Zeit.",
+          "answers": [
+            "Er sagt, dass er keine Zeit hat.",
+            "Er sagt, er hat keine Zeit.",
+            "Er sagt, er habe keine Zeit."
+          ],
+          "why": "Con *dass*, el verbo va al final: *dass er keine Zeit hat*."
+        },
+        {
+          "type": "choice",
+          "question": "Wenn es regnet, …",
+          "options": [ "bleiben wir zu Hause.", "wir bleiben zu Hause.", "wir zu Hause bleiben." ],
+          "correct": 0,
+          "why": "La subordinada ocupa la primera posición, así que el verbo principal va justo después de la coma."
+        },
+        {
+          "type": "transform",
+          "prompt": "Convierte la pregunta en indirecta. Empieza por *Weißt du*.",
+          "source": "Kommt Paul morgen?",
+          "answers": [ "Weißt du, ob Paul morgen kommt?", "Weißt du, ob morgen Paul kommt?" ],
+          "why": "Una pregunta de sí o no se vuelve indirecta con *ob* y el verbo al final."
+        }
+      ]
+    },
+    {
+      "id": "de-g02",
+      "level": "B1",
+      "title": "Contar el pasado: Perfekt y Präteritum",
+      "can": "Puedo contar qué hice ayer y elegir el pasado adecuado.",
+      "explanation": [
+        "Al hablar, lo normal es el **Perfekt**: *haben* o *sein* + participio al final. *Ich habe gekocht. Wir sind gelaufen.*",
+        "*Sein* se usa sobre todo con verbos de movimiento hacia un lugar (*gehen, fahren, ankommen*) o de cambio de estado (*aufwachen, wachsen*), y con *bleiben* y *sein*.",
+        "El **Präteritum** es propio de relatos escritos. También es lo habitual al hablar con *sein*, *haben* y los modales: *ich war, ich hatte, ich musste*.",
+        "Ojo: la diferencia no es la del español entre «he comido» y «comí», ni entre «comí» y «comía». Los dos tiempos alemanes sirven para todo ello."
+      ],
+      "table": {
+        "head": [ "Infinitivo", "Präteritum", "Perfekt" ],
+        "rows": [
+          [ "sein", "war", "ist gewesen" ],
+          [ "haben", "hatte", "hat gehabt" ],
+          [ "gehen", "ging", "ist gegangen" ],
+          [ "machen", "machte", "hat gemacht" ],
+          [ "sehen", "sah", "hat gesehen" ]
+        ]
+      },
+      "examples": [
+        { "text": "Gestern habe ich lange geschlafen.", "translation": "Ayer dormí mucho." },
+        { "text": "Wir sind zu Fuß nach Hause gegangen.", "translation": "Fuimos a casa a pie." },
+        { "text": "Ich war müde und hatte keine Lust.", "translation": "Tenía sueño y no tenía ganas." }
+      ],
+      "tip": "Aprende cada verbo con su participio y su auxiliar: *fahren – ist gefahren*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Gestern ___ wir mit dem Zug nach Köln gefahren.",
+          "answers": [ "sind" ],
+          "hint": "Perfekt: ¿*haben* o *sein*?",
+          "why": "*Fahren* expresa aquí movimiento hacia un lugar, por eso lleva *sein*."
+        },
+        {
+          "type": "gap",
+          "text": "Ich habe meine Schlüssel im Café ___.",
+          "answers": [ "vergessen" ],
+          "hint": "vergessen",
+          "why": "Los verbos con *ver-* no añaden *ge-*: el participio de *vergessen* es *vergessen*."
+        },
+        {
+          "type": "gap",
+          "text": "Als Kind ___ ich in einem kleinen Dorf.",
+          "answers": [ "wohnte" ],
+          "hint": "wohnen, Präteritum",
+          "why": "Los verbos regulares forman el Präteritum con *-te*: *ich wohnte*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa la frase al Perfekt. Empieza por *Wir*.",
+          "source": "Wir essen heute zu Hause.",
+          "answers": [ "Wir haben heute zu Hause gegessen." ],
+          "why": "*Essen* forma el Perfekt con *haben* y el participio *gegessen*, que va al final."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa la frase al Präteritum.",
+          "source": "Sie ist müde und hat keine Lust.",
+          "answers": [ "Sie war müde und hatte keine Lust." ],
+          "why": "*Sein* y *haben* son irregulares: *war* y *hatte*.",
+          "strict": true
+        },
+        {
+          "type": "fix",
+          "text": "Der Zug hat um neun Uhr angekommen.",
+          "answers": [ "Der Zug ist um neun Uhr angekommen.", "Der Zug war um neun Uhr angekommen." ],
+          "why": "*Ankommen* indica llegada a un lugar y forma el Perfekt con *sein*."
+        },
+        {
+          "type": "order",
+          "answer": "Wir haben am Wochenende unsere Nachbarn besucht.",
+          "also": [ "Wir haben unsere Nachbarn am Wochenende besucht." ],
+          "hint": "Empieza por *Wir*.",
+          "translation": "El fin de semana visitamos a nuestros vecinos.",
+          "why": "El auxiliar va en segunda posición y el participio, al final."
+        },
+        {
+          "type": "choice",
+          "question": "Es war einmal ein König. Er ___ in einem alten Schloss und hatte drei Töchter.",
+          "options": [ "gelebt", "ist gelebt", "lebte", "hat gelebt" ],
+          "correct": 2,
+          "why": "En los cuentos escritos se usa el Präteritum: *lebte*, igual que *war* y *hatte* en el mismo relato."
+        }
+      ]
+    },
+    {
+      "id": "de-g03",
+      "level": "B1",
+      "title": "Preposiciones de dos casos: ¿dónde o adónde?",
+      "can": "Puedo decir dónde está algo y adónde lo pongo.",
+      "explanation": [
+        "Nueve preposiciones cambian de caso según el sentido: *an, auf, hinter, in, neben, über, unter, vor, zwischen*.",
+        "Si preguntas *wohin?* (adónde, hay cambio de lugar), usa **acusativo**. Si preguntas *wo?* (dónde, sin cambio de lugar), usa **dativo**.",
+        "Algunos verbos van en pareja: *legen / liegen*, *stellen / stehen*, *setzen / sitzen*. El primero mueve algo (acusativo); el segundo indica dónde está (dativo). El español suele decir «poner» y «estar» para todos."
+      ],
+      "table": {
+        "head": [ "", "der", "das", "die", "plural" ],
+        "rows": [
+          [ "wohin? (acusativo)", "den", "das", "die", "die" ],
+          [ "wo? (dativo)", "dem", "dem", "der", "den … -n" ]
+        ]
+      },
+      "examples": [
+        { "text": "Ich stelle die Tasse auf den Tisch.", "translation": "Pongo la taza en la mesa." },
+        { "text": "Die Tasse steht auf dem Tisch.", "translation": "La taza está en la mesa." },
+        { "text": "Wir gehen ins Kino.", "translation": "Vamos al cine." }
+      ],
+      "tip": "No basta con que haya movimiento: *Ich tanze in der Küche* lleva dativo, porque no cambio de lugar.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Das Bild hängt schon an ___ Wand.",
+          "answers": [ "der" ],
+          "hint": "artículo definido (*die Wand*)",
+          "why": "Responde a *wo?*: el cuadro ya está ahí. *Die* pasa a *der* en dativo."
+        },
+        {
+          "type": "gap",
+          "text": "Ich hänge das Bild an ___ Wand.",
+          "answers": [ "die" ],
+          "hint": "artículo definido (*die Wand*)",
+          "why": "Responde a *wohin?*: el cuadro cambia de lugar. El femenino en acusativo es *die*."
+        },
+        {
+          "type": "choice",
+          "question": "Wohin legst du das Buch?",
+          "options": [ "Auf dem Tisch.", "Auf der Tisch.", "Auf den Tisch." ],
+          "correct": 2,
+          "why": "*Wohin?* pide acusativo, y *der Tisch* pasa a *den Tisch*."
+        },
+        {
+          "type": "gap",
+          "text": "Die Katze schläft unter ___ Sofa.",
+          "answers": [ "dem" ],
+          "hint": "artículo definido (*das Sofa*)",
+          "why": "Dormir no implica cambio de lugar: dativo, *dem Sofa*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di adónde pones el móvil. Empieza por *Ich lege*.",
+          "source": "Das Handy liegt auf dem Regal.",
+          "answers": [ "Ich lege das Handy auf das Regal.", "Ich lege das Handy aufs Regal." ],
+          "why": "Con *legen* hay cambio de lugar: *auf das Regal*, en acusativo. *Liegen* llevaba dativo."
+        },
+        {
+          "type": "fix",
+          "text": "Stell die Milch bitte in dem Kühlschrank.",
+          "answers": [ "Stell die Milch bitte in den Kühlschrank." ],
+          "why": "*Stellen* responde a *wohin?*, así que *der Kühlschrank* pasa a *den Kühlschrank*."
+        },
+        {
+          "type": "order",
+          "answer": "Im Sommer sitzen wir oft auf dem Balkon.",
+          "also": [ "Im Sommer sitzen wir auf dem Balkon oft." ],
+          "hint": "Empieza por *Im Sommer*.",
+          "translation": "En verano nos sentamos a menudo en el balcón.",
+          "why": "*Sitzen* indica posición (*wo?*), por eso lleva dativo. El verbo va en segunda posición."
+        },
+        {
+          "type": "choice",
+          "question": "Die Kinder sind schon im Garten. Sie spielen ___ Baum.",
+          "options": [ "unter dem", "unter den", "unter der" ],
+          "correct": 0,
+          "why": "Juegan en ese lugar, no van hacia él: *wo?*, dativo. *Der Baum* pasa a *dem Baum*."
+        }
+      ]
+    },
+    {
+      "id": "de-g04",
+      "level": "B1",
+      "title": "Terminaciones del adjetivo",
+      "can": "Puedo describir personas y cosas con adjetivos bien terminados.",
+      "explanation": [
+        "Delante del sustantivo, el adjetivo lleva terminación. Detrás de *sein* no lleva ninguna: *Das Haus ist alt*, pero *das alte Haus*.",
+        "La idea clave es que **alguien debe mostrar el género y el caso**. Si ya lo hace el artículo (*der, dem, einer*), el adjetivo lleva *-e* o *-en*. Si no hay artículo o *ein* no lo muestra, lo hace el adjetivo: *ein alter Baum, ein altes Haus, kaltes Wasser*.",
+        "En dativo y genitivo con artículo, y en plural con *die* o *meine*, la terminación es siempre *-en*."
+      ],
+      "table": {
+        "head": [ "", "der (m)", "das (n)", "die (f)", "plural" ],
+        "rows": [
+          [
+            "Nominativo",
+            "der alte / ein alter",
+            "das alte / ein altes",
+            "die alte / eine alte",
+            "die alten / alte"
+          ],
+          [
+            "Acusativo",
+            "den alten / einen alten",
+            "das alte / ein altes",
+            "die alte / eine alte",
+            "die alten / alte"
+          ],
+          [
+            "Dativo",
+            "dem alten / einem alten",
+            "dem alten / einem alten",
+            "der alten / einer alten",
+            "den alten / alten"
+          ]
+        ]
+      },
+      "examples": [
+        { "text": "Ein alter Freund besucht mich.", "translation": "Me visita un viejo amigo." },
+        { "text": "Sie trägt einen roten Schal.", "translation": "Lleva una bufanda roja." },
+        { "text": "Frisches Brot riecht gut.", "translation": "El pan recién hecho huele bien." }
+      ],
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich trinke morgens gern ___ Kaffee.",
+          "answers": [ "starken" ],
+          "hint": "stark (*der Kaffee*, sin artículo)",
+          "why": "Sin artículo, el adjetivo muestra el caso: acusativo masculino, *-en*."
+        },
+        {
+          "type": "gap",
+          "text": "Das ist ein sehr ___ Haus.",
+          "answers": [ "altes" ],
+          "hint": "alt (*das Haus*)",
+          "why": "*Ein* no muestra el género neutro, así que lo hace el adjetivo: *altes*."
+        },
+        {
+          "type": "gap",
+          "text": "Wir wohnen in einer ___ Straße.",
+          "answers": [ "ruhigen" ],
+          "hint": "ruhig (*die Straße*)",
+          "why": "*Wohnen in* pide dativo y *einer* ya lo muestra: el adjetivo termina en *-en*."
+        },
+        {
+          "type": "choice",
+          "question": "Der ___ Mantel gefällt mir.",
+          "options": [ "neuer", "neue", "neuen", "neues" ],
+          "correct": 1,
+          "why": "*Der* ya muestra que es nominativo masculino; el adjetivo solo necesita *-e*."
+        },
+        {
+          "type": "fix",
+          "text": "Sie hat einen kleiner Hund.",
+          "answers": [ "Sie hat einen kleinen Hund." ],
+          "why": "*Haben* pide acusativo: *einen kleinen Hund*."
+        },
+        {
+          "type": "order",
+          "answer": "Mein Bruder hat ein gebrauchtes Fahrrad gekauft.",
+          "hint": "Empieza por *Mein Bruder*.",
+          "translation": "Mi hermano ha comprado una bicicleta usada.",
+          "why": "*Fahrrad* es neutro y *ein* no lo muestra: *gebrauchtes*. El participio cierra la frase."
+        },
+        {
+          "type": "transform",
+          "prompt": "Añade el adjetivo *neu* delante de *Lehrerin*.",
+          "source": "Ich spreche mit der Lehrerin.",
+          "answers": [ "Ich spreche mit der neuen Lehrerin." ],
+          "why": "*Mit* pide dativo. Con artículo en dativo, el adjetivo termina siempre en *-en*."
+        },
+        {
+          "type": "gap",
+          "text": "Bei ___ Wetter gehen wir wandern.",
+          "answers": [ "schönem" ],
+          "hint": "schön (*das Wetter*, sin artículo)",
+          "why": "*Bei* pide dativo. Sin artículo, el adjetivo toma la terminación de *dem*: *schönem*."
+        }
+      ]
+    },
+    {
+      "id": "de-g05",
+      "level": "B1",
+      "title": "Konjunktiv II: deseos y cortesía",
+      "can": "Puedo expresar deseos, dar consejos y pedir algo con amabilidad.",
+      "explanation": [
+        "El Konjunktiv II sirve para lo irreal, los deseos y la cortesía, como el condicional español: «me gustaría», «podrías».",
+        "Con la mayoría de los verbos se usa *würde* + infinitivo: *Ich würde gern reisen.* Con *haben*, *sein* y los modales se usan formas propias: *hätte, wäre, könnte, müsste*.",
+        "En una condición irreal, el alemán usa Konjunktiv II en **las dos** partes: *Wenn ich Zeit hätte, würde ich kommen.* El español usa dos formas distintas: «si tuviera…, vendría»."
+      ],
+      "table": {
+        "head": [ "", "sein", "haben", "werden", "können" ],
+        "rows": [
+          [ "ich / er / sie", "wäre", "hätte", "würde", "könnte" ],
+          [ "du", "wärst", "hättest", "würdest", "könntest" ],
+          [ "wir / sie / Sie", "wären", "hätten", "würden", "könnten" ],
+          [ "ihr", "wärt", "hättet", "würdet", "könntet" ]
+        ]
+      },
+      "examples": [
+        { "text": "Ich hätte gern einen Tee.", "translation": "Quisiera un té." },
+        { "text": "Könntest du das Fenster schließen?", "translation": "¿Podrías cerrar la ventana?" },
+        { "text": "Wenn ich du wäre, würde ich anrufen.", "translation": "Yo que tú, llamaría." }
+      ],
+      "tip": "La diéresis cambia el significado: *hatte* = tenía, *hätte* = tendría o tuviera.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "An deiner Stelle ___ ich früher ins Bett gehen.",
+          "answers": [ "würde" ],
+          "hint": "werden, Konjunktiv II",
+          "why": "*An deiner Stelle* («yo en tu lugar») introduce un consejo: *würde* + infinitivo.",
+          "strict": true
+        },
+        {
+          "type": "gap",
+          "text": "Wenn ich mehr Zeit ___, würde ich Klavier lernen.",
+          "answers": [ "hätte" ],
+          "hint": "haben, Konjunktiv II",
+          "why": "La condición es irreal, así que también lleva Konjunktiv II: *hätte*, no *hatte*.",
+          "strict": true
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia el verbo a Konjunktiv II para sonar más cortés.",
+          "source": "Können Sie mir helfen?",
+          "answers": [ "Könnten Sie mir helfen?" ],
+          "why": "*Könnten Sie…?* equivale a «¿podría usted…?» y suena más amable que *Können Sie…?*",
+          "strict": true
+        },
+        {
+          "type": "transform",
+          "prompt": "Expresa el deseo contrario. Empieza por *Ich hätte gern*.",
+          "source": "Ich habe leider keinen Garten.",
+          "answers": [ "Ich hätte gern einen Garten." ],
+          "why": "*Hätte gern* + acusativo expresa lo que te gustaría tener."
+        },
+        {
+          "type": "fix",
+          "text": "Ich würde gern nach Island reise.",
+          "answers": [ "Ich würde gern nach Island reisen." ],
+          "why": "Con *würde*, el otro verbo va en infinitivo al final: *reisen*."
+        },
+        {
+          "type": "choice",
+          "question": "Du bist in einem Café und bestellst höflich. Was sagst du?",
+          "options": [
+            "Ich hatte gern ein Stück Kuchen.",
+            "Ich hätte gern ein Stück Kuchen.",
+            "Ich habe gern ein Stück Kuchen.",
+            "Ich will jetzt ein Stück Kuchen."
+          ],
+          "correct": 1,
+          "why": "*Ich hätte gern* es la fórmula habitual y amable para pedir. *Ich will* suena brusco."
+        },
+        {
+          "type": "order",
+          "answer": "Wenn das Wetter besser wäre, könnten wir draußen essen.",
+          "hint": "Empieza por *Wenn*.",
+          "translation": "Si hiciera mejor tiempo, podríamos comer fuera.",
+          "why": "En la frase con *wenn*, *wäre* va al final; después de la coma va el verbo *könnten*."
+        },
+        {
+          "type": "choice",
+          "question": "«Ich wäre jetzt gern am Meer.» ¿Qué significa?",
+          "options": [
+            "Ahora estoy en el mar y me encanta.",
+            "Antes iba al mar con mucho gusto.",
+            "No estoy en el mar, pero me gustaría."
+          ],
+          "correct": 2,
+          "why": "*Wäre* expresa algo irreal en este momento: un deseo que no se cumple."
+        }
+      ]
+    },
+    {
+      "id": "de-g06",
+      "level": "B1",
+      "title": "Frases de relativo",
+      "can": "Puedo dar más información sobre una persona o una cosa.",
+      "explanation": [
+        "El pronombre relativo se parece mucho al artículo: *der, die, das*. Toma el **género y número** de la palabra a la que se refiere, y el **caso** de su función dentro de la frase de relativo.",
+        "El verbo va al final y la frase va entre comas. En español basta con «que»; en alemán hay que elegir la forma y nunca se puede omitir.",
+        "Si hay preposición, va delante del relativo: *die Freundin, mit der ich reise* («la amiga con la que viajo»)."
+      ],
+      "table": {
+        "head": [ "", "m", "n", "f", "plural" ],
+        "rows": [
+          [ "Nominativo", "der", "das", "die", "die" ],
+          [ "Acusativo", "den", "das", "die", "die" ],
+          [ "Dativo", "dem", "dem", "der", "denen" ],
+          [ "Genitivo", "dessen", "dessen", "deren", "deren" ]
+        ]
+      },
+      "examples": [
+        { "text": "Das ist die Frau, die nebenan wohnt.", "translation": "Esa es la mujer que vive al lado." },
+        {
+          "text": "Der Kuchen, den du gebacken hast, war lecker.",
+          "translation": "La tarta que hiciste estaba rica."
+        },
+        {
+          "text": "Das sind die Freunde, denen ich schreibe.",
+          "translation": "Esos son los amigos a los que escribo."
+        }
+      ],
+      "tip": "Para acertar el caso, convierte la frase de relativo en una frase normal: *Du hast den Kuchen gebacken* → *den*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Der Mann, ___ dort steht, ist mein Onkel.",
+          "answers": [ "der", "welcher" ],
+          "hint": "pronombre relativo",
+          "why": "*Mann* es masculino y es el sujeto de *steht*: nominativo, *der*."
+        },
+        {
+          "type": "gap",
+          "text": "Das ist der Film, ___ ich gestern gesehen habe.",
+          "answers": [ "den", "welchen" ],
+          "hint": "pronombre relativo",
+          "why": "*Film* es masculino y es el objeto de *gesehen* (el sujeto es *ich*): acusativo, *den*."
+        },
+        {
+          "type": "gap",
+          "text": "Die Freundin, mit ___ ich verreise, heißt Clara.",
+          "answers": [ "der", "welcher" ],
+          "hint": "pronombre relativo",
+          "why": "*Mit* pide dativo y *Freundin* es femenino: *mit der*."
+        },
+        {
+          "type": "choice",
+          "question": "Die Nachbarn, ___ wir geholfen haben, waren sehr dankbar.",
+          "options": [ "denen", "die", "den", "deren" ],
+          "correct": 0,
+          "why": "*Helfen* pide dativo. El relativo en dativo plural es *denen*, no *den*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las frases con un relativo. Empieza por *Das ist das Café*.",
+          "source": "Das ist das Café. Ich habe dir von dem Café erzählt.",
+          "answers": [
+            "Das ist das Café, von dem ich dir erzählt habe.",
+            "Das ist das Café, von welchem ich dir erzählt habe."
+          ],
+          "why": "*Von* pide dativo y va delante del relativo: *von dem*. El auxiliar *habe* cierra la frase."
+        },
+        {
+          "type": "fix",
+          "text": "Das Buch, dass ich lese, ist spannend.",
+          "answers": [ "Das Buch, das ich lese, ist spannend.", "Das Buch, welches ich lese, ist spannend." ],
+          "why": "Aquí «que» se refiere a *das Buch*, así que es el relativo *das*, con una sola *s*. *Dass* sigue a verbos como *sagen* o *glauben*."
+        },
+        {
+          "type": "order",
+          "answer": "Ich suche eine Wohnung, die einen Balkon hat.",
+          "hint": "Empieza por *Ich suche*.",
+          "translation": "Busco un piso que tenga balcón.",
+          "why": "*Die* se refiere a *Wohnung* y el verbo *hat* va al final."
+        },
+        {
+          "type": "choice",
+          "question": "Kennst du jemanden, ___ Sohn in Berlin studiert?",
+          "options": [ "deren", "der", "wessen", "dessen" ],
+          "correct": 3,
+          "why": "«Cuyo hijo» se expresa con el genitivo. *Jemand* cuenta como masculino: *dessen*."
+        }
+      ]
+    },
+    {
+      "id": "de-g07",
+      "level": "B1",
+      "title": "Verbos con preposición; darauf y worauf",
+      "can": "Puedo hablar de lo que espero, pienso o me interesa.",
+      "explanation": [
+        "Muchos verbos piden una preposición fija, y a menudo no coincide con la del español: *träumen von* (soñar **con**), *denken an* (pensar **en**), *warten auf* (esperar **a**). Apréndelos juntos, con su caso.",
+        "Para no repetir una **cosa** o una idea, usa *da-* + preposición: *Ich warte darauf.* Para preguntar por ella, *wo-*: *Worauf wartest du?* Si la preposición empieza por vocal, se añade una *r*.",
+        "Con **personas** se usa la preposición y un pronombre: *Ich warte auf ihn. Auf wen wartest du?*"
+      ],
+      "table": {
+        "head": [ "Verbo", "Caso", "Español" ],
+        "rows": [
+          [ "warten auf", "acusativo", "esperar a" ],
+          [ "denken an", "acusativo", "pensar en" ],
+          [ "sich freuen auf / über", "acusativo", "tener ganas de / alegrarse por" ],
+          [ "sich interessieren für", "acusativo", "interesarse por" ],
+          [ "träumen von", "dativo", "soñar con" ],
+          [ "sich kümmern um", "acusativo", "ocuparse de" ]
+        ]
+      },
+      "examples": [
+        { "text": "Denkst du noch an unsere Reise?", "translation": "¿Todavía piensas en nuestro viaje?" },
+        { "text": "Ja, ich denke oft daran.", "translation": "Sí, pienso a menudo en él." },
+        { "text": "Mit wem hast du gesprochen?", "translation": "¿Con quién has hablado?" }
+      ],
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich warte seit zwanzig Minuten ___ den Bus.",
+          "answers": [ "auf" ],
+          "hint": "preposición",
+          "why": "*Warten* va con *auf* + acusativo: *auf den Bus*."
+        },
+        {
+          "type": "gap",
+          "text": "Sie interessiert sich ___ alte Filme.",
+          "answers": [ "für" ],
+          "hint": "preposición",
+          "why": "*Sich interessieren* va con *für*, aunque en español digamos «por»."
+        },
+        {
+          "type": "choice",
+          "question": "„___ freust du dich am meisten?“ – „Auf das Essen.“",
+          "options": [ "Auf wen", "Wovon", "Worauf", "Wohin" ],
+          "correct": 2,
+          "why": "Se pregunta por una cosa y el verbo lleva *auf*: *wo + r + auf*. *Auf wen* sería para personas."
+        },
+        {
+          "type": "gap",
+          "text": "Er hat mir eine Frage gestellt, aber ich habe nicht ___ geantwortet.",
+          "answers": [ "darauf" ],
+          "hint": "da(r)- + preposición de *antworten*",
+          "why": "*Antworten* lleva *auf*. Para no repetir «la pregunta», se usa *darauf*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *an den Urlaub* por una palabra con *da-*.",
+          "source": "Wir denken oft an den Urlaub.",
+          "answers": [ "Wir denken oft daran." ],
+          "why": "*An* empieza por vocal, así que se añade una *r*: *daran*."
+        },
+        {
+          "type": "fix",
+          "text": "Ich träume mit einer langen Reise.",
+          "answers": [ "Ich träume von einer langen Reise." ],
+          "why": "«Soñar con» se dice *träumen von* + dativo."
+        },
+        {
+          "type": "order",
+          "answer": "Kannst du dich um meine Blumen kümmern?",
+          "hint": "Es una pregunta: empieza por *Kannst*.",
+          "translation": "¿Puedes ocuparte de mis flores?",
+          "why": "*Sich kümmern um* + acusativo. El reflexivo va pronto y el infinitivo, al final."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pregunta por la persona marcada: *seine Schwester*.",
+          "source": "Er wartet auf seine Schwester.",
+          "answers": [ "Auf wen wartet er?" ],
+          "why": "Con personas no se usa *worauf*, sino la preposición y *wen*: *auf wen*."
+        }
+      ]
+    },
+    {
+      "id": "de-g08",
+      "level": "B1",
+      "title": "Infinitivo con zu y um … zu",
+      "can": "Puedo expresar intenciones, planes y finalidad.",
+      "explanation": [
+        "Muchos verbos y expresiones van seguidos de *zu* + infinitivo al final: *Ich versuche, pünktlich zu sein. Es ist schön, dich zu sehen.*",
+        "Con los verbos separables, *zu* se mete en medio y se escribe junto: *anzurufen, mitzukommen*. Detrás de los modales (*können, müssen…*) no hay *zu*.",
+        "«Para» + infinitivo se dice *um … zu*. Si cambia el sujeto («para que»), se usa *damit* con el verbo conjugado. También existe *ohne … zu* («sin» + infinitivo)."
+      ],
+      "examples": [
+        { "text": "Ich habe vergessen, dich anzurufen.", "translation": "Se me olvidó llamarte." },
+        { "text": "Sie spart, um ein Boot zu kaufen.", "translation": "Ahorra para comprar un barco." },
+        {
+          "text": "Ich spreche langsam, damit du mich verstehst.",
+          "translation": "Hablo despacio para que me entiendas."
+        }
+      ],
+      "tip": "No traduzcas «para» por *für* delante de un verbo: *um zu lernen*, nunca *für lernen*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich versuche, jeden Tag ein bisschen Deutsch ___ sprechen.",
+          "answers": [ "zu" ],
+          "why": "*Versuchen* va seguido de *zu* + infinitivo."
+        },
+        {
+          "type": "gap",
+          "text": "Sie fährt in die Stadt, ___ ein Geschenk zu kaufen.",
+          "answers": [ "um" ],
+          "hint": "para",
+          "why": "La finalidad con el mismo sujeto se expresa con *um … zu*."
+        },
+        {
+          "type": "choice",
+          "question": "Hast du Lust, morgen ___?",
+          "options": [ "zu mitkommen", "mitzukommen", "mitkommen zu", "mitkommen" ],
+          "correct": 1,
+          "why": "*Mitkommen* es separable: *zu* va entre el prefijo y el verbo, todo junto."
+        },
+        {
+          "type": "fix",
+          "text": "Du musst nicht zu warten.",
+          "answers": [ "Du musst nicht warten.", "Du brauchst nicht zu warten." ],
+          "why": "Los verbos modales, como *müssen*, van con infinitivo sin *zu*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las frases con *um … zu*. Elimina *möchte* y empieza por *Ich*.",
+          "source": "Ich lerne Deutsch. Ich möchte in Wien studieren.",
+          "answers": [
+            "Ich lerne Deutsch, um in Wien zu studieren.",
+            "Ich lerne Deutsch, um in Wien studieren zu können."
+          ],
+          "why": "*Um* ya expresa la intención, así que sobra *möchte*. *Zu* va justo antes del infinitivo."
+        },
+        {
+          "type": "order",
+          "answer": "Es ist wichtig, genug Wasser zu trinken.",
+          "hint": "Empieza por *Es ist*.",
+          "translation": "Es importante beber suficiente agua.",
+          "why": "Detrás de *Es ist wichtig* se usa *zu* + infinitivo al final."
+        },
+        {
+          "type": "choice",
+          "question": "Meine Tante gibt mir Geld, ___ ich ein Fahrrad kaufen kann.",
+          "options": [ "damit", "um", "ohne", "zu" ],
+          "correct": 0,
+          "why": "Hay dos sujetos distintos (*meine Tante* e *ich*) y un verbo conjugado: «para que» es *damit*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las frases con *ohne … zu*. Empieza por *Er ging weg*.",
+          "source": "Er ging weg. Er sagte kein Wort.",
+          "answers": [ "Er ging weg, ohne ein Wort zu sagen." ],
+          "why": "*Ohne* ya es negativo: *kein Wort* pasa a *ein Wort*."
+        }
+      ]
+    },
+    {
+      "id": "de-g09",
+      "level": "B1",
+      "title": "Verbos reflexivos",
+      "can": "Puedo hablar de rutinas, encuentros y emociones con verbos reflexivos.",
+      "explanation": [
+        "El pronombre reflexivo concuerda con el sujeto: *ich – mich, du – dich, er/sie/es – sich, wir – uns, ihr – euch, sie/Sie – sich*.",
+        "Si en la frase hay **otro objeto en acusativo**, el reflexivo pasa a dativo. Solo se nota en *mir* y *dir*: *Ich wasche mich*, pero *Ich wasche mir die Hände*.",
+        "No todos coinciden con el español. *Sich erinnern* (acordarse) sí; pero *aufwachen* (despertarse) y *aufstehen* (levantarse) no son reflexivos."
+      ],
+      "table": {
+        "head": [ "", "acusativo", "dativo" ],
+        "rows": [
+          [ "ich", "mich", "mir" ],
+          [ "du", "dich", "dir" ],
+          [ "er / sie / es", "sich", "sich" ],
+          [ "wir", "uns", "uns" ],
+          [ "ihr", "euch", "euch" ],
+          [ "sie / Sie", "sich", "sich" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Ich freue mich auf das Wochenende.",
+          "translation": "Tengo ganas de que llegue el fin de semana."
+        },
+        { "text": "Putz dir die Zähne!", "translation": "¡Lávate los dientes!" },
+        {
+          "text": "Sie haben sich im Urlaub kennengelernt.",
+          "translation": "Se conocieron en las vacaciones."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ich habe ___ auf der Party gut amüsiert.",
+          "answers": [ "mich" ],
+          "hint": "pronombre reflexivo",
+          "why": "*Sich amüsieren* lleva acusativo y el sujeto es *ich*: *mich*."
+        },
+        {
+          "type": "gap",
+          "text": "Wasch ___ bitte die Hände!",
+          "answers": [ "dir" ],
+          "hint": "pronombre reflexivo (*du*)",
+          "why": "*Die Hände* ya es el acusativo, así que el reflexivo va en dativo: *dir*."
+        },
+        {
+          "type": "gap",
+          "text": "Wir treffen ___ um sieben vor dem Kino.",
+          "answers": [ "uns" ],
+          "hint": "pronombre reflexivo",
+          "why": "El reflexivo de *wir* es *uns*. Aquí significa «el uno con el otro»."
+        },
+        {
+          "type": "choice",
+          "question": "Ich kann ___ seinen Namen einfach nicht merken.",
+          "options": [ "mich", "sich", "mir" ],
+          "correct": 2,
+          "why": "*Sich etwas merken* lleva dativo, porque *seinen Namen* es el acusativo."
+        },
+        {
+          "type": "fix",
+          "text": "Ich wasche mich die Haare.",
+          "answers": [ "Ich wasche mir die Haare.", "Ich wasche meine Haare.", "Ich wasche die Haare." ],
+          "why": "Hay otro objeto en acusativo (*die Haare*): el reflexivo pasa a dativo, *mir*."
+        },
+        {
+          "type": "order",
+          "answer": "Er hat sich über das Geschenk gefreut.",
+          "hint": "Empieza por *Er*.",
+          "translation": "Se alegró por el regalo.",
+          "why": "El reflexivo va justo detrás del verbo conjugado, y el participio, al final."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia el sujeto a *ihr*.",
+          "source": "Du beeilst dich.",
+          "answers": [ "Ihr beeilt euch." ],
+          "why": "Cambian el verbo y el pronombre: el reflexivo de *ihr* es *euch*."
+        },
+        {
+          "type": "choice",
+          "question": "«¿Te acuerdas de mí?» Wie sagt man das auf Deutsch?",
+          "options": [ "Erinnerst du dich an mich?", "Erinnerst du mich an dich?", "Erinnerst du an mich?" ],
+          "correct": 0,
+          "why": "*Sich erinnern an* + acusativo es «acordarse de». Sin reflexivo, *jemanden erinnern an* es «recordarle algo a alguien»."
+        }
+      ]
+    },
+    {
+      "id": "de-g10",
+      "level": "B2",
+      "title": "La voz pasiva",
+      "can": "Puedo describir procesos y normas sin nombrar a quien actúa.",
+      "explanation": [
+        "La pasiva de proceso se forma con *werden* + participio: *Das Brot wird gebacken.* Interesa la acción, no quién la hace. El español suele preferir «se»: «se hornea el pan».",
+        "En pasado: *wurde gebacken* o *ist gebacken worden*. Con modales: *muss gebacken werden*.",
+        "Quien actúa se añade con *von* + dativo; la causa o el medio, a menudo con *durch* + acusativo.",
+        "*Sein* + participio describe el **resultado**, no la acción: *Die Tür ist geschlossen* («está cerrada»). También hay pasivas sin sujeto: *Hier wird getanzt.*"
+      ],
+      "table": {
+        "head": [ "Tiempo", "Ejemplo" ],
+        "rows": [
+          [ "Presente", "Der Brief wird geschrieben." ],
+          [ "Präteritum", "Der Brief wurde geschrieben." ],
+          [ "Perfekt", "Der Brief ist geschrieben worden." ],
+          [ "Con modal", "Der Brief muss geschrieben werden." ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "In diesem Saal wurde ein Film gedreht.",
+          "translation": "En esta sala se rodó una película."
+        },
+        { "text": "Die Fenster müssen geputzt werden.", "translation": "Hay que limpiar las ventanas." },
+        {
+          "text": "Das Lied ist von einem Kind geschrieben worden.",
+          "translation": "La canción fue escrita por un niño."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Das alte Theater ___ gerade renoviert.",
+          "answers": [ "wird" ],
+          "hint": "werden, presente",
+          "why": "La acción está en marcha (*gerade*): pasiva de proceso con *wird*."
+        },
+        {
+          "type": "gap",
+          "text": "Die Brücke ist vor hundert Jahren gebaut ___.",
+          "answers": [ "worden" ],
+          "hint": "participio de *werden* en la pasiva",
+          "why": "En el Perfekt de la pasiva, *werden* toma la forma *worden*, sin *ge-*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa la frase a pasiva, sin decir quién actúa.",
+          "source": "Man repariert die Straße.",
+          "answers": [ "Die Straße wird repariert." ],
+          "why": "El objeto *die Straße* pasa a sujeto, y *man* desaparece."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa la frase a pasiva. Empieza por *Die Rechnung*.",
+          "source": "Man muss die Rechnung heute bezahlen.",
+          "answers": [ "Die Rechnung muss heute bezahlt werden." ],
+          "why": "Con un modal, el final es participio + *werden*: *bezahlt werden*."
+        },
+        {
+          "type": "fix",
+          "text": "Das Auto wurde gestern repariert worden.",
+          "answers": [
+            "Das Auto wurde gestern repariert.",
+            "Das Auto ist gestern repariert worden.",
+            "Das Auto war gestern repariert worden."
+          ],
+          "why": "Se mezclan dos tiempos: *wurde repariert* (Präteritum) o *ist repariert worden* (Perfekt)."
+        },
+        {
+          "type": "choice",
+          "question": "Meine Oma hat die Suppe gekocht. = Die Suppe wurde ___ meiner Oma gekocht.",
+          "options": [ "durch", "von", "aus", "für" ],
+          "correct": 1,
+          "why": "La persona que actúa se introduce con *von* + dativo."
+        },
+        {
+          "type": "order",
+          "answer": "Hier darf nicht geraucht werden.",
+          "hint": "Empieza por *Hier*.",
+          "translation": "Aquí no se puede fumar.",
+          "why": "Es una pasiva sin sujeto, típica de normas: modal + participio + *werden*."
+        },
+        {
+          "type": "choice",
+          "question": "«Die Tür ist geschlossen.» ¿Qué expresa la frase?",
+          "options": [
+            "Un estado: la puerta está cerrada.",
+            "Una acción en curso: la están cerrando.",
+            "Una obligación: hay que cerrarla."
+          ],
+          "correct": 0,
+          "why": "*Sein* + participio describe el resultado. La acción sería *Die Tür wird geschlossen*."
+        }
+      ]
+    },
+    {
+      "id": "de-g11",
+      "level": "B2",
+      "title": "Antes del pasado: Plusquamperfekt, nachdem y bevor",
+      "can": "Puedo ordenar con claridad dos hechos del pasado.",
+      "explanation": [
+        "El Plusquamperfekt indica que algo ocurrió **antes** de otro hecho pasado. Se forma con *hatte* o *war* + participio y equivale a «había comido», «había llegado».",
+        "Con *nachdem* (después de que) hay salto de tiempo: Plusquamperfekt en la subordinada y Präteritum en la principal. Si la principal está en presente, *nachdem* va con Perfekt.",
+        "Con *bevor* (antes de que) no es obligatorio ese salto: *Bevor ich ging, trank ich einen Tee.* El español usa subjuntivo o infinitivo; el alemán, un verbo conjugado normal."
+      ],
+      "examples": [
+        {
+          "text": "Nachdem sie angekommen war, schlief sie sofort ein.",
+          "translation": "Después de llegar, se durmió enseguida."
+        },
+        { "text": "Ich hatte schon gegessen, als er anrief.", "translation": "Ya había comido cuando llamó." },
+        {
+          "text": "Bevor wir losfuhren, prüften wir die Reifen.",
+          "translation": "Antes de salir, revisamos las ruedas."
+        }
+      ],
+      "tip": "*Nach* y *vor* van con sustantivo (*nach dem Essen*); *nachdem* y *bevor*, con verbo.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Nachdem wir gegessen ___, gingen wir spazieren.",
+          "answers": [ "hatten" ],
+          "hint": "haben",
+          "why": "Comer ocurrió antes de pasear: Plusquamperfekt, *gegessen hatten*.",
+          "strict": true
+        },
+        {
+          "type": "gap",
+          "text": "Als ich am Bahnhof ankam, ___ der Zug leider schon abgefahren.",
+          "answers": [ "war" ],
+          "hint": "sein o haben",
+          "why": "El tren salió antes de mi llegada. *Abfahren* forma sus tiempos con *sein*: *war abgefahren*."
+        },
+        {
+          "type": "choice",
+          "question": "___ du gehst, mach bitte das Licht aus!",
+          "options": [ "Nachdem", "Bevor", "Vorher", "Vor" ],
+          "correct": 1,
+          "why": "*Bevor* une dos frases. *Vorher* es un adverbio y *vor* necesita un sustantivo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las frases con *nachdem*. Empieza por *Nachdem sie*.",
+          "source": "Zuerst schloss sie die Tür ab. Dann ging sie los.",
+          "answers": [ "Nachdem sie die Tür abgeschlossen hatte, ging sie los." ],
+          "why": "Lo primero va en Plusquamperfekt (*abgeschlossen hatte*). Sobran *zuerst* y *dann*."
+        },
+        {
+          "type": "fix",
+          "text": "Bevor ich ging ins Bett, hatte ich alle Fenster geschlossen.",
+          "answers": [ "Bevor ich ins Bett ging, hatte ich alle Fenster geschlossen." ],
+          "why": "*Bevor* introduce una subordinada: el verbo *ging* va al final."
+        },
+        {
+          "type": "order",
+          "answer": "Nachdem der Regen aufgehört hatte, gingen wir weiter.",
+          "hint": "Empieza por *Nachdem*.",
+          "translation": "Cuando dejó de llover, seguimos andando.",
+          "why": "El auxiliar *hatte* cierra la subordinada y el verbo principal viene justo después de la coma."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa la frase al Plusquamperfekt.",
+          "source": "Sie hat ihren Pass vergessen.",
+          "answers": [ "Sie hatte ihren Pass vergessen." ],
+          "why": "Solo cambia el auxiliar: *hat* pasa a *hatte*.",
+          "strict": true
+        },
+        {
+          "type": "choice",
+          "question": "„Als Tim anrief, hatte Eva schon gekocht.“ Was passierte zuerst?",
+          "options": [ "Eva kochte.", "Tim rief an.", "Beides passierte gleichzeitig." ],
+          "correct": 0,
+          "why": "El Plusquamperfekt (*hatte gekocht*) marca el hecho anterior; *anrief* es posterior."
+        }
+      ]
+    },
+    {
+      "id": "de-g12",
+      "level": "B2",
+      "title": "Conectores dobles",
+      "can": "Puedo comparar, matizar y ofrecer alternativas.",
+      "explanation": [
+        "Estos conectores trabajan en pareja y hacen más precisa una opinión.",
+        "*Zwar … aber* admite algo y después lo matiza («es verdad que…, pero…»). *Weder … noch* ya es negativo: no añadas *nicht* ni *kein*.",
+        "Con *je … desto* cuenta mucho el orden. *Je* + comparativo abre una subordinada, con el verbo al final. *Desto* + comparativo va seguido **inmediatamente** del verbo: *Je älter ich werde, desto ruhiger bin ich.* También se dice *umso* en lugar de *desto*."
+      ],
+      "table": {
+        "head": [ "Conector", "Español" ],
+        "rows": [
+          [ "sowohl … als auch", "tanto … como" ],
+          [ "weder … noch", "ni … ni" ],
+          [ "entweder … oder", "o … o" ],
+          [ "zwar … aber", "es verdad que … pero" ],
+          [ "je … desto", "cuanto más … más" ],
+          [ "nicht nur … sondern auch", "no solo … sino también" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Sie mag sowohl Berge als auch Strände.",
+          "translation": "Le gustan tanto las montañas como las playas."
+        },
+        {
+          "text": "Der Weg ist zwar lang, aber wunderschön.",
+          "translation": "Es verdad que el camino es largo, pero es precioso."
+        },
+        {
+          "text": "Je leiser es ist, desto besser schlafe ich.",
+          "translation": "Cuanto más silencio hay, mejor duermo."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Er spricht sowohl Polnisch als ___ Russisch.",
+          "answers": [ "auch" ],
+          "why": "La pareja completa es *sowohl … als auch*: «tanto … como»."
+        },
+        {
+          "type": "gap",
+          "text": "Die Wohnung ist zwar klein, ___ sehr hell.",
+          "answers": [ "aber", "jedoch", "doch" ],
+          "hint": "pero",
+          "why": "*Zwar* admite una desventaja y *aber* presenta lo positivo."
+        },
+        {
+          "type": "gap",
+          "text": "___ länger ich warte, desto nervöser werde ich.",
+          "answers": [ "Je" ],
+          "hint": "cuanto",
+          "why": "*Desto* va emparejado con *je* + comparativo."
+        },
+        {
+          "type": "choice",
+          "question": "Je mehr du übst, …",
+          "options": [
+            "desto du wirst besser.",
+            "desto besser du wirst.",
+            "desto besser wirst du.",
+            "desto wirst du besser."
+          ],
+          "correct": 2,
+          "why": "*Desto* va unido al comparativo, y el verbo viene justo detrás."
+        },
+        {
+          "type": "order",
+          "answer": "Entweder kommst du mit oder du bleibst hier.",
+          "also": [
+            "Entweder du kommst mit oder du bleibst hier.",
+            "Entweder du bleibst hier oder du kommst mit.",
+            "Entweder bleibst du hier oder du kommst mit."
+          ],
+          "hint": "Empieza por *Entweder*.",
+          "translation": "O vienes o te quedas aquí.",
+          "why": "*Entweder* puede ir seguido del verbo o del sujeto. Después de *oder*, el orden es el normal."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las frases con *weder … noch*.",
+          "source": "Ich trinke keinen Kaffee. Ich trinke keinen Tee.",
+          "answers": [ "Ich trinke weder Kaffee noch Tee.", "Ich trinke weder Tee noch Kaffee." ],
+          "why": "*Weder … noch* ya es negativo, por eso desaparece *keinen*."
+        },
+        {
+          "type": "fix",
+          "text": "Je früher wir losfahren, desto wir sind schneller da.",
+          "answers": [
+            "Je früher wir losfahren, desto schneller sind wir da.",
+            "Je früher wir losfahren, umso schneller sind wir da."
+          ],
+          "why": "Detrás de *desto* va el comparativo y luego el verbo: *desto schneller sind wir da*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Une las frases con *sowohl … als auch*.",
+          "source": "Sie spielt Geige. Sie spielt Klavier.",
+          "answers": [ "Sie spielt sowohl Geige als auch Klavier.", "Sie spielt sowohl Klavier als auch Geige." ],
+          "why": "Los dos elementos que se suman van detrás de *sowohl* y de *als auch*."
+        }
+      ]
+    },
+    {
+      "id": "de-g13",
+      "level": "B2",
+      "title": "El genitivo y sus preposiciones",
+      "can": "Puedo expresar posesión, causa y contraste en un registro cuidado.",
+      "explanation": [
+        "El genitivo indica pertenencia: *die Farbe des Himmels* («el color del cielo»). Al hablar se oye a menudo *von* + dativo, pero en textos se prefiere el genitivo.",
+        "Masculino y neutro: *des / eines* y una *-(e)s* en el sustantivo. Femenino y plural: *der* (y *einer* en singular), sin cambio en el sustantivo.",
+        "Piden genitivo, entre otras, *wegen* (a causa de), *trotz* (a pesar de), *während* (durante), *innerhalb* (dentro de) y *außerhalb* (fuera de). Con algunas, como *wegen*, el dativo también se oye en la lengua coloquial."
+      ],
+      "table": {
+        "head": [ "m", "n", "f", "plural" ],
+        "rows": [
+          [ "des Vaters", "des Kindes", "der Mutter", "der Kinder" ],
+          [ "eines Vaters", "eines Kindes", "einer Mutter", "meiner Kinder" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Der Titel des Buches klingt geheimnisvoll.",
+          "translation": "El título del libro suena misterioso."
+        },
+        {
+          "text": "Trotz der Kälte schwimmt sie im See.",
+          "translation": "A pesar del frío, nada en el lago."
+        },
+        {
+          "text": "Während des Konzerts war es ganz still.",
+          "translation": "Durante el concierto hubo un silencio total."
+        }
+      ],
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Trotz ___ Regens gingen wir spazieren.",
+          "answers": [ "des" ],
+          "hint": "artículo definido (*der Regen*)",
+          "why": "*Trotz* pide genitivo; la *-s* de *Regens* confirma que es masculino genitivo: *des*."
+        },
+        {
+          "type": "gap",
+          "text": "Das ist das Fahrrad meines ___.",
+          "answers": [ "Bruders" ],
+          "hint": "Bruder",
+          "why": "En genitivo, los masculinos suelen añadir *-s* o *-es*: *meines Bruders*."
+        },
+        {
+          "type": "choice",
+          "question": "___ des Sturms fielen viele Züge aus.",
+          "options": [ "Weil", "Obwohl", "Wegen", "Denn" ],
+          "correct": 2,
+          "why": "Delante de un sustantivo en genitivo hace falta una preposición. *Weil*, *obwohl* y *denn* introducen una frase con verbo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *von dem Haus* por un genitivo.",
+          "source": "Die Tür von dem Haus ist rot.",
+          "answers": [ "Die Tür des Hauses ist rot." ],
+          "why": "*Das Haus* pasa a *des Hauses*: artículo *des* y terminación *-es*."
+        },
+        {
+          "type": "fix",
+          "text": "Während die Ferien war das Museum geschlossen.",
+          "answers": [ "Während der Ferien war das Museum geschlossen." ],
+          "why": "*Während* pide genitivo; el artículo plural *die* pasa a *der*."
+        },
+        {
+          "type": "order",
+          "answer": "Außerhalb der Stadt ist die Luft besser.",
+          "hint": "Empieza por *Außerhalb*.",
+          "translation": "Fuera de la ciudad, el aire es mejor.",
+          "why": "*Außerhalb der Stadt* ocupa la primera posición y el verbo va en la segunda."
+        },
+        {
+          "type": "gap",
+          "text": "Innerhalb ___ Woche bekommen Sie eine Antwort.",
+          "answers": [ "einer" ],
+          "hint": "artículo indefinido (*die Woche*)",
+          "why": "*Innerhalb* pide genitivo: *eine Woche* pasa a *einer Woche*."
+        },
+        {
+          "type": "choice",
+          "question": "«el final de la película» Wie sagt man das auf Deutsch?",
+          "options": [ "das Ende des Films", "das Ende der Films", "das Ende des Film", "das Ende den Film" ],
+          "correct": 0,
+          "why": "*Der Film* es masculino: *des* y una *-s* en el sustantivo."
+        }
+      ]
+    },
+    {
+      "id": "de-g14",
+      "level": "B2",
+      "title": "Declinación en -n y adjetivos sustantivados",
+      "can": "Puedo usar bien palabras como *Kollege*, *Herr* o *Bekannte*.",
+      "explanation": [
+        "Algunos masculinos añaden *-(e)n* en todos los casos menos en el nominativo singular: *der Junge – den Jungen, der Student – dem Studenten, der Herr – dem Herrn*. Suelen ser personas o animales, a menudo terminados en *-e, -ent, -ist*.",
+        "Otras palabras son **adjetivos convertidos en sustantivos**: *der Bekannte, die Erwachsene, das Gute*. Se escriben con mayúscula, pero mantienen las terminaciones de un adjetivo: *der Bekannte*, pero *ein Bekannter*.",
+        "Detrás de *etwas, nichts, viel, wenig* se usa la terminación *-es* en nominativo y acusativo: *etwas Schönes* («algo bonito»). En dativo es *-em*: *mit etwas Schönem*."
+      ],
+      "table": {
+        "head": [ "Caso", "der Kollege", "der Bekannte / ein Bekannter" ],
+        "rows": [
+          [ "Nominativo", "der Kollege", "der Bekannte / ein Bekannter" ],
+          [ "Acusativo", "den Kollegen", "den Bekannten / einen Bekannten" ],
+          [ "Dativo", "dem Kollegen", "dem Bekannten / einem Bekannten" ]
+        ]
+      },
+      "examples": [
+        { "text": "Ich habe Herrn Yilmaz angerufen.", "translation": "He llamado al señor Yilmaz." },
+        { "text": "Eine Verwandte von mir lebt in Oslo.", "translation": "Una pariente mía vive en Oslo." },
+        { "text": "Heute ist etwas Lustiges passiert.", "translation": "Hoy ha pasado algo gracioso." }
+      ],
+      "tip": "Truco: prueba con *ein*. Si una palabra masculina de persona mantiene la *-e* (*ein Kollege*), casi seguro que sigue la declinación en *-n*. Si cambia a *-er* (*ein Bekannter*), es un adjetivo sustantivado.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Kennst du den ___ dort drüben?",
+          "answers": [ "Jungen" ],
+          "hint": "Junge (singular)",
+          "why": "*Der Junge* sigue la declinación en *-n*: en acusativo, *den Jungen*."
+        },
+        {
+          "type": "gap",
+          "text": "Ich habe mit einem ___ aus Ghana gesprochen.",
+          "answers": [ "Studenten" ],
+          "hint": "Student",
+          "why": "*Mit* pide dativo y *Student* añade *-en*: *einem Studenten*."
+        },
+        {
+          "type": "choice",
+          "question": "Ein ___ hat mir den Weg erklärt.",
+          "options": [ "Bekannte", "Bekannter", "Bekannten", "Bekanntes" ],
+          "correct": 1,
+          "why": "Es un adjetivo sustantivado. *Ein* no muestra el masculino, así que lo hace la terminación *-er*."
+        },
+        {
+          "type": "gap",
+          "text": "Es ist kalt. Ich möchte etwas ___ trinken.",
+          "answers": [ "Warmes" ],
+          "hint": "warm",
+          "why": "Detrás de *etwas*, el adjetivo se sustantiva con la terminación *-es*."
+        },
+        {
+          "type": "fix",
+          "text": "Ich habe Herr Weber gestern gesehen.",
+          "answers": [ "Ich habe Herrn Weber gestern gesehen." ],
+          "why": "*Herr* añade *-n* en acusativo, también delante de un apellido."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di a quién ayudamos. Empieza por *Wir helfen*.",
+          "source": "Der Kunde wartet.",
+          "answers": [ "Wir helfen dem Kunden." ],
+          "why": "*Helfen* pide dativo y *Kunde* sigue la declinación en *-n*: *dem Kunden*."
+        },
+        {
+          "type": "order",
+          "answer": "Im Park habe ich einen alten Bekannten getroffen.",
+          "hint": "Empieza por *Im Park*.",
+          "translation": "En el parque me encontré con un viejo conocido.",
+          "why": "*Bekannten* lleva la misma terminación que el adjetivo *alten*, porque ambos se declinan igual."
+        },
+        {
+          "type": "choice",
+          "question": "„Was hast du erfahren?“ – „Leider nichts ___.“",
+          "options": [ "Neue", "Neues", "Neuen", "Neuer" ],
+          "correct": 1,
+          "why": "Detrás de *nichts*, el adjetivo sustantivado termina en *-es*."
+        }
+      ]
+    },
+    {
+      "id": "de-g15",
+      "level": "B2",
+      "title": "Estilo indirecto: primeros pasos con el Konjunktiv I",
+      "can": "Puedo entender y contar lo que ha dicho otra persona.",
+      "explanation": [
+        "En noticias y textos formales, el **Konjunktiv I** señala que se citan palabras ajenas, sin decir si son ciertas: *Sie sagt, sie sei krank.* Al hablar, lo más común es el indicativo: *Sie sagt, sie ist krank.*",
+        "Se forma con la raíz del infinitivo + *-e* en tercera persona: *er habe, sie komme, er wisse, sie könne*. *Sein* es especial: *er sei, sie seien*.",
+        "Si la forma coincide con el indicativo, como *sie haben*, se usa el Konjunktiv II: *Sie sagten, sie hätten nichts gesehen.*",
+        "No hace falta cambiar el tiempo como en español («dijo que **estaba**»). Recuerda cambiar los pronombres; las preguntas de sí o no llevan *ob*."
+      ],
+      "table": {
+        "head": [ "", "sein", "haben", "kommen", "können" ],
+        "rows": [
+          [ "er / sie / es", "sei", "habe", "komme", "könne" ],
+          [ "sie (plural)", "seien", "hätten", "kämen", "könnten" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Der Bürgermeister sagt, die Brücke sei sicher.",
+          "translation": "El alcalde dice que el puente es seguro."
+        },
+        {
+          "text": "Sie erklärte, sie habe den Brief nie bekommen.",
+          "translation": "Explicó que nunca había recibido la carta."
+        },
+        { "text": "Er fragte, ob ich Hilfe brauche.", "translation": "Preguntó si necesitaba ayuda." }
+      ],
+      "tip": "Para el B2 basta con **reconocer** estas formas al leer y saber usar *sei* y *habe*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "In der Zeitung steht, die Autorin ___ zurzeit keine Pläne.",
+          "answers": [ "habe" ],
+          "hint": "haben, Konjunktiv I",
+          "why": "Se cita lo que dice otra fuente: raíz *hab-* + *-e*."
+        },
+        {
+          "type": "gap",
+          "text": "Er behauptet, er ___ unschuldig.",
+          "answers": [ "sei" ],
+          "hint": "sein, Konjunktiv I",
+          "why": "*Sei* indica que son sus palabras, sin confirmar que sea verdad."
+        },
+        {
+          "type": "choice",
+          "question": "Welche Form zeigt in einem Zeitungsartikel deutlich die indirekte Rede? „Die Zeugen sagten, sie ___ nichts gesehen.“",
+          "options": [ "haben", "hatten", "hätten", "habe" ],
+          "correct": 2,
+          "why": "El Konjunktiv I plural sería *haben*, igual que el indicativo. Por eso se sustituye por *hätten*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa a estilo indirecto con Konjunktiv I. Empieza por *Tom sagt, er*.",
+          "source": "Tom sagt: „Ich bin müde.“",
+          "answers": [ "Tom sagt, er sei müde." ],
+          "why": "*Ich* pasa a *er* y *bin* pasa a *sei*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa a pregunta indirecta con Konjunktiv I.",
+          "source": "Sie fragt: „Kommt der Bus bald?“",
+          "answers": [ "Sie fragt, ob der Bus bald komme." ],
+          "why": "La pregunta de sí o no lleva *ob*, con el verbo al final: *komme*."
+        },
+        {
+          "type": "fix",
+          "text": "Der Sprecher sagte, dass sei der Zug pünktlich.",
+          "answers": [ "Der Sprecher sagte, dass der Zug pünktlich sei.", "Der Sprecher sagte, der Zug sei pünktlich." ],
+          "why": "Con *dass*, el verbo va al final. Sin *dass*, el orden es normal: *der Zug sei pünktlich*."
+        },
+        {
+          "type": "order",
+          "answer": "Die Ärztin meinte, der Patient brauche viel Ruhe.",
+          "hint": "Empieza por *Die Ärztin*.",
+          "translation": "La médica opinó que el paciente necesitaba mucho reposo.",
+          "why": "Sin *dass*, el verbo va en segunda posición. *Brauche* es Konjunktiv I."
+        },
+        {
+          "type": "choice",
+          "question": "„Der Künstler sagt, das Bild sei echt.“ Was zeigt die Form „sei“?",
+          "options": [
+            "Der Text gibt nur die Worte des Künstlers wieder.",
+            "Der Text beweist, dass das Bild echt ist.",
+            "Der Text behauptet, dass der Künstler lügt."
+          ],
+          "correct": 0,
+          "why": "El Konjunktiv I transmite palabras ajenas de forma neutral: ni las confirma ni las niega."
+        }
+      ]
+    }
+  ]
+}

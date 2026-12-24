@@ -2,24 +2,24 @@
 
 ## Status
 
-Stages 0 to 4 are done and covered by automatic tests. The German voice sounds right on a real iPhone.
+The flashcards have become a complete app: guided daily session, vocabulary, grammar, listening,
+reading, writing, speaking, videos, practice exams, progress by skill, backups and offline use.
+
+| Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
+|---|---|---|---|---|---|---|---|
+| German B1-B2 | 300 | 15 | 10 | 10 | 6 | 2 | 8 |
 
 ## Next step
 
-Stage 5: export and import progress.
+1. Check on a real iPhone: installation, offline use, voices, recording and videos.
+2. Find native speakers to review the content of each language.
 
-## Stages
+## Not checked yet
 
-- [x] 0. Base: Git and progress log
-- [x] 1. Cards: 20 sentences that flip
-- [x] 2. Publish on GitHub Pages: <https://maasensio.github.io/language-app/>
-- [x] 3. Audio with the browser voice
-- [x] 4. Spaced repetition and saved progress
-- [ ] 5. Manual backup: export and import progress
-- [ ] 6. Installation and offline use
-- [ ] 7. More content by topic
-
-A second language comes after stage 7.
+- No native speaker has reviewed any content. A second reviewer solved every exercise and corrected mistakes.
+- The levels (A1, B1, B2) are our own estimate.
+- Real voices, the microphone and installation on an iPhone: automatic tests use fake voices.
+- Videos: existence and channel were checked, but nobody watched them. Tasks are open for that reason.
 
 ## Decisions
 
@@ -27,29 +27,38 @@ A second language comes after stage 7.
 |---|---|
 | HTML, CSS and JavaScript without libraries | Nothing to install or pay for, and all the code can be read |
 | Repository in English, interface in Spanish for now | Open to more people, while the first learners speak Spanish |
-| One content file per language to learn | Adding a language should not require code changes |
-| Translations are stored by language code (`es`) in each card | Learners will be able to choose their own language later |
-| Cards go from Spanish to German | Producing a language is harder than recognising it |
+| A folder per language, with lessons by source language (`content/de/es/`) | Adding a language needs no code, and explanations depend on what one already speaks |
+| Cards go from Spanish to the new language | Producing a language is harder than recognising it |
 | Each card highlights a noun with its article | Learn the gender inside a real sentence |
-| Articles and plurals checked against the German Wiktionary | Avoid teaching a wrong gender |
-| Each card has a fixed id (`de-001`), never changed or reused | Saved progress will depend on it |
-| General B1-B2 content in varied contexts; work is a small part | Learn the language for any situation |
-| Topics are mixed in the card order | Each session of 5 covers different contexts |
+| Genders and plurals checked against Wiktionary with scripts in `tools/` | Avoid teaching a wrong gender |
+| Ids are fixed, never changed or reused | Saved progress depends on them |
+| General contexts; work is a small part | Learn the language for any situation |
 | Standard German, with notes on Swiss differences | Useful in any German-speaking region |
 | Intervals of 1, 3, 7, 14, 30, 60 and 120 days | Easy to understand and check |
 | Right moves forward, unsure repeats the interval, wrong starts again | Three clear answers |
-| 5 new cards a day | Sessions of 5 to 10 minutes |
-| Wrong cards come back at the end of the same session | A mistake gets a second try on the same day |
-| Reviews first, then new cards | Forgetting is a bigger problem than starting late |
-| Progress is saved with a format version | Later changes can convert old data instead of losing it |
+| Today: up to 12 reviews, 3 mistakes, 5 new cards and one activity | About 10 minutes; the rest of the reviews stay available |
+| The activity is of the skill practised the longest ago | All skills get their turn without configuring anything |
+| Mistakes come back from the next day on | Repeating at once only tests short-term memory |
+| Known cards alternate the whole sentence and writing the word | Writing is a stronger test, and the change avoids boredom |
+| Only the cards change the reviews; free practice does not | Practising more never causes surprises |
+| An activity counts as learned from 80 % | Simple and visible; it can be repeated |
+| Answers accept ä/ae, ß/ss, capitals and punctuation; accents with a note | Typing on a phone should not count as a mistake |
+| Writing is assessed by the learner with a checklist | Correcting free text would need paid AI |
+| Recordings stay in memory and disappear when leaving | Privacy |
+| Progress has version 2; version 1 is converted and kept in `:v1` | Nobody loses anything |
+| Importing a backup replaces progress, asks first and can be undone | Simple, predictable and reversible |
 | Progress stays on each device, with a manual backup | No accounts or servers |
-| Importing a backup replaces progress, it does not merge | Simple and predictable |
-| Publish before adding audio | Audio and installation must be tested on a real iPhone |
-| Audio uses the voices of the device or browser | Free, with nothing to download or host |
-| No German voice means a message, not another accent | A Spanish voice reading German would teach a wrong pronunciation |
-| Listening is only possible after flipping the card | Hearing the sentence first would give the answer away |
-| Automatic tests with Playwright, only for development | They cover Edge and WebKit, the engine behind Safari; the app itself still has no libraries |
+| New versions wait until the learner accepts them | The page never changes in the middle of an exercise |
+| `sw.js` is generated by `npm run build`, and a test checks it | Forgetting it would leave people with an old version |
+| Videos load only after pressing a button, from youtube-nocookie.com | Nothing external without permission |
+| Audio uses the voices of the device | Free, with nothing to download or host |
+| No voice for the language means a message, not another accent | It would teach a wrong pronunciation |
+| Literata for the new language, Atkinson Hyperlegible for Spanish | The typeface tells which language one is reading |
+| Blue, red and green labels with different shapes for the genders | A habit of German schools; the shape helps those who do not tell colours apart |
+| No points, streaks, lives or rankings | Interest comes from variety, topics and visible progress |
+| Automatic tests with Playwright and axe, only for development | They cover Edge, WebKit and accessibility |
 
 ## Ideas for later
 
 - Let learners choose the language they translate from, and translate the interface.
+- A2 for French, Italian and Romanian.

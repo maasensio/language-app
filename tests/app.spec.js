@@ -1,0 +1,350 @@
+// Uses the app as a learner would.
+const { test, expect } = require("@playwright/test");
+const { cards } = require("../content/de/cards.json");
+const { languages } = require("../content/index.json");
+const grammar = require("../content/de/es/grammar.json").topics;
+const reading = require("../content/de/es/reading.json").texts;
+const listening = require("../content/de/es/listening.json").audios;
+const writing = require("../content/de/es/writing.json").tasks;
+const exams = require("../content/de/es/exams.json").exams;
+const { TODAY, KEY, answer, fakeVoices, open, saved, setDay } = require("./helpers.js");
+
+const spanish = (card) => card.translations.es.sentence;
+const button = (page, name) => page.getByRole("button", { name, exact: true });
+const next = (page) => page.locator(".runner .actions button").first();
+const card = (step, due = TODAY) => ({ step, due, started: "2027-01-01" });
+
+async function answerCard(page, result) {
+  await button(page, "Ver la respuesta").click();
+  await page.locator(`[data-answer=${result}]`).click();
+}
+
+test("first visit: choose language and level", async ({ page }) => {
+  await setDay(page, TODAY);
+  await page.goto("/");
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("¿Qué idioma quieres aprender?");
+  await expect(page.locator("#nav")).toBeHidden();
+  await page.getByRole("button", { name: /Deutsch/ }).click();
+  await page.getByRole("button", { name: /B2/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hoy");
+  await page.reload();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hoy");
+  await page.goto("/#/ajustes");
+  await expect(page.locator('input[name="level"][value="B2"]')).toBeChecked();
+});
+
+test("keeps the progress of the first version of the app", async ({ page }) => {
+  await setDay(page, TODAY);
+  await page.goto("/icons/icon.svg");
+  const old = { version: 1, cards: { [cards[0].id]: card(2, "2027-02-05"), [cards[1].id]: card(0) } };
+  await page.evaluate(([key, data]) => localStorage.setItem(key, JSON.stringify(data)), [KEY, old]);
+  await page.goto("/");
+  // Nobody who already used the app has to choose again.
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hoy");
+  await expect(page.locator(".steps")).toContainText("1 frase");
+  await page.goto("/#/repaso");
+  await expect(page.locator(".prompt")).toHaveText(spanish(cards[1]));
+  await answerCard(page, "right");
+  const data = await saved(page);
+  expect(data.version).toBe(2);
+  expect(data.cards[cards[0].id]).toEqual(old.cards[cards[0].id]);
+  expect(data.cards[cards[1].id]).toEqual({ step: 1, due: "2027-02-02", started: "2027-01-01" });
+  expect(JSON.parse(await page.evaluate((key) => localStorage.getItem(`${key}:v1`), KEY))).toEqual(old);
+});
+
+test("the whole guided session, with a clear end", async ({ page }) => {
+  const [topic] = grammar;
+  await open(page, "#/hoy", { progress: { cards: { [cards[0].id]: card(0) }, mistakes: { [`${topic.id}:0`]: "2027-01-29" } } });
+  await expect(page.locator(".steps li")).toHaveCount(4);
+  await page.getByRole("link", { name: "Empezar" }).click();
+
+  await expect(page.locator("h1")).toHaveText("Repasar");
+  await answerCard(page, "right");
+  await expect(page.locator("h1")).toHaveText("Corregir errores anteriores");
+  await answer(page, topic.exercises[0]);
+  await next(page).click();
+  expect((await saved(page)).mistakes).toEqual({});
+
+  await expect(page.locator("h1")).toHaveText("Aprender frases nuevas");
+  for (let i = 0; i < 2; i++) await answerCard(page, "right");
+  // Leaving halfway does not lose anything.
+  await page.getByRole("link", { name: "Salir" }).click();
+  await expect(page.locator(".steps")).toContainText("3 frases nuevas");
+  await page.getByRole("link", { name: "Continuar" }).click();
+  for (let i = 0; i < 3; i++) await answerCard(page, "right");
+
+  await expect(page.locator("h1")).toHaveText("Un tema de gramática");
+  await page.getByRole("button", { name: /Practicar con/ }).click();
+  for (const exercise of topic.exercises) {
+    await answer(page, exercise);
+    await expect(page.locator(".feedback.ok")).toBeVisible();
+    await next(page).click();
+  }
+  await expect(page.locator("h1")).toHaveText("Sesión terminada");
+  await expect(page.locator(".panel")).toContainText("6 frases");
+  await expect(page.locator(".panel")).toContainText("Mañana");
+  await page.getByRole("link", { name: "Volver a Hoy" }).click();
+  await expect(page.locator("h2")).toHaveText("Sesión de hoy terminada");
+
+  await setDay(page, "2027-01-31");
+  await page.evaluate(() => document.dispatchEvent(new Event("visibilitychange")));
+  await expect(page.locator(".steps")).toContainText("5 frases");
+});
+
+test("a wrong card comes back at the end and starts again", async ({ page }) => {
+  await open(page, "#/repaso", { progress: { cards: { [cards[0].id]: card(2), [cards[1].id]: card(0) } } });
+  await expect(page.locator(".prompt")).toHaveText(spanish(cards[0]));
+  await button(page, "Ver la respuesta").click();
+  await expect(page.locator(".answers")).toContainText("14 días");
+  await page.keyboard.press("1");
+  expect((await saved(page)).cards[cards[0].id].step).toBe(-1);
+  for (let i = 0; i < 6; i++) await answerCard(page, "right");
+  await expect(page.locator(".prompt")).toHaveText(spanish(cards[0]));
+  await expect(page.locator(".count")).toContainText("Queda 1");
+  await answerCard(page, "right");
+  await expect(page.locator(".panel")).toContainText("No quedan tarjetas");
+});
+
+test("known words are written, and the answer decides the next review", async ({ page }) => {
+  const [first] = cards;
+  await open(page, "#/repaso", { progress: { cards: { [first.id]: card(1) } } });
+  await page.locator(".exercise input").fill(first.noun.singular.toLowerCase());
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".feedback.ok")).toContainText("mayúscula");
+  await next(page).click();
+  expect((await saved(page)).cards[first.id].step).toBe(2);
+});
+
+test("free vocabulary practice does not change the reviews", async ({ page }) => {
+  await open(page, "#/vocabulario/articulos");
+  for (let i = 0; i < 10; i++) {
+    await page.locator('.exercise input[value="0"]').check();
+    await button(page, "Comprobar").click();
+    await expect(page.locator(".why")).toBeVisible();
+    await next(page).click();
+  }
+  await expect(page.locator(".panel")).toContainText("de 10");
+  expect(await saved(page)).toBeNull();
+  await page.goto("/#/vocabulario/plurales");
+  await button(page, "No lo sé").click();
+  await expect(page.locator(".feedback.ko")).toContainText("Respuesta correcta");
+  await page.goto("/#/vocabulario/lista");
+  await page.locator("summary").first().click();
+  await expect(page.locator(".word-list li").first()).toContainText("Sin empezar");
+});
+
+for (const topic of grammar) {
+  test(`every exercise accepts its own answers: ${topic.id}`, async ({ page }) => {
+    await open(page, `#/gramatica/${topic.id}`);
+    await page.getByRole("button", { name: /Practicar con/ }).click();
+    for (const [index, exercise] of topic.exercises.entries()) {
+      await answer(page, exercise);
+      await expect(page.locator(".feedback.ok"), `${topic.id}:${index}`).toBeVisible();
+      await next(page).click();
+    }
+    await expect(page.locator(".panel")).toContainText("100 %");
+    await page.goto("/#/progreso");
+    await expect(page.locator(".able").first()).toContainText(topic.can.replaceAll("*", ""));
+  });
+}
+
+test("mistakes are explained, saved and removed once corrected", async ({ page }) => {
+  const text = reading[0];
+  await open(page, `#/lectura/${text.id}`);
+  for (const [index, exercise] of text.questions.entries()) {
+    await answer(page, exercise, index !== 0);
+    if (index === 0) await expect(page.locator(".feedback.ko .why")).toBeVisible();
+    await next(page).click();
+  }
+  expect(Object.keys((await saved(page)).mistakes)).toEqual([`${text.id}:0`]);
+  await page.goto("/#/errores");
+  await page.getByText("Ver el texto").click();
+  await expect(page.locator(".passage")).toBeVisible();
+  await answer(page, text.questions[0]);
+  await next(page).click();
+  expect((await saved(page)).mistakes).toEqual({});
+  await expect(page.locator(".panel")).toContainText("1 de 1");
+});
+
+test("a listening lesson: dialogue at two speeds, questions and dictation", async ({ page }) => {
+  await fakeVoices(page, ["spanish", "austrian", "online", "local"]);
+  const audio = listening[0];
+  await open(page, `#/escucha/${audio.id}`);
+  await button(page, "Más lento").first().click();
+  const spoken = await page.evaluate(() => window.spoken);
+  expect(spoken.map(({ text }) => text).join(" ")).toBe(audio.lines.map(({ text }) => text).join(" "));
+  expect(spoken[0]).toMatchObject({ lang: "de-DE", voice: "German local", rate: 0.7 });
+  await button(page, "Parar").click();
+  await expect(button(page, "Más lento").first()).toBeVisible();
+  for (const exercise of audio.questions) {
+    await answer(page, exercise);
+    await next(page).click();
+  }
+  for (const sentence of audio.dictation) {
+    await page.locator(".exercise").getByRole("button", { name: "Escuchar" }).click();
+    expect(await page.evaluate(() => window.spoken.map(({ text }) => text).join(" "))).toContain(sentence);
+    await answer(page, { type: "dictation", answers: [sentence] });
+    await expect(page.locator(".feedback.ok")).toBeVisible();
+    await next(page).click();
+  }
+  expect((await saved(page)).results[audio.id].best).toBe(1);
+});
+
+test("voices: another country is fine, another language is not, and errors are told", async ({ page }) => {
+  await fakeVoices(page, ["spanish", "austrian"]);
+  await open(page, "#/voz");
+  await button(page, "Escuchar").click();
+  expect((await page.evaluate(() => window.spoken))[0].voice).toBe("Austrian");
+  await page.evaluate(() => window.utterance.onerror({ error: "network" }));
+  await expect(page.locator(".player .message")).toContainText("No se ha podido");
+});
+
+test("without a voice for the language, it says so", async ({ page }) => {
+  await fakeVoices(page, ["spanish"]);
+  await open(page, "#/voz");
+  await button(page, "Escuchar").click();
+  await expect(page.locator(".player .message")).toContainText("no tiene una voz");
+  expect(await page.evaluate(() => window.spoken)).toEqual([]);
+});
+
+test("writing: the draft is kept, then the model and the checklist", async ({ page }) => {
+  const [task] = writing;
+  await open(page, `#/escritura/${task.id}`);
+  await page.locator("#draft").fill("Hallo");
+  await button(page, "Comparar con el modelo").click();
+  await expect(page.locator(".message")).toContainText("Escribe al menos");
+  await page.locator("#draft").fill("Hallo Anna, ich schreibe dir, weil ich am Samstag nicht kommen kann.");
+  await page.goto("/#/escritura");
+  await expect(page.locator("h1")).toHaveText("Escritura");
+  await page.goto(`/#/escritura/${task.id}`);
+  await expect(page.locator("#draft")).toHaveValue(/Hallo Anna/);
+  await button(page, "Comparar con el modelo").click();
+  await expect(page.getByText(task.model.slice(0, 30))).toBeVisible();
+  for (const box of await page.locator(".checklist input").all()) await box.check();
+  await button(page, "Guardar mi revisión").click();
+  expect((await saved(page)).results[task.id].best).toBe(1);
+});
+
+test("recording says what happens if there is no permission", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(navigator, "mediaDevices", { value: { getUserMedia: () => Promise.reject(new Error("denied")) } });
+    window.MediaRecorder ??= class {};
+  });
+  await open(page, "#/voz");
+  await button(page, "Grabar mi voz").click();
+  await expect(page.locator(".runner > .message")).toContainText("sin grabar");
+});
+
+test("an exam: warns before leaving, corrects at the end and explains", async ({ page }) => {
+  const [exam] = exams;
+  await open(page, `#/examenes/${exam.id}`);
+  await expect(page.locator("main")).toContainText("No son oficiales");
+  await button(page, "Empezar el examen").click();
+  await expect(page.locator(".timer")).toContainText(`${exam.minutes}:00`);
+  page.once("dialog", (dialog) => dialog.dismiss());
+  await page.locator("#nav").getByRole("link", { name: "Hoy" }).click();
+  await expect(page.locator(".timer")).toBeVisible();
+
+  const questions = exam.sections.flatMap((section) => section.questions ?? []);
+  const items = page.locator(".questions > li");
+  await expect(items).toHaveCount(questions.length);
+  const first = questions[0];
+  if (first.type === "choice") await items.first().locator(`input[value="${first.correct}"]`).check();
+  else await items.first().locator("input, textarea").fill(first.answers[0]);
+  await button(page, "Entregar y corregir").click();
+  await expect(page.getByText("sin responder")).toBeVisible();
+  await button(page, "Entregar y corregir").click();
+  await expect(page.locator(".panel")).toContainText(`1 de ${questions.length} aciertos`);
+  await expect(page.locator(".feedback")).toHaveCount(questions.length);
+  expect(Object.keys((await saved(page)).mistakes)).toHaveLength(questions.length - 1);
+});
+
+test("an exam ends by itself when the time is over", async ({ page }) => {
+  const [exam] = exams;
+  await page.clock.install({ time: new Date(`${TODAY}T10:00:00`) });
+  await page.addInitScript(() => localStorage.setItem("language-app:settings", '{"language":"de","levels":{}}'));
+  await page.goto(`/#/examenes/${exam.id}`);
+  await button(page, "Empezar el examen").click();
+  await page.clock.fastForward(exam.minutes * 60000 + 1000);
+  await expect(page.locator(".panel")).toContainText("aciertos");
+});
+
+test("exports and imports progress, asking first, and it can be undone", async ({ page }) => {
+  await open(page, "#/ajustes", { progress: { cards: { [cards[0].id]: card(3) } } });
+  const [download] = await Promise.all([page.waitForEvent("download"), button(page, "Descargar copia").click()]);
+  expect(download.suggestedFilename()).toBe(`idiomas-${TODAY}.json`);
+  const backup = JSON.parse(require("fs").readFileSync(await download.path(), "utf8"));
+  expect(backup.progress.de.cards[cards[0].id].step).toBe(3);
+
+  // A backup made from version 1 data is also valid.
+  backup.progress.de = { version: 1, cards: { [cards[4].id]: card(5), [cards[5].id]: card(5) } };
+  const file = (text) => ({ name: "copia.json", mimeType: "application/json", buffer: Buffer.from(text) });
+  await page.locator("#backup-file").setInputFiles(file("{broken"));
+  await expect(page.locator("main")).toContainText("No se ha cambiado nada");
+  await page.locator("#backup-file").setInputFiles(file(JSON.stringify(backup)));
+  await expect(page.locator(".confirm")).toContainText("2 frases");
+  await button(page, "Cancelar").click();
+  expect(Object.keys((await saved(page)).cards)).toEqual([cards[0].id]);
+
+  await page.locator("#backup-file").setInputFiles(file(JSON.stringify(backup)));
+  await button(page, "Sustituir").click();
+  await button(page, "Deshacer la última importación").waitFor();
+  expect(Object.keys((await saved(page)).cards)).toEqual([cards[4].id, cards[5].id]);
+  await button(page, "Deshacer la última importación").click();
+  await expect(button(page, "Deshacer la última importación")).toHaveCount(0);
+  expect(Object.keys((await saved(page)).cards)).toEqual([cards[0].id]);
+});
+
+test("keeps unreadable progress aside instead of losing it", async ({ page }) => {
+  await open(page);
+  await page.evaluate((key) => localStorage.setItem(key, "{broken"), KEY);
+  await page.goto("/#/repaso");
+  await page.reload();
+  await answerCard(page, "right");
+  expect(await page.evaluate((key) => localStorage.getItem(`${key}:unreadable`), KEY)).toBe("{broken");
+  expect(Object.keys((await saved(page)).cards)).toEqual([cards[0].id]);
+});
+
+test("warns if the browser does not allow saving, and still works", async ({ page }) => {
+  await open(page, "#/repaso");
+  await page.evaluate(() => { Storage.prototype.setItem = () => { throw new Error("blocked"); }; });
+  await answerCard(page, "right");
+  await expect(page.locator("#notice")).toContainText("no permite guardar");
+  await expect(page.locator(".prompt")).toHaveText(spanish(cards[1]));
+  await answerCard(page, "wrong");
+  await expect(page.locator(".prompt")).toHaveText(spanish(cards[2]));
+});
+
+test("explains the problem if the content cannot be loaded", async ({ page }) => {
+  await page.route("**/content/**", (route) => route.fulfill({ status: 500 }));
+  await page.goto("/");
+  await expect(page.getByRole("alert")).toContainText("No se ha podido cargar");
+});
+
+test("no external request until a video is loaded", async ({ page }) => {
+  const outside = [];
+  await page.route(/^https:/, (route) => {
+    outside.push(route.request().url());
+    return route.abort();
+  });
+  await open(page, "#/videos");
+  const video = page.locator(".index a").first();
+  test.skip((await video.count()) === 0, "no videos yet");
+  await video.click();
+  await expect(page.locator(".video")).toContainText("te conectas a YouTube");
+  expect(outside).toEqual([]);
+  await button(page, "Cargar el vídeo de YouTube").click();
+  await expect.poll(() => outside[0]).toContain("https://www.youtube-nocookie.com/embed/");
+});
+
+test("each language opens its own course and keeps its own progress", async ({ page }) => {
+  await open(page, "#/repaso");
+  await answerCard(page, "right");
+  for (const { id, names } of languages.slice(1)) {
+    await page.goto("/#/ajustes");
+    await page.getByRole("radio", { name: names.es }).check();
+    await expect(page.locator(".brand")).toHaveText(names.es);
+    expect(await saved(page, id)).toBeNull();
+  }
+  expect(Object.keys((await saved(page)).cards)).toHaveLength(1);
+});

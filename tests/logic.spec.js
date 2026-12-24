@@ -1,0 +1,75 @@
+// Checks the parts that only calculate: correction and the daily session.
+const { test, expect } = require("@playwright/test");
+
+const course = {
+  cards: Array.from({ length: 30 }, (_, index) => ({ id: `de-${index}`, level: index < 15 ? "B1" : "B2" })),
+  grammar: [{ id: "g1", level: "B1" }, { id: "g2", level: "B2" }],
+  listening: [{ id: "l1", level: "B1" }],
+  reading: [],
+  writing: [{ id: "w1", level: "B1" }],
+};
+const DAY = "2027-01-30";
+const progress = (changes) => ({ cards: {}, results: {}, mistakes: {}, today: null, ...changes });
+
+test("accepts other spellings, capitals and punctuation in German", async () => {
+  const { checkText } = await import("../js/check.js");
+  const ok = (text, answer) => checkText(text, [answer], "de").ok;
+  expect(ok("ich fahre ueber die strasse", "Ich fahre über die Straße.")).toBe(true);
+  expect(ok("Sie sagt „ja“ ", "Sie sagt: „Ja.“")).toBe(true);
+  expect(ok("Mutter", "Mütter")).toBe(false);
+  expect(ok("", "Haus")).toBe(false);
+  expect(checkText("ich sehe das haus", ["Ich sehe das Haus."], "de").notes[0]).toContain("mayúscula");
+  expect(checkText("Ich sehe das Haus", ["Ich sehe das Haus."], "de").notes).toEqual([]);
+});
+
+test("forgives accents in other languages with a note, unless they are the point", async () => {
+  const { checkText } = await import("../js/check.js");
+  const forgiven = checkText("l'ete arrive", ["L’été arrive."], "fr");
+  expect(forgiven.ok).toBe(true);
+  expect(forgiven.notes[0]).toContain("été");
+  expect(checkText("si", ["sì"], "it", true).ok).toBe(false);
+  expect(checkText("ma soeur", ["ma sœur"], "fr").ok).toBe(true);
+  expect(checkText("oras", ["oraș"], "ro").ok).toBe(true);
+});
+
+test("shows which words are wrong, compared with the closest answer", async () => {
+  const { checkText } = await import("../js/check.js");
+  const result = checkText("Ich warte für den Bus", ["Auf den Bus warte ich.", "Ich warte auf den Bus."], "de");
+  expect(result.answer).toBe("Ich warte auf den Bus.");
+  expect(result.typed.filter(({ ok }) => !ok).map(({ word }) => word)).toEqual(["für"]);
+  expect(result.expected.filter(({ ok }) => !ok).map(({ word }) => word)).toEqual(["auf"]);
+  expect(checkText("Hauss", ["Haus"], "de").close).toBe(true);
+});
+
+test("the daily session mixes reviews, mistakes, new cards and one activity", async () => {
+  const { planToday, MAX_REVIEWS } = await import("../js/session.js");
+  const cards = Object.fromEntries(course.cards.slice(0, 15).map(({ id }) => [id, { step: 1, due: DAY, started: "2027-01-01" }]));
+  const plan = planToday(course, progress({ cards, mistakes: { "g1:0": "2027-01-29", "g1:1": DAY } }), "B2", DAY);
+  expect(plan.reviews.length).toBe(MAX_REVIEWS);
+  expect(plan.moreReviews).toBe(3);
+  expect(plan.mistakes).toEqual(["g1:0"]);
+  expect(plan.fresh.map(({ level }) => level)).toEqual(["B2", "B2", "B2", "B2", "B2"]);
+  expect(plan.activity).toEqual({ kind: "grammar", id: "g2" });
+});
+
+test("the activity changes of skill, and stays the same during the day", async () => {
+  const { planToday } = await import("../js/session.js");
+  const result = (best, day) => ({ best, last: best, day, times: 1 });
+  expect(planToday(course, progress({ results: { g1: result(1, DAY) } }), "B1", DAY).activity.kind).toBe("listening");
+  const results = { g1: result(1, "2027-01-28"), l1: result(1, "2027-01-29"), w1: result(1, "2027-01-29") };
+  expect(planToday(course, progress({ results }), "B1", DAY).activity).toEqual({ kind: "grammar", id: "g2" });
+  const activity = { kind: "writing", id: "w1" };
+  expect(planToday(course, progress({ today: { day: DAY, activity } }), "B1", DAY).activity).toEqual(activity);
+  const removed = { kind: "writing", id: "gone" };
+  expect(planToday(course, progress({ today: { day: DAY, activity: removed } }), "B1", DAY).activity.kind).toBe("grammar");
+});
+
+test("only asks to write a word that appears in the sentence", async () => {
+  const { cardMode, clozeOf } = await import("../js/session.js");
+  const card = (sentence, singular) => ({ sentence, noun: { singular } });
+  expect(clozeOf(card("Das Haus ist alt.", "Haus"))).toBe("Das ___ ist alt.");
+  expect(clozeOf(card("Die Haustür ist zu.", "Haus"))).toBeNull();
+  expect(cardMode(card("Das Haus ist alt.", "Haus"), { step: 1 })).toBe("write");
+  expect(cardMode(card("Das Haus ist alt.", "Haus"), { step: 0 })).toBe("flip");
+  expect(cardMode(card("Die Häuser sind alt.", "Haus"), { step: 1 })).toBe("flip");
+});

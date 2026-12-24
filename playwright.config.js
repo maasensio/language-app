@@ -1,12 +1,16 @@
 const { defineConfig, devices } = require("@playwright/test");
 
-const PORT = 8123;
+// Another port allows running each browser in its own terminal: PORT=8124 npx playwright test --project=iphone
+const PORT = Number(process.env.PORT ?? 8123);
 
 module.exports = defineConfig({
   testDir: "tests",
   fullyParallel: true,
   reporter: "list",
-  use: { baseURL: `http://127.0.0.1:${PORT}` },
+  use: {
+    baseURL: `http://127.0.0.1:${PORT}`,
+    serviceWorkers: "block", // Only the offline tests need them.
+  },
   webServer: {
     command: `node tests/server.js ${PORT}`,
     port: PORT,

@@ -1,0 +1,145 @@
+// "Hoy" and the guided session: reviews, earlier mistakes, new sentences and one activity.
+import { findExercise } from "../content.js";
+import { recordAnswer, runExercises } from "../exercises.js";
+import { MAX_REVIEWS, planToday } from "../session.js";
+import { daysBetween, nextSessionDay } from "../schedule.js";
+import { button, h, heading, icon, lessonTitle, link, plural } from "../ui.js";
+import { contextOf, lessonFor } from "./lessons.js";
+import { runCards } from "./vocabulary.js";
+
+const KINDS = { grammar: "Un tema de gramática", listening: "Una escucha", reading: "Una lectura", writing: "Un texto tuyo" };
+
+const planFor = (app) => planToday(app.course, app.progress, app.level, app.today());
+const activityOf = (app, { activity }) => activity && app.course[activity.kind].find(({ id }) => id === activity.id);
+
+function markToday(app, changes) {
+  const day = app.today();
+  app.save((progress) => {
+    const before = progress.today?.day === day ? progress.today : { day };
+    progress.today = { ...before, ...changes };
+  });
+}
+
+function nextText(app) {
+  const day = nextSessionDay(app.course.cards, app.progress.cards, app.today());
+  const days = daysBetween(app.today(), day);
+  if (days <= 0) return "Tienes más repasos para cuando quieras.";
+  return days === 1 ? "Mañana habrá otra sesión." : `Los próximos repasos llegan en ${days} días.`;
+}
+
+export function today(app) {
+  const plan = planFor(app);
+  const activity = activityOf(app, plan);
+  const learned = app.progress.today?.day === app.today() ? app.progress.today.count ?? 0 : 0;
+  const started = learned > 0 || plan.activityDone;
+
+  if (plan.finished) {
+    return h("div", { class: "today" },
+      heading("Hoy"),
+      h("section", { class: "panel done" },
+        h("h2", {}, "Sesión de hoy terminada"),
+        activity && lessonTitle(app.course, activity, "p", "display"),
+        h("p", {}, `Has trabajado ${plural(learned, "frase", "frases")} y una actividad. ${nextText(app)}`),
+        link("Seguir practicando", "#/practicar", { kind: "light" })),
+      extras(app, plan));
+  }
+
+  const steps = [
+    [plan.reviews.length, "Repasar", plural(plan.reviews.length, "frase", "frases")],
+    [plan.mistakes.length, "Corregir", plural(plan.mistakes.length, "error anterior", "errores anteriores")],
+    [plan.fresh.length, "Aprender", plural(plan.fresh.length, "frase nueva", "frases nuevas")],
+    [activity && !plan.activityDone, "Practicar", activity && KINDS[plan.activity.kind].toLowerCase()],
+  ].filter(([needed]) => needed);
+
+  return h("div", { class: "today" },
+    heading("Hoy"),
+    h("section", { class: "panel" },
+      activity && !plan.activityDone && h("p", { class: "theme" }, KINDS[plan.activity.kind]),
+      activity && !plan.activityDone && lessonTitle(app.course, activity, "p", "display"),
+      h("ol", { class: "steps" }, steps.map(([, verb, what]) => h("li", {}, h("strong", {}, verb), " ", what))),
+      h("div", { class: "row" },
+        link(started ? "Continuar" : "Empezar", "#/sesion", { kind: "light" }),
+        h("span", {}, `Unos ${plan.minutes} min`))),
+    extras(app, plan));
+}
+
+function extras(app, plan) {
+  const mistakes = Object.keys(app.progress.mistakes).length;
+  const due = plan.finished ? plan.reviews.length + plan.moreReviews : plan.moreReviews;
+  const items = [
+    due > 0 && ["#/repaso", "vocabulary", "Repasos pendientes", plural(due, "frase", "frases")],
+    mistakes > 0 && ["#/errores", "mistakes", "Mis errores", plural(mistakes, "ejercicio para repetir", "ejercicios para repetir")],
+  ].filter(Boolean);
+  if (items.length === 0) return null;
+  return h("ul", { class: "index" }, items.map(([href, name, title, detail]) =>
+    h("li", {}, h("a", { href }, icon(name), h("span", {}, h("strong", {}, title), h("small", {}, detail))))));
+}
+
+export function session(app) {
+  const first = planFor(app);
+  if (first.finished) return today(app);
+  markToday(app, { activity: first.activity });
+  const box = h("div", { class: "session" });
+  const practised = [];
+  let part = 0;
+
+  const countCard = () => markToday(app, { count: (app.progress.today?.count ?? 0) + 1 });
+  const stage = (title, content) => {
+    part += 1;
+    const element = h("h1", { tabindex: "-1" }, title);
+    box.replaceChildren(
+      h("header", { class: "heading" }, h("a", { class: "back", href: "#/hoy" }, icon("back"), "Salir"), element), content);
+    if (part > 1) {
+      window.scrollTo(0, 0);
+      element.focus({ preventScroll: true });
+    }
+  };
+
+  // Each part is decided when it starts, from what is saved. That is why it can be left and resumed.
+  const next = () => {
+    const plan = planFor(app);
+    const isReview = plan.reviews.length > 0 && !practised.includes("reviews");
+    if (isReview) {
+      practised.push("reviews");
+      return stage("Repasar", runCards(app, plan.reviews.slice(0, MAX_REVIEWS), { onEnd: next, onCard: countCard }));
+    }
+    if (plan.mistakes.length > 0 && !practised.includes("mistakes")) {
+      practised.push("mistakes");
+      const items = plan.mistakes.map((key) => ({ key, ...findExercise(app.course, key) })).filter(({ exercise }) => exercise);
+      if (items.length > 0) {
+        return stage("Corregir errores anteriores", runExercises(
+          items.map((item) => ({ ...item, before: contextOf(app, item) })), app.course,
+          { onAnswer: (key, ok) => recordAnswer(app, key, ok), onEnd: next, endText: "Continuar" }));
+      }
+    }
+    if (plan.fresh.length > 0) {
+      return stage("Aprender frases nuevas", runCards(app, plan.fresh, { onEnd: next, onCard: countCard }));
+    }
+    const activity = activityOf(app, plan);
+    if (activity && !plan.activityDone) {
+      return stage(KINDS[plan.activity.kind], lessonFor(app, plan.activity.kind, activity, {
+        onEnd: () => {
+          markToday(app, { activityDone: true });
+          next();
+        },
+      }));
+    }
+    markToday(app, { finished: true });
+    return closing(activity);
+  };
+
+  const closing = (activity) => {
+    const count = app.progress.today.count ?? 0;
+    const can = activity && app.progress.results[activity.id]?.last >= 0.8 ? activity.can : null;
+    stage("Sesión terminada", h("section", { class: "panel done" },
+      activity && lessonTitle(app.course, activity, "p", "display"),
+      h("p", {}, `Has trabajado ${plural(count, "frase", "frases")} y ${activity ? "una actividad" : "tus repasos"}.`),
+      can && h("p", {}, "Hoy has demostrado esto: ", h("strong", {}, `${can.replace(/\.$/, "")}.`)),
+      h("p", {}, nextText(app)),
+      h("div", { class: "row" },
+        link("Seguir practicando", "#/practicar", { kind: "light" }), link("Volver a Hoy", "#/hoy", { kind: "ghost" }))));
+  };
+
+  next();
+  return box;
+}

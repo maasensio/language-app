@@ -1,0 +1,14 @@
+{
+  "languages": [
+    {
+      "id": "de",
+      "speechLocale": "de-DE",
+      "names": { "es": "Alemán" },
+      "nativeName": "Deutsch",
+      "articles": ["der", "die", "das"],
+      "levels": ["B1", "B2"],
+      "questionsInTarget": true,
+      "reviewedByNatives": false
+    }
+  ]
+}

@@ -1,41 +1,71 @@
-// Reads sentences aloud with the voices of the browser or device.
+// Reads texts aloud with the voices of the browser or device.
 const synth = window.speechSynthesis;
 
-let utterance; // Kept here so the browser does not discard it while speaking.
+export const SLOW = 0.7;
 
-// Finds a voice for a locale such as "de-DE". Best option first:
+let utterances = []; // Kept here so the browser does not discard them while speaking.
+let onStop;
+
+// Finds the voices for a locale such as "de-DE". Best option first:
 // same country on the device, same country online, then same language.
-function findVoice(voices, locale) {
+function findVoices(voices, locale) {
   const normalise = (lang) => lang.replace("_", "-").toLowerCase();
   const wanted = normalise(locale);
-  const language = wanted.split("-")[0];
-
-  const exact = voices.filter((voice) => normalise(voice.lang) === wanted);
-  const similar = voices.filter((voice) => normalise(voice.lang).split("-")[0] === language);
-  const local = (list) => list.find((voice) => voice.localService);
-  return local(exact) ?? exact[0] ?? local(similar) ?? similar[0];
+  const rank = (voice) => (normalise(voice.lang) === wanted ? 0 : 2) + (voice.localService ? 0 : 1);
+  return voices
+    .filter((voice) => normalise(voice.lang).split("-")[0] === wanted.split("-")[0])
+    .sort((a, b) => rank(a) - rank(b));
 }
 
 export function stop() {
+  utterances = [];
   if (synth?.speaking || synth?.pending) synth.cancel();
+  const callback = onStop;
+  onStop = undefined;
+  callback?.();
 }
 
+// Some voices go silent in long texts, so each sentence is read on its own.
+const sentencesOf = (text) => text.match(/[^.!?…]+[.!?…]*["“”»«]*\s*/g) ?? [text];
+
+// Reads one text, or several lines of a dialogue: { speaker, text }.
 // Returns false if this device has no voice for the locale.
-export function speak(text, locale, onError) {
+export function speak(content, locale, { rate = 1, onEnd, onError } = {}) {
   if (!synth) return false;
-  const voices = synth.getVoices();
-  const voice = findVoice(voices, locale);
+  const all = synth.getVoices();
+  const voices = findVoices(all, locale);
   // An empty list means the browser has not listed its voices, so it is worth trying.
   // A list without the language would read the sentence with a foreign accent.
-  if (!voice && voices.length > 0) return false;
+  if (voices.length === 0 && all.length > 0) return false;
 
   stop();
-  utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = locale;
-  if (voice) utterance.voice = voice;
-  utterance.onerror = ({ error }) => {
-    if (error !== "interrupted" && error !== "canceled") onError();
+  onStop = onEnd;
+  const lines = typeof content === "string" ? [{ text: content }] : content;
+  const speakers = [...new Set(lines.map(({ speaker }) => speaker))];
+  const parts = lines.flatMap(({ speaker, text }) =>
+    sentencesOf(text).map((sentence) => ({ sentence: sentence.trim(), turn: speakers.indexOf(speaker) })));
+
+  utterances = parts.map(({ sentence, turn }) => {
+    const utterance = new SpeechSynthesisUtterance(sentence);
+    utterance.lang = locale;
+    utterance.rate = rate;
+    if (voices[0]) utterance.voice = voices[0];
+    // The second person sounds different: another voice of the same country, or a lower one.
+    if (turn === 1) {
+      if (voices[1]?.lang === voices[0]?.lang && voices[1]?.localService) utterance.voice = voices[1];
+      else utterance.pitch = 0.75;
+    }
+    utterance.onerror = ({ error }) => {
+      if (error === "interrupted" || error === "canceled") return;
+      stop();
+      onError?.();
+    };
+    return utterance;
+  });
+  const last = utterances.at(-1);
+  last.onend = () => {
+    if (utterances.at(-1) === last) stop();
   };
-  synth.speak(utterance);
+  for (const utterance of utterances) synth.speak(utterance);
   return true;
 }

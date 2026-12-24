@@ -1,0 +1,190 @@
+{
+  "tasks": [
+    {
+      "id": "de-w01",
+      "level": "B1",
+      "topic": "relationships",
+      "title": "Una invitación que no puedes aceptar",
+      "can": "Puedo rechazar una invitación con amabilidad y proponer otra cosa.",
+      "task": "Tu amiga Leonie te ha invitado a cenar el viernes, pero no puedes ir. Escríbele un mensaje de unas 80 palabras.",
+      "points": [
+        "Da las gracias por la invitación.",
+        "Explica por qué no puedes ir.",
+        "Propón otro día y otro plan.",
+        "Haz una pregunta."
+      ],
+      "useful": [
+        { "text": "Vielen Dank für die Einladung!", "translation": "¡Muchas gracias por la invitación!" },
+        {
+          "text": "Leider kann ich nicht kommen, weil …",
+          "translation": "Por desgracia no puedo ir, porque…"
+        },
+        { "text": "Hättest du stattdessen Lust, … zu …?", "translation": "¿Te apetecería, en vez de eso…?" },
+        { "text": "Sag mir einfach Bescheid.", "translation": "Avísame y ya está." }
+      ],
+      "model": "Liebe Leonie,\n\nvielen Dank für die Einladung! Ich habe mich sehr darüber gefreut. Leider kann ich am Freitag nicht kommen, weil meine Cousine aus Porto zu Besuch ist. Ich habe ihr versprochen, mit ihr ins Konzert zu gehen.\n\nHättest du stattdessen Lust, am Sonntag mit uns zu frühstücken? Wir könnten danach auf den Flohmarkt gehen, wenn das Wetter gut ist. Meine Cousine würde dich gern kennenlernen.\n\nSoll ich etwas Süßes mitbringen, oder isst du lieber Brot und Käse? Sag mir einfach Bescheid!\n\nLiebe Grüße\nMara",
+      "checklist": [
+        "¿He dado las gracias y explicado el motivo?",
+        "¿He propuesto un día y un plan concretos?",
+        "¿He puesto el verbo al final detrás de *weil* y *wenn*?",
+        "¿He usado alguna forma amable, como *hättest* o *könnten*?",
+        "¿He empezado con un saludo y terminado con una despedida?"
+      ]
+    },
+    {
+      "id": "de-w02",
+      "level": "B1",
+      "topic": "home",
+      "title": "La calefacción no funciona",
+      "can": "Puedo describir un problema en casa y pedir una solución con cortesía.",
+      "task": "La calefacción de tu piso no funciona desde hace tres días. Escribe un correo de unas 90 palabras a tu casero, Herr Lindner.",
+      "points": [
+        "Explica qué ocurre y desde cuándo.",
+        "Cuenta qué has intentado ya.",
+        "Pide que venga alguien a repararla.",
+        "Di cuándo estás en casa."
+      ],
+      "useful": [
+        { "text": "Sehr geehrter Herr Lindner,", "translation": "Estimado señor Lindner:" },
+        {
+          "text": "Seit drei Tagen funktioniert … nicht.",
+          "translation": "Desde hace tres días no funciona…"
+        },
+        {
+          "text": "Könnten Sie bitte jemanden schicken?",
+          "translation": "¿Podría enviar a alguien, por favor?"
+        },
+        { "text": "Mit freundlichen Grüßen", "translation": "Atentamente" }
+      ],
+      "model": "Sehr geehrter Herr Lindner,\n\nseit drei Tagen funktioniert die Heizung in meiner Wohnung nicht. Das Wasser ist warm, aber die Heizkörper bleiben in allen Zimmern kalt. Heute Morgen waren es im Wohnzimmer nur vierzehn Grad.\n\nIch habe schon alle Heizkörper geprüft und mit den Nachbarn gesprochen. Bei ihnen ist alles in Ordnung.\n\nKönnten Sie bitte so bald wie möglich jemanden schicken, der die Heizung repariert? Ich bin jeden Tag ab sechzehn Uhr zu Hause, am Freitag sogar den ganzen Tag.\n\nVielen Dank für Ihre Hilfe!\n\nMit freundlichen Grüßen\nAlex Romero",
+      "checklist": [
+        "¿Se entiende qué falla y desde cuándo?",
+        "¿He usado *seit* con el verbo en presente?",
+        "¿He tratado de *Sie* a la otra persona en todo el correo?",
+        "¿He hecho una petición amable con *könnten*?",
+        "¿He incluido cuándo estoy en casa y una despedida formal?"
+      ]
+    },
+    {
+      "id": "de-w03",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "Un lugar que me gusta",
+      "can": "Puedo describir un lugar especial y explicar qué significa para mí.",
+      "task": "Escribe para un blog un texto de unas 90 palabras sobre un lugar al que te gusta volver.",
+      "points": [
+        "Di dónde está y cómo es.",
+        "Cuenta cómo lo descubriste.",
+        "Explica qué haces allí.",
+        "Di por qué es especial."
+      ],
+      "useful": [
+        { "text": "Mein Lieblingsort ist …", "translation": "Mi lugar favorito es…" },
+        {
+          "text": "Ich habe ihn zufällig entdeckt, als …",
+          "translation": "Lo descubrí por casualidad cuando…"
+        },
+        { "text": "Dort kann man …", "translation": "Allí se puede…" },
+        { "text": "Deshalb komme ich immer wieder zurück.", "translation": "Por eso siempre vuelvo." }
+      ],
+      "model": "Mein Lieblingsort ist eine kleine Bank hinter der alten Mühle. Sie steht direkt am Fluss, unter einem Baum, der im Herbst ganz gelb wird.\n\nIch habe den Ort vor zwei Jahren zufällig entdeckt, als ich mich beim Joggen verlaufen habe. Zuerst habe ich mich geärgert, aber dann habe ich mich hingesetzt und eine Stunde lang den Enten zugesehen.\n\nHeute gehe ich oft dorthin, um zu lesen oder einfach nachzudenken. Mein Handy hat dort kein Netz, und genau das gefällt mir. Wenn ich nach Hause gehe, bin ich immer ruhiger als vorher.",
+      "checklist": [
+        "¿Puede imaginarse el lugar alguien que no lo conoce?",
+        "¿He usado adjetivos y revisado sus terminaciones?",
+        "¿He contado el descubrimiento en pasado, con *haben* o *sein*?",
+        "¿He usado dativo para decir dónde está algo?",
+        "¿He explicado por qué es especial para mí?"
+      ]
+    },
+    {
+      "id": "de-w04",
+      "level": "B2",
+      "topic": "city",
+      "title": "¿Coches fuera del centro?",
+      "can": "Puedo defender mi opinión y tener en cuenta la contraria.",
+      "task": "En un foro se debate si el centro de la ciudad debería quedar sin coches. Escribe tu opinión en unas 130 palabras.",
+      "points": [
+        "Presenta tu postura.",
+        "Da dos argumentos con ejemplos.",
+        "Menciona un argumento contrario y responde.",
+        "Termina con una propuesta."
+      ],
+      "useful": [
+        { "text": "Meiner Meinung nach …", "translation": "En mi opinión…" },
+        { "text": "Dafür spricht vor allem, dass …", "translation": "El principal argumento a favor es que…" },
+        { "text": "Zwar …, aber …", "translation": "Es verdad que…, pero…" },
+        { "text": "Ein guter Kompromiss wäre, …", "translation": "Una buena solución intermedia sería…" }
+      ],
+      "model": "Meiner Meinung nach sollte unsere Innenstadt autofrei werden, allerdings nicht von heute auf morgen.\n\nDafür spricht vor allem, dass Straßen mehr sein können als Parkplätze. Wo heute Autos stehen, könnten Bäume wachsen und Kinder spielen. Außerdem wäre es deutlich leiser. Wer an einer großen Kreuzung wohnt, weiß, was das bedeutet.\n\nViele befürchten, dass die Geschäfte Kunden verlieren. Diese Sorge ist zwar verständlich, aber wer zu Fuß geht, bleibt auch eher vor einem Schaufenster stehen. Ernster nehme ich ein anderes Problem: Manche Menschen sind auf das Auto angewiesen, zum Beispiel, weil sie schlecht laufen können. Für sie muss es Ausnahmen geben.\n\nEin guter Kompromiss wäre, zunächst einen Sommer lang nur samstags zu testen, wie es funktioniert. Danach könnten alle, die dort wohnen oder arbeiten, darüber abstimmen.",
+      "checklist": [
+        "¿Queda clara mi postura desde el principio?",
+        "¿Cada argumento tiene un ejemplo o una razón?",
+        "¿He respondido con respeto a una opinión contraria?",
+        "¿He usado conectores variados, como *zwar … aber* o *außerdem*?",
+        "¿He comprobado la posición del verbo en cada subordinada?"
+      ]
+    },
+    {
+      "id": "de-w05",
+      "level": "B2",
+      "topic": "education",
+      "title": "Un curso que no era lo prometido",
+      "can": "Puedo reclamar por escrito de forma clara y formal.",
+      "task": "Has hecho un curso de cerámica de fin de semana que no se ajustaba al anuncio. Escribe una reclamación de unas 130 palabras a la escuela.",
+      "points": [
+        "Di qué curso reservaste y cuándo fue.",
+        "Describe dos diferencias con el anuncio.",
+        "Explica qué solución esperas.",
+        "Pide respuesta en un plazo."
+      ],
+      "useful": [
+        {
+          "text": "hiermit möchte ich mich über … beschweren.",
+          "translation": "por la presente quiero reclamar por…"
+        },
+        { "text": "Laut Anzeige sollte …", "translation": "Según el anuncio, … debía…" },
+        { "text": "Ich bitte Sie daher, … zu …", "translation": "Por ello le ruego que…" },
+        {
+          "text": "Ich freue mich auf Ihre Antwort bis zum …",
+          "translation": "Espero su respuesta antes del…"
+        }
+      ],
+      "model": "Sehr geehrte Damen und Herren,\n\nam 14. und 15. März habe ich an Ihrem Wochenendkurs „Töpfern für Anfänger“ teilgenommen. Leider entsprach der Kurs nicht Ihrer Beschreibung.\n\nLaut Anzeige sollte die Gruppe aus höchstens acht Personen bestehen. Tatsächlich waren wir siebzehn, sodass sich immer drei Personen eine Töpferscheibe teilen mussten. Außerdem wurde versprochen, dass das Material im Preis enthalten sei. Vor Ort mussten wir jedoch noch zwanzig Euro für den Ton bezahlen.\n\nDie Kursleiterin war sehr freundlich und hat sich große Mühe gegeben. Trotz ihres Einsatzes konnte ich unter diesen Umständen nur wenig lernen.\n\nIch bitte Sie daher, mir die Kosten für das Material und die Hälfte der Kursgebühr zu erstatten. Alternativ wäre ich mit einem kostenlosen Platz in einem kleineren Kurs einverstanden.\n\nIch freue mich auf Ihre Antwort bis zum 10. April.\n\nMit freundlichen Grüßen\nRobin Vidal",
+      "checklist": [
+        "¿He dado los datos necesarios: curso, fecha y problema?",
+        "¿He comparado lo prometido con lo que ocurrió?",
+        "¿He mantenido un tono firme pero respetuoso?",
+        "¿He usado alguna pasiva o el genitivo, por ejemplo con *trotz*?",
+        "¿He pedido una solución concreta con un plazo?"
+      ]
+    },
+    {
+      "id": "de-w06",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Una historia que empieza con una maleta",
+      "can": "Puedo escribir un relato breve con un orden claro y un final.",
+      "task": "Escribe un relato de unas 130 palabras que empiece así: *Als ich den Koffer öffnete, wusste ich sofort, dass es nicht meiner war.*",
+      "points": [
+        "Describe qué hay en la maleta.",
+        "Cuenta algo que había pasado antes.",
+        "Haz que ocurra algo inesperado.",
+        "Escribe un final."
+      ],
+      "useful": [
+        { "text": "Vorsichtig nahm ich … heraus.", "translation": "Con cuidado saqué…" },
+        { "text": "Nachdem ich … hatte, …", "translation": "Después de haber…" },
+        { "text": "In diesem Moment klingelte …", "translation": "En ese momento sonó…" },
+        { "text": "Erst später begriff ich, dass …", "translation": "Solo más tarde comprendí que…" }
+      ],
+      "model": "Als ich den Koffer öffnete, wusste ich sofort, dass es nicht meiner war. Statt meiner Pullover lagen darin sieben Wecker, jeder in ein Handtuch gewickelt.\n\nIch erinnerte mich an den Mann im Zug. Er hatte mir gegenüber gesessen und ständig auf die Uhr gesehen. Nachdem er ausgestiegen war, hatte ich den letzten schwarzen Koffer genommen, ohne nachzudenken.\n\nVorsichtig stellte ich die Wecker auf den Tisch. In diesem Moment klingelten alle gleichzeitig. Unter dem letzten Handtuch entdeckte ich einen Zettel mit einer Telefonnummer.\n\nEine müde Stimme meldete sich. „Endlich!“, rief der Mann. „Ich bin Schlafforscher und habe morgen einen Vortrag. Aber ohne Wecker verschlafe ich bestimmt.“\n\nWir trafen uns noch am selben Abend. Er trug meinen blauen Pullover. „Entschuldigung“, sagte er, „mir war kalt.“ Den Pullover durfte er behalten. Ich bekam dafür einen Wecker, und seitdem bin ich nie wieder zu spät gekommen.",
+      "checklist": [
+        "¿Empieza el relato con la frase indicada?",
+        "¿He usado sobre todo el Präteritum?",
+        "¿He usado el Plusquamperfekt para lo que pasó antes?",
+        "¿Ocurre algo inesperado que se entienda bien?",
+        "¿Tiene la historia un final?"
+      ]
+    }
+  ]
+}

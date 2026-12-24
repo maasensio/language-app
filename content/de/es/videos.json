@@ -1,0 +1,189 @@
+{
+  "videos": [
+    {
+      "id": "de-v01",
+      "youtube": "zI8IEutHHD4",
+      "level": "B1",
+      "kind": "Entrevista en la calle",
+      "title": "Germans Describe Their Best Friend",
+      "channel": "Easy German",
+      "channelUrl": "https://www.youtube.com/@EasyGerman",
+      "about": "Varias personas describen a su mejor amistad. El propio canal lo presenta como práctica de comprensión de nivel B1.",
+      "before": [
+        "Piensa en tu mejor amistad y escribe en alemán tres adjetivos que la describan.",
+        "¿Qué crees que valorará más la gente en una amistad? Anota dos predicciones en alemán."
+      ],
+      "during": [
+        "Haz una lista con los adjetivos de carácter que reconozcas.",
+        "Elige a una de las personas que hablan y anota dos cosas que cuente sobre su amistad.",
+        "Cuando una frase te guste, para el vídeo y repítela en voz alta."
+      ],
+      "after": [
+        "Compara tus predicciones con lo que has oído: ¿en qué coinciden?",
+        "Describe a tu mejor amistad en alemán durante un minuto, sin leer. Usa al menos dos palabras del vídeo."
+      ]
+    },
+    {
+      "id": "de-v02",
+      "youtube": "4UOgF69uVU8",
+      "level": "B1",
+      "kind": "Reportaje para estudiantes",
+      "title": "Wer macht den besten Käsekuchen?",
+      "channel": "Deutsch lernen mit der DW",
+      "channelUrl": "https://www.youtube.com/@dwlearngerman",
+      "about": "Un reportaje con subtítulos en alemán sobre la tarta de queso y sus dos tradiciones: la alemana y la estadounidense.",
+      "before": [
+        "¿Cómo es la tarta de queso que conoces? Descríbela en alemán con dos frases.",
+        "Apunta cinco palabras alemanas de cocina que esperas oír."
+      ],
+      "during": [
+        "Marca las palabras de tu lista que aparezcan y añade tres nuevas.",
+        "Divide una hoja en dos columnas, una por tradición, y anota lo que entiendas de cada una."
+      ],
+      "after": [
+        "Con tus notas, escribe dos frases que comparen las dos tartas. Puedes usar *während* o *im Gegensatz zu*.",
+        "¿Cuál probarías primero? Explícalo en alemán y da un motivo.",
+        "Cuenta en alemán cómo se prepara un postre que te guste, paso a paso."
+      ]
+    },
+    {
+      "id": "de-v03",
+      "youtube": "bbFQskyk29U",
+      "level": "B1",
+      "kind": "Detrás de las cámaras",
+      "title": "Mit dem Profi im Studio: die langsam gesprochenen Nachrichten",
+      "channel": "Deutsch lernen mit der DW",
+      "channelUrl": "https://www.youtube.com/@dwlearngerman",
+      "about": "Una visita breve al estudio donde se graban las noticias leídas despacio de Deutsche Welle, un formato pensado para quienes aprenden alemán.",
+      "before": [
+        "¿Qué hace falta para leer bien las noticias en voz alta? Anota tres ideas en alemán.",
+        "Imagina el estudio: escribe cinco objetos o acciones que esperas ver."
+      ],
+      "during": [
+        "Fíjate en el ritmo y en las pausas. ¿En qué momentos te resulta más fácil seguir lo que se dice?",
+        "Apunta tres palabras relacionadas con la voz, el trabajo o las noticias.",
+        "Elige una frase clara e imita su entonación."
+      ],
+      "after": [
+        "Resume en tres frases en alemán lo que has visto en el estudio.",
+        "Escribe una noticia inventada y alegre de tres frases, grábate leyéndola despacio y escúchate."
+      ]
+    },
+    {
+      "id": "de-v04",
+      "youtube": "2fvN14G7oeo",
+      "level": "B1",
+      "kind": "Serie para estudiantes",
+      "title": "Meine Ausbildung in Deutschland! Folge 3: Die eigenen vier Wände",
+      "channel": "Goethe-Institut",
+      "channelUrl": "https://www.youtube.com/@goetheinstitut",
+      "about": "Amir ha llegado de Marruecos para hacer una formación profesional en Alemania. En este episodio busca un sitio donde vivir, y no es nada fácil.",
+      "before": [
+        "¿Qué dificultades puede tener alguien que busca casa en una ciudad nueva? Escribe tres en alemán.",
+        "Prepara dos preguntas que harías en alemán al visitar un piso."
+      ],
+      "during": [
+        "Anota las palabras sobre vivienda que reconozcas y marca las que quieras aprender.",
+        "Observa cómo se siente Amir en distintos momentos y apunta un adjetivo para cada uno."
+      ],
+      "after": [
+        "Cuenta el episodio en alemán con tres frases: el principio, el problema y el final.",
+        "¿Qué consejo le darías a Amir? Empieza con *An deiner Stelle würde ich ...*",
+        "Escribe en alemán un anuncio corto para encontrar la casa que te gustaría."
+      ]
+    },
+    {
+      "id": "de-v05",
+      "youtube": "V3Pg3EknMgY",
+      "level": "B2",
+      "kind": "Reportaje para estudiantes",
+      "title": "Warum die deutsche Sprache für viele hart klingt",
+      "channel": "Deutsch lernen mit der DW",
+      "channelUrl": "https://www.youtube.com/@dwlearngerman",
+      "about": "A mucha gente que no habla alemán le parece una lengua dura. Este reportaje se pregunta a qué se debe y si de verdad es siempre así.",
+      "before": [
+        "¿Cómo te sonaba el alemán antes de estudiarlo? ¿Y ahora? Responde en alemán.",
+        "Elige una palabra alemana que te suene suave y otra que te suene dura."
+      ],
+      "during": [
+        "Apunta los adjetivos que se usen para hablar de lenguas o sonidos.",
+        "Anota un argumento o un ejemplo que te parezca interesante.",
+        "Repite en voz alta dos palabras cuyo sonido te llame la atención."
+      ],
+      "after": [
+        "¿Te ha convencido la explicación? Da tu opinión en alemán con dos argumentos.",
+        "Explica en alemán cómo crees que suena tu propia lengua a quien no la entiende."
+      ]
+    },
+    {
+      "id": "de-v06",
+      "youtube": "86YgrypWSB0",
+      "level": "B2",
+      "kind": "Entrevista en la calle",
+      "title": "Culture Shocks Germans Had Abroad",
+      "channel": "Easy German",
+      "channelUrl": "https://www.youtube.com/@EasyGerman",
+      "about": "En las calles de Berlín, varias personas hablan de los choques culturales que han vivido al viajar a otros países.",
+      "before": [
+        "Recuerda una costumbre que te sorprendió fuera de tu entorno y cuéntala en alemán en dos frases.",
+        "¿De qué temas crees que hablarán: comida, horarios, saludos...? Elige tres."
+      ],
+      "during": [
+        "Apunta los países y los temas que reconozcas.",
+        "Fíjate en cómo expresa la gente sorpresa u opinión y anota dos expresiones útiles."
+      ],
+      "after": [
+        "Elige la anécdota que más te haya gustado y vuelve a contarla en alemán con tus palabras.",
+        "¿Qué podría sorprender a alguien que visita el lugar donde vives? Escribe tres frases.",
+        "Compara tu experiencia con una de las que has oído: ¿qué tienen en común?"
+      ]
+    },
+    {
+      "id": "de-v07",
+      "youtube": "kUEJmJOQI2U",
+      "level": "B2",
+      "kind": "Documental",
+      "title": "Mit dem Zug durch Ecuador",
+      "channel": "DW Doku",
+      "channelUrl": "https://www.youtube.com/@dwdoku",
+      "about": "Un viaje en tren por Ecuador, de la costa del Pacífico a los Andes, por una línea considerada la más espectacular de Sudamérica. Es largo: puedes verlo en varias partes.",
+      "before": [
+        "Busca en un mapa Guayaquil y Quito. ¿Qué paisajes esperas ver entre las dos ciudades? Descríbelos en alemán.",
+        "Escribe seis palabras alemanas sobre trenes, montañas o viajes."
+      ],
+      "during": [
+        "Mira primero diez minutos y anota cinco palabras que describan el paisaje.",
+        "Elige a una persona que aparezca y apunta qué cuenta o qué hace.",
+        "Quita el sonido durante un minuto y describe en alemán lo que ves."
+      ],
+      "after": [
+        "Resume en tres frases en alemán la parte que has visto.",
+        "Escribe una postal en alemán como si viajaras en ese tren.",
+        "¿Harías este viaje? Da un motivo a favor y otro en contra."
+      ]
+    },
+    {
+      "id": "de-v08",
+      "youtube": "0OFkCFw-XTo",
+      "level": "B2",
+      "kind": "Tráiler de película",
+      "title": "Der Nachname: Offizieller Trailer",
+      "channel": "Constantin Film",
+      "channelUrl": "https://www.youtube.com/@constantinfilm",
+      "about": "Tráiler oficial de una película sobre una reunión familiar: Dorothea y René invitan a la familia a su casa de vacaciones en Lanzarote porque quieren anunciar algo.",
+      "before": [
+        "El título significa «El apellido». ¿Qué conflicto familiar te sugiere?",
+        "Imagina el anuncio de Dorothea y René y escríbelo en alemán en una frase."
+      ],
+      "during": [
+        "Míralo primero sin sonido: ¿qué relación parece tener cada personaje con los demás?",
+        "Míralo de nuevo con sonido y apunta cinco palabras o expresiones que reconozcas.",
+        "Busca un momento de sorpresa o enfado e imita la entonación."
+      ],
+      "after": [
+        "¿Qué crees que pasará en la película? Escribe tres frases en alemán con *vermutlich* o *wahrscheinlich*.",
+        "Recomienda o desaconseja la película a alguien en un mensaje breve en alemán."
+      ]
+    }
+  ]
+}

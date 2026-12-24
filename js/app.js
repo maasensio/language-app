@@ -1,151 +1,169 @@
-import { loadProgress, requestPersistence, saveCard } from "./progress.js";
-import { buildSession, daysBetween, daysUntilNext, nextSessionDay, review, toDay } from "./schedule.js";
-import { speak, stop } from "./speech.js";
+// Starts the app: loads the course, shows the screen of each address and keeps the menu.
+import { loadCourse, loadLanguages } from "./content.js";
+import { loadProgress, loadSettings, requestPersistence, saveSettings, updateProgress } from "./progress.js";
+import { forget } from "./recorder.js";
+import { toDay } from "./schedule.js";
+import { stop } from "./speech.js";
+import { h, icon } from "./ui.js";
+import { watchForUpdates } from "./updates.js";
+import { exam, exams } from "./views/exams.js";
+import { audio, grammar, listening, mistakes, reading, text, topic } from "./views/lessons.js";
+import { practice } from "./views/practice.js";
+import { progress } from "./views/progress.js";
+import { settings } from "./views/settings.js";
+import { session, today } from "./views/today.js";
+import { video, videos } from "./views/videos.js";
+import { review, vocabulary, words } from "./views/vocabulary.js";
+import { welcome } from "./views/welcome.js";
+import { speaking, task, writing } from "./views/writing.js";
 
-// This file holds no sentences and knows nothing about a specific language:
-// it only reads a file from "content/" and shows its cards.
-const CONTENT_FILE = "content/de.json";
+// Address of each screen: "#/gramatica/de-g01" opens topic(app, "de-g01").
+const SCREENS = {
+  hoy: [today], sesion: [session], practicar: [practice], progreso: [progress], ajustes: [settings],
+  vocabulario: [vocabulary, words], repaso: [review], gramatica: [grammar, topic], escucha: [listening, audio],
+  lectura: [reading, text], escritura: [writing, task], voz: [speaking], examenes: [exams, exam],
+  videos: [videos, video], errores: [mistakes], bienvenida: [welcome],
+};
 
-// Language the learner already speaks. Each card can hold several translations,
-// so this can become a user setting later.
-const SOURCE_LANGUAGE = "es";
+const MENU = [["hoy", "Hoy", "today"], ["practicar", "Practicar", "practice"], ["progreso", "Progreso", "progress"], ["ajustes", "Ajustes", "settings"]];
+const IN_MENU = { sesion: "hoy", hoy: "hoy", progreso: "progreso", ajustes: "ajustes" };
 
-const ANSWERS = ["wrong", "unsure", "right"];
+const main = document.getElementById("main");
+const nav = document.getElementById("nav");
+const notice = document.getElementById("notice");
 
-const $ = (id) => document.getElementById(id);
+export const app = {
+  languages: [],
+  course: null,
+  settings: loadSettings(),
+  progress: null,
+  cleanups: [],
+  leaveWarning: null, // Question to ask before leaving the screen, if there is something to lose.
 
-let content;
-let progress = {};
-let queue = []; // Cards left today. The first one is on screen.
-let sessionDay;
+  get level() {
+    const saved = this.settings.levels[this.course.id];
+    return this.course.levels.includes(saved) ? saved : this.course.levels[0];
+  },
+  today: () => toDay(new Date()),
 
-function flip(showBack) {
-  $("card").classList.toggle("flipped", showBack);
-  // Screen readers must not read the face that is out of sight.
-  $("front").setAttribute("aria-hidden", showBack);
-  $("back").setAttribute("aria-hidden", !showBack);
-  // Listening or answering before flipping makes no sense.
-  $("listen").disabled = !showBack;
-  for (const answer of ANSWERS) $(answer).disabled = !showBack;
+  // Changes the saved progress and warns if the browser does not allow it.
+  save(change) {
+    const { progress: next, saved } = updateProgress(this.course.id, (data) => {
+      if (!this.canSave) Object.assign(data, this.progress); // Keep this visit going in memory.
+      change(data);
+    });
+    this.canSave = saved;
+    this.progress = next;
+    if (saved) requestPersistence();
+    else this.warn("Este navegador no permite guardar tu progreso. Se perderá al cerrar la página.");
+  },
+  canSave: true,
+
+  changeSettings(changes) {
+    this.settings = { ...this.settings, ...changes };
+    saveSettings(this.settings);
+    applyTheme();
+  },
+  warn(message) {
+    notice.replaceChildren(message);
+  },
+  onLeave(callback) {
+    this.cleanups.push(callback);
+  },
+  async openCourse() {
+    const language = this.languages.find(({ id }) => id === this.settings.language);
+    if (!language) return false;
+    this.course = await loadCourse(language);
+    this.progress = loadProgress(language.id);
+    return true;
+  },
+  go(address) {
+    if (location.hash === address) show();
+    else location.hash = address;
+  },
+  show: () => show(),
+};
+
+function applyTheme() {
+  const { theme } = app.settings;
+  if (theme === "auto") delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = theme;
 }
 
-function listen() {
-  const available = speak(queue[0].sentence, content.speechLocale, () => {
-    $("message").textContent = "No se ha podido reproducir el audio. Inténtalo de nuevo.";
-  });
-  $("message").textContent = available
-    ? ""
-    : "Este dispositivo o navegador no tiene una voz para este idioma.";
+function drawMenu(screen) {
+  const current = IN_MENU[screen] ?? "practicar";
+  nav.hidden = screen === "bienvenida";
+  nav.replaceChildren(
+    h("p", { class: "brand" }, h("img", { src: "icons/icon.svg", alt: "", width: "36", height: "36" }), app.course?.names.es ?? "Idiomas"),
+    ...MENU.map(([address, name, iconName]) =>
+      h("a", { href: `#/${address}`, "aria-current": address === current ? "page" : null }, icon(iconName), h("span", {}, name))));
 }
 
-function daysText(days) {
-  if (days === 0) return "hoy";
-  return days === 1 ? "1 día" : `${days} días`;
-}
-
-function showCard() {
-  const { id, topic, sentence, noun, translations } = queue[0];
-  const translation = translations[SOURCE_LANGUAGE];
-
-  // Go back to the front face without animation when the card changes.
-  // Otherwise the new answer would be visible for a moment during the turn.
-  $("card").classList.add("no-animation");
-  flip(false);
-
-  $("topic").textContent = content.topics[topic][SOURCE_LANGUAGE];
-  $("prompt").textContent = translation.sentence;
-  $("answer").textContent = sentence;
-  $("headword").textContent = `${noun.article} ${noun.singular}`;
-  $("meaning").textContent = translation.noun;
-  $("plural").textContent = `Plural: ${noun.plural}`;
-  $("note").textContent = translation.note ?? "";
-  $("note").hidden = !translation.note;
-
-  $("position").textContent = queue.length === 1 ? "Queda 1" : `Quedan ${queue.length}`;
-  for (const answer of ANSWERS) {
-    $(`${answer}-days`).textContent = daysText(daysUntilNext(progress[id], answer));
-  }
-
-  $("card").offsetWidth; // Forces the browser to apply the change now.
-  $("card").classList.remove("no-animation");
-}
-
-function showEnd() {
-  const days = daysBetween(sessionDay, nextSessionDay(content.cards, progress, sessionDay));
-  $("position").textContent = "";
-  $("status").textContent = `Has terminado por hoy. Próxima sesión: ${days === 1 ? "mañana" : `en ${days} días`}.`;
-}
-
-// Shows the first card left, or the end of the session.
-function show() {
+function leaveScreen() {
   stop();
-  $("message").textContent = "";
-  const finished = queue.length === 0;
-  for (const id of ["card", "audio", "controls"]) $(id).hidden = finished;
-  $("status").hidden = !finished;
-  if (finished) showEnd();
-  else showCard();
+  forget();
+  for (const callback of app.cleanups.splice(0)) callback();
+  app.leaveWarning = null;
 }
 
-function startSession() {
-  sessionDay = toDay(new Date());
-  progress = loadProgress(content.language);
-  queue = buildSession(content.cards, progress, sessionDay);
-  show();
-}
+let shown = ""; // Address on screen, to go back to it if the learner decides to stay.
 
-function answerCard(answer) {
-  const card = queue.shift();
-  // The session day, not the clock, so a session that passes midnight stays consistent.
-  const record = review(progress[card.id], answer, sessionDay);
-  progress[card.id] = record;
-  const saved = saveCard(content.language, card.id, record);
-  if (answer === "wrong") queue.push(card);
-
-  show();
-  $("card").focus({ preventScroll: true });
-  if (!saved) {
-    $("message").textContent = "Este navegador no permite guardar tu progreso. Se perderá al cerrar la página.";
+function show() {
+  const [, screen = "hoy", id] = location.hash.match(/^#\/([a-z]+)(?:\/([\w-]+))?$/) ?? [];
+  if (app.leaveWarning && location.hash !== shown && !confirm(app.leaveWarning)) {
+    history.replaceState(null, "", shown);
+    return;
   }
-  requestPersistence();
+  leaveScreen();
+  notice.replaceChildren();
+  const name = !app.course ? "bienvenida" : SCREENS[screen] ? screen : "hoy";
+  const [list, detail] = SCREENS[name];
+  shown = location.hash;
+  drawMenu(name);
+  if (app.course) app.progress = app.canSave ? loadProgress(app.course.id) : app.progress;
+  document.body.dataset.screen = name;
+  main.replaceChildren((id && detail && detail(app, id)) || list(app));
+  const title = main.querySelector("h1");
+  document.title = title ? `${title.textContent} · Idiomas` : "Idiomas";
+  window.scrollTo(0, 0);
+  title?.focus({ preventScroll: true });
 }
 
 async function start() {
+  applyTheme();
+  // The address is used by the screens, so this link moves the focus instead.
+  document.getElementById("skip").addEventListener("click", (event) => {
+    event.preventDefault();
+    (main.querySelector("h1") ?? main).focus();
+  });
   try {
-    const response = await fetch(CONTENT_FILE);
-    if (!response.ok) throw new Error(`Response ${response.status}`);
-    content = await response.json();
-
-    $("language").textContent = content.names[SOURCE_LANGUAGE];
-    // Tells the browser which language to use for pronunciation and hyphenation.
-    $("answer").lang = content.language;
-    $("headword").lang = content.language;
-
-    startSession();
+    app.languages = await loadLanguages();
+    await app.openCourse();
   } catch (error) {
     console.error(error);
-    $("status").textContent = "No se han podido cargar las tarjetas. Recarga la página para intentarlo de nuevo.";
+    main.replaceChildren(h("p", { class: "loading", role: "alert" },
+      "No se ha podido cargar el curso. Comprueba la conexión y recarga la página."));
     return;
   }
-
-  $("card").addEventListener("click", () => {
-    flip(!$("card").classList.contains("flipped"));
-  });
-  $("listen").addEventListener("click", listen);
-  for (const answer of ANSWERS) $(answer).addEventListener("click", () => answerCard(answer));
-
-  // Keys 1, 2 and 3 answer. A disabled button ignores click(), so they need a flipped card.
-  document.addEventListener("keydown", (event) => {
-    const answer = ANSWERS[Number(event.key) - 1];
-    if (answer && !event.repeat && queue.length > 0) $(answer).click();
+  show();
+  window.addEventListener("hashchange", show);
+  window.addEventListener("beforeunload", (event) => {
+    if (app.leaveWarning) event.preventDefault();
   });
 
-  // Phones keep pages open for days: start again if the day has changed.
+  // Phones keep pages open for days, and another tab may have saved progress.
+  let day = app.today();
+  const refresh = () => {
+    if (document.body.dataset.screen === "hoy") show();
+  };
   document.addEventListener("visibilitychange", () => {
-    if (!document.hidden && toDay(new Date()) !== sessionDay) startSession();
+    if (!document.hidden && app.today() !== day) {
+      day = app.today();
+      refresh();
+    }
   });
-  // Another tab has saved progress.
-  window.addEventListener("storage", startSession);
+  window.addEventListener("storage", refresh);
+  watchForUpdates();
 }
 
 start();

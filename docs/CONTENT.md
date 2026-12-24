@@ -1,0 +1,93 @@
+# Content format
+
+Each language to learn has a folder in `content/`. The code never contains sentences.
+
+- `content/index.json`: list of languages, their levels, voice and articles.
+- `content/<language>/cards.json`: vocabulary cards. Translations are stored by language code.
+- `content/<language>/<source>/*.json`: lessons written for speakers of one language
+  (`es` = Spanish), because explanations depend on what the learner already speaks.
+
+`npm test` checks every file against these rules. Ids are never changed or reused:
+saved progress depends on them.
+
+## Rules for the text
+
+- Everything is original. Never copy textbooks, exams, subtitles, news or lyrics.
+- Everyday, varied and interesting contexts. Work is a small minority.
+- Natural, standard language of the level. No stereotypes, brands or real private people.
+- Spanish explanations are short, friendly and gender-neutral, and address the learner as "tú".
+- In Spanish texts, `*...*` marks words in the language being learned and `**...**` marks emphasis.
+- `can` starts with "Puedo" and describes something the learner can do.
+
+## Cards (`cards.json`)
+
+`{ "topics": { "food": { "es": "Comida" } }, "cards": [ ... ] }`, each card:
+
+```json
+{ "id": "de-001", "level": "B1", "topic": "paperwork",
+  "sentence": "Ich möchte gern einen Termin für nächste Woche vereinbaren.",
+  "noun": { "article": "der", "singular": "Termin", "plural": "die Termine", "gender": "m" },
+  "translations": { "es": { "sentence": "Quisiera pedir cita para la semana que viene.", "noun": "la cita", "note": "optional" } } }
+```
+
+The sentence contains the noun. `gender` is `m`, `f` or `n`. A noun without a usual plural has `"plural": null`.
+
+## Exercises
+
+Used in every lesson file. `why` is always present: one or two sentences in Spanish that explain the answer.
+
+| `type` | Fields |
+|---|---|
+| `choice` | `question`, `options` (3 or 4, or 2 for true/false), `correct` (index), `why` |
+| `gap` | `text` with one `___`, `answers` (all valid ones), optional `hint` (Spanish, or the base form), `why` |
+| `order` | `answer` (whole sentence; the app shuffles its words), optional `also` (other valid orders), `translation`, `why` |
+| `transform` | `prompt` (instruction in Spanish), `source` (sentence), `answers` (all valid ones), `why` |
+| `fix` | `text` (sentence with one mistake), `answers` (all valid corrections), `why` |
+
+- An exercise has only one reasonable solution, or lists every reasonable one in `answers` / `also`.
+- The app ignores capitals, final punctuation and ä/ae, ß/ss. Never make an exercise depend on them.
+  Missing accents are accepted with a note; add `"strict": true` if the accent is the point.
+- The position of `correct` varies. The right option is not always the longest one.
+- Questions can be answered only by understanding the text, not by common sense.
+
+## `grammar.json`
+
+`{ "topics": [ { "id": "de-g01", "level": "B1", "title", "can", "explanation": ["paragraph", ...],
+"table": { "head": [...], "rows": [[...]] }, "examples": [{ "text", "translation" }], "tip", "exercises": [...] } ] }`
+
+`table` and `tip` are optional. 2-4 short paragraphs, 3-4 examples and 8 exercises that use
+at least four types: `gap`, `order`, `transform`, `fix`, `choice`.
+
+## `reading.json`
+
+`{ "texts": [ { "id": "de-r01", "level", "topic", "title", "can", "text": ["paragraph", ...],
+"glossary": [{ "word", "translation" }], "questions": [exercise, ...] } ] }`
+
+## `listening.json`
+
+`{ "audios": [ { "id": "de-l01", "level", "topic", "title", "situation" (Spanish, sets the scene without
+giving answers away), "can", "lines": [{ "speaker": "A", "text" }], "glossary", "questions": [exercise, ...],
+"dictation": ["sentence", ...] } ] }`
+
+Read by one device voice, so: at most two speakers, clear turns, no abbreviations, symbols or
+numbers that a voice could read in several ways. `dictation` has 3 short sentences from the audio.
+
+## `writing.json`
+
+`{ "tasks": [ { "id": "de-w01", "level", "topic", "title", "can", "task" (Spanish), "points": [...],
+"useful": [{ "text", "translation" }], "model" (sample answer), "checklist": ["Spanish question", ...] } ] }`
+
+## `exams.json`
+
+`{ "exams": [ { "id": "de-e01", "level", "title", "minutes", "sections": [ ... ] } ] }`, each section:
+`{ "skill": "reading" | "listening" | "grammar" | "writing", "title", "instructions", ... }` plus
+`text` (reading), `lines` (listening), `questions` (all but writing), or `task`, `points`, `model`, `checklist` (writing).
+
+Original practice exams inspired by the CEFR levels. They are never presented as official.
+
+## `videos.json`
+
+`{ "videos": [ { "id": "de-v01", "youtube": "video id", "level", "kind", "title", "channel", "channelUrl",
+"about", "before": [...], "during": [...], "after": [...] } ] }`
+
+Only channels of the rights holders. Tasks are open: they never state details that nobody has checked.

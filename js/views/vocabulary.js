@@ -1,0 +1,201 @@
+// Vocabulary: spaced cards, writing the word, articles, plurals and the list of words.
+import { SOURCE, topicName } from "../content.js";
+import { player, runExercises } from "../exercises.js";
+import { cardMode, clozeOf } from "../session.js";
+import { INTERVALS, buildSession, daysUntilNext, review as schedule } from "../schedule.js";
+import { stop } from "../speech.js";
+import { button, genderName, h, heading, link, nounTag, plural, rich, shuffle, target } from "../ui.js";
+
+const ANSWERS = [["wrong", "No la sabía"], ["unsure", "Con dudas"], ["right", "La sabía"]];
+export const KNOWN_STEP = INTERVALS.indexOf(14); // Remembered after at least a week.
+const SET = 10;
+
+const daysText = (days) => (days === 0 ? "hoy" : plural(days, "día", "días"));
+
+const nounDetails = (course, { noun, translations }) => h("div", { class: "details" },
+  h("p", { class: "headword" }, nounTag(course.id, noun)),
+  h("p", {}, translations[SOURCE].noun),
+  noun.plural
+    ? h("p", {}, "Plural: ", target(course.id, noun.plural))
+    : h("p", {}, "Sin plural habitual"),
+  translations[SOURCE].note && h("p", { class: "note" }, rich(translations[SOURCE].note, course.id)));
+
+// Goes through the cards and saves when each one comes back. Wrong ones return at the end.
+export function runCards(app, cards, { onEnd, onCard }) {
+  const { course } = app;
+  const box = h("section", { class: "cards", "aria-label": "Tarjetas" });
+  const day = app.today(); // The day it started, in case it passes midnight.
+  let queue = cards.map((card) => ({ card, again: false }));
+
+  const answer = (item, result) => {
+    stop();
+    app.save((progress) => {
+      progress.cards[item.card.id] = schedule(progress.cards[item.card.id], result, day);
+    });
+    if (!item.again) onCard?.(item.card, result);
+    queue = queue.slice(1);
+    if (result === "wrong") queue.push({ card: item.card, again: true });
+    if (queue.length > 0) show();
+    else onEnd();
+  };
+
+  const show = () => {
+    const [item] = queue;
+    const { card } = item;
+    const record = app.progress.cards[card.id];
+    const top = h("p", { class: "count" }, h("span", {}, topicName(course, card.topic)),
+      h("span", {}, queue.length === 1 ? "Queda 1" : `Quedan ${queue.length}`));
+
+    if (!item.again && cardMode(card, record) === "write") {
+      box.replaceChildren(top, writeCard(card, item));
+      return;
+    }
+
+    const back = h("div", { class: "back-face", hidden: true },
+      target(course.id, card.sentence, "p", "sentence"), nounDetails(course, card),
+      player(card.sentence, course, { compact: true }));
+    const flip = button("Ver la respuesta", () => {
+      back.hidden = false;
+      flip.hidden = true;
+      hint.hidden = true;
+      controls.hidden = false;
+      controls.lastChild.focus({ preventScroll: true });
+      controls.scrollIntoView({ block: "nearest" });
+    }, { kind: "primary" });
+    const hint = h("p", { class: "hint" }, `Dilo en ${course.names[SOURCE].toLowerCase()} antes de mirar.`);
+    const controls = h("div", { class: "answers", role: "group", "aria-label": "¿La sabías?", hidden: true },
+      ANSWERS.map(([result, text]) => h("button", { type: "button", class: `button secondary ${result}`, "data-answer": result, onclick: () => answer(item, result) },
+        h("span", {}, text), h("small", {}, daysText(daysUntilNext(record, result))))));
+    box.replaceChildren(top,
+      h("article", { class: "card" }, h("p", { class: "prompt" }, card.translations[SOURCE].sentence), hint, back), flip, controls);
+    if (box.isConnected) flip.focus({ preventScroll: true });
+  };
+
+  // Known words are written in their sentence. The answer decides when the card comes back.
+  const writeCard = (card, item) => runExercises([{ key: card.id, exercise: writeExercise(card) }], course, {
+    endText: "Continuar",
+    onAnswer: (_, ok) => {
+      item.result = ok ? "right" : "wrong";
+      box.append(h("div", { class: "card small" }, nounDetails(course, card)));
+    },
+    onEnd: () => answer(item, item.result),
+  });
+
+  // Keys 1, 2 and 3 answer once the solution is on screen.
+  const keys = ({ key, repeat, target: element }) => {
+    if (repeat || element.matches("input, textarea")) return;
+    const controls = box.querySelector(".answers:not([hidden])");
+    controls?.children[Number(key) - 1]?.click();
+  };
+  document.addEventListener("keydown", keys);
+  app.onLeave(() => document.removeEventListener("keydown", keys));
+
+  show();
+  return box;
+}
+
+const writeExercise = (card) => ({
+  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [card.noun.singular],
+  translation: card.translations[SOURCE].sentence,
+  // The first letter rules out synonyms that would also fit.
+  hint: `${card.translations[SOURCE].noun}, empieza por *${card.noun.singular[0]}*`,
+});
+
+const articleExercise = (course, { noun, translations }) => ({
+  type: "choice", question: `¿Qué artículo lleva *${noun.singular}* (${translations[SOURCE].noun})?`,
+  optionLanguage: course.id, options: course.articles, correct: course.articles.indexOf(noun.article),
+  why: `*${noun.article}${/['’]$/.test(noun.article) ? "" : " "}${noun.singular}* es ${genderName(noun)}.${noun.plural ? ` Plural: *${noun.plural}*.` : ""}`,
+});
+
+const pluralExercise = ({ noun, translations }) => {
+  const [first, ...rest] = noun.plural.split(" ");
+  return {
+    type: "transform", prompt: `Escribe el plural (${translations[SOURCE].noun})`,
+    source: `${noun.article}${/['’]$/.test(noun.article) ? "" : " "}${noun.singular}`,
+    answers: rest.length > 0 ? [noun.plural, rest.join(" ")] : [first],
+    why: `Una forma de recordarlo: repite juntos *${noun.singular}* y *${noun.plural}*.`,
+  };
+};
+
+const PRACTICE = {
+  escribir: ["Escribir la palabra", "Completa frases con la palabra que falta", (card) => clozeOf(card) && writeExercise(card)],
+  articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun.article) && articleExercise(course, card)],
+  plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun.plural && pluralExercise(card)],
+};
+
+export function vocabulary(app) {
+  const { course, progress } = app;
+  const session = buildSession(course.cards, progress.cards, app.today(), app.level);
+  const learning = course.cards.filter(({ id }) => progress.cards[id]).length;
+  return h("div", {},
+    heading("Vocabulario", { back: "#/practicar", backText: "Practicar",
+      lead: `Has empezado ${learning} de ${course.cards.length} frases.` }),
+    h("ul", { class: "index" },
+      session.length > 0 && item("#/repaso", "Tarjetas", `${plural(session.length, "frase", "frases")} para hoy, entre repasos y nuevas`),
+      Object.entries(PRACTICE).map(([id, [title, detail]]) => item(`#/vocabulario/${id}`, title, detail)),
+      item("#/vocabulario/lista", "Lista de palabras", "Todas las palabras por temas, con lo que ya sabes")),
+    h("p", { class: "aside" }, "Solo las tarjetas cambian tus repasos. El resto es práctica libre."));
+}
+
+const item = (href, title, detail) =>
+  h("li", {}, h("a", { href }, h("span", {}, h("strong", {}, title), h("small", {}, detail))));
+
+// Free practice, or the list of words.
+export function words(app, id) {
+  if (id === "lista") return list(app);
+  if (!PRACTICE[id]) return null;
+  const { course, progress } = app;
+  const [title, , make] = PRACTICE[id];
+  const usable = course.cards.filter((card) => make(card, course));
+  const seen = usable.filter((card) => progress.cards[card.id]);
+  // Until there are enough words seen, some of the chosen level join in.
+  const others = usable.filter((card) => !progress.cards[card.id] && card.level === app.level);
+  const cards = shuffle([...shuffle(seen), ...others].slice(0, SET));
+  const box = h("div", {});
+  box.append(heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
+    runExercises(cards.map((card) => ({ key: card.id, exercise: make(card, course) })), course, {
+      onEnd: (score) => box.replaceChildren(
+        heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
+        h("section", { class: "panel done" },
+          h("p", { class: "display" }, `${Math.round(score * cards.length)} de ${cards.length}`),
+          h("div", { class: "row" }, button("Otra ronda", () => app.show(), { kind: "light" }), link("Terminar", "#/vocabulario", { kind: "ghost" })))),
+    }));
+  return box;
+}
+
+function status(record) {
+  if (!record) return ["new", "Sin empezar"];
+  return record.step >= KNOWN_STEP ? ["known", "Aprendida"] : ["learning", "En repaso"];
+}
+
+function list(app) {
+  const { course, progress } = app;
+  return h("div", {},
+    heading("Lista de palabras", { back: "#/vocabulario", backText: "Vocabulario" }),
+    Object.keys(course.topics).map((topic) => {
+      const cards = course.cards.filter((card) => card.topic === topic);
+      if (cards.length === 0) return null;
+      return h("details", { class: "word-list" },
+        h("summary", {}, h("strong", {}, topicName(course, topic)), h("small", {}, plural(cards.length, "palabra", "palabras"))),
+        h("ul", {}, cards.map((card) => {
+          const [name, label] = status(progress.cards[card.id]);
+          return h("li", {},
+            h("span", {}, nounTag(course.id, card.noun), h("small", {}, card.translations[SOURCE].noun)),
+            h("small", { class: `status ${name}` }, label));
+        })));
+    }));
+}
+
+// Cards of today outside the guided session.
+export function review(app) {
+  const cards = buildSession(app.course.cards, app.progress.cards, app.today(), app.level);
+  const box = h("div", {});
+  const end = () => box.replaceChildren(
+    heading("Tarjetas", { back: "#/vocabulario", backText: "Vocabulario" }),
+    h("section", { class: "panel done" },
+      h("p", { class: "display" }, "No quedan tarjetas para hoy"),
+      link("Seguir practicando", "#/practicar", { kind: "light" })));
+  if (cards.length === 0) end();
+  else box.append(heading("Tarjetas", { back: "#/vocabulario", backText: "Vocabulario" }), runCards(app, cards, { onEnd: end }));
+  return box;
+}

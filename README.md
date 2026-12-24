@@ -1,26 +1,47 @@
 # Language App
 
-A free web app to learn languages on desktop and mobile. Flashcards are the first feature.
-No accounts, no paid services, no gamification.
+A free web app to learn languages with short daily sessions, on desktop and mobile.
+No accounts, no paid services, no points or streaks. Progress never leaves the device.
 
-The first course is German for Spanish speakers (level B1-B2). More languages will follow.
+Try it: <https://maasensio.github.io/language-app/>
+
+Courses for Spanish speakers: see `content/index.json`. The interface is in Spanish for now.
+**The content has not been reviewed by native speakers yet.** Corrections are welcome.
+
+## What it does
+
+- **Hoy** (today): a guided session of 5 to 10 minutes with reviews, earlier mistakes, new sentences and one activity.
+- **Practicar** (practice): vocabulary, grammar, listening, reading, writing, speaking, videos and practice exams.
+- **Progreso** (progress): what is learned by skill, and what the learner can already do.
+- Works offline once opened (except videos), and can be installed on phones and computers.
+
+How it teaches and why: [docs/LEARNING.md](docs/LEARNING.md).
 
 ## Run it locally
-
-From the project folder:
 
 ```
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Then open <http://localhost:8000>. Opening `index.html` with a double click does not work,
-because the browser blocks reading the content file that way.
+Then open <http://localhost:8000>. Opening `index.html` with a double click does not work.
 
 ## Structure
 
-- `content/`: one JSON file per language to learn. No code.
-- `index.html`, `css/`, `js/`: the app. No language content.
+- `content/`: the courses. No code. The format is in [docs/CONTENT.md](docs/CONTENT.md).
+- `js/`: the app, in plain JavaScript modules. No sentences of any language to learn.
+  - Only calculate: `schedule.js` (reviews), `session.js` (daily session), `check.js` (correction).
+  - Data: `content.js` (reads courses), `progress.js` (saves progress, settings and backups).
+  - Device: `speech.js` (voices), `recorder.js` (microphone), `updates.js` (offline and new versions).
+  - Screens: `app.js` (addresses and menu), `exercises.js`, `ui.js` and `views/`.
+- `css/`, `fonts/`, `icons/`: the look. The fonts are open (SIL Open Font License, next to each file).
+- `tools/`: scripts for development. `sw.js` is generated: run `npm run build` after any change.
 - `PROGRESS.md`: decisions, status and next step.
+
+## Add a language
+
+1. Create its folder in `content/` following [docs/CONTENT.md](docs/CONTENT.md).
+2. Add it to `content/index.json`.
+3. Run `npm run build` and `npm test`.
 
 ## Tests
 
@@ -31,5 +52,6 @@ npm install
 npx playwright install webkit
 ```
 
-Then run `npm test`. It checks the content files and uses the app in Edge and in WebKit,
-the engine behind Safari. The real voices of each device still have to be heard by a person.
+`npm test` checks the content and uses the app in Edge and in WebKit, the engine behind Safari.
+`npm run test:fast` does the same in several parts at once. The real voices, the microphone and
+the installation on an iPhone still have to be checked by a person.

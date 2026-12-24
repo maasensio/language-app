@@ -1,0 +1,2428 @@
+{
+  "language": "de",
+  "speechLocale": "de-DE",
+  "names": { "es": "Alemán" },
+  "topics": {
+    "paperwork": { "es": "Trámites" },
+    "relationships": { "es": "Relaciones" },
+    "food": { "es": "Comida" },
+    "travel": { "es": "Viajes" },
+    "health": { "es": "Salud" },
+    "work": { "es": "Trabajo" },
+    "leisure": { "es": "Ocio" },
+    "shopping": { "es": "Compras" },
+    "conversation": { "es": "Conversación" },
+    "home": { "es": "Casa" },
+    "city": { "es": "Ciudad" },
+    "technology": { "es": "Tecnología" },
+    "nature": { "es": "Naturaleza" },
+    "culture": { "es": "Cultura" },
+    "feelings": { "es": "Emociones" },
+    "society": { "es": "Sociedad" },
+    "education": { "es": "Educación" },
+    "sport": { "es": "Deporte" },
+    "family": { "es": "Familia" }
+  },
+  "cards": [
+    {
+      "id": "de-001",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Ich möchte gern einen Termin für nächste Woche vereinbaren.",
+      "noun": { "article": "der", "singular": "Termin", "plural": "die Termine", "gender": "m" },
+      "translations": { "es": { "sentence": "Quisiera pedir cita para la semana que viene.", "noun": "la cita" } }
+    },
+    {
+      "id": "de-021",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Ich freue mich sehr, dass du die Einladung angenommen hast.",
+      "noun": { "article": "die", "singular": "Einladung", "plural": "die Einladungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Me alegro mucho de que hayas aceptado la invitación.", "noun": "la invitación" } }
+    },
+    {
+      "id": "de-023",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Könnten Sie uns bitte die Rechnung bringen?",
+      "noun": { "article": "die", "singular": "Rechnung", "plural": "die Rechnungen", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Podría traernos la cuenta, por favor?", "noun": "la cuenta", "note": "También significa «factura»." } }
+    },
+    {
+      "id": "de-006",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Wegen einer Störung hat der Zug eine halbe Stunde Verspätung.",
+      "noun": { "article": "die", "singular": "Verspätung", "plural": "die Verspätungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Debido a una avería, el tren lleva media hora de retraso.", "noun": "el retraso" } }
+    },
+    {
+      "id": "de-007",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Brauche ich für dieses Medikament ein Rezept?",
+      "noun": { "article": "das", "singular": "Rezept", "plural": "die Rezepte", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Necesito receta para este medicamento?", "noun": "la receta", "note": "Como en español, sirve para la receta médica y la de cocina." } }
+    },
+    {
+      "id": "de-010",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Könnten wir die Besprechung auf Donnerstag verschieben?",
+      "noun": { "article": "die", "singular": "Besprechung", "plural": "die Besprechungen", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Podríamos aplazar la reunión al jueves?", "noun": "la reunión" } }
+    },
+    {
+      "id": "de-008",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Wenn das Wetter schön ist, fahren wir am Wochenende in die Berge.",
+      "noun": { "article": "das", "singular": "Wochenende", "plural": "die Wochenenden", "gender": "n" },
+      "translations": { "es": { "sentence": "Si hace buen tiempo, el fin de semana iremos a la montaña.", "noun": "el fin de semana" } }
+    },
+    {
+      "id": "de-005",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Ich würde diese Jacke gern umtauschen, aber ich habe den Kassenbon verloren.",
+      "noun": { "article": "der", "singular": "Kassenbon", "plural": "die Kassenbons", "gender": "m" },
+      "translations": { "es": { "sentence": "Me gustaría cambiar esta chaqueta, pero he perdido el tique.", "noun": "el tique de compra", "note": "En Suiza es habitual «die Quittung»." } }
+    },
+    {
+      "id": "de-022",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Meiner Meinung nach ist das eine gute Idee.",
+      "noun": { "article": "die", "singular": "Meinung", "plural": "die Meinungen", "gender": "f" },
+      "translations": { "es": { "sentence": "En mi opinión, es una buena idea.", "noun": "la opinión" } }
+    },
+    {
+      "id": "de-025",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Seit ein paar Tagen tut mir der Hals weh.",
+      "noun": { "article": "der", "singular": "Hals", "plural": "die Hälse", "gender": "m" },
+      "translations": { "es": { "sentence": "Me duele la garganta desde hace unos días.", "noun": "la garganta, el cuello" } }
+    },
+    {
+      "id": "de-002",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Die Heizung funktioniert seit gestern nicht.",
+      "noun": { "article": "die", "singular": "Heizung", "plural": "die Heizungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La calefacción no funciona desde ayer.", "noun": "la calefacción" } }
+    },
+    {
+      "id": "de-024",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Dieses Gericht ist mir zu scharf.",
+      "noun": { "article": "das", "singular": "Gericht", "plural": "die Gerichte", "gender": "n" },
+      "translations": { "es": { "sentence": "Este plato me resulta demasiado picante.", "noun": "el plato (comida)", "note": "También significa «tribunal»." } }
+    },
+    {
+      "id": "de-009",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Die Straße ist wegen Bauarbeiten gesperrt.",
+      "noun": { "article": "die", "singular": "Straße", "plural": "die Straßen", "gender": "f" },
+      "translations": { "es": { "sentence": "La calle está cortada por obras.", "noun": "la calle", "note": "En Suiza se escribe «Strasse», porque allí no se usa la ß." } }
+    },
+    {
+      "id": "de-015",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Bevor wir eine Entscheidung treffen, sollten wir die Angebote vergleichen.",
+      "noun": { "article": "die", "singular": "Entscheidung", "plural": "die Entscheidungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Antes de tomar una decisión, deberíamos comparar las ofertas.", "noun": "la decisión" } }
+    },
+    {
+      "id": "de-026",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Ich habe das Buch noch nicht zu Ende gelesen.",
+      "noun": { "article": "das", "singular": "Buch", "plural": "die Bücher", "gender": "n" },
+      "translations": { "es": { "sentence": "Todavía no he terminado de leer el libro.", "noun": "el libro" } }
+    },
+    {
+      "id": "de-018",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Die Datei lässt sich nicht öffnen.",
+      "noun": { "article": "die", "singular": "Datei", "plural": "die Dateien", "gender": "f" },
+      "translations": { "es": { "sentence": "El archivo no se puede abrir.", "noun": "el archivo" } }
+    },
+    {
+      "id": "de-027",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Wir haben den Anschluss verpasst, weil der erste Zug zu spät kam.",
+      "noun": { "article": "der", "singular": "Anschluss", "plural": "die Anschlüsse", "gender": "m" },
+      "translations": { "es": { "sentence": "Perdimos el enlace porque el primer tren llegó tarde.", "noun": "el enlace, el transbordo" } }
+    },
+    {
+      "id": "de-003",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Bis wann kann ich das Formular abgeben?",
+      "noun": { "article": "das", "singular": "Formular", "plural": "die Formulare", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Hasta cuándo puedo entregar el formulario?", "noun": "el formulario" } }
+    },
+    {
+      "id": "de-004",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Die Nebenkosten sind in der Miete enthalten.",
+      "noun": { "article": "die", "singular": "Miete", "plural": "die Mieten", "gender": "f" },
+      "translations": { "es": { "sentence": "Los gastos adicionales están incluidos en el alquiler.", "noun": "el alquiler" } }
+    },
+    {
+      "id": "de-014",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Nächste Woche bin ich im Urlaub; meine Kollegin vertritt mich.",
+      "noun": { "article": "der", "singular": "Urlaub", "plural": "die Urlaube", "gender": "m" },
+      "translations": { "es": { "sentence": "La semana que viene estoy de vacaciones; me sustituye mi compañera.", "noun": "las vacaciones", "note": "En Suiza se dice «die Ferien», siempre en plural." } }
+    },
+    {
+      "id": "de-028",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Obwohl mein Bruder weit weg wohnt, telefonieren wir jede Woche.",
+      "noun": { "article": "der", "singular": "Bruder", "plural": "die Brüder", "gender": "m" },
+      "translations": { "es": { "sentence": "Aunque mi hermano vive lejos, hablamos por teléfono todas las semanas.", "noun": "el hermano" } }
+    },
+    {
+      "id": "de-029",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Am Sonntag lassen wir uns beim Frühstück immer viel Zeit.",
+      "noun": { "article": "das", "singular": "Frühstück", "plural": "die Frühstücke", "gender": "n" },
+      "translations": { "es": { "sentence": "Los domingos siempre desayunamos con mucha calma.", "noun": "el desayuno" } }
+    },
+    {
+      "id": "de-030",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Kannst du mir zeigen, wie ich das Passwort ändere?",
+      "noun": { "article": "das", "singular": "Passwort", "plural": "die Passwörter", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Me enseñas cómo se cambia la contraseña?", "noun": "la contraseña" } }
+    },
+    {
+      "id": "de-031",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Im Wald war es so still, dass wir nur die Vögel hörten.",
+      "noun": { "article": "der", "singular": "Wald", "plural": "die Wälder", "gender": "m" },
+      "translations": { "es": { "sentence": "En el bosque había tanto silencio que solo oíamos los pájaros.", "noun": "el bosque" } }
+    },
+    {
+      "id": "de-032",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Mit meiner besten Freundin kann ich über alles reden.",
+      "noun": { "article": "die", "singular": "Freundin", "plural": "die Freundinnen", "gender": "f" },
+      "translations": { "es": { "sentence": "Con mi mejor amiga puedo hablar de todo.", "noun": "la amiga", "note": "Según el contexto, también significa «novia»." } }
+    },
+    {
+      "id": "de-033",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Vergiss nicht, deinen Koffer rechtzeitig zu packen.",
+      "noun": { "article": "der", "singular": "Koffer", "plural": "die Koffer", "gender": "m" },
+      "translations": { "es": { "sentence": "No te olvides de hacer la maleta con tiempo.", "noun": "la maleta" } }
+    },
+    {
+      "id": "de-034",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Der Arzt hat mir geraten, weniger Salz zu essen.",
+      "noun": { "article": "der", "singular": "Arzt", "plural": "die Ärzte", "gender": "m" },
+      "translations": { "es": { "sentence": "El médico me ha aconsejado que coma menos sal.", "noun": "el médico" } }
+    },
+    {
+      "id": "de-035",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Wir haben noch zwei Karten für das Konzert am Freitag bekommen.",
+      "noun": { "article": "das", "singular": "Konzert", "plural": "die Konzerte", "gender": "n" },
+      "translations": { "es": { "sentence": "Aún hemos podido conseguir dos entradas para el concierto del viernes.", "noun": "el concierto" } }
+    },
+    {
+      "id": "de-036",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Wenn der Preis niedriger wäre, würde ich das Sofa sofort kaufen.",
+      "noun": { "article": "der", "singular": "Preis", "plural": "die Preise", "gender": "m" },
+      "translations": { "es": { "sentence": "Si el precio fuera más bajo, compraría el sofá ahora mismo.", "noun": "el precio", "note": "También significa «premio»." } }
+    },
+    {
+      "id": "de-037",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Viele Kinder haben Angst vor Gewittern.",
+      "noun": { "article": "die", "singular": "Angst", "plural": "die Ängste", "gender": "f" },
+      "translations": { "es": { "sentence": "A muchos niños les dan miedo las tormentas.", "noun": "el miedo" } }
+    },
+    {
+      "id": "de-038",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Könnten Sie mir sagen, wo die nächste Haltestelle ist?",
+      "noun": { "article": "die", "singular": "Haltestelle", "plural": "die Haltestellen", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Podría decirme dónde está la parada más cercana?", "noun": "la parada (de autobús o tranvía)" } }
+    },
+    {
+      "id": "de-039",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Nach der Schule möchte sie ein Jahr im Ausland verbringen.",
+      "noun": { "article": "die", "singular": "Schule", "plural": "die Schulen", "gender": "f" },
+      "translations": { "es": { "sentence": "Al terminar el colegio quiere pasar un año en el extranjero.", "noun": "el colegio, la escuela" } }
+    },
+    {
+      "id": "de-040",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Wir suchen eine Wohnung, die nicht weit vom Zentrum liegt.",
+      "noun": { "article": "die", "singular": "Wohnung", "plural": "die Wohnungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Buscamos un piso que no esté lejos del centro.", "noun": "el piso, el apartamento" } }
+    },
+    {
+      "id": "de-041",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Unsere Mannschaft hat gestern leider drei zu eins verloren.",
+      "noun": { "article": "die", "singular": "Mannschaft", "plural": "die Mannschaften", "gender": "f" },
+      "translations": { "es": { "sentence": "Por desgracia, nuestro equipo perdió ayer tres a uno.", "noun": "el equipo" } }
+    },
+    {
+      "id": "de-042",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Darf ich Ihnen eine persönliche Frage stellen?",
+      "noun": { "article": "die", "singular": "Frage", "plural": "die Fragen", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Puedo hacerle una pregunta personal?", "noun": "la pregunta", "note": "«Hacer una pregunta» es «eine Frage stellen», no «machen»." } }
+    },
+    {
+      "id": "de-043",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "In diesem kleinen Dorf kennt fast jeder jeden.",
+      "noun": { "article": "das", "singular": "Dorf", "plural": "die Dörfer", "gender": "n" },
+      "translations": { "es": { "sentence": "En este pequeño pueblo casi todo el mundo se conoce.", "noun": "el pueblo" } }
+    },
+    {
+      "id": "de-044",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Ich habe Lust, heute Abend ein neues Spiel auszuprobieren.",
+      "noun": { "article": "das", "singular": "Spiel", "plural": "die Spiele", "gender": "n" },
+      "translations": { "es": { "sentence": "Me apetece probar un juego nuevo esta noche.", "noun": "el juego", "note": "En deporte significa «partido»." } }
+    },
+    {
+      "id": "de-045",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Für die Anmeldung brauchen Sie einen gültigen Ausweis.",
+      "noun": { "article": "der", "singular": "Ausweis", "plural": "die Ausweise", "gender": "m" },
+      "translations": { "es": { "sentence": "Para la inscripción necesita un documento de identidad en vigor.", "noun": "el documento de identidad" } }
+    },
+    {
+      "id": "de-046",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Sie bewirbt sich um eine Stelle in einer kleinen Buchhandlung.",
+      "noun": { "article": "die", "singular": "Stelle", "plural": "die Stellen", "gender": "f" },
+      "translations": { "es": { "sentence": "Opta a un puesto en una pequeña librería.", "noun": "el puesto (de trabajo)", "note": "También significa «lugar» o «sitio»." } }
+    },
+    {
+      "id": "de-047",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Meine Großmutter erzählt gern, wie sie früher gelebt hat.",
+      "noun": { "article": "die", "singular": "Großmutter", "plural": "die Großmütter", "gender": "f" },
+      "translations": { "es": { "sentence": "A mi abuela le gusta contar cómo vivía antes.", "noun": "la abuela" } }
+    },
+    {
+      "id": "de-048",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Zum Abendessen gibt es heute eine Suppe mit frischem Gemüse.",
+      "noun": { "article": "die", "singular": "Suppe", "plural": "die Suppen", "gender": "f" },
+      "translations": { "es": { "sentence": "Hoy hay para cenar una sopa con verdura fresca.", "noun": "la sopa" } }
+    },
+    {
+      "id": "de-049",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Mein Handy geht ständig aus, obwohl der Akku voll ist.",
+      "noun": { "article": "der", "singular": "Akku", "plural": "die Akkus", "gender": "m" },
+      "translations": { "es": { "sentence": "El móvil se me apaga continuamente, aunque la batería está cargada.", "noun": "la batería (recargable)" } }
+    },
+    {
+      "id": "de-050",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Im Sommer baden wir oft in dem Fluss, der hinter dem Dorf vorbeifließt.",
+      "noun": { "article": "der", "singular": "Fluss", "plural": "die Flüsse", "gender": "m" },
+      "translations": { "es": { "sentence": "En verano nos bañamos a menudo en el río que pasa por detrás del pueblo.", "noun": "el río" } }
+    },
+    {
+      "id": "de-051",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Meine Nachbarin hat angeboten, unsere Blumen zu gießen.",
+      "noun": { "article": "die", "singular": "Nachbarin", "plural": "die Nachbarinnen", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi vecina se ha ofrecido a regarnos las plantas.", "noun": "la vecina" } }
+    },
+    {
+      "id": "de-052",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Unser Flug wurde wegen des Sturms gestrichen.",
+      "noun": { "article": "der", "singular": "Flug", "plural": "die Flüge", "gender": "m" },
+      "translations": { "es": { "sentence": "Cancelaron nuestro vuelo por el temporal.", "noun": "el vuelo" } }
+    },
+    {
+      "id": "de-053",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Wenn der Schmerz stärker wird, sollten Sie noch einmal vorbeikommen.",
+      "noun": { "article": "der", "singular": "Schmerz", "plural": "die Schmerzen", "gender": "m" },
+      "translations": { "es": { "sentence": "Si el dolor aumenta, debería volver a pasarse por aquí.", "noun": "el dolor" } }
+    },
+    {
+      "id": "de-054",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Der Film hat mir besser gefallen als das Buch.",
+      "noun": { "article": "der", "singular": "Film", "plural": "die Filme", "gender": "m" },
+      "translations": { "es": { "sentence": "La película me ha gustado más que el libro.", "noun": "la película" } }
+    },
+    {
+      "id": "de-055",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Am Samstag kaufen wir immer auf dem Markt ein.",
+      "noun": { "article": "der", "singular": "Markt", "plural": "die Märkte", "gender": "m" },
+      "translations": { "es": { "sentence": "Los sábados siempre compramos en el mercado.", "noun": "el mercado" } }
+    },
+    {
+      "id": "de-056",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Vor lauter Freude fing sie an zu weinen.",
+      "noun": { "article": "die", "singular": "Freude", "plural": "die Freuden", "gender": "f" },
+      "translations": { "es": { "sentence": "Se echó a llorar de pura alegría.", "noun": "la alegría" } }
+    },
+    {
+      "id": "de-057",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Der Platz vor dem Rathaus wird gerade umgestaltet.",
+      "noun": { "article": "der", "singular": "Platz", "plural": "die Plätze", "gender": "m" },
+      "translations": { "es": { "sentence": "Están remodelando la plaza del ayuntamiento.", "noun": "la plaza", "note": "También significa «sitio» o «asiento»." } }
+    },
+    {
+      "id": "de-058",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Sie lernt jeden Tag, weil sie die Prüfung unbedingt bestehen will.",
+      "noun": { "article": "die", "singular": "Prüfung", "plural": "die Prüfungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Estudia todos los días porque quiere aprobar el examen a toda costa.", "noun": "el examen" } }
+    },
+    {
+      "id": "de-059",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Mach bitte das Fenster zu, sonst wird es zu kalt.",
+      "noun": { "article": "das", "singular": "Fenster", "plural": "die Fenster", "gender": "n" },
+      "translations": { "es": { "sentence": "Cierra la ventana, por favor, que si no va a hacer demasiado frío.", "noun": "la ventana" } }
+    },
+    {
+      "id": "de-060",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Beim Training habe ich mir den Fuß verletzt.",
+      "noun": { "article": "das", "singular": "Training", "plural": "die Trainings", "gender": "n" },
+      "translations": { "es": { "sentence": "Me he lesionado el pie entrenando.", "noun": "el entrenamiento" } }
+    },
+    {
+      "id": "de-061",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Auf meine Nachricht habe ich noch keine Antwort bekommen.",
+      "noun": { "article": "die", "singular": "Antwort", "plural": "die Antworten", "gender": "f" },
+      "translations": { "es": { "sentence": "Todavía no he recibido respuesta a mi mensaje.", "noun": "la respuesta" } }
+    },
+    {
+      "id": "de-062",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Im Frühling findet in unserem Stadtteil ein großes Fest statt.",
+      "noun": { "article": "das", "singular": "Fest", "plural": "die Feste", "gender": "n" },
+      "translations": { "es": { "sentence": "En primavera se celebra una gran fiesta en nuestro barrio.", "noun": "la fiesta, la celebración" } }
+    },
+    {
+      "id": "de-063",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Seit ich einen Garten habe, bin ich viel öfter draußen.",
+      "noun": { "article": "der", "singular": "Garten", "plural": "die Gärten", "gender": "m" },
+      "translations": { "es": { "sentence": "Desde que tengo jardín, estoy mucho más al aire libre.", "noun": "el jardín" } }
+    },
+    {
+      "id": "de-064",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Unterschreiben Sie bitte den Vertrag auf der letzten Seite.",
+      "noun": { "article": "der", "singular": "Vertrag", "plural": "die Verträge", "gender": "m" },
+      "translations": { "es": { "sentence": "Firme el contrato en la última página, por favor.", "noun": "el contrato" } }
+    },
+    {
+      "id": "de-065",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Mein Chef ist damit einverstanden, dass ich mittwochs zu Hause arbeite.",
+      "noun": { "article": "der", "singular": "Chef", "plural": "die Chefs", "gender": "m" },
+      "translations": { "es": { "sentence": "A mi jefe le parece bien que los miércoles trabaje en casa.", "noun": "el jefe", "note": "No es un chef de cocina, que se dice «Koch» o «Küchenchef»." } }
+    },
+    {
+      "id": "de-066",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Unsere Tochter hat sich schnell an den neuen Kindergarten gewöhnt.",
+      "noun": { "article": "die", "singular": "Tochter", "plural": "die Töchter", "gender": "f" },
+      "translations": { "es": { "sentence": "Nuestra hija se ha acostumbrado rápido a la nueva escuela infantil.", "noun": "la hija" } }
+    },
+    {
+      "id": "de-067",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Das Brot, das mein Nachbar backt, schmeckt einfach herrlich.",
+      "noun": { "article": "das", "singular": "Brot", "plural": "die Brote", "gender": "n" },
+      "translations": { "es": { "sentence": "El pan que hace mi vecino está sencillamente riquísimo.", "noun": "el pan" } }
+    },
+    {
+      "id": "de-068",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Nach zehn Minuten schaltet sich das Gerät automatisch aus.",
+      "noun": { "article": "das", "singular": "Gerät", "plural": "die Geräte", "gender": "n" },
+      "translations": { "es": { "sentence": "El aparato se apaga automáticamente a los diez minutos.", "noun": "el aparato, el dispositivo" } }
+    },
+    {
+      "id": "de-069",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Je höher wir auf den Berg stiegen, desto kälter wurde es.",
+      "noun": { "article": "der", "singular": "Berg", "plural": "die Berge", "gender": "m" },
+      "translations": { "es": { "sentence": "Cuanto más subíamos por la montaña, más frío hacía.", "noun": "la montaña" } }
+    },
+    {
+      "id": "de-070",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Worum ging es eigentlich bei eurem Streit?",
+      "noun": { "article": "der", "singular": "Streit", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "¿De qué iba en realidad vuestra discusión?", "noun": "la discusión, la pelea" } }
+    },
+    {
+      "id": "de-071",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Habt ihr schon eine Unterkunft für den Sommer gebucht?",
+      "noun": { "article": "die", "singular": "Unterkunft", "plural": "die Unterkünfte", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Ya habéis reservado alojamiento para el verano?", "noun": "el alojamiento" } }
+    },
+    {
+      "id": "de-072",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Sie hat zwar Fieber, möchte aber trotzdem aufstehen.",
+      "noun": { "article": "das", "singular": "Fieber", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Tiene fiebre, pero aun así quiere levantarse.", "noun": "la fiebre" } }
+    },
+    {
+      "id": "de-073",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Montags ist das Museum geschlossen, dienstags dafür bis acht Uhr geöffnet.",
+      "noun": { "article": "das", "singular": "Museum", "plural": "die Museen", "gender": "n" },
+      "translations": { "es": { "sentence": "Los lunes el museo está cerrado; los martes, en cambio, abre hasta las ocho.", "noun": "el museo" } }
+    },
+    {
+      "id": "de-074",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Haben Sie diese Hose auch in einer anderen Größe?",
+      "noun": { "article": "die", "singular": "Größe", "plural": "die Größen", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Tiene este pantalón también en otra talla?", "noun": "la talla, el tamaño" } }
+    },
+    {
+      "id": "de-075",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Mir fehlte der Mut, ihr die Wahrheit zu sagen.",
+      "noun": { "article": "der", "singular": "Mut", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Me faltó valor para decirle la verdad.", "noun": "el valor, el coraje" } }
+    },
+    {
+      "id": "de-076",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "An der zweiten Kreuzung biegen Sie links ab und gehen dann geradeaus.",
+      "noun": { "article": "die", "singular": "Kreuzung", "plural": "die Kreuzungen", "gender": "f" },
+      "translations": { "es": { "sentence": "En el segundo cruce gire a la izquierda y luego siga recto.", "noun": "el cruce" } }
+    },
+    {
+      "id": "de-077",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Unsere Lehrerin erklärt alles so, dass man es sofort versteht.",
+      "noun": { "article": "die", "singular": "Lehrerin", "plural": "die Lehrerinnen", "gender": "f" },
+      "translations": { "es": { "sentence": "Nuestra profesora lo explica todo de modo que se entiende enseguida.", "noun": "la profesora, la maestra" } }
+    },
+    {
+      "id": "de-078",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Der Schlüssel steckte noch in der Tür, als ich nach Hause kam.",
+      "noun": { "article": "der", "singular": "Schlüssel", "plural": "die Schlüssel", "gender": "m" },
+      "translations": { "es": { "sentence": "La llave seguía puesta en la puerta cuando llegué a casa.", "noun": "la llave" } }
+    },
+    {
+      "id": "de-079",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Im Verein habe ich nicht nur schwimmen gelernt, sondern auch Freunde gefunden.",
+      "noun": { "article": "der", "singular": "Verein", "plural": "die Vereine", "gender": "m" },
+      "translations": { "es": { "sentence": "En el club no solo aprendí a nadar, sino que también hice amigos.", "noun": "el club, la asociación" } }
+    },
+    {
+      "id": "de-080",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Das Gespräch hat viel länger gedauert, als ich gedacht hatte.",
+      "noun": { "article": "das", "singular": "Gespräch", "plural": "die Gespräche", "gender": "n" },
+      "translations": { "es": { "sentence": "La conversación duró mucho más de lo que yo pensaba.", "noun": "la conversación" } }
+    },
+    {
+      "id": "de-081",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Durch das neue Gesetz sollen Radfahrer besser geschützt werden.",
+      "noun": { "article": "das", "singular": "Gesetz", "plural": "die Gesetze", "gender": "n" },
+      "translations": { "es": { "sentence": "Con la nueva ley se quiere proteger mejor a los ciclistas.", "noun": "la ley" } }
+    },
+    {
+      "id": "de-082",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Hättest du Lust, am Sonntag einen Ausflug zu machen?",
+      "noun": { "article": "der", "singular": "Ausflug", "plural": "die Ausflüge", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Te apetecería hacer una excursión el domingo?", "noun": "la excursión" } }
+    },
+    {
+      "id": "de-083",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Der Antrag muss bis Ende des Monats gestellt werden.",
+      "noun": { "article": "der", "singular": "Antrag", "plural": "die Anträge", "gender": "m" },
+      "translations": { "es": { "sentence": "La solicitud debe presentarse antes de fin de mes.", "noun": "la solicitud" } }
+    },
+    {
+      "id": "de-084",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "In der Pause gehen die meisten kurz an die frische Luft.",
+      "noun": { "article": "die", "singular": "Pause", "plural": "die Pausen", "gender": "f" },
+      "translations": { "es": { "sentence": "En el descanso, casi todos salen un momento a tomar el aire.", "noun": "el descanso, la pausa" } }
+    },
+    {
+      "id": "de-085",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Zur Hochzeit meiner Cousine kamen über hundert Gäste.",
+      "noun": { "article": "die", "singular": "Hochzeit", "plural": "die Hochzeiten", "gender": "f" },
+      "translations": { "es": { "sentence": "A la boda de mi prima vinieron más de cien invitados.", "noun": "la boda" } }
+    },
+    {
+      "id": "de-086",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Wer hat den Kuchen gebacken, der in der Küche steht?",
+      "noun": { "article": "der", "singular": "Kuchen", "plural": "die Kuchen", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Quién ha hecho el bizcocho que está en la cocina?", "noun": "el pastel, el bizcocho" } }
+    },
+    {
+      "id": "de-087",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Die Verbindung ist so schlecht, dass ich dich kaum verstehe.",
+      "noun": { "article": "die", "singular": "Verbindung", "plural": "die Verbindungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La conexión es tan mala que apenas te entiendo.", "noun": "la conexión" } }
+    },
+    {
+      "id": "de-088",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "In sehr kalten Wintern friert der See komplett zu.",
+      "noun": { "article": "der", "singular": "See", "plural": "die Seen", "gender": "m" },
+      "translations": { "es": { "sentence": "En los inviernos muy fríos, el lago se congela por completo.", "noun": "el lago", "note": "«Die See», en femenino, es «el mar»." } }
+    },
+    {
+      "id": "de-089",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Auf deine Hilfe konnte ich mich immer verlassen.",
+      "noun": { "article": "die", "singular": "Hilfe", "plural": "die Hilfen", "gender": "f" },
+      "translations": { "es": { "sentence": "Siempre he podido contar con tu ayuda.", "noun": "la ayuda" } }
+    },
+    {
+      "id": "de-090",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Die Reise war anstrengend, aber sie hat sich gelohnt.",
+      "noun": { "article": "die", "singular": "Reise", "plural": "die Reisen", "gender": "f" },
+      "translations": { "es": { "sentence": "El viaje fue agotador, pero mereció la pena.", "noun": "el viaje" } }
+    },
+    {
+      "id": "de-091",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Trink viel Tee, damit deine Erkältung schneller vorbeigeht.",
+      "noun": { "article": "die", "singular": "Erkältung", "plural": "die Erkältungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Bebe mucho té para que se te pase antes el resfriado.", "noun": "el resfriado" } }
+    },
+    {
+      "id": "de-092",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Dieses Lied erinnert mich an meine Kindheit.",
+      "noun": { "article": "das", "singular": "Lied", "plural": "die Lieder", "gender": "n" },
+      "translations": { "es": { "sentence": "Esta canción me recuerda a mi infancia.", "noun": "la canción" } }
+    },
+    {
+      "id": "de-093",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "An der Kasse fiel mir ein, dass ich kein Geld dabeihatte.",
+      "noun": { "article": "die", "singular": "Kasse", "plural": "die Kassen", "gender": "f" },
+      "translations": { "es": { "sentence": "En la caja me acordé de que no llevaba dinero.", "noun": "la caja (para pagar)" } }
+    },
+    {
+      "id": "de-094",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Zum Glück ist bei dem Unfall niemand verletzt worden.",
+      "noun": { "article": "das", "singular": "Glück", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Por suerte, nadie resultó herido en el accidente.", "noun": "la suerte", "note": "También significa «felicidad»." } }
+    },
+    {
+      "id": "de-095",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "In der Innenstadt findet man abends kaum einen Parkplatz.",
+      "noun": { "article": "der", "singular": "Parkplatz", "plural": "die Parkplätze", "gender": "m" },
+      "translations": { "es": { "sentence": "Por la noche apenas se encuentra aparcamiento en el centro.", "noun": "el aparcamiento" } }
+    },
+    {
+      "id": "de-096",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Den Kurs kann ich allen empfehlen, die schon Vorkenntnisse haben.",
+      "noun": { "article": "der", "singular": "Kurs", "plural": "die Kurse", "gender": "m" },
+      "translations": { "es": { "sentence": "Recomiendo el curso a todos los que ya tengan conocimientos previos.", "noun": "el curso", "note": "Un curso escolar o año académico es «das Schuljahr»." } }
+    },
+    {
+      "id": "de-097",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "In unserer Küche ist kaum Platz für einen großen Tisch.",
+      "noun": { "article": "die", "singular": "Küche", "plural": "die Küchen", "gender": "f" },
+      "translations": { "es": { "sentence": "En nuestra cocina apenas cabe una mesa grande.", "noun": "la cocina" } }
+    },
+    {
+      "id": "de-098",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Sie hat sich das Ziel gesetzt, einen Marathon zu laufen.",
+      "noun": { "article": "das", "singular": "Ziel", "plural": "die Ziele", "gender": "n" },
+      "translations": { "es": { "sentence": "Se ha puesto como objetivo correr un maratón.", "noun": "el objetivo, la meta", "note": "En un viaje significa «destino»." } }
+    },
+    {
+      "id": "de-099",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Es tut mir leid, das war nur ein Missverständnis.",
+      "noun": { "article": "das", "singular": "Missverständnis", "plural": "die Missverständnisse", "gender": "n" },
+      "translations": { "es": { "sentence": "Lo siento, solo ha sido un malentendido.", "noun": "el malentendido" } }
+    },
+    {
+      "id": "de-100",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Vor der Wahl wurde im Fernsehen viel diskutiert.",
+      "noun": { "article": "die", "singular": "Wahl", "plural": "die Wahlen", "gender": "f" },
+      "translations": { "es": { "sentence": "Antes de las elecciones hubo muchos debates en la televisión.", "noun": "las elecciones, la elección" } }
+    },
+    {
+      "id": "de-101",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Hast du das Foto gesehen, das ich dir geschickt habe?",
+      "noun": { "article": "das", "singular": "Foto", "plural": "die Fotos", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Has visto la foto que te he mandado?", "noun": "la foto" } }
+    },
+    {
+      "id": "de-102",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Ohne Ihre Unterschrift ist das Dokument nicht gültig.",
+      "noun": { "article": "die", "singular": "Unterschrift", "plural": "die Unterschriften", "gender": "f" },
+      "translations": { "es": { "sentence": "Sin su firma, el documento no es válido.", "noun": "la firma" } }
+    },
+    {
+      "id": "de-103",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Für diesen Beruf braucht man vor allem Geduld.",
+      "noun": { "article": "der", "singular": "Beruf", "plural": "die Berufe", "gender": "m" },
+      "translations": { "es": { "sentence": "Para esta profesión hace falta, sobre todo, paciencia.", "noun": "la profesión" } }
+    },
+    {
+      "id": "de-104",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Mein Onkel hat versprochen, uns beim Streichen zu helfen.",
+      "noun": { "article": "der", "singular": "Onkel", "plural": "die Onkel", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi tío ha prometido ayudarnos a pintar.", "noun": "el tío" } }
+    },
+    {
+      "id": "de-105",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Welches Getränk würden Sie zu diesem Essen empfehlen?",
+      "noun": { "article": "das", "singular": "Getränk", "plural": "die Getränke", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Qué bebida recomendaría con esta comida?", "noun": "la bebida" } }
+    },
+    {
+      "id": "de-106",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Wenn die Maschine komische Geräusche macht, sollten wir sie reparieren lassen.",
+      "noun": { "article": "die", "singular": "Maschine", "plural": "die Maschinen", "gender": "f" },
+      "translations": { "es": { "sentence": "Si la máquina hace ruidos raros, deberíamos llevarla a reparar.", "noun": "la máquina" } }
+    },
+    {
+      "id": "de-107",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Unter dem alten Baum kann man im Sommer wunderbar sitzen.",
+      "noun": { "article": "der", "singular": "Baum", "plural": "die Bäume", "gender": "m" },
+      "translations": { "es": { "sentence": "En verano se está de maravilla bajo el viejo árbol.", "noun": "el árbol" } }
+    },
+    {
+      "id": "de-108",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Aus einem zufälligen Treffen im Zug wurde eine lange Freundschaft.",
+      "noun": { "article": "die", "singular": "Freundschaft", "plural": "die Freundschaften", "gender": "f" },
+      "translations": { "es": { "sentence": "De un encuentro casual en el tren nació una larga amistad.", "noun": "la amistad" } }
+    },
+    {
+      "id": "de-109",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Am Meer haben wir jeden Morgen einen langen Spaziergang gemacht.",
+      "noun": { "article": "das", "singular": "Meer", "plural": "die Meere", "gender": "n" },
+      "translations": { "es": { "sentence": "Junto al mar dábamos un largo paseo todas las mañanas.", "noun": "el mar" } }
+    },
+    {
+      "id": "de-110",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Nach dem Unfall wurde er sofort ins Krankenhaus gebracht.",
+      "noun": { "article": "das", "singular": "Krankenhaus", "plural": "die Krankenhäuser", "gender": "n" },
+      "translations": { "es": { "sentence": "Después del accidente lo llevaron enseguida al hospital.", "noun": "el hospital", "note": "En Suiza y Austria se dice «das Spital»." } }
+    },
+    {
+      "id": "de-111",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Dieses Bild wurde vor über zweihundert Jahren gemalt.",
+      "noun": { "article": "das", "singular": "Bild", "plural": "die Bilder", "gender": "n" },
+      "translations": { "es": { "sentence": "Este cuadro se pintó hace más de doscientos años.", "noun": "el cuadro, la imagen" } }
+    },
+    {
+      "id": "de-112",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Das Geschäft schließt heute früher, weil morgen Feiertag ist.",
+      "noun": { "article": "das", "singular": "Geschäft", "plural": "die Geschäfte", "gender": "n" },
+      "translations": { "es": { "sentence": "La tienda cierra hoy antes porque mañana es festivo.", "noun": "la tienda", "note": "También significa «negocio»." } }
+    },
+    {
+      "id": "de-113",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Ich hatte das Gefühl, dass er mir nicht alles erzählte.",
+      "noun": { "article": "das", "singular": "Gefühl", "plural": "die Gefühle", "gender": "n" },
+      "translations": { "es": { "sentence": "Tenía la sensación de que no me lo contaba todo.", "noun": "la sensación, el sentimiento" } }
+    },
+    {
+      "id": "de-114",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Auf der Brücke blieben viele Leute stehen, um Fotos zu machen.",
+      "noun": { "article": "die", "singular": "Brücke", "plural": "die Brücken", "gender": "f" },
+      "translations": { "es": { "sentence": "Mucha gente se paraba en el puente para hacer fotos.", "noun": "el puente" } }
+    },
+    {
+      "id": "de-115",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Es ist schwer, eine Sprache nur aus Büchern zu lernen.",
+      "noun": { "article": "die", "singular": "Sprache", "plural": "die Sprachen", "gender": "f" },
+      "translations": { "es": { "sentence": "Es difícil aprender un idioma solo con libros.", "noun": "el idioma, la lengua" } }
+    },
+    {
+      "id": "de-116",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Weil der Aufzug kaputt war, mussten wir die Treppe nehmen.",
+      "noun": { "article": "die", "singular": "Treppe", "plural": "die Treppen", "gender": "f" },
+      "translations": { "es": { "sentence": "Como el ascensor estaba estropeado, tuvimos que subir por la escalera.", "noun": "la escalera" } }
+    },
+    {
+      "id": "de-117",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Sollen wir mit dem Fahrrad fahren oder zu Fuß gehen?",
+      "noun": { "article": "das", "singular": "Fahrrad", "plural": "die Fahrräder", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Vamos en bicicleta o a pie?", "noun": "la bicicleta", "note": "En Suiza se dice «das Velo»." } }
+    },
+    {
+      "id": "de-118",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Kennst du einen guten Witz, den ich weitererzählen kann?",
+      "noun": { "article": "der", "singular": "Witz", "plural": "die Witze", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Te sabes un buen chiste que pueda contar por ahí?", "noun": "el chiste" } }
+    },
+    {
+      "id": "de-119",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Die Zeitung berichtet ausführlich über den Streik der Busfahrer.",
+      "noun": { "article": "die", "singular": "Zeitung", "plural": "die Zeitungen", "gender": "f" },
+      "translations": { "es": { "sentence": "El periódico informa con detalle sobre la huelga de conductores de autobús.", "noun": "el periódico" } }
+    },
+    {
+      "id": "de-120",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Bei schlechtem Wetter lese ich am liebsten einen spannenden Roman.",
+      "noun": { "article": "der", "singular": "Roman", "plural": "die Romane", "gender": "m" },
+      "translations": { "es": { "sentence": "Cuando hace mal tiempo, lo que más me gusta es leer una novela emocionante.", "noun": "la novela" } }
+    },
+    {
+      "id": "de-121",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Auf dem Amt musste ich fast zwei Stunden warten.",
+      "noun": { "article": "das", "singular": "Amt", "plural": "die Ämter", "gender": "n" },
+      "translations": { "es": { "sentence": "En la oficina pública tuve que esperar casi dos horas.", "noun": "la oficina pública", "note": "También significa «cargo público»." } }
+    },
+    {
+      "id": "de-122",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Das Gehalt ist nicht hoch, aber die Arbeit macht Spaß.",
+      "noun": { "article": "das", "singular": "Gehalt", "plural": "die Gehälter", "gender": "n" },
+      "translations": { "es": { "sentence": "El sueldo no es alto, pero disfruto con el trabajo.", "noun": "el sueldo", "note": "«Der Gehalt», en masculino, es «el contenido» (por ejemplo, de azúcar)." } }
+    },
+    {
+      "id": "de-123",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Zu ihrem Geburtstag wünscht sie sich nur, dass alle kommen.",
+      "noun": { "article": "der", "singular": "Geburtstag", "plural": "die Geburtstage", "gender": "m" },
+      "translations": { "es": { "sentence": "Para su cumpleaños solo desea que vengan todos.", "noun": "el cumpleaños" } }
+    },
+    {
+      "id": "de-124",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Für den Salat brauchen wir noch Tomaten und eine Gurke.",
+      "noun": { "article": "der", "singular": "Salat", "plural": "die Salate", "gender": "m" },
+      "translations": { "es": { "sentence": "Para la ensalada todavía necesitamos tomates y un pepino.", "noun": "la ensalada", "note": "También significa «lechuga»." } }
+    },
+    {
+      "id": "de-125",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Speichere den Text lieber, bevor du das Programm schließt.",
+      "noun": { "article": "das", "singular": "Programm", "plural": "die Programme", "gender": "n" },
+      "translations": { "es": { "sentence": "Mejor guarda el texto antes de cerrar el programa.", "noun": "el programa" } }
+    },
+    {
+      "id": "de-126",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Wusstest du, dass dieses Tier über hundert Jahre alt werden kann?",
+      "noun": { "article": "das", "singular": "Tier", "plural": "die Tiere", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Sabías que este animal puede vivir más de cien años?", "noun": "el animal" } }
+    },
+    {
+      "id": "de-127",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Über dein Geschenk habe ich mich riesig gefreut.",
+      "noun": { "article": "das", "singular": "Geschenk", "plural": "die Geschenke", "gender": "n" },
+      "translations": { "es": { "sentence": "Tu regalo me ha hecho muchísima ilusión.", "noun": "el regalo" } }
+    },
+    {
+      "id": "de-128",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Ohne gültige Fahrkarte darf man nicht einsteigen.",
+      "noun": { "article": "die", "singular": "Fahrkarte", "plural": "die Fahrkarten", "gender": "f" },
+      "translations": { "es": { "sentence": "No se puede subir sin un billete válido.", "noun": "el billete", "note": "En Suiza se dice «das Billett»." } }
+    },
+    {
+      "id": "de-129",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Mehr Bewegung würde uns allen guttun.",
+      "noun": { "article": "die", "singular": "Bewegung", "plural": "die Bewegungen", "gender": "f" },
+      "translations": { "es": { "sentence": "A todos nos vendría bien movernos más.", "noun": "el movimiento, el ejercicio" } }
+    },
+    {
+      "id": "de-130",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Das Theater war bis auf den letzten Platz besetzt.",
+      "noun": { "article": "das", "singular": "Theater", "plural": "die Theater", "gender": "n" },
+      "translations": { "es": { "sentence": "El teatro estaba lleno hasta la última butaca.", "noun": "el teatro" } }
+    },
+    {
+      "id": "de-131",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Gibt es für Studierende einen Rabatt auf die Eintrittskarten?",
+      "noun": { "article": "der", "singular": "Rabatt", "plural": "die Rabatte", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Hay descuento para estudiantes en las entradas?", "noun": "el descuento" } }
+    },
+    {
+      "id": "de-132",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Meine größte Sorge ist, dass wir den Weg nicht finden.",
+      "noun": { "article": "die", "singular": "Sorge", "plural": "die Sorgen", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi mayor preocupación es que no encontremos el camino.", "noun": "la preocupación" } }
+    },
+    {
+      "id": "de-133",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Vom Turm aus sieht man die ganze Altstadt.",
+      "noun": { "article": "der", "singular": "Turm", "plural": "die Türme", "gender": "m" },
+      "translations": { "es": { "sentence": "Desde la torre se ve todo el casco antiguo.", "noun": "la torre" } }
+    },
+    {
+      "id": "de-134",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Wer die Aufgabe nicht versteht, kann jederzeit nachfragen.",
+      "noun": { "article": "die", "singular": "Aufgabe", "plural": "die Aufgaben", "gender": "f" },
+      "translations": { "es": { "sentence": "Quien no entienda el ejercicio puede preguntar en cualquier momento.", "noun": "la tarea, el ejercicio" } }
+    },
+    {
+      "id": "de-135",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Im Keller stehen noch Kisten, die wir nie ausgepackt haben.",
+      "noun": { "article": "der", "singular": "Keller", "plural": "die Keller", "gender": "m" },
+      "translations": { "es": { "sentence": "En el sótano todavía hay cajas que nunca hemos vaciado.", "noun": "el sótano" } }
+    },
+    {
+      "id": "de-136",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Vor dem Sport sollte man sich immer gut aufwärmen.",
+      "noun": { "article": "der", "singular": "Sport", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Antes de hacer deporte siempre conviene calentar bien.", "noun": "el deporte" } }
+    },
+    {
+      "id": "de-137",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Haben Sie einen Vorschlag, wie wir das Problem lösen könnten?",
+      "noun": { "article": "der", "singular": "Vorschlag", "plural": "die Vorschläge", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Tiene alguna propuesta sobre cómo podríamos resolver el problema?", "noun": "la propuesta" } }
+    },
+    {
+      "id": "de-138",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Viele junge Leute setzen sich für die Umwelt ein.",
+      "noun": { "article": "die", "singular": "Umwelt", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Muchos jóvenes se comprometen con el medio ambiente.", "noun": "el medio ambiente" } }
+    },
+    {
+      "id": "de-139",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Nach dem Kino sind wir noch etwas trinken gegangen.",
+      "noun": { "article": "das", "singular": "Kino", "plural": "die Kinos", "gender": "n" },
+      "translations": { "es": { "sentence": "Después del cine fuimos a tomar algo.", "noun": "el cine" } }
+    },
+    {
+      "id": "de-140",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Mein Pass läuft im Mai ab, deshalb brauche ich bald einen neuen.",
+      "noun": { "article": "der", "singular": "Pass", "plural": "die Pässe", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi pasaporte caduca en mayo, así que pronto necesitaré uno nuevo.", "noun": "el pasaporte" } }
+    },
+    {
+      "id": "de-141",
+      "level": "B1",
+      "topic": "work",
+      "sentence": "Das Team hat das Projekt zwei Wochen früher als geplant abgeschlossen.",
+      "noun": { "article": "das", "singular": "Projekt", "plural": "die Projekte", "gender": "n" },
+      "translations": { "es": { "sentence": "El equipo ha terminado el proyecto dos semanas antes de lo previsto.", "noun": "el proyecto" } }
+    },
+    {
+      "id": "de-142",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Jedes Kind lernt in seinem eigenen Tempo sprechen und laufen.",
+      "noun": { "article": "das", "singular": "Kind", "plural": "die Kinder", "gender": "n" },
+      "translations": { "es": { "sentence": "Cada niño aprende a hablar y a andar a su propio ritmo.", "noun": "el niño, la niña" } }
+    },
+    {
+      "id": "de-143",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Kannst du bitte die Flasche aufmachen und allen einschenken?",
+      "noun": { "article": "die", "singular": "Flasche", "plural": "die Flaschen", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Puedes abrir la botella y servir a todos, por favor?", "noun": "la botella" } }
+    },
+    {
+      "id": "de-144",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Auf meiner Tastatur funktionieren zwei Tasten nicht mehr.",
+      "noun": { "article": "die", "singular": "Tastatur", "plural": "die Tastaturen", "gender": "f" },
+      "translations": { "es": { "sentence": "En mi teclado ya no funcionan dos teclas.", "noun": "el teclado" } }
+    },
+    {
+      "id": "de-145",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Angeblich gibt es auf der Insel mehr Schafe als Einwohner.",
+      "noun": { "article": "die", "singular": "Insel", "plural": "die Inseln", "gender": "f" },
+      "translations": { "es": { "sentence": "Dicen que en la isla hay más ovejas que habitantes.", "noun": "la isla" } }
+    },
+    {
+      "id": "de-146",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Mein neuer Mitbewohner kocht am liebsten mitten in der Nacht.",
+      "noun": { "article": "der", "singular": "Mitbewohner", "plural": "die Mitbewohner", "gender": "m" },
+      "translations": { "es": { "sentence": "A mi nuevo compañero de piso le encanta cocinar en plena noche.", "noun": "el compañero de piso" } }
+    },
+    {
+      "id": "de-147",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Nachdem wir das Gepäck abgegeben hatten, gingen wir einen Kaffee trinken.",
+      "noun": { "article": "das", "singular": "Gepäck", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Después de dejar el equipaje, fuimos a tomar un café.", "noun": "el equipaje" } }
+    },
+    {
+      "id": "de-148",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Nehmen Sie die Tablette am besten nach dem Essen.",
+      "noun": { "article": "die", "singular": "Tablette", "plural": "die Tabletten", "gender": "f" },
+      "translations": { "es": { "sentence": "Lo mejor es que tome la pastilla después de comer.", "noun": "la pastilla", "note": "Una tableta electrónica es «das Tablet»." } }
+    },
+    {
+      "id": "de-149",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Die Ausstellung, von der du mir erzählt hast, war wirklich toll.",
+      "noun": { "article": "die", "singular": "Ausstellung", "plural": "die Ausstellungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La exposición de la que me hablaste era realmente estupenda.", "noun": "la exposición" } }
+    },
+    {
+      "id": "de-150",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Leider ist die Tasche, die ich bestellt habe, nie angekommen.",
+      "noun": { "article": "die", "singular": "Tasche", "plural": "die Taschen", "gender": "f" },
+      "translations": { "es": { "sentence": "Por desgracia, el bolso que pedí no llegó nunca.", "noun": "el bolso, la bolsa", "note": "También significa «bolsillo»." } }
+    },
+    {
+      "id": "de-151",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Er sagte kein Wort, aber die Enttäuschung war ihm anzusehen.",
+      "noun": { "article": "die", "singular": "Enttäuschung", "plural": "die Enttäuschungen", "gender": "f" },
+      "translations": { "es": { "sentence": "No dijo ni una palabra, pero se le notaba la decepción.", "noun": "la decepción" } }
+    },
+    {
+      "id": "de-152",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Wo früher eine Fabrik stand, liegt heute ein schöner Park.",
+      "noun": { "article": "der", "singular": "Park", "plural": "die Parks", "gender": "m" },
+      "translations": { "es": { "sentence": "Donde antes había una fábrica, hoy hay un bonito parque.", "noun": "el parque" } }
+    },
+    {
+      "id": "de-153",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "Neben dem Studium arbeitet sie zweimal pro Woche in einem Café.",
+      "noun": { "article": "das", "singular": "Studium", "plural": "die Studien", "gender": "n" },
+      "translations": { "es": { "sentence": "Además de estudiar en la universidad, trabaja dos veces por semana en un café.", "noun": "los estudios universitarios" } }
+    },
+    {
+      "id": "de-154",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Das Bett war so bequem, dass ich bis mittags geschlafen habe.",
+      "noun": { "article": "das", "singular": "Bett", "plural": "die Betten", "gender": "n" },
+      "translations": { "es": { "sentence": "La cama era tan cómoda que dormí hasta el mediodía.", "noun": "la cama" } }
+    },
+    {
+      "id": "de-155",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Trotz seiner Verletzung möchte er am Samstag mitspielen.",
+      "noun": { "article": "die", "singular": "Verletzung", "plural": "die Verletzungen", "gender": "f" },
+      "translations": { "es": { "sentence": "A pesar de su lesión, quiere jugar el sábado.", "noun": "la lesión" } }
+    },
+    {
+      "id": "de-156",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Könnten Sie mir bitte ein Beispiel dafür geben?",
+      "noun": { "article": "das", "singular": "Beispiel", "plural": "die Beispiele", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Podría darme un ejemplo, por favor?", "noun": "el ejemplo" } }
+    },
+    {
+      "id": "de-157",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Kein Mensch kann auf Dauer ganz allein leben.",
+      "noun": { "article": "der", "singular": "Mensch", "plural": "die Menschen", "gender": "m" },
+      "translations": { "es": { "sentence": "Ningún ser humano puede vivir siempre completamente solo.", "noun": "la persona, el ser humano" } }
+    },
+    {
+      "id": "de-158",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Mein neues Hobby kostet zum Glück fast nichts.",
+      "noun": { "article": "das", "singular": "Hobby", "plural": "die Hobbys", "gender": "n" },
+      "translations": { "es": { "sentence": "Por suerte, mi nueva afición no cuesta casi nada.", "noun": "la afición" } }
+    },
+    {
+      "id": "de-159",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Die Versicherung hat den Schaden innerhalb einer Woche bezahlt.",
+      "noun": { "article": "die", "singular": "Versicherung", "plural": "die Versicherungen", "gender": "f" },
+      "translations": { "es": { "sentence": "El seguro pagó los daños en una semana.", "noun": "el seguro" } }
+    },
+    {
+      "id": "de-160",
+      "level": "B1",
+      "topic": "family",
+      "sentence": "Nur an Feiertagen sitzt die ganze Familie an einem Tisch.",
+      "noun": { "article": "die", "singular": "Familie", "plural": "die Familien", "gender": "f" },
+      "translations": { "es": { "sentence": "Solo en los días de fiesta se sienta toda la familia a la misma mesa.", "noun": "la familia" } }
+    },
+    {
+      "id": "de-161",
+      "level": "B1",
+      "topic": "food",
+      "sentence": "Mit diesem Messer kann man nicht einmal eine Tomate schneiden.",
+      "noun": { "article": "das", "singular": "Messer", "plural": "die Messer", "gender": "n" },
+      "translations": { "es": { "sentence": "Con este cuchillo no se puede cortar ni un tomate.", "noun": "el cuchillo" } }
+    },
+    {
+      "id": "de-162",
+      "level": "B1",
+      "topic": "technology",
+      "sentence": "Um die App zu nutzen, muss man kein Konto anlegen.",
+      "noun": { "article": "das", "singular": "Konto", "plural": "die Konten", "gender": "n" },
+      "translations": { "es": { "sentence": "Para usar la aplicación no hace falta crear una cuenta.", "noun": "la cuenta (de usuario o bancaria)", "note": "La cuenta del restaurante es «die Rechnung»." } }
+    },
+    {
+      "id": "de-163",
+      "level": "B1",
+      "topic": "nature",
+      "sentence": "Der Sturm hat in der Nacht mehrere Bäume umgeworfen.",
+      "noun": { "article": "der", "singular": "Sturm", "plural": "die Stürme", "gender": "m" },
+      "translations": { "es": { "sentence": "El temporal derribó varios árboles durante la noche.", "noun": "la tormenta, el temporal" } }
+    },
+    {
+      "id": "de-164",
+      "level": "B1",
+      "topic": "relationships",
+      "sentence": "Nach dem Treffen haben wir uns noch lange unterhalten.",
+      "noun": { "article": "das", "singular": "Treffen", "plural": "die Treffen", "gender": "n" },
+      "translations": { "es": { "sentence": "Después del encuentro nos quedamos un buen rato charlando.", "noun": "el encuentro, la reunión" } }
+    },
+    {
+      "id": "de-165",
+      "level": "B1",
+      "topic": "travel",
+      "sentence": "Kurz vor der Grenze wurden alle Pässe kontrolliert.",
+      "noun": { "article": "die", "singular": "Grenze", "plural": "die Grenzen", "gender": "f" },
+      "translations": { "es": { "sentence": "Poco antes de la frontera controlaron todos los pasaportes.", "noun": "la frontera", "note": "También significa «límite»." } }
+    },
+    {
+      "id": "de-166",
+      "level": "B1",
+      "topic": "health",
+      "sentence": "Schwimmen soll besonders gut für den Rücken sein.",
+      "noun": { "article": "der", "singular": "Rücken", "plural": "die Rücken", "gender": "m" },
+      "translations": { "es": { "sentence": "Dicen que nadar es especialmente bueno para la espalda.", "noun": "la espalda" } }
+    },
+    {
+      "id": "de-167",
+      "level": "B1",
+      "topic": "culture",
+      "sentence": "Die Geschichte endet ganz anders, als man erwartet.",
+      "noun": { "article": "die", "singular": "Geschichte", "plural": "die Geschichten", "gender": "f" },
+      "translations": { "es": { "sentence": "La historia termina de forma muy distinta a lo que uno espera.", "noun": "la historia" } }
+    },
+    {
+      "id": "de-168",
+      "level": "B1",
+      "topic": "shopping",
+      "sentence": "Bevor du in den Supermarkt gehst, schreib bitte eine Liste.",
+      "noun": { "article": "der", "singular": "Supermarkt", "plural": "die Supermärkte", "gender": "m" },
+      "translations": { "es": { "sentence": "Antes de ir al supermercado, haz una lista, por favor.", "noun": "el supermercado" } }
+    },
+    {
+      "id": "de-169",
+      "level": "B1",
+      "topic": "feelings",
+      "sentence": "Erst nach einer Stunde hat sich seine Wut gelegt.",
+      "noun": { "article": "die", "singular": "Wut", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "No se le pasó la rabia hasta una hora después.", "noun": "la rabia" } }
+    },
+    {
+      "id": "de-170",
+      "level": "B1",
+      "topic": "city",
+      "sentence": "Der Autofahrer hat nicht gemerkt, dass die Ampel rot war.",
+      "noun": { "article": "die", "singular": "Ampel", "plural": "die Ampeln", "gender": "f" },
+      "translations": { "es": { "sentence": "El conductor no se dio cuenta de que el semáforo estaba en rojo.", "noun": "el semáforo" } }
+    },
+    {
+      "id": "de-171",
+      "level": "B1",
+      "topic": "education",
+      "sentence": "In der Bibliothek kann ich mich besser konzentrieren als zu Hause.",
+      "noun": { "article": "die", "singular": "Bibliothek", "plural": "die Bibliotheken", "gender": "f" },
+      "translations": { "es": { "sentence": "En la biblioteca me concentro mejor que en casa.", "noun": "la biblioteca" } }
+    },
+    {
+      "id": "de-172",
+      "level": "B1",
+      "topic": "home",
+      "sentence": "Wir mussten den Schrank zerlegen, weil er nicht durch die Tür passte.",
+      "noun": { "article": "der", "singular": "Schrank", "plural": "die Schränke", "gender": "m" },
+      "translations": { "es": { "sentence": "Tuvimos que desmontar el armario porque no cabía por la puerta.", "noun": "el armario" } }
+    },
+    {
+      "id": "de-173",
+      "level": "B1",
+      "topic": "sport",
+      "sentence": "Im Schwimmbad war so viel los, dass wir wieder gegangen sind.",
+      "noun": { "article": "das", "singular": "Schwimmbad", "plural": "die Schwimmbäder", "gender": "n" },
+      "translations": { "es": { "sentence": "Había tanta gente en la piscina que nos volvimos a ir.", "noun": "la piscina" } }
+    },
+    {
+      "id": "de-174",
+      "level": "B1",
+      "topic": "conversation",
+      "sentence": "Lass uns lieber über ein anderes Thema sprechen.",
+      "noun": { "article": "das", "singular": "Thema", "plural": "die Themen", "gender": "n" },
+      "translations": { "es": { "sentence": "Mejor hablemos de otro tema.", "noun": "el tema" } }
+    },
+    {
+      "id": "de-175",
+      "level": "B1",
+      "topic": "society",
+      "sentence": "Auf dem Land ist das Leben ruhiger, aber nicht unbedingt einfacher.",
+      "noun": { "article": "das", "singular": "Leben", "plural": "die Leben", "gender": "n" },
+      "translations": { "es": { "sentence": "En el campo la vida es más tranquila, pero no necesariamente más fácil.", "noun": "la vida" } }
+    },
+    {
+      "id": "de-176",
+      "level": "B1",
+      "topic": "leisure",
+      "sentence": "Stell dir vor, auf der Party habe ich deinen alten Lehrer getroffen!",
+      "noun": { "article": "die", "singular": "Party", "plural": "die Partys", "gender": "f" },
+      "translations": { "es": { "sentence": "Imagínate, ¡en la fiesta me encontré con tu antiguo profesor!", "noun": "la fiesta" } }
+    },
+    {
+      "id": "de-177",
+      "level": "B1",
+      "topic": "paperwork",
+      "sentence": "Die Frist endet am Freitag, also sollten wir uns beeilen.",
+      "noun": { "article": "die", "singular": "Frist", "plural": "die Fristen", "gender": "f" },
+      "translations": { "es": { "sentence": "El plazo termina el viernes, así que deberíamos darnos prisa.", "noun": "el plazo" } }
+    },
+    {
+      "id": "de-178",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "Bei der Erziehung ihrer Kinder sind sich die beiden meistens einig.",
+      "noun": { "article": "die", "singular": "Erziehung", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "En la educación de sus hijos, los dos suelen estar de acuerdo.", "noun": "la educación, la crianza", "note": "La formación académica es «die Bildung»." } }
+    },
+    {
+      "id": "de-179",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Achten Sie bei der Zubereitung darauf, dass die Soße nicht kocht.",
+      "noun": { "article": "die", "singular": "Zubereitung", "plural": "die Zubereitungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Durante la preparación, procure que la salsa no hierva.", "noun": "la preparación (de comida)" } }
+    },
+    {
+      "id": "de-180",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Diese Erfindung hat den Alltag von Millionen Menschen verändert.",
+      "noun": { "article": "die", "singular": "Erfindung", "plural": "die Erfindungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Este invento ha cambiado la vida cotidiana de millones de personas.", "noun": "el invento" } }
+    },
+    {
+      "id": "de-181",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "Der Klimawandel führt dazu, dass viele Gletscher schmelzen.",
+      "noun": { "article": "der", "singular": "Klimawandel", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "El cambio climático hace que se derritan muchos glaciares.", "noun": "el cambio climático" } }
+    },
+    {
+      "id": "de-182",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Ohne gegenseitigen Respekt hält keine Beziehung lange.",
+      "noun": { "article": "die", "singular": "Beziehung", "plural": "die Beziehungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Sin respeto mutuo, ninguna relación dura mucho.", "noun": "la relación" } }
+    },
+    {
+      "id": "de-183",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Wer die Landschaft genießen möchte, sollte mit der Bahn fahren.",
+      "noun": { "article": "die", "singular": "Landschaft", "plural": "die Landschaften", "gender": "f" },
+      "translations": { "es": { "sentence": "Quien quiera disfrutar del paisaje debería ir en tren.", "noun": "el paisaje" } }
+    },
+    {
+      "id": "de-184",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Die Behandlung hat besser gewirkt, als die Ärzte erwartet hatten.",
+      "noun": { "article": "die", "singular": "Behandlung", "plural": "die Behandlungen", "gender": "f" },
+      "translations": { "es": { "sentence": "El tratamiento ha funcionado mejor de lo que esperaban los médicos.", "noun": "el tratamiento" } }
+    },
+    {
+      "id": "de-185",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "Das Werk wurde erst nach dem Tod der Künstlerin berühmt.",
+      "noun": { "article": "das", "singular": "Werk", "plural": "die Werke", "gender": "n" },
+      "translations": { "es": { "sentence": "La obra no se hizo famosa hasta después de la muerte de la artista.", "noun": "la obra", "note": "También significa «fábrica»." } }
+    },
+    {
+      "id": "de-186",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Die Nachfrage nach gebrauchten Möbeln ist stark gestiegen.",
+      "noun": { "article": "die", "singular": "Nachfrage", "plural": "die Nachfragen", "gender": "f" },
+      "translations": { "es": { "sentence": "La demanda de muebles de segunda mano ha aumentado mucho.", "noun": "la demanda" } }
+    },
+    {
+      "id": "de-187",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Sie konnte ihre Neugier nicht verbergen und öffnete den Brief sofort.",
+      "noun": { "article": "die", "singular": "Neugier", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "No pudo ocultar su curiosidad y abrió la carta al instante.", "noun": "la curiosidad" } }
+    },
+    {
+      "id": "de-188",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "Der Lärm von der Baustelle ließ uns kaum schlafen.",
+      "noun": { "article": "der", "singular": "Lärm", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "El ruido de la obra apenas nos dejaba dormir.", "noun": "el ruido" } }
+    },
+    {
+      "id": "de-189",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Wissen, das man sich selbst erarbeitet, vergisst man nicht so schnell.",
+      "noun": { "article": "das", "singular": "Wissen", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "El conocimiento que uno adquiere por su cuenta no se olvida tan rápido.", "noun": "el conocimiento, el saber" } }
+    },
+    {
+      "id": "de-190",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Die Vermieterin erklärte sich bereit, die Fenster austauschen zu lassen.",
+      "noun": { "article": "die", "singular": "Vermieterin", "plural": "die Vermieterinnen", "gender": "f" },
+      "translations": { "es": { "sentence": "La casera accedió a cambiar las ventanas.", "noun": "la casera, la arrendadora" } }
+    },
+    {
+      "id": "de-191",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Für diesen Sieg hat das ganze Team hart gearbeitet.",
+      "noun": { "article": "der", "singular": "Sieg", "plural": "die Siege", "gender": "m" },
+      "translations": { "es": { "sentence": "Todo el equipo ha trabajado duro para lograr esta victoria.", "noun": "la victoria" } }
+    },
+    {
+      "id": "de-192",
+      "level": "B2",
+      "topic": "conversation",
+      "sentence": "Ich verstehe Ihren Standpunkt, sehe die Sache aber anders.",
+      "noun": { "article": "der", "singular": "Standpunkt", "plural": "die Standpunkte", "gender": "m" },
+      "translations": { "es": { "sentence": "Entiendo su punto de vista, pero yo veo el asunto de otra manera.", "noun": "el punto de vista" } }
+    },
+    {
+      "id": "de-193",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "Wegen der hohen Energiepreise steht die Regierung unter Druck.",
+      "noun": { "article": "die", "singular": "Regierung", "plural": "die Regierungen", "gender": "f" },
+      "translations": { "es": { "sentence": "El Gobierno está bajo presión por los altos precios de la energía.", "noun": "el Gobierno" } }
+    },
+    {
+      "id": "de-194",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "Hätte ich mehr Geduld, würde ich ein Instrument lernen.",
+      "noun": { "article": "das", "singular": "Instrument", "plural": "die Instrumente", "gender": "n" },
+      "translations": { "es": { "sentence": "Si tuviera más paciencia, aprendería a tocar un instrumento.", "noun": "el instrumento" } }
+    },
+    {
+      "id": "de-195",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "Gegen den Bescheid können Sie innerhalb eines Monats Widerspruch einlegen.",
+      "noun": { "article": "der", "singular": "Bescheid", "plural": "die Bescheide", "gender": "m" },
+      "translations": { "es": { "sentence": "Puede recurrir la resolución en el plazo de un mes.", "noun": "la resolución, la notificación oficial", "note": "«Bescheid sagen» significa «avisar»." } }
+    },
+    {
+      "id": "de-196",
+      "level": "B2",
+      "topic": "work",
+      "sentence": "Auf ihre Bewerbung hat sie schon nach wenigen Tagen eine Zusage bekommen.",
+      "noun": { "article": "die", "singular": "Bewerbung", "plural": "die Bewerbungen", "gender": "f" },
+      "translations": { "es": { "sentence": "A los pocos días ya recibió una respuesta positiva a su candidatura.", "noun": "la candidatura, la solicitud de empleo" } }
+    },
+    {
+      "id": "de-197",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "Um das Erbe gab es unter den Geschwistern keinen Streit.",
+      "noun": { "article": "das", "singular": "Erbe", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Los hermanos no discutieron por la herencia.", "noun": "la herencia", "note": "«Der Erbe», en masculino, es «el heredero»." } }
+    },
+    {
+      "id": "de-198",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Dem Nachtisch konnte ich trotz aller guten Vorsätze nicht widerstehen.",
+      "noun": { "article": "der", "singular": "Nachtisch", "plural": "die Nachtische", "gender": "m" },
+      "translations": { "es": { "sentence": "No pude resistirme al postre, a pesar de todos mis buenos propósitos.", "noun": "el postre" } }
+    },
+    {
+      "id": "de-199",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Der Speicher ist voll, sodass man keine Fotos mehr aufnehmen kann.",
+      "noun": { "article": "der", "singular": "Speicher", "plural": "die Speicher", "gender": "m" },
+      "translations": { "es": { "sentence": "La memoria está llena, así que ya no se pueden hacer más fotos.", "noun": "la memoria, el almacenamiento", "note": "En algunas regiones también es «el desván»." } }
+    },
+    {
+      "id": "de-200",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "Nach wochenlanger Dürre ist endlich Regen gefallen.",
+      "noun": { "article": "die", "singular": "Dürre", "plural": "die Dürren", "gender": "f" },
+      "translations": { "es": { "sentence": "Tras semanas de sequía, por fin ha llovido.", "noun": "la sequía" } }
+    },
+    {
+      "id": "de-201",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Für seine schwierige Lage habe ich vollstes Verständnis.",
+      "noun": { "article": "das", "singular": "Verständnis", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Comprendo perfectamente su difícil situación.", "noun": "la comprensión" } }
+    },
+    {
+      "id": "de-202",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Abseits der großen Straßen haben wir eine einsame Bucht entdeckt.",
+      "noun": { "article": "die", "singular": "Bucht", "plural": "die Buchten", "gender": "f" },
+      "translations": { "es": { "sentence": "Lejos de las grandes carreteras descubrimos una cala solitaria.", "noun": "la bahía, la cala" } }
+    },
+    {
+      "id": "de-203",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Gegen diese Krankheit gibt es inzwischen eine wirksame Impfung.",
+      "noun": { "article": "die", "singular": "Impfung", "plural": "die Impfungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Ya existe una vacuna eficaz contra esta enfermedad.", "noun": "la vacuna, la vacunación" } }
+    },
+    {
+      "id": "de-204",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "Die Handlung spielt in einem Dorf, das von der Außenwelt abgeschnitten ist.",
+      "noun": { "article": "die", "singular": "Handlung", "plural": "die Handlungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La trama se desarrolla en un pueblo aislado del mundo exterior.", "noun": "la trama, el argumento", "note": "También significa «acción» o «acto»." } }
+    },
+    {
+      "id": "de-205",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Da die Garantie abgelaufen ist, müssen wir die Reparatur selbst bezahlen.",
+      "noun": { "article": "die", "singular": "Garantie", "plural": "die Garantien", "gender": "f" },
+      "translations": { "es": { "sentence": "Como la garantía ha vencido, tenemos que pagar nosotros la reparación.", "noun": "la garantía" } }
+    },
+    {
+      "id": "de-206",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Aus Verzweiflung rief sie mitten in der Nacht bei uns an.",
+      "noun": { "article": "die", "singular": "Verzweiflung", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Desesperada, nos llamó en plena noche.", "noun": "la desesperación" } }
+    },
+    {
+      "id": "de-207",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "In den letzten Jahren hat sich das Viertel stark verändert.",
+      "noun": { "article": "das", "singular": "Viertel", "plural": "die Viertel", "gender": "n" },
+      "translations": { "es": { "sentence": "El barrio ha cambiado mucho en los últimos años.", "noun": "el barrio", "note": "También significa «cuarto», como en «Viertel nach drei»." } }
+    },
+    {
+      "id": "de-208",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Ohne das Stipendium hätte er sich das Studium nicht leisten können.",
+      "noun": { "article": "das", "singular": "Stipendium", "plural": "die Stipendien", "gender": "n" },
+      "translations": { "es": { "sentence": "Sin la beca no se habría podido permitir la carrera.", "noun": "la beca" } }
+    },
+    {
+      "id": "de-209",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Die Einrichtung ist schlicht, wirkt aber trotzdem gemütlich.",
+      "noun": { "article": "die", "singular": "Einrichtung", "plural": "die Einrichtungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La decoración es sencilla, pero aun así resulta acogedora.", "noun": "el mobiliario, la decoración", "note": "También significa «institución» o «centro»." } }
+    },
+    {
+      "id": "de-210",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Kurz vor dem Wettkampf war ihr vor Nervosität ganz schlecht.",
+      "noun": { "article": "der", "singular": "Wettkampf", "plural": "die Wettkämpfe", "gender": "m" },
+      "translations": { "es": { "sentence": "Justo antes de la competición tenía el estómago revuelto de los nervios.", "noun": "la competición" } }
+    },
+    {
+      "id": "de-211",
+      "level": "B2",
+      "topic": "conversation",
+      "sentence": "Sein Argument klang überzeugend, beruhte jedoch auf falschen Zahlen.",
+      "noun": { "article": "das", "singular": "Argument", "plural": "die Argumente", "gender": "n" },
+      "translations": { "es": { "sentence": "Su argumento sonaba convincente, pero se basaba en cifras falsas.", "noun": "el argumento (razón)", "note": "El argumento de una película es «die Handlung»." } }
+    },
+    {
+      "id": "de-212",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "In einer Demokratie muss man auch andere Meinungen aushalten können.",
+      "noun": { "article": "die", "singular": "Demokratie", "plural": "die Demokratien", "gender": "f" },
+      "translations": { "es": { "sentence": "En una democracia también hay que saber tolerar otras opiniones.", "noun": "la democracia" } }
+    },
+    {
+      "id": "de-213",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "Zur Entspannung löst sie jeden Abend ein Kreuzworträtsel.",
+      "noun": { "article": "die", "singular": "Entspannung", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Para relajarse, hace un crucigrama todas las noches.", "noun": "la relajación" } }
+    },
+    {
+      "id": "de-214",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "Bevor mit dem Umbau begonnen wird, muss die Genehmigung vorliegen.",
+      "noun": { "article": "die", "singular": "Genehmigung", "plural": "die Genehmigungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Antes de empezar la reforma, hay que tener el permiso.", "noun": "el permiso, la autorización" } }
+    },
+    {
+      "id": "de-215",
+      "level": "B2",
+      "topic": "work",
+      "sentence": "Nach der Kündigung nahm er sich erst einmal Zeit zum Nachdenken.",
+      "noun": { "article": "die", "singular": "Kündigung", "plural": "die Kündigungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Tras el despido, primero se tomó un tiempo para pensar.", "noun": "el despido", "note": "Sirve también para la dimisión y para rescindir un contrato." } }
+    },
+    {
+      "id": "de-216",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "Zu ihrem achtzigsten Geburtstag kam die ganze Verwandtschaft zusammen.",
+      "noun": { "article": "die", "singular": "Verwandtschaft", "plural": "die Verwandtschaften", "gender": "f" },
+      "translations": { "es": { "sentence": "Toda la parentela se reunió para celebrar sus ochenta años.", "noun": "la parentela, los parientes" } }
+    },
+    {
+      "id": "de-217",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Erst durch dieses Gewürz bekommt die Suppe ihren besonderen Geschmack.",
+      "noun": { "article": "das", "singular": "Gewürz", "plural": "die Gewürze", "gender": "n" },
+      "translations": { "es": { "sentence": "Es esta especia la que le da a la sopa su sabor especial.", "noun": "la especia" } }
+    },
+    {
+      "id": "de-218",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Sie entwickeln einen Roboter, der älteren Menschen im Alltag helfen soll.",
+      "noun": { "article": "der", "singular": "Roboter", "plural": "die Roboter", "gender": "m" },
+      "translations": { "es": { "sentence": "Están desarrollando un robot para ayudar a las personas mayores en su día a día.", "noun": "el robot" } }
+    },
+    {
+      "id": "de-219",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "Wegen des späten Frosts fiel die Ernte schlechter aus als sonst.",
+      "noun": { "article": "die", "singular": "Ernte", "plural": "die Ernten", "gender": "f" },
+      "translations": { "es": { "sentence": "Por las heladas tardías, la cosecha fue peor que de costumbre.", "noun": "la cosecha" } }
+    },
+    {
+      "id": "de-220",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Aus Rücksicht auf die Nachbarn haben wir die Musik leiser gestellt.",
+      "noun": { "article": "die", "singular": "Rücksicht", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Por consideración hacia los vecinos, bajamos la música.", "noun": "la consideración, el respeto" } }
+    },
+    {
+      "id": "de-221",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Entlang der Küste führt ein schmaler Pfad bis zum Leuchtturm.",
+      "noun": { "article": "die", "singular": "Küste", "plural": "die Küsten", "gender": "f" },
+      "translations": { "es": { "sentence": "Un sendero estrecho lleva por la costa hasta el faro.", "noun": "la costa" } }
+    },
+    {
+      "id": "de-222",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Die Ursache der Beschwerden konnte bisher nicht gefunden werden.",
+      "noun": { "article": "die", "singular": "Ursache", "plural": "die Ursachen", "gender": "f" },
+      "translations": { "es": { "sentence": "Hasta ahora no se ha podido encontrar la causa de las molestias.", "noun": "la causa", "note": "«Keine Ursache!» significa «¡No hay de qué!»." } }
+    },
+    {
+      "id": "de-223",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "Auf diese Rolle hat sich die Schauspielerin monatelang vorbereitet.",
+      "noun": { "article": "die", "singular": "Rolle", "plural": "die Rollen", "gender": "f" },
+      "translations": { "es": { "sentence": "La actriz se preparó durante meses para este papel.", "noun": "el papel (de un actor o actriz)" } }
+    },
+    {
+      "id": "de-224",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Als Verbraucher sollte man das Kleingedruckte immer genau lesen.",
+      "noun": { "article": "der", "singular": "Verbraucher", "plural": "die Verbraucher", "gender": "m" },
+      "translations": { "es": { "sentence": "Como consumidor, conviene leer siempre con atención la letra pequeña.", "noun": "el consumidor" } }
+    },
+    {
+      "id": "de-225",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Mit großer Erleichterung las sie, dass alle gesund angekommen waren.",
+      "noun": { "article": "die", "singular": "Erleichterung", "plural": "die Erleichterungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Leyó con gran alivio que todos habían llegado sanos y salvos.", "noun": "el alivio" } }
+    },
+    {
+      "id": "de-226",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "Seit der neuen Regelung hat der Verkehr im Zentrum deutlich abgenommen.",
+      "noun": { "article": "der", "singular": "Verkehr", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Desde la nueva normativa, el tráfico en el centro ha disminuido claramente.", "noun": "el tráfico" } }
+    },
+    {
+      "id": "de-227",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Die Forschung zeigt, dass ausreichend Schlaf das Lernen erleichtert.",
+      "noun": { "article": "die", "singular": "Forschung", "plural": "die Forschungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La investigación demuestra que dormir lo suficiente facilita el aprendizaje.", "noun": "la investigación" } }
+    },
+    {
+      "id": "de-228",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Seit der Renovierung ist das Treppenhaus kaum wiederzuerkennen.",
+      "noun": { "article": "die", "singular": "Renovierung", "plural": "die Renovierungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Desde la reforma, el portal y la escalera están irreconocibles.", "noun": "la reforma, la renovación" } }
+    },
+    {
+      "id": "de-229",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Ohne Ausdauer hilft einem auch das größte Talent nicht weiter.",
+      "noun": { "article": "die", "singular": "Ausdauer", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Sin constancia, ni el mayor talento sirve de mucho.", "noun": "la resistencia, la constancia" } }
+    },
+    {
+      "id": "de-230",
+      "level": "B2",
+      "topic": "conversation",
+      "sentence": "Auf diese Bemerkung wusste ich nichts zu erwidern.",
+      "noun": { "article": "die", "singular": "Bemerkung", "plural": "die Bemerkungen", "gender": "f" },
+      "translations": { "es": { "sentence": "No supe qué contestar a ese comentario.", "noun": "el comentario, la observación" } }
+    },
+    {
+      "id": "de-231",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "Die Bevölkerung wurde aufgefordert, sparsam mit Wasser umzugehen.",
+      "noun": { "article": "die", "singular": "Bevölkerung", "plural": "die Bevölkerungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Se pidió a la población que hiciera un uso moderado del agua.", "noun": "la población" } }
+    },
+    {
+      "id": "de-232",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "Nach der Wanderung taten uns die Beine weh, aber wir waren glücklich.",
+      "noun": { "article": "die", "singular": "Wanderung", "plural": "die Wanderungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Después de la caminata nos dolían las piernas, pero estábamos felices.", "noun": "la caminata, la excursión a pie" } }
+    },
+    {
+      "id": "de-233",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "Reichen Sie bitte eine beglaubigte Kopie der Urkunde ein.",
+      "noun": { "article": "die", "singular": "Urkunde", "plural": "die Urkunden", "gender": "f" },
+      "translations": { "es": { "sentence": "Presente una copia compulsada del certificado, por favor.", "noun": "el certificado, el documento oficial" } }
+    },
+    {
+      "id": "de-234",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "Er bereut, dass er den Kontakt zu seinem Vater abgebrochen hat.",
+      "noun": { "article": "der", "singular": "Kontakt", "plural": "die Kontakte", "gender": "m" },
+      "translations": { "es": { "sentence": "Se arrepiente de haber roto el contacto con su padre.", "noun": "el contacto" } }
+    },
+    {
+      "id": "de-235",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Kein Lebensmittel sollte im Müll landen, nur weil es nicht perfekt aussieht.",
+      "noun": { "article": "das", "singular": "Lebensmittel", "plural": "die Lebensmittel", "gender": "n" },
+      "translations": { "es": { "sentence": "Ningún alimento debería acabar en la basura solo por no tener un aspecto perfecto.", "noun": "el alimento", "note": "Se usa sobre todo en plural." } }
+    },
+    {
+      "id": "de-236",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Bei der Entwicklung der App wurden die Nutzer früh einbezogen.",
+      "noun": { "article": "die", "singular": "Entwicklung", "plural": "die Entwicklungen", "gender": "f" },
+      "translations": { "es": { "sentence": "En el desarrollo de la aplicación se contó desde muy pronto con los usuarios.", "noun": "el desarrollo" } }
+    },
+    {
+      "id": "de-237",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "Das Gebiet steht unter Naturschutz und darf nicht betreten werden.",
+      "noun": { "article": "das", "singular": "Gebiet", "plural": "die Gebiete", "gender": "n" },
+      "translations": { "es": { "sentence": "La zona es un espacio natural protegido y está prohibido entrar.", "noun": "la zona, el territorio" } }
+    },
+    {
+      "id": "de-238",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Statt den Konflikt zu lösen, gingen sie sich monatelang aus dem Weg.",
+      "noun": { "article": "der", "singular": "Konflikt", "plural": "die Konflikte", "gender": "m" },
+      "translations": { "es": { "sentence": "En vez de resolver el conflicto, se evitaron durante meses.", "noun": "el conflicto" } }
+    },
+    {
+      "id": "de-239",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Der Aufenthalt in den Bergen hat uns allen gutgetan.",
+      "noun": { "article": "der", "singular": "Aufenthalt", "plural": "die Aufenthalte", "gender": "m" },
+      "translations": { "es": { "sentence": "La estancia en la montaña nos ha sentado bien a todos.", "noun": "la estancia" } }
+    },
+    {
+      "id": "de-240",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Als häufigste Nebenwirkung dieses Medikaments gilt starke Müdigkeit.",
+      "noun": { "article": "die", "singular": "Nebenwirkung", "plural": "die Nebenwirkungen", "gender": "f" },
+      "translations": { "es": { "sentence": "El efecto secundario más frecuente de este medicamento es un gran cansancio.", "noun": "el efecto secundario" } }
+    },
+    {
+      "id": "de-241",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "Das Publikum war so begeistert, dass es minutenlang klatschte.",
+      "noun": { "article": "das", "singular": "Publikum", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "El público estaba tan entusiasmado que aplaudió durante varios minutos.", "noun": "el público" } }
+    },
+    {
+      "id": "de-242",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Bei so einer großen Auswahl fällt es mir schwer, mich zu entscheiden.",
+      "noun": { "article": "die", "singular": "Auswahl", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Con tanta variedad me cuesta decidirme.", "noun": "la selección, la variedad" } }
+    },
+    {
+      "id": "de-243",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Aus Eifersucht hat er heimlich ihre Nachrichten gelesen.",
+      "noun": { "article": "die", "singular": "Eifersucht", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Por celos, leyó a escondidas los mensajes de ella.", "noun": "los celos" } }
+    },
+    {
+      "id": "de-244",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "Das Gebäude wurde abgerissen, obwohl viele dagegen protestiert hatten.",
+      "noun": { "article": "das", "singular": "Gebäude", "plural": "die Gebäude", "gender": "n" },
+      "translations": { "es": { "sentence": "El edificio fue derribado, aunque mucha gente había protestado.", "noun": "el edificio" } }
+    },
+    {
+      "id": "de-245",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Nach dem Abschluss wollen viele erst einmal die Welt sehen.",
+      "noun": { "article": "der", "singular": "Abschluss", "plural": "die Abschlüsse", "gender": "m" },
+      "translations": { "es": { "sentence": "Después de graduarse, muchos quieren ver mundo antes de nada.", "noun": "el título, la graduación", "note": "También significa «cierre» o «conclusión»." } }
+    },
+    {
+      "id": "de-246",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Im Haushalt übernehmen die Kinder jetzt auch kleinere Aufgaben.",
+      "noun": { "article": "der", "singular": "Haushalt", "plural": "die Haushalte", "gender": "m" },
+      "translations": { "es": { "sentence": "Ahora los niños también se encargan de pequeñas tareas de la casa.", "noun": "las tareas domésticas, el hogar", "note": "En política significa «presupuesto público»." } }
+    },
+    {
+      "id": "de-247",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Der Gegner war stärker, als wir angenommen hatten.",
+      "noun": { "article": "der", "singular": "Gegner", "plural": "die Gegner", "gender": "m" },
+      "translations": { "es": { "sentence": "El rival era más fuerte de lo que habíamos supuesto.", "noun": "el rival, el adversario" } }
+    },
+    {
+      "id": "de-248",
+      "level": "B2",
+      "topic": "conversation",
+      "sentence": "Falls jemand einen Einwand hat, sollten wir jetzt darüber sprechen.",
+      "noun": { "article": "der", "singular": "Einwand", "plural": "die Einwände", "gender": "m" },
+      "translations": { "es": { "sentence": "Si alguien tiene alguna objeción, deberíamos hablarlo ahora.", "noun": "la objeción" } }
+    },
+    {
+      "id": "de-249",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "Die wachsende Armut ist ein Problem, das uns alle angeht.",
+      "noun": { "article": "die", "singular": "Armut", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "La pobreza creciente es un problema que nos concierne a todos.", "noun": "la pobreza" } }
+    },
+    {
+      "id": "de-250",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "An seiner Sammlung arbeitet er schon seit über zwanzig Jahren.",
+      "noun": { "article": "die", "singular": "Sammlung", "plural": "die Sammlungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Lleva ya más de veinte años trabajando en su colección.", "noun": "la colección" } }
+    },
+    {
+      "id": "de-251",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "In Ihren Unterlagen fehlt noch der Nachweis über Ihr Einkommen.",
+      "noun": { "article": "der", "singular": "Nachweis", "plural": "die Nachweise", "gender": "m" },
+      "translations": { "es": { "sentence": "En su documentación falta todavía el justificante de ingresos.", "noun": "el justificante" } }
+    },
+    {
+      "id": "de-252",
+      "level": "B2",
+      "topic": "work",
+      "sentence": "Sie trägt die Verantwortung dafür, dass alles pünktlich fertig wird.",
+      "noun": { "article": "die", "singular": "Verantwortung", "plural": "die Verantwortungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Es la responsable de que todo esté listo a tiempo.", "noun": "la responsabilidad" } }
+    },
+    {
+      "id": "de-253",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "An ihre Kindheit auf dem Bauernhof denkt sie gern zurück.",
+      "noun": { "article": "die", "singular": "Kindheit", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Recuerda con cariño su infancia en la granja.", "noun": "la infancia" } }
+    },
+    {
+      "id": "de-254",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Eine ausgewogene Ernährung bringt mehr als jede Diät.",
+      "noun": { "article": "die", "singular": "Ernährung", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Una alimentación equilibrada da mejores resultados que cualquier dieta.", "noun": "la alimentación" } }
+    },
+    {
+      "id": "de-255",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Die Anwendung wurde so gestaltet, dass auch Anfänger damit zurechtkommen.",
+      "noun": { "article": "die", "singular": "Anwendung", "plural": "die Anwendungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La aplicación se ha diseñado para que también los principiantes se manejen con ella.", "noun": "la aplicación (término formal)", "note": "También significa «uso» (por ejemplo, de una crema)." } }
+    },
+    {
+      "id": "de-256",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "Diese Pflanze wächst auch dort, wo kaum Licht hinkommt.",
+      "noun": { "article": "die", "singular": "Pflanze", "plural": "die Pflanzen", "gender": "f" },
+      "translations": { "es": { "sentence": "Esta planta crece incluso donde apenas llega la luz.", "noun": "la planta" } }
+    },
+    {
+      "id": "de-257",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Auch nach der Trennung sind die beiden gute Freunde geblieben.",
+      "noun": { "article": "die", "singular": "Trennung", "plural": "die Trennungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Los dos han seguido siendo buenos amigos incluso después de la separación.", "noun": "la separación, la ruptura" } }
+    },
+    {
+      "id": "de-258",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Auf dem Rückweg gerieten wir in einen kilometerlangen Stau.",
+      "noun": { "article": "der", "singular": "Stau", "plural": "die Staus", "gender": "m" },
+      "translations": { "es": { "sentence": "En el camino de vuelta nos encontramos con un atasco kilométrico.", "noun": "el atasco" } }
+    },
+    {
+      "id": "de-259",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Unter ständiger Belastung leidet irgendwann auch der Körper.",
+      "noun": { "article": "die", "singular": "Belastung", "plural": "die Belastungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Con una sobrecarga constante, tarde o temprano también sufre el cuerpo.", "noun": "la carga, el estrés" } }
+    },
+    {
+      "id": "de-260",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "In manchen Dörfern wird dieser Brauch bis heute gepflegt.",
+      "noun": { "article": "der", "singular": "Brauch", "plural": "die Bräuche", "gender": "m" },
+      "translations": { "es": { "sentence": "En algunos pueblos, esta costumbre se mantiene hasta hoy.", "noun": "la costumbre, la tradición" } }
+    },
+    {
+      "id": "de-261",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Auf meine Beschwerde hin wurde mir der volle Betrag erstattet.",
+      "noun": { "article": "die", "singular": "Beschwerde", "plural": "die Beschwerden", "gender": "f" },
+      "translations": { "es": { "sentence": "Tras mi reclamación, me devolvieron el importe íntegro.", "noun": "la queja, la reclamación", "note": "En plural también significa «molestias» de salud." } }
+    },
+    {
+      "id": "de-262",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Zu meiner Überraschung hat sich niemand über das Wetter beklagt.",
+      "noun": { "article": "die", "singular": "Überraschung", "plural": "die Überraschungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Para mi sorpresa, nadie se quejó del tiempo.", "noun": "la sorpresa" } }
+    },
+    {
+      "id": "de-263",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "Viele Familien ziehen an den Stadtrand, weil sie sich das Zentrum nicht leisten können.",
+      "noun": { "article": "der", "singular": "Stadtrand", "plural": "die Stadtränder", "gender": "m" },
+      "translations": { "es": { "sentence": "Muchas familias se mudan a las afueras porque no pueden permitirse el centro.", "noun": "las afueras" } }
+    },
+    {
+      "id": "de-264",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Nach seiner Ausbildung zum Tischler machte er sich selbstständig.",
+      "noun": { "article": "die", "singular": "Ausbildung", "plural": "die Ausbildungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Después de formarse como carpintero, se estableció por su cuenta.", "noun": "la formación profesional" } }
+    },
+    {
+      "id": "de-265",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Beim Umzug ist zum Glück nur eine Lampe kaputtgegangen.",
+      "noun": { "article": "der", "singular": "Umzug", "plural": "die Umzüge", "gender": "m" },
+      "translations": { "es": { "sentence": "Por suerte, en la mudanza solo se rompió una lámpara.", "noun": "la mudanza", "note": "También significa «desfile»." } }
+    },
+    {
+      "id": "de-266",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Nach der bitteren Niederlage sprach in der Kabine niemand ein Wort.",
+      "noun": { "article": "die", "singular": "Niederlage", "plural": "die Niederlagen", "gender": "f" },
+      "translations": { "es": { "sentence": "Tras la amarga derrota, nadie dijo ni una palabra en el vestuario.", "noun": "la derrota" } }
+    },
+    {
+      "id": "de-267",
+      "level": "B2",
+      "topic": "conversation",
+      "sentence": "Ich möchte nicht, dass ein falscher Eindruck entsteht.",
+      "noun": { "article": "der", "singular": "Eindruck", "plural": "die Eindrücke", "gender": "m" },
+      "translations": { "es": { "sentence": "No quiero que se cree una impresión equivocada.", "noun": "la impresión" } }
+    },
+    {
+      "id": "de-268",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "Zwar gibt es Fortschritte, doch die Gleichberechtigung ist noch nicht überall erreicht.",
+      "noun": { "article": "die", "singular": "Gleichberechtigung", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Aunque hay avances, la igualdad de derechos aún no se ha logrado en todas partes.", "noun": "la igualdad de derechos" } }
+    },
+    {
+      "id": "de-269",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "Die Veranstaltung musste in die Halle verlegt werden, weil es regnete.",
+      "noun": { "article": "die", "singular": "Veranstaltung", "plural": "die Veranstaltungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Hubo que trasladar el evento al pabellón porque llovía.", "noun": "el evento, el acto" } }
+    },
+    {
+      "id": "de-270",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "Für die Ausstellung des Dokuments wird eine Gebühr erhoben.",
+      "noun": { "article": "die", "singular": "Gebühr", "plural": "die Gebühren", "gender": "f" },
+      "translations": { "es": { "sentence": "Se cobra una tasa por la expedición del documento.", "noun": "la tasa" } }
+    },
+    {
+      "id": "de-271",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "Jede Generation hat ihre eigenen Vorstellungen vom Glück.",
+      "noun": { "article": "die", "singular": "Generation", "plural": "die Generationen", "gender": "f" },
+      "translations": { "es": { "sentence": "Cada generación tiene su propia idea de la felicidad.", "noun": "la generación" } }
+    },
+    {
+      "id": "de-272",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Unser Vorrat an Nudeln würde für den ganzen Winter reichen.",
+      "noun": { "article": "der", "singular": "Vorrat", "plural": "die Vorräte", "gender": "m" },
+      "translations": { "es": { "sentence": "Nuestra reserva de pasta alcanzaría para todo el invierno.", "noun": "la reserva, las provisiones" } }
+    },
+    {
+      "id": "de-273",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Die Störung konnte behoben werden, ohne dass Daten verloren gingen.",
+      "noun": { "article": "die", "singular": "Störung", "plural": "die Störungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Se pudo solucionar la avería sin que se perdieran datos.", "noun": "la avería, la interrupción", "note": "También significa «molestia»." } }
+    },
+    {
+      "id": "de-274",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "In der ganzen Region hat die Überschwemmung große Schäden angerichtet.",
+      "noun": { "article": "die", "singular": "Überschwemmung", "plural": "die Überschwemmungen", "gender": "f" },
+      "translations": { "es": { "sentence": "La inundación ha causado grandes daños en toda la región.", "noun": "la inundación" } }
+    },
+    {
+      "id": "de-275",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Er hielt sein Versprechen, obwohl es ihm nicht leichtfiel.",
+      "noun": { "article": "das", "singular": "Versprechen", "plural": "die Versprechen", "gender": "n" },
+      "translations": { "es": { "sentence": "Cumplió su promesa, aunque no le resultó fácil.", "noun": "la promesa" } }
+    },
+    {
+      "id": "de-276",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Auf der Karte lässt sich die Entfernung nur schwer einschätzen.",
+      "noun": { "article": "die", "singular": "Entfernung", "plural": "die Entfernungen", "gender": "f" },
+      "translations": { "es": { "sentence": "En el mapa es difícil calcular la distancia.", "noun": "la distancia" } }
+    },
+    {
+      "id": "de-277",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Es dauerte Monate, bis die Wunde vollständig verheilt war.",
+      "noun": { "article": "die", "singular": "Wunde", "plural": "die Wunden", "gender": "f" },
+      "translations": { "es": { "sentence": "La herida tardó meses en curarse del todo.", "noun": "la herida" } }
+    },
+    {
+      "id": "de-278",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "In diesem Gedicht geht es um die Sehnsucht nach der Heimat.",
+      "noun": { "article": "das", "singular": "Gedicht", "plural": "die Gedichte", "gender": "n" },
+      "translations": { "es": { "sentence": "Este poema trata de la añoranza de la tierra natal.", "noun": "el poema" } }
+    },
+    {
+      "id": "de-279",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Beim Kauf von Schuhen achte ich eher auf die Qualität als auf den Preis.",
+      "noun": { "article": "die", "singular": "Qualität", "plural": "die Qualitäten", "gender": "f" },
+      "translations": { "es": { "sentence": "Al comprar zapatos me fijo más en la calidad que en el precio.", "noun": "la calidad" } }
+    },
+    {
+      "id": "de-280",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Ihre Begeisterung war so ansteckend, dass alle mitmachen wollten.",
+      "noun": { "article": "die", "singular": "Begeisterung", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Su entusiasmo era tan contagioso que todos querían participar.", "noun": "el entusiasmo" } }
+    },
+    {
+      "id": "de-281",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "Der Bürgermeister hat angekündigt, mehr Radwege bauen zu lassen.",
+      "noun": { "article": "der", "singular": "Bürgermeister", "plural": "die Bürgermeister", "gender": "m" },
+      "translations": { "es": { "sentence": "El alcalde ha anunciado que mandará construir más carriles bici.", "noun": "el alcalde" } }
+    },
+    {
+      "id": "de-282",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Im Unterricht wird viel Wert darauf gelegt, dass alle mitreden.",
+      "noun": { "article": "der", "singular": "Unterricht", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "En clase se da mucha importancia a que todos participen en la conversación.", "noun": "la clase, las clases" } }
+    },
+    {
+      "id": "de-283",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Auf dem Dach soll im Frühjahr eine Solaranlage installiert werden.",
+      "noun": { "article": "das", "singular": "Dach", "plural": "die Dächer", "gender": "n" },
+      "translations": { "es": { "sentence": "Está previsto instalar placas solares en el tejado en primavera.", "noun": "el tejado" } }
+    },
+    {
+      "id": "de-284",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Mit ihrer Leistung hat sie selbst die strenge Trainerin beeindruckt.",
+      "noun": { "article": "die", "singular": "Leistung", "plural": "die Leistungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Con su rendimiento ha impresionado incluso a la exigente entrenadora.", "noun": "el rendimiento" } }
+    },
+    {
+      "id": "de-285",
+      "level": "B2",
+      "topic": "conversation",
+      "sentence": "Auf Kritik reagiert er meistens gelassener, als man denkt.",
+      "noun": { "article": "die", "singular": "Kritik", "plural": "die Kritiken", "gender": "f" },
+      "translations": { "es": { "sentence": "Suele reaccionar a las críticas con más calma de lo que se piensa.", "noun": "la crítica" } }
+    },
+    {
+      "id": "de-286",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "Das Vorurteil hält sich, obwohl es längst widerlegt ist.",
+      "noun": { "article": "das", "singular": "Vorurteil", "plural": "die Vorurteile", "gender": "n" },
+      "translations": { "es": { "sentence": "El prejuicio persiste, aunque hace tiempo que se ha refutado.", "noun": "el prejuicio" } }
+    },
+    {
+      "id": "de-287",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "Seitdem er im Chor singt, hat er viel mehr Selbstvertrauen.",
+      "noun": { "article": "der", "singular": "Chor", "plural": "die Chöre", "gender": "m" },
+      "translations": { "es": { "sentence": "Desde que canta en el coro, tiene mucha más confianza en sí mismo.", "noun": "el coro" } }
+    },
+    {
+      "id": "de-288",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "Mit dieser Vollmacht kann Ihre Schwester das Paket für Sie abholen.",
+      "noun": { "article": "die", "singular": "Vollmacht", "plural": "die Vollmachten", "gender": "f" },
+      "translations": { "es": { "sentence": "Con esta autorización, su hermana puede recoger el paquete por usted.", "noun": "la autorización, el poder (documento)" } }
+    },
+    {
+      "id": "de-289",
+      "level": "B2",
+      "topic": "work",
+      "sentence": "Die Gewerkschaft fordert kürzere Arbeitszeiten bei gleichem Lohn.",
+      "noun": { "article": "die", "singular": "Gewerkschaft", "plural": "die Gewerkschaften", "gender": "f" },
+      "translations": { "es": { "sentence": "El sindicato exige menos horas de trabajo con el mismo sueldo.", "noun": "el sindicato" } }
+    },
+    {
+      "id": "de-290",
+      "level": "B2",
+      "topic": "family",
+      "sentence": "Im Alter möchte sie wieder näher bei ihren Enkeln wohnen.",
+      "noun": { "article": "das", "singular": "Alter", "plural": "die Alter", "gender": "n" },
+      "translations": { "es": { "sentence": "En la vejez quiere volver a vivir más cerca de sus nietos.", "noun": "la vejez, la edad" } }
+    },
+    {
+      "id": "de-291",
+      "level": "B2",
+      "topic": "food",
+      "sentence": "Manchmal entscheidet eine einzige Zutat darüber, ob ein Gericht gelingt.",
+      "noun": { "article": "die", "singular": "Zutat", "plural": "die Zutaten", "gender": "f" },
+      "translations": { "es": { "sentence": "A veces un solo ingrediente decide si un plato sale bien.", "noun": "el ingrediente" } }
+    },
+    {
+      "id": "de-292",
+      "level": "B2",
+      "topic": "technology",
+      "sentence": "Viele unterschätzen, wie wichtig der Datenschutz im Alltag ist.",
+      "noun": { "article": "der", "singular": "Datenschutz", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Muchos subestiman lo importante que es la protección de datos en la vida diaria.", "noun": "la protección de datos" } }
+    },
+    {
+      "id": "de-293",
+      "level": "B2",
+      "topic": "nature",
+      "sentence": "Durch den Bau der Straße verlieren viele Vögel ihren Lebensraum.",
+      "noun": { "article": "der", "singular": "Lebensraum", "plural": "die Lebensräume", "gender": "m" },
+      "translations": { "es": { "sentence": "Con la construcción de la carretera, muchas aves pierden su hábitat.", "noun": "el hábitat" } }
+    },
+    {
+      "id": "de-294",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Ich schätze an ihm vor allem seine Ehrlichkeit.",
+      "noun": { "article": "die", "singular": "Ehrlichkeit", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Lo que más valoro de él es su sinceridad.", "noun": "la sinceridad, la honestidad" } }
+    },
+    {
+      "id": "de-295",
+      "level": "B2",
+      "topic": "travel",
+      "sentence": "Diese Strecke gilt als eine der schönsten des Landes.",
+      "noun": { "article": "die", "singular": "Strecke", "plural": "die Strecken", "gender": "f" },
+      "translations": { "es": { "sentence": "Este trayecto está considerado uno de los más bonitos del país.", "noun": "el trayecto, el recorrido" } }
+    },
+    {
+      "id": "de-296",
+      "level": "B2",
+      "topic": "health",
+      "sentence": "Dass Rauchen der Gesundheit schadet, ist längst bewiesen.",
+      "noun": { "article": "die", "singular": "Gesundheit", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Hace tiempo que está demostrado que fumar perjudica la salud.", "noun": "la salud" } }
+    },
+    {
+      "id": "de-297",
+      "level": "B2",
+      "topic": "culture",
+      "sentence": "Kaum hatte sie die Bühne betreten, wurde es im Saal still.",
+      "noun": { "article": "die", "singular": "Bühne", "plural": "die Bühnen", "gender": "f" },
+      "translations": { "es": { "sentence": "Apenas pisó el escenario, se hizo el silencio en la sala.", "noun": "el escenario" } }
+    },
+    {
+      "id": "de-298",
+      "level": "B2",
+      "topic": "shopping",
+      "sentence": "Zu Hause stellte sich heraus, dass das Schnäppchen gar keines war.",
+      "noun": { "article": "das", "singular": "Schnäppchen", "plural": "die Schnäppchen", "gender": "n" },
+      "translations": { "es": { "sentence": "En casa resultó que la ganga no lo era en absoluto.", "noun": "la ganga" } }
+    },
+    {
+      "id": "de-299",
+      "level": "B2",
+      "topic": "feelings",
+      "sentence": "Sein Stolz hinderte ihn daran, um Hilfe zu bitten.",
+      "noun": { "article": "der", "singular": "Stolz", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Su orgullo le impidió pedir ayuda.", "noun": "el orgullo" } }
+    },
+    {
+      "id": "de-300",
+      "level": "B2",
+      "topic": "city",
+      "sentence": "In der Umgebung gibt es mehrere Schlösser, die man besichtigen kann.",
+      "noun": { "article": "die", "singular": "Umgebung", "plural": "die Umgebungen", "gender": "f" },
+      "translations": { "es": { "sentence": "En los alrededores hay varios palacios que se pueden visitar.", "noun": "los alrededores, el entorno" } }
+    },
+    {
+      "id": "de-301",
+      "level": "B2",
+      "topic": "education",
+      "sentence": "Den Vortrag hätte ich besser vorbereiten sollen.",
+      "noun": { "article": "der", "singular": "Vortrag", "plural": "die Vorträge", "gender": "m" },
+      "translations": { "es": { "sentence": "Debería haber preparado mejor la charla.", "noun": "la charla, la conferencia" } }
+    },
+    {
+      "id": "de-302",
+      "level": "B2",
+      "topic": "home",
+      "sentence": "Wäre die Wand nicht so dünn, würden wir die Nachbarn nicht hören.",
+      "noun": { "article": "die", "singular": "Wand", "plural": "die Wände", "gender": "f" },
+      "translations": { "es": { "sentence": "Si la pared no fuera tan fina, no oiríamos a los vecinos.", "noun": "la pared" } }
+    },
+    {
+      "id": "de-303",
+      "level": "B2",
+      "topic": "sport",
+      "sentence": "Das Turnier wird alle vier Jahre in einem anderen Land ausgetragen.",
+      "noun": { "article": "das", "singular": "Turnier", "plural": "die Turniere", "gender": "n" },
+      "translations": { "es": { "sentence": "El torneo se celebra cada cuatro años en un país distinto.", "noun": "el torneo" } }
+    },
+    {
+      "id": "de-304",
+      "level": "B2",
+      "topic": "relationships",
+      "sentence": "Dass man einander vertraut, ist die wichtigste Voraussetzung für eine gute Freundschaft.",
+      "noun": { "article": "die", "singular": "Voraussetzung", "plural": "die Voraussetzungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Confiar el uno en el otro es el requisito más importante para una buena amistad.", "noun": "el requisito, la condición previa" } }
+    },
+    {
+      "id": "de-305",
+      "level": "B2",
+      "topic": "society",
+      "sentence": "Seit dem Hochwasser ist der Zusammenhalt im Ort noch stärker geworden.",
+      "noun": { "article": "der", "singular": "Zusammenhalt", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Desde la inundación, la unión entre los vecinos es aún más fuerte.", "noun": "la cohesión, la unión" } }
+    },
+    {
+      "id": "de-306",
+      "level": "B2",
+      "topic": "leisure",
+      "sentence": "Je länger die Schlange wurde, desto mehr Leute gaben auf.",
+      "noun": { "article": "die", "singular": "Schlange", "plural": "die Schlangen", "gender": "f" },
+      "translations": { "es": { "sentence": "Cuanto más larga se hacía la cola, más gente desistía.", "noun": "la cola (de gente)", "note": "También significa «serpiente»." } }
+    },
+    {
+      "id": "de-307",
+      "level": "B2",
+      "topic": "paperwork",
+      "sentence": "Wird die Steuererklärung zu spät abgegeben, muss man mit einer Strafe rechnen.",
+      "noun": { "article": "die", "singular": "Steuererklärung", "plural": "die Steuererklärungen", "gender": "f" },
+      "translations": { "es": { "sentence": "Si la declaración de la renta se presenta tarde, hay que contar con una sanción.", "noun": "la declaración de la renta" } }
+    }
+  ]
+}

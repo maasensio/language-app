@@ -3,51 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Only files of this site, plus the YouTube player when the learner asks for a video. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self' blob:; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Idiomas</title>
-  <link rel="icon" href="data:,">
+  <meta name="description" content="Aprende idiomas con sesiones diarias cortas. Gratis, sin cuentas y sin conexión.">
+  <meta name="theme-color" content="#e8eeeb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d191b" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-title" content="Idiomas">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="preload" href="fonts/atkinson-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <header>
-    <h1 id="language">Idiomas</h1>
-    <p id="position"></p>
-  </header>
-
-  <main>
-    <p id="status" role="status">Cargando tarjetas…</p>
-
-    <!-- The whole card is a button, so it works with mouse, touch and keyboard. -->
-    <button id="card" type="button" hidden>
-      <span class="inner">
-        <span class="face front" id="front">
-          <span class="topic" id="topic"></span>
-          <span class="sentence" id="prompt"></span>
-          <span class="hint">Piensa la traducción y gira para comprobar</span>
-        </span>
-        <span class="face back" id="back">
-          <span class="sentence" id="answer"></span>
-          <span class="noun">
-            <span class="headword" id="headword"></span>
-            <span id="meaning"></span>
-            <span id="plural"></span>
-          </span>
-          <span class="note" id="note"></span>
-        </span>
-      </span>
-    </button>
-
-    <div id="audio" hidden>
-      <button id="listen" type="button">Escuchar</button>
-      <p id="message" role="status"></p>
-    </div>
-  </main>
-
-  <div id="controls" role="group" aria-label="¿La sabías?" hidden>
-    <button id="wrong" type="button">No la sabía <small id="wrong-days"></small></button>
-    <button id="unsure" type="button">Con dudas <small id="unsure-days"></small></button>
-    <button id="right" type="button">La sabía <small id="right-days"></small></button>
-  </div>
-
+  <a class="skip" href="#main" id="skip">Ir al contenido</a>
+  <div id="update" role="status" hidden></div>
+  <nav id="nav" aria-label="Principal" hidden></nav>
+  <p id="notice" role="status"></p>
+  <main id="main"><p class="loading">Cargando…</p></main>
+  <noscript>Esta app necesita JavaScript.</noscript>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,750 @@
+{
+  "texts": [
+    {
+      "id": "de-r01",
+      "level": "B1",
+      "topic": "home",
+      "title": "Der Schlüssel im Briefkasten",
+      "can": "Puedo seguir la trama de un pequeño misterio.",
+      "text": [
+        "Am Montag fand Nora in ihrem Briefkasten einen kleinen, alten Schlüssel. Es gab keinen Brief dazu, nur einen Zettel mit der Zahl 14.",
+        "Nora wohnte in der Hausnummer 12. Deshalb klingelte sie zuerst im Nachbarhaus. Dort öffnete ein älterer Herr. „Mein Schlüssel ist viel größer“, sagte er und lachte. „Aber fragen Sie doch Frau Albers. Sie hat früher in Ihrer Wohnung gewohnt.“",
+        "Am Abend rief Nora Frau Albers an. Die alte Dame war einen Moment still. Dann erklärte sie: „Der Schlüssel gehört zu Garten Nummer 14, gleich hinter dem Bahnhof. Ich kann nicht mehr dort arbeiten, meine Knie sind zu schwach. Man hat mir erzählt, dass auf Ihrem Balkon die schönsten Tomaten der Straße wachsen. Da dachte ich: Sie sind die Richtige.“",
+        "„Aber warum haben Sie nichts geschrieben?“, fragte Nora.",
+        "„Weil nur ein neugieriger Mensch einen guten Garten macht“, antwortete Frau Albers. „Und Sie haben mich ja gefunden.“"
+      ],
+      "glossary": [
+        { "word": "der Briefkasten", "translation": "el buzón" },
+        { "word": "der Zettel", "translation": "la nota, el papelito" },
+        { "word": "klingeln", "translation": "llamar al timbre" },
+        { "word": "gehören zu", "translation": "pertenecer a" },
+        { "word": "das Knie", "translation": "la rodilla" },
+        { "word": "neugierig", "translation": "curioso, curiosa" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was lag außer dem Schlüssel im Briefkasten?",
+          "options": [ "Ein langer Brief", "Ein Zettel mit einer Zahl", "Ein Foto von einem Garten" ],
+          "correct": 1,
+          "why": "El primer párrafo dice que no había carta, *nur einen Zettel mit der Zahl 14*."
+        },
+        {
+          "type": "choice",
+          "question": "Was erfährt Nora im Nachbarhaus?",
+          "options": [
+            "Wer früher in ihrer Wohnung gelebt hat",
+            "Wem der Garten hinter dem Bahnhof gehört",
+            "Wo der Schlüssel gekauft wurde"
+          ],
+          "correct": 0,
+          "why": "El vecino le dice de Frau Albers: *Sie hat früher in Ihrer Wohnung gewohnt.*"
+        },
+        {
+          "type": "choice",
+          "question": "Warum gibt Frau Albers den Garten ab?",
+          "options": [
+            "Sie zieht in eine andere Stadt.",
+            "Der Garten ist ihr zu klein.",
+            "Sie hat Probleme mit den Knien."
+          ],
+          "correct": 2,
+          "why": "Lo explica por teléfono: *Ich kann nicht mehr dort arbeiten, meine Knie sind zu schwach.*"
+        },
+        {
+          "type": "choice",
+          "question": "Woher weiß Frau Albers, dass Nora gern Pflanzen hat?",
+          "options": [
+            "Nora hat ihr ein paar Tomaten geschenkt.",
+            "Sie hat Nora im Garten hinter dem Bahnhof gesehen.",
+            "Andere Leute haben ihr von Noras Tomaten erzählt."
+          ],
+          "correct": 2,
+          "why": "*Man hat mir erzählt* significa que otras personas le hablaron de los tomates del balcón."
+        },
+        {
+          "type": "choice",
+          "question": "Warum hat Frau Albers keine Erklärung geschrieben?",
+          "options": [
+            "Sie wollte sehen, ob Nora neugierig ist.",
+            "Sie hatte Noras Adresse vergessen.",
+            "Sie hatte Angst vor einer negativen Antwort."
+          ],
+          "correct": 0,
+          "why": "En el último párrafo dice que solo una persona curiosa (*ein neugieriger Mensch*) crea un buen jardín."
+        }
+      ]
+    },
+    {
+      "id": "de-r02",
+      "level": "B1",
+      "topic": "family",
+      "title": "Ein Brief von Oma",
+      "can": "Puedo entender una carta personal con recuerdos y consejos.",
+      "text": [
+        "Lieber Jonas,",
+        "deine Mutter hat mir erzählt, dass du nicht mehr zum Schwimmkurs gehen willst, weil die anderen Kinder schneller sind. Deshalb möchte ich dir eine Geschichte erzählen.",
+        "Ich habe erst mit neunundfünfzig Jahren Fahrradfahren gelernt. Als ich klein war, hatten wir nur ein Rad, und das brauchte mein Vater. Später habe ich mich geschämt und immer gesagt: „Ich gehe lieber zu Fuß.“",
+        "Dann zog ich in ein Dorf ohne Bus. Meine Nachbarin Helga lieh mir ihr altes Rad. Drei Wochen lang übten wir jeden Abend hinter der Kirche, damit uns niemand sah. Ich bin elfmal gefallen, und einmal bin ich direkt in einen Teich gefahren! Helga hat so gelacht, dass sie sich auf den Boden setzen musste. Und ich auch.",
+        "Heute fahre ich jeden Samstag zum Markt. Ich bin immer noch langsam, aber die Äpfel warten auf mich.",
+        "Du musst nicht der Schnellste sein, Jonas. Such dir lieber eine Helga.",
+        "Deine Oma Ruth"
+      ],
+      "glossary": [
+        { "word": "sich schämen", "translation": "avergonzarse" },
+        { "word": "leihen (lieh)", "translation": "prestar" },
+        { "word": "üben", "translation": "practicar" },
+        { "word": "fallen (ist gefallen)", "translation": "caerse" },
+        { "word": "der Teich", "translation": "el estanque" },
+        { "word": "lieber", "translation": "más bien, mejor" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum will Jonas mit dem Schwimmen aufhören?",
+          "options": [
+            "Er hat große Angst vor tiefem Wasser.",
+            "Er ist langsamer als die anderen.",
+            "Der Kurs ist zu weit weg."
+          ],
+          "correct": 1,
+          "why": "La abuela lo cuenta al principio: *weil die anderen Kinder schneller sind*."
+        },
+        {
+          "type": "choice",
+          "question": "Warum hat Ruth als Kind nicht Rad fahren gelernt?",
+          "options": [
+            "Ihre Eltern fanden es zu gefährlich.",
+            "Das einzige Rad brauchte ihr Vater.",
+            "Sie ging lieber zu Fuß zur Schule."
+          ],
+          "correct": 1,
+          "why": "*Als ich klein war, hatten wir nur ein Rad, und das brauchte mein Vater.* Lo de ir a pie era una excusa posterior."
+        },
+        {
+          "type": "choice",
+          "question": "Warum übten die Frauen hinter der Kirche?",
+          "options": [
+            "Dort war der Weg besonders breit und gut.",
+            "Helga wohnte direkt daneben.",
+            "Ruth wollte nicht gesehen werden."
+          ],
+          "correct": 2,
+          "why": "La razón está en *damit uns niemand sah*: «para que nadie nos viera»."
+        },
+        {
+          "type": "choice",
+          "question": "Ruth fährt inzwischen sehr schnell Rad.",
+          "options": [ "Richtig", "Falsch" ],
+          "correct": 1,
+          "why": "Va cada sábado al mercado en bici, pero dice de sí misma: *Ich bin immer noch langsam.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was meint Ruth mit „Such dir lieber eine Helga“?",
+          "options": [
+            "Jonas soll jemanden finden, der ihm hilft und mit ihm lacht.",
+            "Jonas soll die Nachbarin seiner Oma besuchen.",
+            "Jonas soll mit dem Schwimmen warten, bis er so alt ist wie sie."
+          ],
+          "correct": 0,
+          "why": "Helga prestó la bici, practicó con ella y se rio con ella: es el ejemplo de una buena compañía para aprender."
+        }
+      ]
+    },
+    {
+      "id": "de-r03",
+      "level": "B1",
+      "topic": "nature",
+      "title": "Drei Herzen und blaues Blut",
+      "can": "Puedo entender un texto breve de divulgación sobre animales.",
+      "text": [
+        "Der Krake sieht aus wie ein Tier von einem anderen Planeten. Er hat acht Arme, aber keine Knochen. Deshalb kann er durch sehr kleine Öffnungen kriechen. Nur sein Mund ist hart, ein bisschen wie der Schnabel eines Papageis. Wo dieser Schnabel durchpasst, passt meistens auch der ganze Krake durch.",
+        "In seinem Körper schlagen drei Herzen. Zwei davon bringen das Blut zu den Kiemen, mit denen er unter Wasser atmet. Das dritte Herz versorgt den Rest des Körpers. Auch das Blut selbst ist ungewöhnlich: Es ist blau, weil es Kupfer enthält. Unser Blut enthält Eisen und ist deshalb rot.",
+        "Wenn Gefahr droht, kann ein Krake in kurzer Zeit seine Farbe ändern und sich so verstecken. Viele Arten spritzen außerdem dunkle Tinte ins Wasser und schwimmen schnell weg.",
+        "Trotz seiner Intelligenz hat der Krake nur wenig Zeit: Viele Arten leben nicht länger als ein oder zwei Jahre."
+      ],
+      "glossary": [
+        { "word": "der Krake", "translation": "el pulpo" },
+        { "word": "der Knochen", "translation": "el hueso" },
+        { "word": "kriechen", "translation": "arrastrarse, deslizarse" },
+        { "word": "der Schnabel", "translation": "el pico" },
+        { "word": "die Kiemen", "translation": "las branquias" },
+        { "word": "das Kupfer", "translation": "el cobre" },
+        { "word": "das Eisen", "translation": "el hierro" },
+        { "word": "die Tinte", "translation": "la tinta" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum passt ein Krake durch kleine Öffnungen?",
+          "options": [ "Er hat keine Knochen.", "Er hat acht Arme.", "Er hat einen harten Mund." ],
+          "correct": 0,
+          "why": "*Er hat … keine Knochen. Deshalb kann er durch sehr kleine Öffnungen kriechen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Welche Aufgabe hat das dritte Herz?",
+          "options": [
+            "Es bringt Blut zu den Kiemen.",
+            "Es arbeitet nur dann, wenn Gefahr droht.",
+            "Es bringt Blut in den übrigen Körper."
+          ],
+          "correct": 2,
+          "why": "Dos corazones llevan la sangre a las branquias; el tercero *versorgt den Rest des Körpers*."
+        },
+        {
+          "type": "choice",
+          "question": "Was macht das Blut des Kraken blau?",
+          "options": [ "Das Eisen", "Das Kupfer", "Das Meerwasser", "Die Tinte" ],
+          "correct": 1,
+          "why": "*Es ist blau, weil es Kupfer enthält.* El hierro es lo que contiene nuestra sangre."
+        },
+        {
+          "type": "choice",
+          "question": "Alle Kraken spritzen bei Gefahr Tinte ins Wasser.",
+          "options": [ "Richtig", "Falsch" ],
+          "correct": 1,
+          "why": "El texto dice *viele Arten* («muchas especies»), no todas."
+        },
+        {
+          "type": "choice",
+          "question": "Was sagt der letzte Absatz über Kraken?",
+          "options": [
+            "Sie sind klug, leben aber oft nur kurz.",
+            "Sie werden mit dem Alter immer klüger.",
+            "Sie brauchen viel Zeit, um zu lernen."
+          ],
+          "correct": 0,
+          "why": "*Trotz seiner Intelligenz* reconoce que es inteligente; después dice que muchas especies viven uno o dos años como máximo."
+        }
+      ]
+    },
+    {
+      "id": "de-r04",
+      "level": "B1",
+      "topic": "food",
+      "title": "Die Suppe, die alle gesalzen haben",
+      "can": "Puedo entender una anécdota y por qué resulta divertida.",
+      "text": [
+        "Letzten Sonntag wollte ich für sechs Freunde eine Kartoffelsuppe kochen, nach dem Rezept meines Großvaters. In dem Rezept steht am Ende ein seltsamer Satz: „Salzen und dann die Küche abschließen.“ Ich fand das komisch, machte mir aber keine weiteren Gedanken.",
+        "Um sechs Uhr kochte die Suppe. Ich gab einen Löffel Salz hinein und ging unter die Dusche. Inzwischen kam Mira, probierte die Suppe und dachte: „Da fehlt etwas.“ Also gab sie Salz dazu. Dann kam Ben und hatte dieselbe Idee. Und meine Schwester, die immer helfen will, natürlich auch.",
+        "Beim Essen war es plötzlich sehr ruhig. Alle tranken Wasser. Schließlich fragte Ben vorsichtig: „Wer hat eigentlich gesalzen?“ Vier Hände gingen nach oben.",
+        "Wir haben dann Brot mit Käse gegessen und so viel gelacht wie lange nicht mehr. Am nächsten Tag kochte ich mehr Kartoffeln, gab sie mit viel Wasser in die Suppe und hatte Essen für die ganze Woche. Den Satz meines Großvaters verstehe ich jetzt."
+      ],
+      "glossary": [
+        { "word": "das Rezept", "translation": "la receta" },
+        { "word": "salzen", "translation": "echar sal" },
+        { "word": "abschließen", "translation": "cerrar con llave" },
+        { "word": "probieren", "translation": "probar" },
+        { "word": "inzwischen", "translation": "mientras tanto" },
+        { "word": "vorsichtig", "translation": "con cuidado" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Wie reagierte die Person zuerst auf den Satz des Großvaters?",
+          "options": [
+            "Sie rief ihren Großvater an und fragte nach.",
+            "Sie schloss die Küche ab und ging duschen.",
+            "Sie fand ihn seltsam, dachte aber nicht weiter nach."
+          ],
+          "correct": 2,
+          "why": "*Ich fand das komisch, machte mir aber keine weiteren Gedanken.* No hizo caso del consejo."
+        },
+        {
+          "type": "choice",
+          "question": "Warum gab Mira Salz in die Suppe?",
+          "options": [ "Sie glaubte, dass Salz fehlte.", "Ben hatte sie darum gebeten.", "Es stand so im Rezept." ],
+          "correct": 0,
+          "why": "Mira la probó y pensó: *„Da fehlt etwas.“*"
+        },
+        {
+          "type": "choice",
+          "question": "Wie viele Personen haben die Suppe gesalzen?",
+          "options": [ "Drei", "Vier", "Sechs" ],
+          "correct": 1,
+          "why": "*Vier Hände gingen nach oben*: quien cuenta la historia, Mira, Ben y la hermana."
+        },
+        {
+          "type": "choice",
+          "question": "Was aßen die Freunde an diesem Abend am Ende?",
+          "options": [ "Brot mit Käse", "Suppe mit mehr Kartoffeln", "Gar nichts" ],
+          "correct": 0,
+          "why": "*Wir haben dann Brot mit Käse gegessen.* La sopa se arregló al día siguiente."
+        },
+        {
+          "type": "choice",
+          "question": "Welchen Rat gibt der Satz des Großvaters eigentlich?",
+          "options": [
+            "Die Suppe soll sehr lange ohne Deckel kochen.",
+            "Niemand soll nach dir noch einmal salzen.",
+            "Gäste sollen beim Kochen helfen."
+          ],
+          "correct": 1,
+          "why": "La anécdota lo aclara: si cierras la cocina, nadie más puede añadir sal."
+        }
+      ]
+    },
+    {
+      "id": "de-r05",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Falscher Zug, richtiger Tag",
+      "can": "Puedo entender un diario de viaje con cambios de planes.",
+      "text": [
+        "Dienstag, 9. Juni",
+        "Eigentlich wollte ich heute ans Meer. Ich hatte sogar schon meine Badesachen an! Aber ich bin im Zug eingeschlafen, und als ich aufwachte, sah ich keine Möwen, sondern Kühe. Der Zug wurde unterwegs geteilt, und ich saß im falschen Teil. Endstation: ein Dorf mit einer Kirche, einem Brunnen und keinem Strand.",
+        "Der nächste Zug zurück fuhr erst in fünf Stunden. Zuerst habe ich mich geärgert. Dann sah ich ein Schild: „Heute Dorffest“. Eine Frau drückte mir einen Teller in die Hand und fragte, ob ich Tuba spielen könne. Konnte ich nicht. Zehn Minuten später saß ich trotzdem im Orchester – mit einem Triangel.",
+        "Mittwoch, 10. Juni",
+        "Heute bin ich endlich am Meer. Es ist schön, blau und voller Menschen. Niemand hat mich gefragt, ob ich ein Instrument spiele. Ich habe schon nachgesehen, wann das nächste Dorffest ist."
+      ],
+      "glossary": [
+        { "word": "die Möwe", "translation": "la gaviota" },
+        { "word": "teilen", "translation": "dividir" },
+        { "word": "der Brunnen", "translation": "la fuente, el pozo" },
+        { "word": "sich ärgern", "translation": "enfadarse" },
+        { "word": "das Schild", "translation": "el cartel" },
+        { "word": "der Triangel", "translation": "el triángulo (instrumento)" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum ist die Person nicht am Meer angekommen?",
+          "options": [
+            "Sie saß im falschen Teil des Zuges.",
+            "Der Zug hatte unterwegs eine lange Panne.",
+            "Sie ist zu früh ausgestiegen."
+          ],
+          "correct": 0,
+          "why": "*Der Zug wurde unterwegs geteilt, und ich saß im falschen Teil.*"
+        },
+        {
+          "type": "choice",
+          "question": "Wie fühlte sich die Person zuerst im Dorf?",
+          "options": [ "Erleichtert", "Einsam", "Verärgert", "Begeistert" ],
+          "correct": 2,
+          "why": "*Zuerst habe ich mich geärgert.* El buen humor llega después, con la fiesta."
+        },
+        {
+          "type": "choice",
+          "question": "Was machte die Person auf dem Fest?",
+          "options": [ "Sie lernte, Tuba zu spielen.", "Sie verkaufte Essen.", "Sie spielte im Orchester mit." ],
+          "correct": 2,
+          "why": "No sabía tocar la tuba, pero *saß ich trotzdem im Orchester – mit einem Triangel*."
+        },
+        {
+          "type": "choice",
+          "question": "Am Mittwoch erreichte die Person ihr ursprüngliches Ziel.",
+          "options": [ "Richtig", "Falsch" ],
+          "correct": 0,
+          "why": "El miércoles escribe: *Heute bin ich endlich am Meer.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was zeigt der letzte Satz?",
+          "options": [
+            "Der Tag im Dorf hat der Person sehr gefallen.",
+            "Die Person will nie wieder Zug fahren.",
+            "Am Meer findet bald ein noch größeres Fest statt."
+          ],
+          "correct": 0,
+          "why": "Ya ha mirado cuándo es la próxima fiesta del pueblo: quiere volver."
+        }
+      ]
+    },
+    {
+      "id": "de-r06",
+      "level": "B2",
+      "topic": "society",
+      "title": "Forum: Ein Café ohne Handys?",
+      "can": "Puedo comparar opiniones distintas en un foro.",
+      "text": [
+        "Frage der Woche: In unserer Stadt hat ein Café eröffnet, in dem Gäste ihr Handy am Eingang in ein Fach legen müssen. Gute Idee oder Bevormundung?",
+        "Leseratte: Ich war gestern dort und hatte ehrlich gesagt mit einer peinlichen Stille gerechnet. Stattdessen habe ich mich zwei Stunden mit einem Fremden über Pilze unterhalten. Nach etwa zwanzig Minuten hörte meine Hand auf, nach der leeren Tasche zu greifen. Das hat mich mehr erschreckt als überzeugt: Offenbar brauche ich solche Orte. Der Kaffee war übrigens auch gut.",
+        "Nordlicht: Klingt romantisch, aber wer entscheidet, was ein gutes Gespräch ist? Mein Sohn hat Diabetes, und sein Messgerät schickt die Werte auf mein Telefon. Für uns bliebe die Tür also geschlossen. Außerdem sitze ich manchmal gern allein im Café und lese auf dem Bildschirm ein Buch. Damit störe ich niemanden. Und aneinander vorbeireden kann man auch ohne Handy ganz wunderbar.",
+        "Kaktus3: Ich verstehe beide Seiten. Ein Verbot für alle Cafés fände ich schrecklich, doch hier geht es um ein einziges. Niemand muss hingehen. Allerdings sollte es Ausnahmen geben, und zwar ohne dass man seine Krankengeschichte erzählen muss. Ein Vorschlag: Handys bleiben in der Tasche, und wer telefonieren muss, geht kurz hinaus. Das nannte man früher übrigens Höflichkeit."
+      ],
+      "glossary": [
+        { "word": "die Bevormundung", "translation": "el paternalismo, decidir por otros" },
+        { "word": "peinlich", "translation": "incómodo, vergonzoso" },
+        { "word": "rechnen mit", "translation": "contar con, esperar" },
+        { "word": "greifen nach", "translation": "alargar la mano hacia" },
+        { "word": "das Messgerät", "translation": "el medidor" },
+        { "word": "allerdings", "translation": "no obstante" },
+        { "word": "die Ausnahme", "translation": "la excepción" },
+        { "word": "die Höflichkeit", "translation": "la cortesía" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was hatte Leseratte vor dem Besuch erwartet?",
+          "options": [
+            "Dass das Café völlig überfüllt ist",
+            "Dass die Gäste kaum miteinander reden",
+            "Dass niemand sein Handy abgibt"
+          ],
+          "correct": 1,
+          "why": "*Ich hatte mit einer peinlichen Stille gerechnet*: esperaba un silencio incómodo."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat Leseratte am meisten erschreckt?",
+          "options": [
+            "Das lange Gespräch mit einer fremden Person",
+            "Die eigene Gewohnheit, zum Handy zu greifen",
+            "Die strenge Regel am Eingang"
+          ],
+          "correct": 1,
+          "why": "Su mano buscaba el móvil sin parar, y añade: *Das hat mich mehr erschreckt als überzeugt.*"
+        },
+        {
+          "type": "choice",
+          "question": "Welches praktische Problem nennt Nordlicht?",
+          "options": [
+            "Das Kind langweilt sich im Café ohne Spiele.",
+            "Aus den Fächern am Eingang könnte das Telefon gestohlen werden.",
+            "Ein medizinisches Gerät braucht die Verbindung zum Telefon."
+          ],
+          "correct": 2,
+          "why": "El medidor de su hijo con diabetes *schickt die Werte auf mein Telefon*."
+        },
+        {
+          "type": "choice",
+          "question": "Welche Haltung hat Kaktus3?",
+          "options": [
+            "Für ein einzelnes Café akzeptabel, aber mit Ausnahmen",
+            "Solche Regeln sollten in allen Cafés gelten",
+            "Das Konzept ist auch mit Ausnahmen grundsätzlich abzulehnen"
+          ],
+          "correct": 0,
+          "why": "Rechaza una prohibición general, pero dice *hier geht es um ein einziges* y pide *Ausnahmen*."
+        },
+        {
+          "type": "choice",
+          "question": "Was will Kaktus3 mit dem letzten Satz sagen?",
+          "options": [
+            "Mit etwas Rücksicht bräuchte man keine strengen Regeln.",
+            "Früher waren alle Menschen in Cafés viel höflicher als heute.",
+            "Telefonieren im Freien ist unhöflich."
+          ],
+          "correct": 0,
+          "why": "Llama *Höflichkeit* a su propuesta: guardar el móvil y salir a hablar, sin normas especiales."
+        }
+      ]
+    },
+    {
+      "id": "de-r07",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Die Frau, die Geräusche sammelt",
+      "can": "Puedo entender el retrato de una persona y sus motivos.",
+      "text": [
+        "Andere sammeln Briefmarken, Ilse Marquardt sammelt Geräusche. In ihrem Arbeitszimmer stehen keine Bilder, sondern Kisten mit Tonbändern, sorgfältig beschriftet: „Kaffeemühle, 1974“, „Schulhof im Schnee“, „Vaters Schreibmaschine“.",
+        "Angefangen hat alles mit einem Verlust. Als ihre Großmutter starb, besaß die Familie hunderte Fotos von ihr, aber keine einzige Aufnahme ihrer Stimme. „Ich konnte ihr Gesicht jederzeit ansehen“, erzählt die Sechsundsiebzigjährige, „doch ihr Lachen verschwand langsam aus meinem Kopf.“ Von ihrem ersten Lohn kaufte sie sich ein Aufnahmegerät.",
+        "Heute umfasst ihre Sammlung über viertausend Aufnahmen. Berühmte Klänge interessieren sie nicht. Sie sucht das, was so alltäglich ist, dass niemand es vermisst, bevor es weg ist: das Klicken eines Drehtelefons, das Quietschen einer alten Straßenbahn. Zu jeder Aufnahme schreibt sie auf eine Karte, wann und wo sie entstanden ist und wer dabei war. Ohne diese Geschichte, findet sie, sei ein Geräusch nur Lärm.",
+        "Einmal im Monat lädt sie Menschen aus einem Pflegeheim zu einem Hörabend ein. Manche, die sonst kaum sprechen, beginnen plötzlich zu erzählen, wenn sie ein vertrautes Geräusch hören. Für Ilse Marquardt ist das der eigentliche Wert ihrer Arbeit.",
+        "Und welches Geräusch fehlt ihr noch? Sie überlegt lange. „Stille“, sagt sie schließlich. „Die habe ich oft versucht aufzunehmen. Aber irgendwo summt immer ein Kühlschrank.“"
+      ],
+      "glossary": [
+        { "word": "das Geräusch", "translation": "el ruido, el sonido" },
+        { "word": "das Tonband", "translation": "la cinta de audio" },
+        { "word": "der Verlust", "translation": "la pérdida" },
+        { "word": "die Aufnahme", "translation": "la grabación" },
+        { "word": "der Lohn", "translation": "el sueldo" },
+        { "word": "quietschen", "translation": "chirriar" },
+        { "word": "das Pflegeheim", "translation": "la residencia" },
+        { "word": "vertraut", "translation": "familiar, conocido" },
+        { "word": "summen", "translation": "zumbar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was war der Auslöser für Ilses Sammlung?",
+          "options": [
+            "Ihre Großmutter hatte ihr ein Aufnahmegerät geschenkt.",
+            "Die Familienfotos waren verloren gegangen.",
+            "Von der Stimme ihrer Großmutter gab es keine Aufnahme."
+          ],
+          "correct": 2,
+          "why": "El segundo párrafo habla de cientos de fotos, *aber keine einzige Aufnahme ihrer Stimme*."
+        },
+        {
+          "type": "choice",
+          "question": "Welche Geräusche sucht Ilse?",
+          "options": [
+            "Berühmte Klänge aus aller Welt",
+            "Gewöhnliche Klänge, die bald verschwinden könnten",
+            "Seltene Klänge von Tieren, die bald aussterben könnten"
+          ],
+          "correct": 1,
+          "why": "Busca lo que es *so alltäglich…, dass niemand es vermisst, bevor es weg ist*."
+        },
+        {
+          "type": "choice",
+          "question": "Was passiert bei manchen Gästen an den Hörabenden?",
+          "options": [
+            "Bekannte Geräusche bringen sie zum Reden.",
+            "Sie möchten danach ihre eigene Stimme aufnehmen.",
+            "Sie schlafen bei leisen Klängen ein."
+          ],
+          "correct": 0,
+          "why": "Quienes apenas hablan *beginnen plötzlich zu erzählen* al oír un sonido familiar."
+        },
+        {
+          "type": "choice",
+          "question": "Worin sieht Ilse den größten Wert ihrer Arbeit?",
+          "options": [
+            "In der Größe der Sammlung",
+            "Im Alter der Aufnahmen",
+            "In der Wirkung auf die Menschen",
+            "In der technischen Qualität"
+          ],
+          "correct": 2,
+          "why": "*Der eigentliche Wert ihrer Arbeit* se refiere a las reacciones durante las veladas."
+        },
+        {
+          "type": "choice",
+          "question": "Warum fehlt ihr die Stille in der Sammlung?",
+          "options": [
+            "Es gibt immer irgendein Hintergrundgeräusch.",
+            "Sie findet stille Aufnahmen viel zu langweilig.",
+            "Ihr Gerät ist dafür zu alt."
+          ],
+          "correct": 0,
+          "why": "Lo ha intentado a menudo, pero *irgendwo summt immer ein Kühlschrank*."
+        }
+      ]
+    },
+    {
+      "id": "de-r08",
+      "level": "B2",
+      "topic": "feelings",
+      "title": "Das Fenster gegenüber",
+      "can": "Puedo captar en un relato lo que no se dice de forma directa.",
+      "text": [
+        "Seit dem Umzug kannte Emil in der Stadt niemanden außer dem Mann im Fenster gegenüber. Kennen war allerdings übertrieben: Er wusste nur, dass der Mann abends um sieben seine Pflanzen goss und dabei die Lippen bewegte, als würde er mit ihnen sprechen.",
+        "Eines Abends stellte Emil, halb aus Spaß, seinen einzigen Kaktus ans Fenster. Am nächsten Tag stand gegenüber ebenfalls ein Kaktus. Emil musste lachen. Er drehte seinen Topf um, sodass die krumme Seite nach vorne zeigte. Einen Tag später war auch der andere Topf umgedreht.",
+        "So ging es wochenlang. Eine gelbe Tasse wurde mit einer gelben Tasse beantwortet, ein Papierschiff mit einer ganzen Flotte. Sie winkten sich nie zu. Es war, als könnte ein Gruß das Spiel zerstören.",
+        "Im November blieb das Fenster dunkel, drei Tage lang. Die Pflanzen ließen die Blätter hängen. Emil merkte, dass er um sieben nicht mehr essen konnte. Am vierten Tag zog er die Schuhe an, ging über die Straße und klingelte überall, bis eine Nachbarin ihm öffnete.",
+        "„Herr Sorge? Der liegt im Krankenhaus, das Bein ist gebrochen. Nichts Schlimmes.“ Sie musterte ihn. „Sind Sie der mit dem Kaktus? Er hat gesagt, Sie würden kommen. Hier ist der Schlüssel, wegen der Pflanzen.“",
+        "Um sieben stand Emil am fremden Fenster, goss und bewegte dabei die Lippen."
+      ],
+      "glossary": [
+        { "word": "übertrieben", "translation": "exagerado" },
+        { "word": "gießen (goss)", "translation": "regar" },
+        { "word": "der Topf", "translation": "la maceta, el tiesto" },
+        { "word": "krumm", "translation": "torcido" },
+        { "word": "die Flotte", "translation": "la flota" },
+        { "word": "winken", "translation": "saludar con la mano" },
+        { "word": "mustern", "translation": "mirar de arriba abajo" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was wusste Emil am Anfang über den Mann?",
+          "options": [
+            "Er kannte seinen Namen und seinen Beruf.",
+            "Er kannte nur eine seiner Gewohnheiten.",
+            "Er hatte ihn beim Umzug kennengelernt."
+          ],
+          "correct": 1,
+          "why": "Emil *wusste nur, dass der Mann abends um sieben seine Pflanzen goss* y movía los labios."
+        },
+        {
+          "type": "choice",
+          "question": "Wie funktionierte das Spiel?",
+          "options": [
+            "Einer stellte etwas ans Fenster, der andere antwortete ähnlich.",
+            "Beide schrieben sich Nachrichten auf Papier und hängten sie auf.",
+            "Beide winkten sich jeden Abend um sieben zu."
+          ],
+          "correct": 0,
+          "why": "Los ejemplos lo muestran: cactus con cactus, *eine gelbe Tasse … mit einer gelben Tasse*. Nunca se saludaban."
+        },
+        {
+          "type": "choice",
+          "question": "Woran erkennt man, dass Emil sich Sorgen machte?",
+          "options": [
+            "Er rief im Krankenhaus an.",
+            "Er konnte zur gewohnten Zeit nichts mehr essen.",
+            "Er stellte jeden Tag neue Dinge ans Fenster."
+          ],
+          "correct": 1,
+          "why": "*Emil merkte, dass er um sieben nicht mehr essen konnte*: justo la hora de su vecino."
+        },
+        {
+          "type": "choice",
+          "question": "Was überrascht an der Antwort der Nachbarin?",
+          "options": [
+            "Herr Sorge hatte mit Emils Besuch gerechnet.",
+            "Herr Sorge wollte keinen Besuch bekommen.",
+            "Herr Sorge war schon lange ausgezogen."
+          ],
+          "correct": 0,
+          "why": "Ella le dice: *Er hat gesagt, Sie würden kommen.* Incluso tenía la llave preparada."
+        },
+        {
+          "type": "choice",
+          "question": "Was zeigt der letzte Satz?",
+          "options": [
+            "Emil fühlt sich in der Wohnung unwohl.",
+            "Emil möchte in die Wohnung des Nachbarn ziehen.",
+            "Emil hat eine Gewohnheit des Nachbarn übernommen."
+          ],
+          "correct": 2,
+          "why": "Emil riega a las siete y mueve los labios, exactamente como Herr Sorge en el primer párrafo."
+        }
+      ]
+    },
+    {
+      "id": "de-r09",
+      "level": "B2",
+      "topic": "nature",
+      "title": "Der Tanz, der eine Landkarte ist",
+      "can": "Puedo entender cómo un texto explica un proceso científico.",
+      "text": [
+        "Wenn eine Honigbiene eine gute Futterquelle entdeckt hat, behält sie die Neuigkeit nicht für sich. Zurück im dunklen Stock beginnt sie zu tanzen, und dieser Tanz ist erstaunlich genau.",
+        "Liegt das Futter weiter entfernt, führt sie den sogenannten Schwänzeltanz auf. Dabei läuft sie ein Stück geradeaus und bewegt den Hinterleib schnell hin und her. Dann kehrt sie im Bogen zum Ausgangspunkt zurück, einmal links herum, einmal rechts herum, sodass ungefähr eine Acht entsteht.",
+        "Die Informationen stecken in der geraden Strecke. Ihre Richtung verrät, in welchem Winkel zur Sonne die anderen Bienen fliegen müssen. Da es im Stock keine Sonne gibt, übersetzt die Biene: „Senkrecht nach oben“ auf der Wabe bedeutet „zur Sonne hin“. Je länger das Schwänzeln dauert, desto weiter ist der Weg. Die anderen Bienen folgen der Tänzerin dicht und nehmen ihre Bewegungen im Dunkeln wahr, ohne sie zu sehen. Auch der Duft, den sie mitbringt, hilft ihnen bei der Suche. So kann eine einzige Tänzerin mehrere Sammlerinnen auf den richtigen Weg schicken.",
+        "Entschlüsselt hat diese Sprache der Forscher Karl von Frisch, der dafür 1973 zusammen mit zwei Kollegen den Nobelpreis erhielt. Anfangs glaubten ihm längst nicht alle. Dass ein Insekt mit einem so kleinen Gehirn Richtungen und Entfernungen mitteilen kann, erschien vielen schlicht unmöglich."
+      ],
+      "glossary": [
+        { "word": "die Futterquelle", "translation": "la fuente de alimento" },
+        { "word": "der Stock", "translation": "la colmena" },
+        { "word": "der Hinterleib", "translation": "el abdomen" },
+        { "word": "der Winkel", "translation": "el ángulo" },
+        { "word": "senkrecht", "translation": "vertical" },
+        { "word": "die Wabe", "translation": "el panal" },
+        { "word": "der Duft", "translation": "el aroma" },
+        { "word": "entschlüsseln", "translation": "descifrar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Wozu dient der Tanz der Biene?",
+          "options": [
+            "Sie warnt den Stock vor Gefahren.",
+            "Sie sucht einen Partner.",
+            "Sie teilt mit, wo es Futter gibt."
+          ],
+          "correct": 2,
+          "why": "La abeja que halla alimento *behält die Neuigkeit nicht für sich* y baila para comunicarla."
+        },
+        {
+          "type": "choice",
+          "question": "Was erkennt man an der Dauer des Schwänzelns?",
+          "options": [ "Die Entfernung", "Die Himmelsrichtung", "Die Menge des Futters", "Die Uhrzeit" ],
+          "correct": 0,
+          "why": "*Je länger das Schwänzeln dauert, desto weiter ist der Weg.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was bedeutet es, wenn die Biene senkrecht nach oben läuft?",
+          "options": [
+            "Das Futter liegt hoch in einem Baum.",
+            "Das Futter liegt in Richtung der Sonne.",
+            "Das Futter liegt direkt über dem Stock."
+          ],
+          "correct": 1,
+          "why": "En el panal, *„senkrecht nach oben“* se traduce como *„zur Sonne hin“*."
+        },
+        {
+          "type": "choice",
+          "question": "Die anderen Bienen verstehen den Tanz vor allem mit den Augen.",
+          "options": [ "Richtig", "Falsch" ],
+          "correct": 1,
+          "why": "Lo perciben *im Dunkeln …, ohne sie zu sehen*, porque la colmena está a oscuras."
+        },
+        {
+          "type": "choice",
+          "question": "Warum zweifelten viele an Karl von Frischs Ergebnissen?",
+          "options": [
+            "Er hatte seine Versuche allein durchgeführt.",
+            "Sie trauten einem Insekt solche Fähigkeiten nicht zu.",
+            "Andere Forscher hatten den Tanz schon früher anders erklärt."
+          ],
+          "correct": 1,
+          "why": "A muchos les parecía imposible que un insecto *mit einem so kleinen Gehirn* comunicara direcciones y distancias."
+        }
+      ]
+    },
+    {
+      "id": "de-r10",
+      "level": "B2",
+      "topic": "shopping",
+      "title": "Zwölf Monate, null neue Kleider",
+      "can": "Puedo seguir una experiencia personal con ventajas y dificultades.",
+      "text": [
+        "Es begann mit einer Wette. Meine Schwester behauptete, ich würde es keine drei Monate ohne neue Kleidung aushalten. Aus Trotz sagte ich: „Ein Jahr!“ Unterwäsche und Socken waren ausgenommen, alles andere war tabu, auch Gebrauchtes.",
+        "Die ersten Wochen waren überraschend leicht. Schwierig wurde es im März, und zwar nicht, weil mir etwas fehlte, sondern weil ich mich langweilte. Mir wurde klar, wie oft ich aus reiner Gewohnheit durch Geschäfte gelaufen war. Nun hatte ich samstags plötzlich drei Stunden übrig. Ich verbrachte sie mit einem Nähkurs, denn meine Lieblingsjacke hatte ein Loch am Ellbogen. Ich trage sie heute noch, mit einem leuchtend gelben Flicken.",
+        "Der peinlichste Moment kam im Sommer. Auf einer Hochzeit trug ich dasselbe grüne Kleid wie auf den beiden Hochzeiten davor. Ich wartete den ganzen Abend auf einen Kommentar. Es kam keiner. Als ich meine Freundin darauf ansprach, fragte sie nur: „Was hatte ich denn letztes Mal an?“ Ich wusste es nicht.",
+        "Im Dezember zahlte meine Schwester ihre Wettschulden: ein Abendessen. Natürlich habe ich Geld gespart, obwohl der Nähkurs auch nicht billig war. Wichtiger ist mir etwas anderes. Ich kaufe seitdem wieder ein, aber ich schlafe vorher eine Nacht darüber. Am nächsten Morgen habe ich das meiste vergessen."
+      ],
+      "glossary": [
+        { "word": "die Wette", "translation": "la apuesta" },
+        { "word": "aushalten", "translation": "aguantar" },
+        { "word": "aus Trotz", "translation": "por llevar la contraria" },
+        { "word": "die Gewohnheit", "translation": "la costumbre" },
+        { "word": "der Nähkurs", "translation": "el curso de costura" },
+        { "word": "der Ellbogen", "translation": "el codo" },
+        { "word": "der Flicken", "translation": "el parche" },
+        { "word": "jemanden auf etwas ansprechen", "translation": "sacarle un tema a alguien" },
+        { "word": "die Schulden", "translation": "las deudas" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Welche Regel galt in diesem Jahr?",
+          "options": [
+            "Nur gebrauchte Kleidung war erlaubt.",
+            "Socken durften nicht gekauft werden.",
+            "Auch gebrauchte Kleidung war verboten."
+          ],
+          "correct": 2,
+          "why": "*Alles andere war tabu, auch Gebrauchtes.* La ropa interior y los calcetines eran la excepción."
+        },
+        {
+          "type": "choice",
+          "question": "Warum wurde es im März schwierig?",
+          "options": [
+            "Das Einkaufen fehlte als Beschäftigung.",
+            "Die Jacke war nicht mehr zu tragen.",
+            "Es gab zu viele Einladungen zu Hochzeiten."
+          ],
+          "correct": 0,
+          "why": "No le faltaba ropa: *weil ich mich langweilte*. Comprar era una costumbre."
+        },
+        {
+          "type": "choice",
+          "question": "Was zeigt die Frage der Freundin auf der Hochzeit?",
+          "options": [
+            "Kaum jemand merkt sich die Kleidung der anderen.",
+            "Die Freundin war über das grüne Kleid verärgert.",
+            "Die Freundin wollte das Kleid ausleihen."
+          ],
+          "correct": 0,
+          "why": "Nadie comentó el vestido, y quien narra tampoco recordaba qué llevaba su amiga: *Ich wusste es nicht.*"
+        },
+        {
+          "type": "choice",
+          "question": "Wer hat die Wette gewonnen?",
+          "options": [ "Die Schwester", "Keine von beiden", "Die Person, die den Text schreibt" ],
+          "correct": 2,
+          "why": "*Im Dezember zahlte meine Schwester ihre Wettschulden*: pagó la cena porque perdió."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat sich langfristig geändert?",
+          "options": [
+            "Neue Kleidung wird überhaupt nicht mehr gekauft.",
+            "Kaufentscheidungen werden erst am nächsten Tag getroffen.",
+            "Alle neuen Kleider werden jetzt im Kurs selbst genäht."
+          ],
+          "correct": 1,
+          "why": "Vuelve a comprar, pero *ich schlafe vorher eine Nacht darüber*: espera al día siguiente."
+        }
+      ]
+    }
+  ]
+}

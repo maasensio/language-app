@@ -10,16 +10,24 @@ const TYPES = {
   ".css": "text/css",
   ".js": "text/javascript",
   ".json": "application/json",
+  ".webmanifest": "application/manifest+json",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".woff2": "font/woff2",
 };
 
-http
-  .createServer((request, response) => {
+// "change" lets a test publish a different version of a file.
+function createServer(change = (_, data) => data) {
+  return http.createServer((request, response) => {
     const { pathname } = new URL(request.url, "http://localhost");
     const file = path.join(ROOT, pathname === "/" ? "index.html" : decodeURIComponent(pathname));
     fs.readFile(file, (error, data) => {
       if (error || !file.startsWith(ROOT)) return response.writeHead(404).end();
       response.writeHead(200, { "Content-Type": TYPES[path.extname(file)] ?? "application/octet-stream" });
-      response.end(data);
+      response.end(change(pathname, data));
     });
-  })
-  .listen(Number(process.argv[2]), "127.0.0.1");
+  });
+}
+
+if (require.main === module) createServer().listen(Number(process.argv[2]), "127.0.0.1");
+module.exports = { createServer };

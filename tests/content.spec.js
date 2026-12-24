@@ -1,33 +1,145 @@
-// Checks every content file, so a mistake in one card is found before publishing.
+// Checks every content file, so a mistake is found before publishing.
 const { test, expect } = require("@playwright/test");
 const fs = require("fs");
 const path = require("path");
 
 const FOLDER = path.join(__dirname, "..", "content");
-const ARTICLES = { de: ["der", "die", "das"] };
+const read = (...parts) => JSON.parse(fs.readFileSync(path.join(FOLDER, ...parts), "utf8"));
+const { languages } = read("index.json");
 
-for (const file of fs.readdirSync(FOLDER)) {
-  test(`${file} is complete and consistent`, () => {
-    const content = JSON.parse(fs.readFileSync(path.join(FOLDER, file), "utf8"));
-    const { language, speechLocale, names, topics, cards } = content;
+const filled = (value) => typeof value === "string" && value.trim() === value && value.length > 0;
+const allFilled = (list) => Array.isArray(list) && list.length > 0 && list.every(filled);
+const pairs = (list, a, b) => Array.isArray(list) && list.length > 0 && list.every((item) => filled(item[a]) && filled(item[b]));
 
-    expect(file).toBe(`${language}.json`);
-    expect(speechLocale).toMatch(new RegExp(`^${language}-[A-Z]{2}$`));
-    expect(names.es).toBeTruthy();
-    expect(cards.length).toBeGreaterThan(0);
+function checkExercise(exercise, where) {
+  const { type } = exercise;
+  const ok = (value, what) => expect.soft(value, `${where}: ${what}`).toBeTruthy();
+  ok(filled(exercise.why), "why");
+  if (type === "choice") {
+    ok(filled(exercise.question), "question");
+    ok(allFilled(exercise.options) && exercise.options.length >= 2, "options");
+    ok(new Set(exercise.options).size === exercise.options.length, "options must differ");
+    ok(exercise.correct >= 0 && exercise.correct < exercise.options.length, "correct");
+  } else if (type === "gap") {
+    ok(exercise.text.split("___").length === 2, "one gap");
+    ok(allFilled(exercise.answers), "answers");
+  } else if (type === "order") {
+    ok(filled(exercise.answer) && filled(exercise.translation), "answer and translation");
+    const words = (text) => text.toLowerCase().replace(/[.,;:!?¿¡]/g, "").split(/\s+/).sort().join(" ");
+    for (const other of exercise.also ?? []) ok(words(other) === words(exercise.answer), `same words in "${other}"`);
+  } else if (type === "transform") {
+    ok(filled(exercise.prompt) && filled(exercise.source) && allFilled(exercise.answers), "prompt, source and answers");
+  } else if (type === "fix") {
+    ok(filled(exercise.text) && allFilled(exercise.answers), "text and answers");
+  } else ok(false, `unknown type ${type}`);
+}
 
-    const ids = cards.map((card) => card.id);
-    expect(new Set(ids).size, "ids must be unique").toBe(ids.length);
+for (const { id, speechLocale, names, nativeName, articles, levels } of languages) {
+  test.describe(id, () => {
+    const lessons = (name) => read(id, "es", `${name}.json`);
+    const common = (list, kind) => {
+      for (const item of list) {
+        expect.soft(item.id).toMatch(new RegExp(`^${id}-${kind}\\d{2}$`));
+        expect.soft(levels, item.id).toContain(item.level);
+        expect.soft(filled(item.title), `${item.id}: title`).toBe(true);
+      }
+      expect(new Set(list.map((item) => item.id)).size).toBe(list.length);
+    };
 
-    for (const { id, topic, sentence, noun, translations } of cards) {
-      expect.soft(id).toMatch(new RegExp(`^${language}-\\d{3}$`));
-      expect.soft(topics[topic]?.es, `${id}: topic name`).toBeTruthy();
-      expect.soft(sentence, `${id}: sentence`).toMatch(/[.!?]$/);
-      expect.soft(noun.singular, `${id}: noun`).toBeTruthy();
-      expect.soft(noun.plural, `${id}: plural`).toBeTruthy();
-      expect.soft(translations.es.sentence, `${id}: translation`).toMatch(/[.!?]$/);
-      expect.soft(translations.es.noun, `${id}: noun translation`).toBeTruthy();
-      if (ARTICLES[language]) expect.soft(ARTICLES[language], id).toContain(noun.article);
-    }
+    test("cards", () => {
+      expect(speechLocale).toMatch(new RegExp(`^${id}-[A-Z]{2}$`));
+      expect(names.es && nativeName).toBeTruthy();
+      const { topics, cards } = read(id, "cards.json");
+      for (const field of ["id"]) expect(new Set(cards.map((card) => card[field])).size).toBe(cards.length);
+      expect(new Set(cards.map(({ noun }) => noun.singular)).size, "repeated nouns").toBe(cards.length);
+      for (const card of cards) {
+        const { noun, translations: { es } } = card;
+        expect.soft(card.id).toMatch(new RegExp(`^${id}-\\d{3}$`));
+        expect.soft(levels, card.id).toContain(card.level);
+        expect.soft(topics[card.topic]?.es, `${card.id}: topic`).toBeTruthy();
+        expect.soft(card.sentence, card.id).toMatch(/[.!?…]$/);
+        expect.soft(es.sentence, card.id).toMatch(/[.!?…]$/);
+        expect.soft(filled(noun.singular) && filled(es.noun), `${card.id}: noun`).toBe(true);
+        expect.soft(noun.plural === null || filled(noun.plural), `${card.id}: plural`).toBe(true);
+        expect.soft(articles, card.id).toContain(noun.article);
+        expect.soft(["m", "f", "n"], card.id).toContain(noun.gender);
+      }
+      if (id === "de") {
+        const gender = { der: "m", die: "f", das: "n" };
+        for (const { id: card, noun } of cards) expect.soft(gender[noun.article], card).toBe(noun.gender);
+      }
+    });
+
+    test("grammar", () => {
+      const { topics } = lessons("grammar");
+      common(topics, "g");
+      for (const topic of topics) {
+        expect.soft(topic.can).toMatch(/^Puedo /);
+        expect.soft(allFilled(topic.explanation) && pairs(topic.examples, "text", "translation"), topic.id).toBe(true);
+        expect.soft(topic.exercises.length, topic.id).toBeGreaterThanOrEqual(6);
+        for (const row of topic.table?.rows ?? []) expect.soft(row.length, `${topic.id}: table`).toBe(topic.table.head.length);
+        topic.exercises.forEach((exercise, index) => checkExercise(exercise, `${topic.id}:${index}`));
+      }
+    });
+
+    test("reading, listening and writing", () => {
+      const { topics } = read(id, "cards.json");
+      const { texts } = lessons("reading");
+      const { audios } = lessons("listening");
+      const { tasks } = lessons("writing");
+      common(texts, "r");
+      common(audios, "l");
+      common(tasks, "w");
+      for (const lesson of [...texts, ...audios, ...tasks]) {
+        expect.soft(lesson.can, lesson.id).toMatch(/^Puedo /);
+        expect.soft(topics[lesson.topic]?.es, `${lesson.id}: topic`).toBeTruthy();
+      }
+      for (const text of texts) {
+        expect.soft(allFilled(text.text) && pairs(text.glossary, "word", "translation"), text.id).toBe(true);
+        text.questions.forEach((exercise, index) => checkExercise(exercise, `${text.id}:${index}`));
+      }
+      for (const audio of audios) {
+        expect.soft(filled(audio.situation) && pairs(audio.glossary, "word", "translation"), audio.id).toBe(true);
+        const said = audio.lines.map(({ text }) => text).join(" ");
+        for (const sentence of audio.dictation) expect.soft(said, audio.id).toContain(sentence);
+        expect.soft(new Set(audio.lines.map(({ speaker }) => speaker)).size, `${audio.id}: speakers`).toBeLessThanOrEqual(2);
+        audio.questions.forEach((exercise, index) => checkExercise(exercise, `${audio.id}:${index}`));
+      }
+      for (const task of tasks) {
+        expect.soft(filled(task.task) && filled(task.model) && allFilled(task.points) && allFilled(task.checklist), task.id).toBe(true);
+        expect.soft(pairs(task.useful, "text", "translation"), task.id).toBe(true);
+      }
+    });
+
+    test("exams and videos", () => {
+      const { exams } = lessons("exams");
+      common(exams, "e");
+      for (const exam of exams) {
+        expect(exam.minutes).toBeGreaterThan(0);
+        exam.sections.forEach((section, index) => {
+          const where = `${exam.id}:${index}`;
+          expect.soft(filled(section.title) && filled(section.instructions), where).toBe(true);
+          if (section.skill === "reading") expect.soft(allFilled(section.text), where).toBe(true);
+          if (section.skill === "listening") expect.soft(section.lines?.length, where).toBeGreaterThan(0);
+          if (section.skill === "writing") {
+            expect.soft(filled(section.task) && filled(section.model) && allFilled(section.points) && allFilled(section.checklist), where).toBe(true);
+          } else section.questions.forEach((exercise, number) => checkExercise(exercise, `${where}:${number}`));
+        });
+      }
+      const { videos } = lessons("videos");
+      for (const video of videos) {
+        expect.soft(video.id).toMatch(new RegExp(`^${id}-v\\d{2}$`));
+        expect.soft(video.youtube, video.id).toMatch(/^[\w-]{11}$/);
+        expect.soft(video.channelUrl, video.id).toMatch(/^https:\/\/www\.youtube\.com\/[@\w./-]+$/);
+        expect.soft(["title", "channel", "about", "kind", "level"].every((field) => filled(video[field])), video.id).toBe(true);
+        expect.soft([video.before, video.during, video.after].every(allFilled), video.id).toBe(true);
+      }
+    });
   });
 }
+
+test("the offline list is up to date (npm run build)", async () => {
+  const { buildWorker } = await import("../tools/build.mjs");
+  const text = (file) => fs.readFileSync(path.join(__dirname, "..", file), "utf8").replaceAll("\r\n", "\n");
+  expect(text("sw.js")).toBe(buildWorker());
+});
