@@ -2214,6 +2214,169 @@
         {"type": "choice", "question": "¿Qué ha decidido B?", "options": ["Alquilar el primero", "Seguir buscando", "Alquilar el segundo"], "correct": 2, "why": "B ya ha firmado, y antes dice que A vive justo debajo."}
       ],
       "dictation": ["Und welche ist billiger?", "Sie kostet hundert Euro weniger.", "Treppen sind gesünder als ein Aufzug."]
+    },
+    {
+      "id": "de-l32",
+      "level": "B2",
+      "topic": "home",
+      "title": "Der Toaster von 1974",
+      "situation": "Una reportera visita un taller donde se arreglan cosas entre vecinos.",
+      "can": "Puedo entender una entrevista de radio sobre reparar en lugar de tirar.",
+      "lines": [
+        {"speaker": "A", "text": "Ich stehe hier in einem Reparaturcafé, und vor mir liegt ein Toaster in etwa dreißig Einzelteilen. Herr Sievers, lässt sich der noch retten?"},
+        {"speaker": "B", "text": "Der schon. Der ist von 1974. Damals hat man Geräte noch so gebaut, dass man sie aufschrauben konnte."},
+        {"speaker": "A", "text": "Und heute geht das nicht mehr?"},
+        {"speaker": "B", "text": "Heute ist vieles geklebt. Bei manchen Geräten ist nicht einmal der Akku auszutauschen. Das ärgert mich."},
+        {"speaker": "A", "text": "Was wird Ihnen denn am häufigsten gebracht?"},
+        {"speaker": "B", "text": "Lampen und Kaffeemaschinen. Und einmal eine singende Weihnachtskarte. Die Dame wollte unbedingt die Stimme ihres Bruders behalten."},
+        {"speaker": "A", "text": "Konnten Sie ihr helfen?"},
+        {"speaker": "B", "text": "Nach drei Stunden, ja. Seitdem kommt sie jeden Monat und bringt uns Kuchen."},
+        {"speaker": "A", "text": "Verlangen Sie eigentlich Geld für die Arbeit?"},
+        {"speaker": "B", "text": "Nein. Aber eine Bedingung gibt es: Wer etwas bringt, muss dabeibleiben und mitmachen."},
+        {"speaker": "A", "text": "Damit die Leute etwas lernen?"},
+        {"speaker": "B", "text": "Auch. Vor allem aber, damit sie sich beim nächsten Mal nicht so schnell geschlagen geben. Hier, halten Sie mal den Schraubenzieher!"}
+      ],
+      "glossary": [
+        {"word": "der Akku", "translation": "la batería"},
+        {"word": "das Einzelteil", "translation": "la pieza suelta"},
+        {"word": "retten", "translation": "salvar"},
+        {"word": "aufschrauben", "translation": "abrir desatornillando"},
+        {"word": "kleben", "translation": "pegar"},
+        {"word": "austauschen", "translation": "cambiar, sustituir"},
+        {"word": "verlangen", "translation": "pedir, cobrar"},
+        {"word": "die Bedingung", "translation": "la condición"},
+        {"word": "sich geschlagen geben", "translation": "darse por vencido"},
+        {"word": "der Schraubenzieher", "translation": "el destornillador"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum ist der alte Toaster leichter zu reparieren?", "options": ["Er hat weniger Teile.", "Man kann ihn öffnen.", "Er ist noch fast neu."], "correct": 1, "why": "Antes los aparatos se construían *so*: *dass man sie aufschrauben konnte*."},
+        {"type": "choice", "question": "Was stört Herrn Sievers an modernen Geräten?", "options": ["Sie sind zu teuer.", "Sie sehen alle gleich aus.", "Manche Teile kann man nicht ersetzen."], "correct": 2, "why": "*Bei manchen Geräten ist nicht einmal der Akku auszutauschen.*"},
+        {"type": "choice", "question": "Warum war die Weihnachtskarte so wichtig?", "options": ["Man hörte darauf einen Verwandten.", "Sie war sehr wertvoll.", "Sie stammte aus dem Jahr 1974."], "correct": 0, "why": "La señora quería conservar *die Stimme ihres Bruders*."},
+        {"type": "choice", "question": "Was müssen die Besucher tun?", "options": ["Etwas spenden", "Bei der Reparatur helfen", "Einen Kuchen mitbringen"], "correct": 1, "why": "*Wer etwas bringt, muss dabeibleiben und mitmachen.*"},
+        {"type": "choice", "question": "Was ist Herrn Sievers am wichtigsten?", "options": ["Dass alle Geräte wieder funktionieren", "Dass das Café bekannter wird", "Dass die Leute nicht gleich aufgeben"], "correct": 2, "why": "*Damit sie sich beim nächsten Mal nicht so schnell geschlagen geben.*"}
+      ],
+      "dictation": ["Verlangen Sie eigentlich Geld für die Arbeit?", "Bei manchen Geräten ist nicht einmal der Akku auszutauschen.", "Hier, halten Sie mal den Schraubenzieher!"]
+    },
+    {
+      "id": "de-l33",
+      "level": "B2",
+      "topic": "society",
+      "title": "Hast du schon gehört?",
+      "situation": "Dos personas comentan en la escalera los rumores sobre un vecino.",
+      "can": "Puedo seguir una conversación llena de rumores y suposiciones.",
+      "lines": [
+        {"speaker": "A", "text": "Hast du schon gehört? Der Neue aus dem dritten Stock soll im Lotto gewonnen haben."},
+        {"speaker": "B", "text": "Wer sagt das denn?"},
+        {"speaker": "A", "text": "Frau Pohl. Und die will es vom Postboten wissen."},
+        {"speaker": "B", "text": "Aha. Und der Postbote hat den Scheck gesehen, oder was?"},
+        {"speaker": "A", "text": "Nein, aber der Mann bekommt jeden Tag drei Pakete! Das muss doch etwas bedeuten."},
+        {"speaker": "B", "text": "Er könnte einfach gern im Internet einkaufen."},
+        {"speaker": "A", "text": "Und das neue Auto? Das dürfte mindestens vierzigtausend gekostet haben."},
+        {"speaker": "B", "text": "Welches Auto? Das rote? Das gehört meiner Schwester. Sie besucht uns gerade."},
+        {"speaker": "A", "text": "Oh. Aber er arbeitet nie! Er ist den ganzen Tag zu Hause."},
+        {"speaker": "B", "text": "Er näht Kostüme fürs Theater. Mir hat er sein Zimmer gezeigt, überall Stoff und Knöpfe."},
+        {"speaker": "A", "text": "Deshalb die Pakete! Ach, wie langweilig."},
+        {"speaker": "B", "text": "Langweilig? Das Theater sucht noch jemanden für die Rolle eines sehr neugierigen Königs. Ich habe deinen Namen genannt."}
+      ],
+      "glossary": [
+        {"word": "das Gerücht", "translation": "el rumor"},
+        {"word": "der Scheck", "translation": "el cheque"},
+        {"word": "bedeuten", "translation": "significar"},
+        {"word": "mindestens", "translation": "por lo menos"},
+        {"word": "nähen", "translation": "coser"},
+        {"word": "der Stoff", "translation": "la tela"},
+        {"word": "der Knopf", "translation": "el botón"},
+        {"word": "neugierig", "translation": "curioso"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Woher stammt das Gerücht?", "options": ["Vom neuen Nachbarn selbst", "Aus der Zeitung", "Von Frau Pohl"], "correct": 2, "why": "Lo dice la señora Pohl, que asegura saberlo por el cartero."},
+        {"type": "choice", "question": "Wie reagiert B auf das Gerücht?", "options": ["Skeptisch", "Neidisch", "Begeistert"], "correct": 0, "why": "Pregunta quién lo dice y ofrece explicaciones normales."},
+        {"type": "choice", "question": "Wem gehört das rote Auto?", "options": ["Dem neuen Nachbarn", "Der Schwester von B", "Dem Postboten"], "correct": 1, "why": "*Das gehört meiner Schwester. Sie besucht uns gerade.*"},
+        {"type": "choice", "question": "Was ist in den Paketen vermutlich?", "options": ["Lottoscheine", "Bücher", "Material für die Arbeit"], "correct": 2, "why": "Cose vestuario para el teatro: tela y botones."},
+        {"type": "choice", "question": "Was will B mit dem letzten Satz sagen?", "options": ["A kann sehr gut singen.", "A steckt die Nase in fremde Angelegenheiten.", "Der Nachbar sucht eine Wohnung."], "correct": 1, "why": "Propone a A para el papel de un rey *sehr neugierig*: es una indirecta con humor."}
+      ],
+      "dictation": ["Wer sagt das denn?", "Das muss doch etwas bedeuten.", "Er ist den ganzen Tag zu Hause."]
+    },
+    {
+      "id": "de-l34",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "Setz dich doch",
+      "situation": "Una persona llega a casa de una amistad y nota algo raro.",
+      "can": "Puedo reconocer el tono de una conversación por las palabras pequeñas.",
+      "lines": [
+        {"speaker": "A", "text": "Komm doch rein! Was machst du denn hier? Es ist ja schon fast elf."},
+        {"speaker": "B", "text": "Störe ich? Ich kann auch wieder gehen."},
+        {"speaker": "A", "text": "Quatsch, setz dich doch. Möchtest du einen Tee?"},
+        {"speaker": "B", "text": "Nein, danke. Sag mal, hast du vielleicht etwas vergessen?"},
+        {"speaker": "A", "text": "Vergessen? Ich glaube nicht. Warte mal, welcher Tag ist denn heute?"},
+        {"speaker": "B", "text": "Der vierzehnte."},
+        {"speaker": "A", "text": "Oh nein. Dein Konzert! Das war ja heute Abend!"},
+        {"speaker": "B", "text": "Der Stuhl in der ersten Reihe war jedenfalls leer."},
+        {"speaker": "A", "text": "Das tut mir furchtbar leid. Ich habe eben den ganzen Tag gearbeitet und nicht auf die Uhr gesehen. Bist du mir böse?"},
+        {"speaker": "B", "text": "Eigentlich schon. Aber dann ist beim zweiten Lied das Licht ausgefallen, und wir müssen nächste Woche alles wiederholen."},
+        {"speaker": "A", "text": "Dann habe ich wohl noch einmal Glück gehabt!"},
+        {"speaker": "B", "text": "Du schon. Ich hole dich diesmal ab. Und zwar zwei Stunden vorher."}
+      ],
+      "glossary": [
+        {"word": "stören", "translation": "molestar"},
+        {"word": "Quatsch!", "translation": "¡qué tontería!"},
+        {"word": "jedenfalls", "translation": "en todo caso"},
+        {"word": "furchtbar", "translation": "muchísimo, terriblemente"},
+        {"word": "jemandem böse sein", "translation": "tener un enfado con alguien"},
+        {"word": "ausfallen", "translation": "fallar, irse (la luz)"},
+        {"word": "wiederholen", "translation": "repetir"},
+        {"word": "abholen", "translation": "pasar a buscar"},
+        {"word": "und zwar", "translation": "y en concreto"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Wie wirkt die Begrüßung?", "options": ["Kühl und unfreundlich", "Überrascht, aber freundlich", "Ängstlich"], "correct": 1, "why": "*Komm doch rein!* y *Setz dich doch* invitan; *denn* y *ja* muestran sorpresa."},
+        {"type": "choice", "question": "Warum ist B gekommen?", "options": ["B möchte einen Tee trinken.", "B braucht Hilfe bei der Arbeit.", "A ist nicht zum Konzert erschienen."], "correct": 2, "why": "*Der Stuhl in der ersten Reihe war jedenfalls leer.*"},
+        {"type": "choice", "question": "Wie erklärt A, was passiert ist?", "options": ["A hat die Zeit vergessen.", "A war krank.", "A hatte ein anderes Datum notiert."], "correct": 0, "why": "*Ich habe eben den ganzen Tag gearbeitet und nicht auf die Uhr gesehen.*"},
+        {"type": "choice", "question": "Was passierte bei dem Konzert?", "options": ["Es kamen zu wenig Leute.", "Es musste abgebrochen werden.", "B hat den Text vergessen."], "correct": 1, "why": "Se fue la luz en la segunda canción y tienen que repetirlo todo."},
+        {"type": "choice", "question": "Was plant B für das nächste Mal?", "options": ["B lädt A nicht mehr ein.", "B schickt A vorher eine Nachricht.", "B sorgt selbst dafür, dass A kommt."], "correct": 2, "why": "*Ich hole dich diesmal ab. Und zwar zwei Stunden vorher.*"}
+      ],
+      "dictation": ["Störe ich?", "Das tut mir furchtbar leid.", "Ich hole dich diesmal ab."]
+    },
+    {
+      "id": "de-l35",
+      "level": "B2",
+      "topic": "work",
+      "title": "Freitags frei",
+      "situation": "Una empleada propone a su jefe trabajar cuatro días a la semana.",
+      "can": "Puedo seguir una negociación y reconocer condiciones y acuerdos.",
+      "lines": [
+        {"speaker": "A", "text": "Herr Lorenz, darf ich Ihnen eine Frage stellen? Es geht um die Vier-Tage-Woche."},
+        {"speaker": "B", "text": "Schon wieder? Das kommt für uns eigentlich nicht in Frage. Wer steht dann freitags den Kunden zur Verfügung?"},
+        {"speaker": "A", "text": "Darüber haben wir im Team nachgedacht. Wir würden uns abwechseln, sodass immer zwei Leute da sind."},
+        {"speaker": "B", "text": "Und das Gehalt bliebe gleich?"},
+        {"speaker": "A", "text": "Ja, aber wir würden auf die lange Besprechung am Montag verzichten. Die kostet uns jede Woche drei Stunden."},
+        {"speaker": "B", "text": "Die Besprechung leite ich."},
+        {"speaker": "A", "text": "Ich weiß."},
+        {"speaker": "B", "text": "Sie finden sie also überflüssig?"},
+        {"speaker": "A", "text": "Sagen wir es so: Letzten Montag haben wir vierzig Minuten über die Farbe der Mülleimer gesprochen."},
+        {"speaker": "B", "text": "Zugegeben, das war kein Höhepunkt. Gut, wir probieren es drei Monate lang aus. Danach treffen wir eine endgültige Entscheidung."},
+        {"speaker": "A", "text": "Vielen Dank! Und wer sagt es den anderen?"},
+        {"speaker": "B", "text": "Ich natürlich. Am Montag, in der Besprechung."}
+      ],
+      "glossary": [
+        {"word": "zur Verfügung stehen", "translation": "estar disponible"},
+        {"word": "sich abwechseln", "translation": "turnarse"},
+        {"word": "verzichten auf", "translation": "renunciar a"},
+        {"word": "leiten", "translation": "dirigir"},
+        {"word": "überflüssig", "translation": "innecesario"},
+        {"word": "der Mülleimer", "translation": "el cubo de basura"},
+        {"word": "der Höhepunkt", "translation": "el punto culminante"},
+        {"word": "endgültig", "translation": "definitivo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Welches Problem sieht Herr Lorenz zuerst?", "options": ["Am Freitag wäre niemand für die Kunden da.", "Das Team ist zu klein.", "Die Gehälter würden steigen."], "correct": 0, "why": "*Wer steht dann freitags den Kunden zur Verfügung?*"},
+        {"type": "choice", "question": "Wie will das Team dieses Problem lösen?", "options": ["Der Laden bleibt freitags geschlossen.", "Die Kollegen arbeiten freitags im Wechsel.", "Herr Lorenz übernimmt den Freitag."], "correct": 1, "why": "*Wir würden uns abwechseln, sodass immer zwei Leute da sind.*"},
+        {"type": "choice", "question": "Worauf würde das Team verzichten?", "options": ["Auf einen Teil des Gehalts", "Auf Urlaubstage", "Auf ein wöchentliches Treffen"], "correct": 2, "why": "Renunciarían a *die lange Besprechung am Montag*."},
+        {"type": "choice", "question": "Wozu dient das Beispiel mit den Mülleimern?", "options": ["Es zeigt, dass die Besprechung Zeit verschwendet.", "Es zeigt, dass das Büro schmutzig ist.", "Es zeigt, wie teuer Mülleimer sind."], "correct": 0, "why": "Con cortesía, demuestra que la reunión sobra."},
+        {"type": "choice", "question": "Was wird am Ende vereinbart?", "options": ["Die Entscheidung fällt am Montag.", "Der Vorschlag wird abgelehnt.", "Es gibt zunächst eine Testphase."], "correct": 2, "why": "*Wir probieren es drei Monate lang aus.* La decisión definitiva llegará después."}
+      ],
+      "dictation": ["Herr Lorenz, darf ich Ihnen eine Frage stellen?", "Die kostet uns jede Woche drei Stunden.", "Danach treffen wir eine endgültige Entscheidung."]
     }
   ]
 }

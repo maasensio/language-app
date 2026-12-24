@@ -25,14 +25,18 @@
     {"id": "de-u10", "level": "B1", "title": "Moverse y sentirse bien", "topics": ["sport", "feelings"], "lessons": ["de-g09", "de-l05"]},
     {"id": "de-u11", "level": "B1", "title": "Comparar y elegir", "topics": ["education", "technology"], "lessons": ["de-g18", "de-r14", "de-w08"]},
     {"id": "de-u12", "level": "B1", "title": "Hablar de lo que te importa", "topics": ["nature", "work"], "lessons": ["de-g07", "de-r03", "de-l14", "de-w03"]},
-    {"id": "de-u13", "level": "B2", "title": "Antes de aquello", "topics": ["education", "leisure", "travel"], "lessons": ["de-g11", "de-r16", "de-l08", "de-w06"]},
+    {"id": "de-u13", "level": "B2", "title": "Antes de aquello", "topics": ["education", "travel"], "lessons": ["de-g11", "de-r16", "de-l08", "de-w06"]},
     {"id": "de-u14", "level": "B2", "title": "Cómo se hacen las cosas", "topics": ["culture", "technology"], "lessons": ["de-g10", "de-r09", "de-l06", "de-l18"]},
-    {"id": "de-u15", "level": "B2", "title": "A favor y en contra", "topics": ["society", "work", "city"], "lessons": ["de-g12", "de-r06", "de-l10", "de-w04", "de-w10"]},
+    {"id": "de-u15", "level": "B2", "title": "A favor y en contra", "topics": ["society"], "lessons": ["de-g12", "de-r06", "de-l10", "de-w04", "de-w10"]},
     {"id": "de-u16", "level": "B2", "title": "Reclamar con buenas formas", "topics": ["home", "paperwork"], "lessons": ["de-g13", "de-r17", "de-l07", "de-w05"]},
-    {"id": "de-u17", "level": "B2", "title": "Oficios, familia y costumbres", "topics": ["family", "health", "food"], "lessons": ["de-g14", "de-r15", "de-l15"]},
-    {"id": "de-u18", "level": "B2", "title": "Lo que dijo cada cual", "topics": ["sport", "conversation"], "lessons": ["de-g15", "de-r18", "de-l17"]},
+    {"id": "de-u17", "level": "B2", "title": "Oficios, familia y costumbres", "topics": ["family", "health"], "lessons": ["de-g14", "de-r15", "de-l15"]},
+    {"id": "de-u18", "level": "B2", "title": "Lo que dijo cada cual", "topics": ["sport", "leisure"], "lessons": ["de-g15", "de-r18", "de-l17"]},
     {"id": "de-u19", "level": "B2", "title": "Lo que pudo haber sido", "topics": ["feelings", "relationships"], "lessons": ["de-g19", "de-r08", "de-l16", "de-w09"]},
-    {"id": "de-u20", "level": "B2", "title": "Describir con detalle", "topics": ["nature", "shopping"], "lessons": ["de-g20", "de-r07", "de-r10", "de-l09"]}
+    {"id": "de-u20", "level": "B2", "title": "Describir con detalle", "topics": ["nature", "shopping"], "lessons": ["de-g20", "de-r07", "de-r10", "de-l09"]},
+    {"id": "de-u34", "level": "B2", "title": "Se puede, se debe", "topics": ["food"], "lessons": ["de-g34", "de-r32", "de-l32"]},
+    {"id": "de-u35", "level": "B2", "title": "Lo que se cuenta por ahí", "topics": ["city"], "lessons": ["de-g35", "de-r33", "de-l33", "de-w17"]},
+    {"id": "de-u36", "level": "B2", "title": "El tono de una conversación", "topics": ["conversation"], "lessons": ["de-g36", "de-r34", "de-l34"]},
+    {"id": "de-u37", "level": "B2", "title": "Decidir y proponer", "topics": ["work"], "lessons": ["de-g37", "de-r35", "de-l35", "de-w18"]}
   ],
   "media": [
     {"level": "A1", "title": "Nicos Weg A1", "by": "DW", "url": "https://learngerman.dw.com/en/nicos-weg/c-36519789", "kind": "Curso en vídeo", "use": "La historia de un joven español que llega a Alemania, en capítulos muy cortos con ejercicios.", "start": {"title": "Hallo!", "url": "https://learngerman.dw.com/en/hallo/l-37250531"}},

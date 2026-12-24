@@ -1735,6 +1735,115 @@
         {"type": "choice", "question": "¿Por qué prefiere la directora este teatro?", "options": ["Porque gana más", "Porque ve de cerca al público", "Porque trabaja menos"], "correct": 1, "why": "*Hier sehe ich jedes Gesicht. Das ist mir wichtiger als Geld.*"},
         {"type": "choice", "question": "¿De qué depende el precio de la entrada?", "options": ["Del asiento", "De la obra", "Del precio de un helado"], "correct": 2, "why": "*Eine Karte darf nicht teurer sein als ein Eis.*"}
       ]
+    },
+    {
+      "id": "de-r32",
+      "level": "B2",
+      "topic": "food",
+      "title": "Von gestern",
+      "can": "Puedo entender un reportaje sobre una idea de negocio poco corriente.",
+      "text": ["Wer den Laden in der Webergasse betritt, sucht vergeblich nach frischen Brötchen. Hier ist alles von gestern, und genau das steht auch in großen Buchstaben über der Tür. Jeden Abend holt Nilay Aydin mit dem Lastenrad ab, was sich in sechs Bäckereien nicht verkaufen ließ. Am nächsten Morgen kostet es nur noch ein Drittel.", "Am Anfang wurde sie belächelt. Altes Brot sei doch nicht zu verkaufen, hieß es, schon gar nicht in einem Viertel mit drei Supermärkten. Inzwischen reicht die Schlange an manchen Tagen bis zur Ampel. Unter den Kunden sind Studierende, die sparen müssen, aber auch eine Richterin, die behauptet, ein gutes Sauerteigbrot sei erst am zweiten Tag genießbar.", "Was bis zum Abend übrig bleibt, wird verarbeitet. Aus Brezeln lassen sich Knödel machen, aus Brötchen Semmelbrösel und aus dunklem Brot ein Eis, das inzwischen bekannter ist als der Laden selbst. Weggeworfen wird nur, was wirklich nicht mehr essbar ist: in der letzten Woche ganze zwei Kilo.", "Eines aber bereitet Aydin Sorgen. Die Bäckereien planen inzwischen genauer, und die Mengen werden kleiner. „Wenn alles gut läuft, muss ich in fünf Jahren schließen“, sagt sie und klingt dabei nicht unglücklich. „Dann hätte ich gewonnen.“"],
+      "glossary": [
+        {"word": "die Richterin", "translation": "la jueza"},
+        {"word": "vergeblich", "translation": "en vano"},
+        {"word": "das Lastenrad", "translation": "la bicicleta de carga"},
+        {"word": "belächeln", "translation": "tomarse a risa"},
+        {"word": "der Sauerteig", "translation": "la masa madre"},
+        {"word": "genießbar", "translation": "apto para comer, disfrutable"},
+        {"word": "verarbeiten", "translation": "transformar"},
+        {"word": "der Knödel", "translation": "la bola de masa cocida"},
+        {"word": "die Semmelbrösel", "translation": "el pan rallado"},
+        {"word": "die Menge", "translation": "la cantidad"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Woher kommt die Ware im Laden?", "options": ["Aus der eigenen Backstube", "Aus Bäckereien, wo sie übrig geblieben ist", "Aus drei Supermärkten"], "correct": 1, "why": "Recoge *was sich in sechs Bäckereien nicht verkaufen ließ*."},
+        {"type": "choice", "question": "Wie reagierten die Leute zuerst auf die Idee?", "options": ["Sie nahmen sie nicht ernst.", "Sie waren sofort begeistert.", "Sie fanden die Preise zu hoch."], "correct": 0, "why": "*Am Anfang wurde sie belächelt*: no creían que fuera a funcionar."},
+        {"type": "choice", "question": "Welche Meinung vertritt die Richterin?", "options": ["Altes Brot ist nur etwas für Leute mit wenig Geld.", "Sauerteigbrot sollte man frisch essen.", "Manches Brot schmeckt am Tag danach besser."], "correct": 2, "why": "Dice que el pan de masa madre *sei erst am zweiten Tag genießbar*."},
+        {"type": "choice", "question": "Was ist besonders berühmt geworden?", "options": ["Die Knödel", "Das Eis aus Brot", "Das Lastenrad"], "correct": 1, "why": "El helado de pan negro *inzwischen bekannter ist als der Laden selbst*."},
+        {"type": "choice", "question": "Warum wäre es für Aydin ein Erfolg, den Laden zu schließen?", "options": ["Weil sie dann genug verdient hätte", "Weil sie dann etwas Neues anfangen könnte", "Weil dann kaum noch Brot übrig bliebe"], "correct": 2, "why": "Si las panaderías planifican mejor, no sobra pan: ese es su verdadero objetivo."}
+      ]
+    },
+    {
+      "id": "de-r33",
+      "level": "B2",
+      "topic": "city",
+      "title": "Der Fahrgast der Linie vier",
+      "can": "Puedo distinguir entre hechos y rumores en un texto.",
+      "text": ["In der letzten Straßenbahn der Linie vier soll seit Jahrzehnten ein Mann mitfahren, den niemand einsteigen sieht. Er trage einen grauen Hut, heißt es, sitze immer in der letzten Reihe und verschwinde kurz vor der Endstation. Eine Fahrerin will ihn sogar angesprochen haben. Er habe höflich gegrüßt und nach dem Wetter von 1962 gefragt.", "Als Stadtarchivar bekomme ich jede Woche Anfragen dazu. Also habe ich gesucht. Sicher ist: 1962 wurde die Strecke wegen eines Hochwassers drei Tage lang gesperrt. Sicher ist auch, dass damals ein Hut gefunden und im Fundbüro abgegeben wurde. Abgeholt hat ihn niemand. Alles andere dürfte im Laufe der Jahre dazugekommen sein.", "Interessant ist, wie die Geschichte wächst. In den ältesten Leserbriefen hat der Mann noch gar keinen Hut. Der taucht erst auf, nachdem die Lokalzeitung über das Fundbüro berichtet hat. Das Wetter kam in den Neunzigern hinzu, vermutlich durch eine Schulklasse.", "Neulich bin ich selbst mit der letzten Bahn gefahren, aus rein wissenschaftlichen Gründen natürlich. Die letzte Reihe war leer. Kurz vor der Endstation drehte sich ein Junge zu mir um und flüsterte seiner Mutter etwas zu. Ich hatte an diesem Abend meinen grauen Hut auf. Ich fürchte, ich bin jetzt Teil des Problems."],
+      "glossary": [
+        {"word": "das Fundbüro", "translation": "la oficina de objetos perdidos"},
+        {"word": "die Strecke", "translation": "el trayecto"},
+        {"word": "der Leserbrief", "translation": "la carta al periódico"},
+        {"word": "das Jahrzehnt", "translation": "la década"},
+        {"word": "die Endstation", "translation": "la última parada"},
+        {"word": "ansprechen", "translation": "dirigir la palabra"},
+        {"word": "der Stadtarchivar", "translation": "el archivero municipal"},
+        {"word": "die Anfrage", "translation": "la consulta"},
+        {"word": "das Hochwasser", "translation": "la inundación"},
+        {"word": "sperren", "translation": "cortar (el paso)"},
+        {"word": "auftauchen", "translation": "aparecer"},
+        {"word": "flüstern", "translation": "susurrar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was weiß man über das Gespräch der Fahrerin mit dem Mann?", "options": ["Es wurde im Archiv dokumentiert.", "Nur sie selbst erzählt davon.", "Mehrere Fahrgäste haben es gehört."], "correct": 1, "why": "*Eine Fahrerin will ihn sogar angesprochen haben*: con *will*, es solo lo que ella afirma."},
+        {"type": "choice", "question": "Welche Tatsache ist belegt?", "options": ["Der Mann ist 1962 gestorben.", "Der Hut wurde seinem Besitzer zurückgegeben.", "Die Bahn fuhr 1962 einige Tage nicht."], "correct": 2, "why": "*Sicher ist*: la línea estuvo cortada tres días por una inundación."},
+        {"type": "choice", "question": "Wie kam der Hut in die Geschichte?", "options": ["Durch einen Zeitungsartikel", "Durch einen Leserbrief von 1962", "Durch die Schulklasse"], "correct": 0, "why": "Aparece *nachdem die Lokalzeitung über das Fundbüro berichtet hat*."},
+        {"type": "choice", "question": "Wie sieht der Autor die Geschichte?", "options": ["Als Beweis für ein Verbrechen", "Als etwas, das sich mit der Zeit verändert", "Als Gefahr für die Fahrgäste"], "correct": 1, "why": "Le interesa *wie die Geschichte wächst*."},
+        {"type": "choice", "question": "Was meint er mit dem letzten Satz?", "options": ["Er glaubt jetzt selbst an den Mann.", "Er hat die letzte Bahn verpasst.", "Man könnte nun ihn für den Mann halten."], "correct": 2, "why": "Iba en el último tranvía con un sombrero gris, y un niño pareció tomarlo por el pasajero misterioso."}
+      ]
+    },
+    {
+      "id": "de-r34",
+      "level": "B2",
+      "topic": "conversation",
+      "title": "Vier Buchstaben",
+      "can": "Puedo entender una reflexión con humor sobre el idioma.",
+      "text": ["Meine Freundin Ximena lernt seit drei Jahren Deutsch. Sie beherrscht den Genitiv, sie träumt vom Konjunktiv, und trotzdem ruft sie mich manchmal verzweifelt an, weil jemand „doch“ gesagt hat. „Was wollte er mir damit sagen?“, fragt sie. Meistens weiß ich es selbst nicht genau.", "Im Wörterbuch steht wenig Hilfreiches. „Doch“ widerspricht, heißt es da. Das stimmt, aber es widerspricht auf so viele Arten. „Komm doch rein“ ist warm wie eine Suppe. „Das weißt du doch“ ist kühl wie ein Keller. Und „Also doch!“ ruft jemand, der es schon immer geahnt hat und nun triumphiert.", "Um ihr zu helfen, habe ich eine Woche lang jedes „doch“ in meiner Umgebung notiert. Es waren hundertzwölf. Mein Vater benutzt es, um Rechnungen zu bezahlen („Lass doch, ich mache das“). Die Nachbarstochter benutzt es, um nicht ins Bett zu müssen. Ein Kollege schafft es, damit eine ganze Besprechung zu beenden.", "Am Sonntag zeigte ich Ximena stolz meine Liste. Sie las sie lange, legte sie weg und meinte, das sei ja alles sehr interessant, aber eigentlich sei die Sache einfach. „Ach ja?“, fragte ich. „Ja“, sagte sie, „man lernt das nie.“ Ich wollte ihr Mut machen und widersprach sofort, mit einem einzigen Wort. Sie grinste. Genau darauf hatte sie gewartet."],
+      "glossary": [
+        {"word": "beherrschen", "translation": "dominar"},
+        {"word": "verzweifelt", "translation": "con desesperación"},
+        {"word": "widersprechen", "translation": "contradecir"},
+        {"word": "ahnen", "translation": "sospechar, intuir"},
+        {"word": "triumphieren", "translation": "cantar victoria"},
+        {"word": "notieren", "translation": "anotar"},
+        {"word": "die Besprechung", "translation": "la reunión"},
+        {"word": "grinsen", "translation": "sonreír con picardía"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Welches Problem hat Ximena?", "options": ["Sie macht noch Fehler beim Genitiv.", "Sie versteht nicht immer, wie „doch“ gemeint ist.", "Sie traut sich nicht zu telefonieren."], "correct": 1, "why": "Domina la gramática, pero llama *weil jemand „doch“ gesagt hat*."},
+        {"type": "choice", "question": "Was zeigt der Vergleich mit Suppe und Keller?", "options": ["Dasselbe Wort kann ganz verschieden wirken.", "Das Wort passt nur zu Hause.", "Das Wort klingt immer unfreundlich."], "correct": 0, "why": "Una frase suena cálida y la otra, fría, con la misma palabra."},
+        {"type": "choice", "question": "Was tat die erzählende Person eine Woche lang?", "options": ["Sie vermied das Wort.", "Sie erklärte das Wort ihrem Vater.", "Sie sammelte Beispiele."], "correct": 2, "why": "Anotó cada *doch* que oía a su alrededor, y fueron ciento doce."},
+        {"type": "choice", "question": "Wozu benutzt die Nachbarstochter das Wort?", "options": ["Um höflicher zu wirken", "Um sich zu widersetzen", "Um etwas zu bezahlen"], "correct": 1, "why": "Lo usa *um nicht ins Bett zu müssen*."},
+        {"type": "choice", "question": "Warum grinst Ximena am Ende?", "options": ["Sie hat einen Fehler auf der Liste gefunden.", "Sie hat die Liste nicht gelesen.", "Sie hat die Antwort „Doch!“ absichtlich provoziert."], "correct": 2, "why": "Dijo una frase negativa para que le respondieran justo con esa palabra."}
+      ]
+    },
+    {
+      "id": "de-r35",
+      "level": "B2",
+      "topic": "work",
+      "title": "Drei Wochen Funkstille",
+      "can": "Puedo entender un relato sobre cambios en una empresa.",
+      "text": ["Als Frau Brandt ankündigte, sie werde drei Wochen lang weder Nachrichten lesen noch ans Telefon gehen, hielten das alle für einen Scherz. Die Chefin der kleinen Schirmfabrik traf seit zwanzig Jahren jede Entscheidung selbst, von der Farbe der Griffe bis zur Marke des Kaffees. Dann stand sie eines Montags tatsächlich mit einem Zelt vor der Tür und nahm Abschied.", "In der ersten Woche stand der Betrieb fast still. Niemand wollte die Verantwortung übernehmen, und auf dem Schreibtisch der Chefin wuchs ein Berg aus gelben Zetteln. In der zweiten Woche kam es zum Streit. Ein Kunde brauchte dringend vierhundert Schirme in einem Ton, den es nicht gab. Schließlich stellte der Lehrling die Frage, die niemand zu stellen wagte: „Und wenn wir einfach selbst entscheiden?“", "Sie gaben sich Mühe, sie machten Fehler, und sie nahmen in Kauf, dass die Schirme etwas grüner wurden als geplant. Der Kunde bestellte sofort noch einmal zweihundert.", "Als Frau Brandt zurückkam, lagen auf ihrem Schreibtisch genau drei Zettel. Auf dem ersten stand, was verkauft worden war. Auf dem zweiten stand, was schiefgegangen war. Auf dem dritten stand: „Der neue Kaffee ist besser. Bitte nicht ändern.“ Sie las alle drei zweimal. Dann stellte sie das Zelt neben die Tür, falls man es wieder einmal brauchen sollte."],
+      "glossary": [
+        {"word": "der Zettel", "translation": "la nota, el papelito"},
+        {"word": "der Betrieb", "translation": "la empresa"},
+        {"word": "die Funkstille", "translation": "el silencio total (sin mensajes)"},
+        {"word": "ankündigen", "translation": "anunciar"},
+        {"word": "der Scherz", "translation": "la broma"},
+        {"word": "der Griff", "translation": "el mango"},
+        {"word": "der Lehrling", "translation": "la persona aprendiz"},
+        {"word": "wagen", "translation": "atreverse"},
+        {"word": "in Kauf nehmen", "translation": "aceptar (un inconveniente)"},
+        {"word": "schiefgehen", "translation": "salir mal"},
+        {"word": "falls", "translation": "por si"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Wie hatte Frau Brandt die Firma bisher geführt?", "options": ["Sie war selten im Betrieb.", "Sie bestimmte auch die kleinsten Dinge.", "Sie ließ dem Team viel Freiheit."], "correct": 1, "why": "Decidía todo, *von der Farbe der Griffe bis zur Marke des Kaffees*."},
+        {"type": "choice", "question": "Was passierte in der ersten Woche?", "options": ["Alle warteten ab.", "Mehrere Leute kündigten.", "Es wurde mehr verkauft als sonst."], "correct": 0, "why": "*Niemand wollte die Verantwortung übernehmen*, y se acumularon las notas."},
+        {"type": "choice", "question": "Wer brachte die Lösung ins Rollen?", "options": ["Der Kunde", "Frau Brandt am Telefon", "Der Lehrling"], "correct": 2, "why": "Hizo la pregunta *die niemand zu stellen wagte*."},
+        {"type": "choice", "question": "Wie reagierte der Kunde auf die Schirme?", "options": ["Er verlangte sein Geld zurück.", "Er war so zufrieden, dass er mehr wollte.", "Er beschwerte sich über die Farbe."], "correct": 1, "why": "*Der Kunde bestellte sofort noch einmal zweihundert.*"},
+        {"type": "choice", "question": "Was deutet das Zelt am Schluss an?", "options": ["Sie will es verkaufen.", "Sie hat keine Lust mehr zu arbeiten.", "Sie kann sich vorstellen, wieder wegzufahren."], "correct": 2, "why": "Lo deja junto a la puerta *falls man es wieder einmal brauchen sollte*."}
+      ]
     }
   ]
 }

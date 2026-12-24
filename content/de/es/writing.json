@@ -408,6 +408,41 @@
       ],
       "model": "Sehr geehrte Frau Kaiser, ich kann morgen leider nicht zum Kurs kommen, weil ich einen Termin beim Arzt habe. Könnten Sie mir bitte sagen, welche Übungen ich machen muss? Wenn es möglich ist, komme ich am Freitag in den anderen Kurs. Ich hoffe, dass das kein Problem ist. Mit freundlichen Grüßen\nSam Ortega",
       "checklist": ["¿Está el verbo al final detrás de *weil*, *dass* y *wenn*?", "¿Has usado *Sie* e *Ihnen* con mayúscula?", "¿Se entiende el motivo?", "¿Es formal la despedida?"]
+    },
+    {
+      "id": "de-w17",
+      "level": "B2",
+      "topic": "city",
+      "title": "Una leyenda de tu ciudad",
+      "can": "Puedo contar una leyenda separando lo que se sabe de lo que se cuenta.",
+      "task": "Una revista local recoge leyendas y rumores de las ciudades. Escribe un texto de unas 130 palabras sobre uno real o inventado.",
+      "points": ["Presenta el lugar y el rumor.", "Di quién lo cuenta y qué asegura haber visto.", "Explica qué se sabe con seguridad.", "Termina con tu propia suposición."],
+      "useful": [
+        {"text": "Es heißt, dass …", "translation": "Se dice que…"},
+        {"text": "… soll … gewesen sein.", "translation": "Dicen que… era…"},
+        {"text": "Ein Nachbar will … gesehen haben.", "translation": "Un vecino asegura haber visto…"},
+        {"text": "Fest steht nur, dass …", "translation": "Lo único seguro es que…"},
+        {"text": "Vermutlich …", "translation": "Probablemente…"}
+      ],
+      "model": "In unserem Stadtpark gibt es einen Brunnen, der nachts singen soll. Angeblich hört man nur im Oktober eine leise Melodie, und wer sie erkennt, findet im selben Jahr die große Liebe.\n\nMeine Nachbarin will das Lied schon zweimal gehört haben. Sie ist allerdings auch die Einzige, die abends mit ihrem Radio durch den Park geht. Der Gärtner behauptet sogar, der Brunnen habe einmal seinen Namen gerufen.\n\nFest steht nur, dass der Brunnen 1911 gebaut wurde und dass seine Rohre seit Jahren nicht erneuert worden sind. Im Oktober dürften sie wegen der ersten kalten Nächte Geräusche machen.\n\nDas ist wohl die Erklärung. Trotzdem gehe ich im Herbst gern am Brunnen vorbei. Gehört habe ich bisher nichts. Es könnte aber sein, dass ich nur zu schnell gehe.",
+      "checklist": ["¿He usado *sollen* para lo que se cuenta y *wollen* para lo que alguien asegura?", "¿Queda claro qué está demostrado y qué no?", "¿He expresado una suposición con *dürfte*, *könnte* o *wohl*?", "¿Tiene el texto un buen final?"]
+    },
+    {
+      "id": "de-w18",
+      "level": "B2",
+      "topic": "work",
+      "title": "Una propuesta para el equipo",
+      "can": "Puedo presentar una propuesta y responder a una objeción por adelantado.",
+      "task": "Quieres cambiar algo en tu trabajo, tu asociación o tu escuela. Escribe un correo formal de unas 130 palabras a la persona responsable.",
+      "points": ["Presenta tu propuesta y el motivo.", "Describe cómo funcionaría.", "Reconoce un inconveniente y responde a él.", "Pide una respuesta u ofrece una reunión."],
+      "useful": [
+        {"text": "Ich möchte Ihnen einen Vorschlag machen.", "translation": "Quisiera hacerle una propuesta."},
+        {"text": "Dabei nehmen wir in Kauf, dass …", "translation": "Con ello aceptamos que…"},
+        {"text": "Zwar …, aber …", "translation": "Es verdad que…, pero…"},
+        {"text": "Für Rückfragen stehe ich Ihnen gern zur Verfügung.", "translation": "Quedo a su disposición para cualquier pregunta."}
+      ],
+      "model": "Sehr geehrte Frau Ostrowski,\n\nich möchte Ihnen einen Vorschlag für unsere Bibliothek machen. Viele Leserinnen und Leser fragen nach einem Ort, an dem man sich leise unterhalten kann. Der kleine Raum im ersten Stock steht fast immer leer und käme dafür in Frage.\n\nWir könnten dort zwei Tische und einige alte Sessel aufstellen, die sich im Keller befinden. Der Raum wäre dienstags und donnerstags geöffnet. Zwar müsste jemand abends aufräumen, aber drei Kolleginnen haben schon angeboten, sich dabei abzuwechseln.\n\nZusätzliche Kosten entstehen nicht. Nach zwei Monaten ließe sich gut beurteilen, ob das Angebot genutzt wird, und wir könnten eine endgültige Entscheidung treffen.\n\nIch würde mich freuen, wenn wir darüber sprechen könnten. Für Rückfragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\nAndrea Falk",
+      "checklist": ["¿Se entiende la propuesta desde el primer párrafo?", "¿He usado alguna combinación fija, como *in Frage kommen* o *eine Entscheidung treffen*?", "¿He respondido a un posible inconveniente?", "¿Es formal el tono de principio a fin?"]
     }
   ]
 }

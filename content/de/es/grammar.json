@@ -2163,6 +2163,102 @@
         {"type": "choice", "question": "Von allen Kuchen schmeckt dieser ___.", "options": ["besser", "gut", "am besten"], "correct": 2, "why": "Se compara con todos: *am besten*."},
         {"type": "order", "answer": "Im Sommer ist es wärmer als im Frühling.", "also": ["Es ist im Sommer wärmer als im Frühling."], "translation": "En verano hace más calor que en primavera.", "why": "*Warm* lleva diéresis: *wärmer*."}
       ]
+    },
+    {
+      "id": "de-g34",
+      "level": "B2",
+      "title": "Sin la pasiva: lässt sich, ist zu, -bar",
+      "can": "Puedo decir que algo se puede o se debe hacer sin repetir la pasiva.",
+      "explanation": ["El alemán tiene varias formas de evitar *kann … werden*. La más frecuente es *sich lassen* + infinitivo: *Das Fenster lässt sich nicht öffnen* («la ventana no se puede abrir»).", "*Sein* + *zu* + infinitivo significa «se puede» o «hay que», según el contexto: *Der Fehler ist leicht zu finden* (se puede), *Die Miete ist bis Montag zu zahlen* (hay que). La segunda suena formal, a norma o a contrato.", "Con *-bar* se forman adjetivos que indican posibilidad: *essen → essbar, bezahlen → bezahlbar*. Con *man* la frase es activa y más coloquial: *Das kann man reparieren*."],
+      "table": {"head": ["Forma", "Ejemplo"], "rows": [["pasiva", "Das kann repariert werden."], ["sich lassen", "Das lässt sich reparieren."], ["sein + zu", "Das ist zu reparieren."], ["-bar", "Das ist reparierbar."], ["man", "Das kann man reparieren."]]},
+      "examples": [
+        {"text": "Die Tür lässt sich nur von innen öffnen.", "translation": "La puerta solo se puede abrir desde dentro."},
+        {"text": "Hunde sind an der Leine zu führen.", "translation": "Los perros deben ir atados."},
+        {"text": "Seine Schrift ist kaum lesbar.", "translation": "Su letra apenas se puede leer."}
+      ],
+      "tip": "*Sich lassen* con una persona como sujeto es otra cosa: *Ich lasse mir die Haare schneiden* («me corto el pelo», lo hace otra persona).",
+      "exercises": [
+        {"type": "gap", "text": "Der Koffer ___ sich nicht schließen.", "answers": ["lässt"], "hint": "lassen", "why": "El sujeto es *der Koffer*: *er lässt sich nicht schließen*."},
+        {"type": "choice", "question": "Das Formular ist bis Freitag ___.", "options": ["abgeben", "abzugeben", "zu abgeben"], "correct": 1, "why": "Es *sein* + *zu* + infinitivo. En los verbos separables, *zu* va en medio: *abzugeben*."},
+        {"type": "transform", "prompt": "Usa *sich lassen*.", "source": "Das Problem kann gelöst werden.", "answers": ["Das Problem lässt sich lösen."], "why": "*Kann … werden* equivale a *lässt sich* + infinitivo."},
+        {"type": "transform", "prompt": "Usa *sein* + *zu*.", "source": "Die Rechnung muss sofort bezahlt werden.", "answers": ["Die Rechnung ist sofort zu bezahlen."], "why": "*Sein* + *zu* expresa aquí obligación."},
+        {"type": "gap", "text": "Das Wasser aus diesem Brunnen kann man trinken. Es ist ___.", "answers": ["trinkbar"], "hint": "trinken + -bar", "why": "De *trinken* sale *trinkbar*."},
+        {"type": "choice", "question": "„Die Fenster sind geschlossen zu halten.“ Was bedeutet das?", "options": ["Die Fenster kann man nicht öffnen.", "Die Fenster müssen zubleiben.", "Jemand hat die Fenster geschlossen."], "correct": 1, "why": "En una norma, *sein* + *zu* expresa obligación."},
+        {"type": "fix", "text": "Der Text lässt sich nicht übersetzt werden.", "answers": ["Der Text lässt sich nicht übersetzen.", "Der Text kann nicht übersetzt werden."], "why": "*Sich lassen* ya tiene sentido pasivo: lleva solo el infinitivo."},
+        {"type": "order", "answer": "Dieser Fleck lässt sich leicht entfernen.", "also": ["Leicht lässt sich dieser Fleck entfernen."], "translation": "Esta mancha se quita fácilmente.", "why": "*Lässt* va en segundo lugar y el infinitivo, al final."}
+      ]
+    },
+    {
+      "id": "de-g35",
+      "level": "B2",
+      "title": "Rumores y suposiciones: er soll…, sie will…, das dürfte…",
+      "can": "Puedo contar un rumor sin afirmar que sea cierto.",
+      "explanation": ["Algunos verbos modales tienen un segundo uso: indican cuánto te fías de lo que cuentas. Con *sollen* transmites lo que dicen otros: *Er soll sehr reich sein* («dicen que es muy rico»).", "Con *wollen* cuentas lo que alguien afirma de sí mismo, y dejas ver tus dudas: *Sie will nichts gehört haben* («asegura que no oyó nada»).", "Con *muss, dürfte, könnte* supones algo, de más a menos seguridad: *Das muss Paul sein* (seguro), *Das dürfte Paul sein* (probable), *Das könnte Paul sein* (posible). Si hablas del pasado, usa el participio con *haben* o *sein* al final: *Er soll in Rom gelebt haben*."],
+      "table": {"head": ["Frase", "Qué indica"], "rows": [["Sie soll krank sein.", "lo dicen otras personas"], ["Sie will krank sein.", "lo dice ella, y lo dudas"], ["Sie muss krank sein.", "estás casi seguro o segura"], ["Sie dürfte krank sein.", "es probable"], ["Sie könnte krank sein.", "es posible"], ["Sie kann nicht krank sein.", "lo ves imposible"]]},
+      "examples": [
+        {"text": "Hier soll früher ein Schloss gestanden haben.", "translation": "Dicen que aquí hubo antes un palacio."},
+        {"text": "Er will den Brief nie bekommen haben.", "translation": "Asegura que nunca recibió la carta."},
+        {"text": "Um diese Zeit dürfte sie zu Hause sein.", "translation": "A esta hora probablemente esté en casa."}
+      ],
+      "tip": "En las noticias, *soll* evita afirmar algo que no está confirmado: *Der Täter soll geflohen sein*.",
+      "exercises": [
+        {"type": "choice", "question": "Man sagt, dass das Restaurant sehr gut ist. → Das Restaurant ___ sehr gut sein.", "options": ["will", "soll", "darf"], "correct": 1, "why": "*Sollen* transmite lo que dicen otras personas."},
+        {"type": "choice", "question": "Er behauptet, dass er nichts gewusst hat. → Er ___ nichts gewusst haben.", "options": ["soll", "muss", "will"], "correct": 2, "why": "Es lo que él afirma de sí mismo: *wollen*."},
+        {"type": "gap", "text": "Das Licht ist an, also ___ jemand zu Hause sein.", "answers": ["muss", "müsste"], "hint": "casi seguro", "why": "Hay una prueba clara: *muss* expresa casi seguridad."},
+        {"type": "gap", "text": "Der Schauspieler soll früher Koch gewesen ___.", "answers": ["sein"], "hint": "sein o haben", "why": "El rumor es sobre el pasado: *gewesen sein*."},
+        {"type": "transform", "prompt": "Usa *sollen*.", "source": "Man sagt, dass sie drei Sprachen spricht.", "answers": ["Sie soll drei Sprachen sprechen."], "why": "*Soll* sustituye a *man sagt, dass*, y el otro verbo va en infinitivo."},
+        {"type": "transform", "prompt": "Usa *sollen*. Atención al pasado.", "source": "Man sagt, dass er das Haus verkauft hat.", "answers": ["Er soll das Haus verkauft haben."], "why": "El pasado se expresa con el participio y *haben* al final."},
+        {"type": "fix", "text": "Sie soll nach Kanada gezogen haben.", "answers": ["Sie soll nach Kanada gezogen sein."], "why": "*Ziehen* con sentido de mudarse forma el pasado con *sein*."},
+        {"type": "choice", "question": "Welcher Satz ist am wenigsten sicher?", "options": ["Das muss der Schlüssel sein.", "Das könnte der Schlüssel sein.", "Das dürfte der Schlüssel sein."], "correct": 1, "why": "*Könnte* solo indica que es posible."}
+      ]
+    },
+    {
+      "id": "de-g36",
+      "level": "B2",
+      "title": "Las palabras pequeñas: ja, doch, mal, denn, eben",
+      "can": "Puedo dar el tono adecuado a una frase en una conversación.",
+      "explanation": ["Las partículas modales no cambian lo que dices, sino cómo suena. Van en el centro de la frase, casi siempre detrás del verbo y de los pronombres, y no se acentúan.", "*Mal* suaviza una petición: *Komm mal her*. *Denn* muestra interés en una pregunta: *Wie heißt du denn?* *Ja* recuerda algo que los dos sabéis o muestra sorpresa: *Du kennst ihn ja*; *Das ist ja toll!*", "*Doch* insiste, recuerda o anima: *Das habe ich dir doch gesagt*; *Setz dich doch!* *Eben* y *halt* expresan que algo es así y no se puede cambiar: *So ist das eben*. *Wohl* indica una suposición: *Er kommt wohl später*."],
+      "table": {"head": ["Partícula", "Tono"], "rows": [["mal", "petición más suave"], ["denn", "interés, solo en preguntas"], ["ja", "ya lo sabemos; sorpresa"], ["doch", "insistir, recordar, animar"], ["eben / halt", "es así y no hay más"], ["wohl", "supongo"]]},
+      "examples": [
+        {"text": "Kannst du mir mal helfen?", "translation": "¿Me ayudas un momento?"},
+        {"text": "Was machst du denn hier?", "translation": "Pero ¿qué haces tú aquí?"},
+        {"text": "Nimm doch noch ein Stück Kuchen!", "translation": "¡Anda, toma otro trozo de tarta!"}
+      ],
+      "tip": "*Doch* también es una respuesta: contradice una negación. *Du magst mich nicht! – Doch!*",
+      "exercises": [
+        {"type": "choice", "question": "Wie alt bist du ___?", "options": ["ja", "denn", "eben"], "correct": 1, "why": "*Denn* aparece solo en preguntas y muestra interés."},
+        {"type": "choice", "question": "Gib mir ___ bitte das Salz.", "options": ["denn", "wohl", "mal"], "correct": 2, "why": "*Mal* hace más amable la petición."},
+        {"type": "choice", "question": "Der Zug ist weg. Dann nehmen wir ___ den nächsten.", "options": ["denn", "eben", "ja"], "correct": 1, "why": "*Eben* expresa que no hay otra opción y se acepta."},
+        {"type": "gap", "text": "„Du hast keine Zeit, oder?“ – „___, ich habe Zeit!“", "answers": ["Doch"], "hint": "¡Sí!", "why": "*Doch* contradice una pregunta o frase negativa."},
+        {"type": "choice", "question": "Sie ist nicht ans Telefon gegangen. Sie schläft ___ schon.", "options": ["denn", "wohl", "mal"], "correct": 1, "why": "*Wohl* indica una suposición."},
+        {"type": "fix", "text": "Denn wie heißt du?", "answers": ["Wie heißt du denn?"], "why": "La partícula *denn* no abre la pregunta: va detrás del verbo y del sujeto."},
+        {"type": "order", "answer": "Das habe ich dir doch gestern gesagt.", "also": ["Das habe ich dir gestern doch gesagt.", "Gestern habe ich dir das doch gesagt.", "Ich habe dir das gestern doch gesagt.", "Ich habe dir das doch gestern gesagt."], "translation": "Pero si te lo dije ayer.", "why": "*Doch* va detrás del verbo y de los pronombres."},
+        {"type": "choice", "question": "„Das ist ja teuer!“ Was drückt *ja* hier aus?", "options": ["Überraschung", "Zustimmung", "Eine Bitte"], "correct": 0, "why": "En una exclamación, *ja* muestra sorpresa."}
+      ]
+    },
+    {
+      "id": "de-g37",
+      "level": "B2",
+      "title": "Verbos con nombre fijo: eine Entscheidung treffen",
+      "can": "Puedo usar combinaciones fijas de verbo y nombre.",
+      "explanation": ["En textos formales, muchas acciones se expresan con un nombre y un verbo que pierde su significado: *eine Entscheidung treffen* no tiene que ver con encontrarse, sino con decidir.", "El verbo de cada combinación es fijo y no siempre coincide con el español: *eine Frage stellen* («hacer una pregunta»), *Kritik üben* («criticar»), *Abschied nehmen* («despedirse»).", "Muchas llevan preposición: *in Frage kommen* («entrar en consideración»), *zur Verfügung stehen* («estar disponible»), *etwas in Kauf nehmen* («aceptar un inconveniente»). Aprende cada una como una sola palabra. *In Frage* también se escribe *infrage*."],
+      "table": {"head": ["Combinación", "Verbo simple o significado"], "rows": [["eine Entscheidung treffen", "entscheiden"], ["eine Frage stellen", "fragen"], ["sich Mühe geben", "esforzarse"], ["Rücksicht nehmen auf", "tener consideración con"], ["zur Verfügung stehen", "estar disponible"], ["in Frage kommen", "ser una opción"]]},
+      "examples": [
+        {"text": "Wir müssen heute eine Entscheidung treffen.", "translation": "Hoy tenemos que tomar una decisión."},
+        {"text": "Für Fragen stehe ich Ihnen gern zur Verfügung.", "translation": "Quedo a su disposición para cualquier pregunta."},
+        {"text": "Umziehen kommt für mich nicht in Frage.", "translation": "Mudarme no es una opción para mí."}
+      ],
+      "tip": "Con *kein* se niega el nombre: *Er nimmt keine Rücksicht*. Con *nicht*, la combinación con preposición: *Das kommt nicht in Frage*.",
+      "exercises": [
+        {"type": "choice", "question": "Darf ich Ihnen eine Frage ___?", "options": ["machen", "stellen", "geben"], "correct": 1, "why": "La combinación es *eine Frage stellen*."},
+        {"type": "gap", "text": "Das Team muss bis morgen eine Entscheidung ___.", "answers": ["treffen", "fällen"], "hint": "tomar", "why": "Con *Entscheidung* se usa *treffen*, y en textos formales también *fällen*."},
+        {"type": "choice", "question": "Bitte nehmen Sie ___ auf die anderen Gäste.", "options": ["Mühe", "Kritik", "Rücksicht"], "correct": 2, "why": "*Rücksicht nehmen auf* + acusativo: tener consideración con alguien."},
+        {"type": "gap", "text": "Der Raum steht Ihnen ab neun Uhr zur ___.", "answers": ["Verfügung"], "hint": "disposición", "why": "*Zur Verfügung stehen* significa «estar disponible»."},
+        {"type": "transform", "prompt": "Usa *eine Entscheidung treffen*.", "source": "Er entscheidet schnell.", "answers": ["Er trifft schnell eine Entscheidung.", "Er trifft eine schnelle Entscheidung.", "Er trifft die Entscheidung schnell.", "Er trifft schnelle Entscheidungen.", "Er trifft schnell Entscheidungen."], "why": "*Entscheiden* equivale a *eine Entscheidung treffen*."},
+        {"type": "fix", "text": "Sie hat sich viel Mühe gemacht, pünktlich zu sein.", "answers": ["Sie hat sich viel Mühe gegeben, pünktlich zu sein."], "why": "«Esforzarse» es *sich Mühe geben*. *Sich Mühe machen* es tomarse la molestia de hacer algo."},
+        {"type": "choice", "question": "„Das kommt nicht in Frage!“ Was bedeutet das?", "options": ["Das ist keine Frage.", "Das ist ausgeschlossen.", "Das weiß ich nicht."], "correct": 1, "why": "*Nicht in Frage kommen* es no ser una opción."},
+        {"type": "order", "answer": "Dafür müssen wir einen Umweg in Kauf nehmen.", "also": ["Wir müssen dafür einen Umweg in Kauf nehmen.", "Einen Umweg müssen wir dafür in Kauf nehmen.", "Wir müssen einen Umweg dafür in Kauf nehmen."], "translation": "Para eso tenemos que aceptar dar un rodeo.", "why": "*In Kauf nehmen* va junto, al final."}
+      ]
     }
   ]
 }
