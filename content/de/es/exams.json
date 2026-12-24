@@ -1013,6 +1013,240 @@
           "model": "Sollten Museen kostenlos sein? Ich bin der Meinung, dass zumindest die staatlichen Häuser keinen Eintritt verlangen sollten.\n\nErstens gehören ihre Sammlungen uns allen, und niemand sollte aus finanziellen Gründen ausgeschlossen werden. Zweitens besucht man ein Museum anders, wenn es nichts kostet. Eine Bekannte von mir geht in ihrer Mittagspause oft für zehn Minuten ins Museum, nur um ein einziges Bild anzusehen. Für zwölf Euro würde sie das niemals tun.\n\nZwar fehlt den Museen dann ein Teil ihrer Einnahmen, aber viele Gäste geben das gesparte Geld im Café oder im Laden aus. Außerdem könnte man für Sonderausstellungen weiterhin Eintritt nehmen.\n\nAls ersten Schritt schlage ich deshalb vor, die Museen an zwei Tagen pro Woche kostenlos zu öffnen. Nach einem Jahr ließe sich prüfen, ob tatsächlich mehr und vor allem andere Menschen kommen."
         }
       ]
+    },
+    {
+      "id": "de-e07",
+      "level": "A1",
+      "title": "Segundo examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Wo ist Koko?",
+          "instructions": "Lee el cartel y elige la respuesta correcta.",
+          "text": [
+            "Hallo, liebe Nachbarn! Unser Papagei Koko ist weg. Er ist klein und grün, und sein Kopf ist gelb.",
+            "Koko spricht viel, aber er sagt nie „Hallo“. Er sagt immer: „Die Suppe ist kalt!“ Er isst gern Äpfel. Brot mag er nicht.",
+            "Hören Sie Koko im Garten oder auf der Straße? Dann kommen Sie bitte zu uns! Wir sind jeden Tag ab sechs Uhr abends zu Hause. Vielen Dank!\nFamilie Yilmaz, Gartenstraße 8"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿De qué color es la cabeza de Koko?", "options": ["Verde", "Roja", "Amarilla"], "correct": 2, "why": "Dice: *sein Kopf ist gelb.* El resto del cuerpo es verde."},
+            {"type": "choice", "question": "¿Qué dice siempre Koko?", "options": ["Que la sopa está fría", "Hola a todo el mundo", "Que quiere una manzana"], "correct": 0, "why": "*Er sagt immer: „Die Suppe ist kalt!“*"},
+            {"type": "choice", "question": "¿Qué le gusta comer?", "options": ["Pan", "Fruta", "Sopa"], "correct": 1, "why": "*Er isst gern Äpfel.* El pan no le gusta."},
+            {"type": "choice", "question": "¿Cuándo está en casa la familia?", "options": ["Hasta las seis de la tarde", "Solo el fin de semana", "Desde las seis de la tarde"], "correct": 2, "why": "*Wir sind jeden Tag ab sechs Uhr abends zu Hause.* La palabra *ab* significa «a partir de»."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Flohmarkt in der Blumenstraße",
+          "instructions": "Lee el anuncio y elige la respuesta correcta.",
+          "text": [
+            "Flohmarkt in der Blumenstraße! Am Sonntag verkaufen wir Bücher, Lampen, Fahrräder und Spielzeug. Wir beginnen um zehn Uhr. Um drei Uhr ist Schluss.",
+            "Möchten Sie auch etwas verkaufen? Ein Tisch kostet fünf Euro. Es gibt auch Kaffee, aber Sie müssen eine Tasse mitbringen.",
+            "Unser Tipp: Die Trommel von Max kostet nur einen Euro. Seine Eltern sagen: Bitte, bitte kaufen Sie die Trommel!"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿A qué hora termina el mercadillo?", "options": ["A las tres", "A las cinco", "A las diez"], "correct": 0, "why": "*Um drei Uhr ist Schluss.* A las diez empieza."},
+            {"type": "choice", "question": "¿Cuánto cuesta una mesa para vender?", "options": ["Un euro", "Cinco euros", "Diez euros"], "correct": 1, "why": "*Ein Tisch kostet fünf Euro.*"},
+            {"type": "choice", "question": "¿Qué hay que llevar para tomar café?", "options": ["Un pastel", "Una silla", "Una taza"], "correct": 2, "why": "*Sie müssen eine Tasse mitbringen.*"},
+            {"type": "choice", "question": "¿Qué quieren los padres de Max?", "options": ["Comprar un tambor", "Vender el tambor", "Tocar el tambor"], "correct": 1, "why": "Piden a la gente: *Bitte, bitte kaufen Sie die Trommel!*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Auf dem Markt",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Guten Morgen! Was möchten Sie?"},
+            {"speaker": "B", "text": "Guten Morgen! Ich brauche sechs Eier, bitte."},
+            {"speaker": "A", "text": "Gern. Backen Sie einen Kuchen?"},
+            {"speaker": "B", "text": "Ja, mein Sohn hat heute Geburtstag. Er ist jetzt acht Jahre alt."},
+            {"speaker": "A", "text": "Wie schön! Brauchen Sie noch etwas?"},
+            {"speaker": "B", "text": "Ja, Karotten. Was kostet ein Kilo?"},
+            {"speaker": "A", "text": "Ein Kilo kostet zwei Euro."},
+            {"speaker": "B", "text": "Gut, dann nehme ich fünf Kilo."},
+            {"speaker": "A", "text": "Fünf Kilo? Ist der Kuchen so groß?"},
+            {"speaker": "B", "text": "Nein, aber wir haben vier Pferde. Die Karotten sind für sie!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué hace B un pastel?", "options": ["Porque vienen los vecinos", "Porque vende pasteles", "Porque es el cumpleaños de su hijo"], "correct": 2, "why": "Dice: *mein Sohn hat heute Geburtstag.*"},
+            {"type": "choice", "question": "¿Cuántos años tiene el niño?", "options": ["Seis", "Ocho", "Cuatro"], "correct": 1, "why": "*Er ist jetzt acht Jahre alt.* Seis son los huevos."},
+            {"type": "choice", "question": "¿Cuánto cuesta un kilo de zanahorias?", "options": ["Dos euros", "Cuatro euros", "Cinco euros"], "correct": 0, "why": "*Ein Kilo kostet zwei Euro.* Cinco son los kilos que compra."},
+            {"type": "choice", "question": "¿Para quién son las zanahorias?", "options": ["Para el niño", "Para los animales", "Para los invitados"], "correct": 1, "why": "Dice: *wir haben vier Pferde. Die Karotten sind für sie!*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Tante Rosa kommt",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Hallo Lukas! Hier ist Tante Rosa. Ich komme am Mittwoch und bleibe drei Tage."},
+            {"speaker": "A", "text": "Mein Zug kommt um vier Uhr an. Kannst du mich am Bahnhof abholen?"},
+            {"speaker": "A", "text": "Ich habe zwei Koffer. Ein Koffer ist klein, da sind meine Kleider drin. Ein Koffer ist sehr groß, da ist Käse für euch drin!"},
+            {"speaker": "A", "text": "Ich schlafe gern auf dem Sofa. Aber ich stehe um fünf Uhr auf und singe dann im Bad."},
+            {"speaker": "A", "text": "Das ist kein Problem, oder? Bis Mittwoch!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cuántos días se queda la tía Rosa?", "options": ["Tres", "Cuatro", "Cinco"], "correct": 0, "why": "*Ich komme am Mittwoch und bleibe drei Tage.*"},
+            {"type": "choice", "question": "¿Dónde tiene que recogerla Lukas?", "options": ["En el aeropuerto", "En la estación", "En la parada del autobús"], "correct": 1, "why": "*Kannst du mich am Bahnhof abholen?*"},
+            {"type": "choice", "question": "¿Qué hay en la maleta grande?", "options": ["Libros", "Ropa", "Queso"], "correct": 2, "why": "*Ein Koffer ist sehr groß, da ist Käse für euch drin!* La ropa va en la pequeña."},
+            {"type": "choice", "question": "¿Qué hace la tía en el baño por la mañana?", "options": ["Canta", "Lee", "Oye la radio"], "correct": 0, "why": "Dice: *ich stehe um fünf Uhr auf und singe dann im Bad.*"}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "choice", "question": "Meine Eltern ___ zwei Hunde.", "options": ["hat", "sind", "haben"], "correct": 2, "why": "*Meine Eltern* es plural (*sie*): *haben*."},
+            {"type": "gap", "text": "___ ihr aus Kolumbien?", "answers": ["Seid"], "hint": "ser", "why": "Con *ihr*, el verbo *sein* es *seid*."},
+            {"type": "choice", "question": "Das ist ___ Fenster.", "options": ["ein", "eine", "einen"], "correct": 0, "why": "*Fenster* es neutro: *ein Fenster*."},
+            {"type": "gap", "text": "Mein Bruder ___ am Sonntag bis elf Uhr.", "answers": ["schläft"], "hint": "schlafen", "why": "*Schlafen* cambia la vocal con *er*: *schläft*."},
+            {"type": "choice", "question": "Siehst du ___ Hund im Garten?", "options": ["der", "den", "dem"], "correct": 1, "why": "*Der Hund* es masculino y aquí va en acusativo: *den Hund*."},
+            {"type": "transform", "prompt": "Convierte la frase en una pregunta de sí o no.", "source": "Du trinkst Kaffee.", "answers": ["Trinkst du Kaffee?"], "why": "En las preguntas de sí o no, el verbo va en primer lugar."},
+            {"type": "gap", "text": "— ___ heißt du? — Ich heiße Nora.", "answers": ["Wie"], "why": "Para preguntar el nombre se usa *wie*: *Wie heißt du?*"},
+            {"type": "fix", "text": "Heute ich koche Suppe.", "answers": ["Heute koche ich Suppe.", "Ich koche heute Suppe.", "Suppe koche ich heute."], "why": "El verbo va en segundo lugar: detrás de *heute* viene *koche*."},
+            {"type": "order", "answer": "Ich muss heute Brot kaufen.", "also": ["Heute muss ich Brot kaufen.", "Brot muss ich heute kaufen."], "translation": "Hoy tengo que comprar pan.", "why": "*Muss* va en segundo lugar y *kaufen*, al final."},
+            {"type": "choice", "question": "Auf dem Tisch stehen drei ___.", "options": ["Glas", "Gläser", "Glasen"], "correct": 1, "why": "El plural de *das Glas* es *die Gläser*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Kochen lernen",
+          "instructions": "Escribe un mensaje de 25 a 45 palabras.",
+          "task": "Tu vecino Paul da clases de cocina en su casa y quieres aprender. Escríbele un mensaje.",
+          "points": [
+            "Di quién eres.",
+            "Di qué te gusta comer.",
+            "Di qué días tienes tiempo.",
+            "Pregunta el precio."
+          ],
+          "model": "Hallo Paul! Ich heiße Alex und wohne im zweiten Stock. Ich möchte kochen lernen. Ich esse gern Fisch und Suppe, aber ich kann nur Eier kochen! Am Dienstag und am Samstag habe ich Zeit. Was kostet der Kurs? Viele Grüße\nAlex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Está el verbo en segundo lugar en las frases normales?",
+            "¿Está el segundo verbo al final con *können* o *möchten*?",
+            "¿Has escrito los nombres con mayúscula?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de-e08",
+      "level": "A2",
+      "title": "Segundo examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Willkommen im Ferienhaus",
+          "instructions": "Lee la nota y elige la respuesta correcta.",
+          "text": [
+            "Liebe Gäste, willkommen in unserem Haus am See! Der Schlüssel für das Boot hängt in der Küche. Sie dürfen das Boot gern benutzen, wenn das Wetter gut ist.",
+            "Bitte lassen Sie nachts keine Schuhe vor der Tür stehen, weil der Fuchs sie mitnimmt. Letztes Jahr hat er elf Schuhe geholt, aber leider nie ein Paar.",
+            "Der Bäcker kommt jeden Morgen um halb acht mit dem Auto. Sein Brot ist besser als das Brot im Supermarkt. Am letzten Tag müssen Sie die Betten nicht machen. Legen Sie nur den Hausschlüssel in den Briefkasten. Viel Spaß! Ihre Familie Petersen"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cuándo se puede usar la barca?", "options": ["Cuando hace buen tiempo", "Cuando está la familia", "Cuando no hay más gente"], "correct": 0, "why": "*Sie dürfen das Boot gern benutzen, wenn das Wetter gut ist.*"},
+            {"type": "choice", "question": "¿Por qué no hay que dejar zapatos fuera por la noche?", "options": ["Porque se mojan", "Porque molestan en la puerta", "Porque un animal se los lleva"], "correct": 2, "why": "Dice: *weil der Fuchs sie mitnimmt.* *Fuchs* es el zorro."},
+            {"type": "choice", "question": "¿A qué hora llega el panadero?", "options": ["A las siete", "A las siete y media", "A las ocho y media"], "correct": 1, "why": "Llega *um halb acht*: las siete y media."},
+            {"type": "choice", "question": "¿Qué hay que hacer el último día?", "options": ["Hacer las camas", "Llamar a la familia", "Dejar la llave en el buzón"], "correct": 2, "why": "*Legen Sie nur den Hausschlüssel in den Briefkasten.* Las camas no hay que hacerlas."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Ein Konzert im Aufzug",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Am letzten Freitag wollte ein kleiner Chor bei einem Fest im fünften Stock singen. Alle zwölf Personen sind zusammen in den Aufzug gestiegen, weil niemand die Treppe nehmen wollte. Im dritten Stock ist der Aufzug stehen geblieben.",
+            "Zuerst hatten einige Angst. Dann hat Frau Nowak gesagt: „Das Fest beginnt erst in einer Stunde. Also singen wir hier!“ Die Nachbarn haben die Musik gehört und sind mit Stühlen in den Flur gekommen. Ein Kind hat sogar Popcorn mitgebracht.",
+            "Nach vierzig Minuten konnte ein Techniker die Tür öffnen. Die Nachbarn waren ein bisschen traurig, weil das Konzert schon zu Ende war. Jetzt singt der Chor jeden Monat für sie, aber auf der Treppe. Nur Frau Nowak findet, dass es im Aufzug schöner war."
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué subieron todos juntos en el ascensor?", "options": ["Porque nadie quería subir a pie", "Porque la escalera estaba cerrada", "Porque llegaban tarde a la fiesta"], "correct": 0, "why": "Dice: *weil niemand die Treppe nehmen wollte.*"},
+            {"type": "choice", "question": "¿Qué hicieron los vecinos al oír la música?", "options": ["Pidieron silencio", "Fueron a escuchar", "Llamaron a la policía"], "correct": 1, "why": "*Die Nachbarn haben die Musik gehört und sind mit Stühlen in den Flur gekommen.*"},
+            {"type": "choice", "question": "¿Cuánto tiempo estuvo parado el ascensor?", "options": ["Doce minutos", "Una hora", "Cuarenta minutos"], "correct": 2, "why": "*Nach vierzig Minuten konnte ein Techniker die Tür öffnen.* Una hora faltaba para la fiesta."},
+            {"type": "choice", "question": "¿Dónde canta ahora el coro cada mes?", "options": ["En el ascensor", "En la escalera", "En el quinto piso"], "correct": 1, "why": "*Jetzt singt der Chor jeden Monat für sie, aber auf der Treppe.*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Beim Tierarzt",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Guten Tag! Was ist denn mit Ihrem Hund passiert?"},
+            {"speaker": "B", "text": "Er hat heute Morgen meinen Autoschlüssel gefressen."},
+            {"speaker": "A", "text": "Oh je! Geht es ihm schlecht?"},
+            {"speaker": "B", "text": "Nein, er ist lustiger als sonst. Aber ich konnte nicht mit dem Auto fahren."},
+            {"speaker": "A", "text": "Sind Sie mit dem Taxi gekommen?"},
+            {"speaker": "B", "text": "Nein, das war mir zu teuer. Wir haben den Bus genommen."},
+            {"speaker": "A", "text": "Gut, wir machen jetzt ein Bild von seinem Bauch. So, sehen Sie? Hier ist der Schlüssel. Und hier ist ein Löffel!"},
+            {"speaker": "B", "text": "Ach, da ist er! Den Löffel suche ich seit Weihnachten."},
+            {"speaker": "A", "text": "Ihr Hund muss heute hierbleiben. Sie können ihn morgen abholen."},
+            {"speaker": "B", "text": "Gern. Aber passen Sie bitte gut auf den Löffel auf. Er ist von meiner Oma!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cómo está el perro?", "options": ["Más alegre que otros días", "Más cansado que otros días", "Más nervioso que otros días"], "correct": 0, "why": "Dice: *er ist lustiger als sonst.* La expresión *als sonst* significa «que de costumbre»."},
+            {"type": "choice", "question": "¿Cómo han llegado a la consulta?", "options": ["En coche", "En taxi", "En autobús"], "correct": 2, "why": "*Wir haben den Bus genommen.* El taxi era demasiado caro."},
+            {"type": "choice", "question": "¿Qué más tiene el perro en la barriga?", "options": ["Una moneda", "Una cuchara", "Un juguete"], "correct": 1, "why": "*Und hier ist ein Löffel!*"},
+            {"type": "choice", "question": "¿Qué pasa hoy con el perro?", "options": ["Se queda en la consulta", "Vuelve a casa con B", "Va a casa de la abuela"], "correct": 0, "why": "*Ihr Hund muss heute hierbleiben.* B puede recogerlo mañana."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Durchsage im Zug",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Liebe Fahrgäste, willkommen im Zug nach Hamburg! Leider stehen wir schon seit zehn Minuten."},
+            {"speaker": "A", "text": "Vor dem Zug stehen sieben Kühe. Wir können erst weiterfahren, wenn der Bauer sie abgeholt hat."},
+            {"speaker": "A", "text": "Wir kommen heute ungefähr eine halbe Stunde später in Hamburg an."},
+            {"speaker": "A", "text": "Das Restaurant ist in Wagen fünf. Dort bekommen Sie jetzt einen Kaffee und müssen nichts bezahlen."},
+            {"speaker": "A", "text": "Und noch eine Bitte: Machen Sie die Fenster zu! Eine Kuh hat gerade mein Brötchen gefressen."}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué está parado el tren?", "options": ["Por el mal tiempo", "Por unos animales", "Por un problema técnico"], "correct": 1, "why": "*Vor dem Zug stehen sieben Kühe.*"},
+            {"type": "choice", "question": "¿Con cuánto retraso llegará a Hamburgo?", "options": ["Con unos cinco minutos", "Con unos diez minutos", "Con unos treinta minutos"], "correct": 2, "why": "*Wir kommen heute ungefähr eine halbe Stunde später in Hamburg an.* Diez minutos es el tiempo que lleva parado."},
+            {"type": "choice", "question": "¿Qué es gratis en el restaurante?", "options": ["El café", "Los bocadillos", "Toda la comida"], "correct": 0, "why": "*Dort bekommen Sie jetzt einen Kaffee und müssen nichts bezahlen.*"},
+            {"type": "choice", "question": "¿Qué se pide a los pasajeros?", "options": ["Cambiar de vagón", "Dar pan a las vacas", "Cerrar las ventanas"], "correct": 2, "why": "*Machen Sie die Fenster zu!*"}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "choice", "question": "Ich ___ heute zu lange geschlafen.", "options": ["bin", "habe", "war"], "correct": 1, "why": "*Schlafen* forma el *Perfekt* con *haben*."},
+            {"type": "gap", "text": "Der Zug ist pünktlich ___.", "answers": ["angekommen"], "hint": "ankommen", "why": "El participio de *ankommen* es *angekommen*, con *ge* en medio."},
+            {"type": "choice", "question": "Ich wohne bei ___ Großeltern.", "options": ["meine", "meinem", "meinen"], "correct": 2, "why": "*Bei* lleva dativo. En plural: *meinen Großeltern*."},
+            {"type": "gap", "text": "Das Buch gehört Tim. Ich gebe es ___ morgen zurück.", "answers": ["ihm"], "hint": "a él", "why": "Se devuelve algo a alguien: dativo. *Er* pasa a *ihm*."},
+            {"type": "choice", "question": "Gestern ___ wir lange auf den Bus warten.", "options": ["mussten", "müssen", "müssten"], "correct": 0, "why": "El pasado de *müssen* es *mussten*, sin diéresis."},
+            {"type": "transform", "prompt": "Empieza la frase por *Ich glaube, dass...*", "source": "Der Film beginnt um acht.", "answers": ["Ich glaube, dass der Film um acht beginnt."], "why": "Con *dass*, el verbo va al final."},
+            {"type": "gap", "text": "Dein Kuchen schmeckt ___ als mein Kuchen.", "answers": ["besser"], "hint": "gut", "why": "*Gut* es irregular: *besser*."},
+            {"type": "fix", "text": "Er kommt nicht, weil er ist krank.", "answers": ["Er kommt nicht, weil er krank ist.", "Weil er krank ist, kommt er nicht.", "Er kommt nicht, denn er ist krank."], "why": "Detrás de *weil*, el verbo va al final."},
+            {"type": "order", "answer": "Nach dem Essen sind wir spazieren gegangen.", "also": ["Wir sind nach dem Essen spazieren gegangen."], "translation": "Después de la comida fuimos a pasear.", "why": "*Sind* va en segundo lugar y el participio, al final."},
+            {"type": "choice", "question": "Von allen Tieren im Zoo ist der Elefant ___.", "options": ["größer", "am größten", "so groß"], "correct": 1, "why": "Se compara con todos los demás: *am größten*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Die falsche Jacke",
+          "instructions": "Escribe un mensaje de 40 a 60 palabras.",
+          "task": "Ayer cenaste en casa de tu amiga Lena y te llevaste su chaqueta por error. Escríbele un mensaje.",
+          "points": [
+            "Da las gracias por la cena.",
+            "Cuenta qué ha pasado con la chaqueta.",
+            "Explica por qué te equivocaste.",
+            "Propón cuándo devolverla."
+          ],
+          "model": "Liebe Lena, vielen Dank für das Essen gestern! Es war sehr lecker. Leider habe ich deine Jacke mitgenommen, weil sie genauso blau ist wie meine. Erst im Bus habe ich deine Handschuhe in der Tasche gefunden! Ich kann dir die Jacke morgen nach dem Deutschkurs bringen. Bist du um sechs Uhr zu Hause? Liebe Grüße\nToni",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Está el verbo al final detrás de *weil*?",
+            "¿Has usado bien el pasado con *haben* y *sein*?",
+            "¿Has propuesto un día o una hora?"
+          ]
+        }
+      ]
     }
   ]
 }

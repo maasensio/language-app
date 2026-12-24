@@ -583,6 +583,236 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fr-e03",
+      "level": "A1",
+      "title": "Segundo examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Una fiesta en el edificio",
+          "instructions": "Lee la nota y elige la respuesta correcta.",
+          "text": [
+            "Chers voisins, samedi, je fête mes quarante ans ! La fête est chez moi, au troisième étage.",
+            "Elle commence à dix-neuf heures et elle finit à minuit. Il y a de la musique et beaucoup de pizzas. Vous n'aimez pas le bruit ? Alors, venez danser !",
+            "Pas de cadeaux, s'il vous plaît. Mais j'ai un petit problème : j'ai vingt amis et quatre chaises. Apportez une chaise ! À samedi, Rachid"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Dónde es la fiesta?", "options": ["En casa de Rachid", "En el patio del edificio", "En una pizzería"], "correct": 0, "why": "Rachid escribe: *La fête est chez moi, au troisième étage.*"},
+            {"type": "choice", "question": "¿Cuándo termina la fiesta?", "options": ["A las siete de la tarde", "A las diez de la noche", "A las doce de la noche"], "correct": 2, "why": "*Elle finit à minuit.* Las diecinueve horas, es decir, las siete de la tarde, es cuando empieza."},
+            {"type": "choice", "question": "¿Qué propone Rachid a quien no le gusta el ruido?", "options": ["Cerrar las ventanas", "Ir a bailar", "Llamar a su puerta"], "correct": 1, "why": "Su solución es *venez danser*: venid a bailar."},
+            {"type": "choice", "question": "¿Qué hay que llevar?", "options": ["Una pizza", "Un regalo", "Una silla"], "correct": 2, "why": "*Apportez une chaise !* Rachid no quiere regalos y ya tiene pizzas."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Las gallinas del colegio",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Dans le jardin de notre école, il y a six poules. Les enfants adorent les desserts, alors les poules s'appellent Tarte, Crêpe, Mousse, Meringue, Glace et Chocolat.",
+            "Le matin, les enfants donnent de l'eau et du maïs aux poules. Le vendredi, ils vendent les œufs devant l'école. Avec l'argent, ils achètent des livres.",
+            "Chocolat est toute blanche et elle n'aime pas les autres poules. À midi, elle entre dans l'école et elle dort sur la chaise du directeur."
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué nombres tienen las gallinas?", "options": ["Nombres de colores", "Nombres de postres", "Nombres de libros"], "correct": 1, "why": "*Les enfants adorent les desserts*, y por eso les han puesto nombres como *Tarte* o *Crêpe*."},
+            {"type": "choice", "question": "¿Qué pasa los viernes?", "options": ["Se venden los huevos", "Se limpia el jardín", "Se compra el maíz"], "correct": 0, "why": "*Le vendredi, ils vendent les œufs devant l'école.*"},
+            {"type": "choice", "question": "¿Para qué se usa el dinero?", "options": ["Para comprar más gallinas", "Para comprar postres", "Para comprar libros"], "correct": 2, "why": "*Avec l'argent, ils achètent des livres.*"},
+            {"type": "choice", "question": "¿Dónde duerme Chocolat a mediodía?", "options": ["Con las otras gallinas", "En una silla del colegio", "Debajo de un árbol"], "correct": 1, "why": "Entra en el colegio y *elle dort sur la chaise du directeur*."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En el parque",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Bonjour ! Il est beau, votre chien ! Il s'appelle comment ?"},
+            {"speaker": "B", "text": "Merci ! C'est une fille. Elle s'appelle Minute."},
+            {"speaker": "A", "text": "Minute ? Pourquoi ?"},
+            {"speaker": "B", "text": "Parce que tous les matins, je dis : « Une minute, j'arrive ! »"},
+            {"speaker": "A", "text": "Et elle a quel âge ?"},
+            {"speaker": "B", "text": "Elle a six ans. Elle aime les enfants, le fromage et la neige."},
+            {"speaker": "A", "text": "Et la pluie ?"},
+            {"speaker": "B", "text": "Ah non ! Quand il pleut, elle reste sur le canapé. Et vous, vous avez un chien ?"},
+            {"speaker": "A", "text": "Non, j'ai un chat. Il s'appelle Demain."}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué se llama Minute?", "options": ["Porque es muy pequeña", "Porque corre muy rápido", "Porque oye esa palabra cada mañana"], "correct": 2, "why": "*Tous les matins, je dis : « Une minute, j'arrive ! »* De esa frase viene el nombre."},
+            {"type": "choice", "question": "¿Cuántos años tiene Minute?", "options": ["Seis", "Diez", "Dieciséis"], "correct": 0, "why": "*Elle a six ans.*"},
+            {"type": "choice", "question": "¿Qué hace Minute cuando llueve?", "options": ["Juega en el parque", "Se queda en el sofá", "Duerme en la cama"], "correct": 1, "why": "*Quand il pleut, elle reste sur le canapé.*"},
+            {"type": "choice", "question": "¿Qué animal tiene la persona que habla primero?", "options": ["Un gato", "Otro perro", "Ninguno"], "correct": 0, "why": "Responde: *Non, j'ai un chat.*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En el camping",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Bonjour à tous et bienvenue au camping de la Rivière !"},
+            {"speaker": "A", "text": "Ce matin, la piscine est fermée : il y a un canard dans l'eau et il est très content."},
+            {"speaker": "A", "text": "À quatorze heures, nous visitons un vieux moulin. Rendez-vous devant le restaurant. Prenez un chapeau et de l'eau."},
+            {"speaker": "A", "text": "Ce soir, à vingt et une heures, il y a un concert gratuit. Attention, c'est moi qui chante !"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué está cerrada la piscina?", "options": ["Porque el agua está fría", "Porque hay un pato dentro", "Porque hay un concierto"], "correct": 1, "why": "*Il y a un canard dans l'eau.* *Un canard* es un pato."},
+            {"type": "choice", "question": "¿Dónde empieza la visita de la tarde?", "options": ["Delante del restaurante", "Delante de la piscina", "Delante del molino"], "correct": 0, "why": "*Rendez-vous devant le restaurant.* El molino es lo que van a visitar."},
+            {"type": "choice", "question": "¿Qué hay que llevar a la visita?", "options": ["Un sombrero y dinero", "Agua y un bocadillo", "Agua y un sombrero"], "correct": 2, "why": "*Prenez un chapeau et de l'eau.*"},
+            {"type": "choice", "question": "¿A qué hora es el concierto?", "options": ["A las ocho de la tarde", "A las nueve de la noche", "A las once de la noche"], "correct": 1, "why": "*À vingt et une heures* son las veintiuna horas, es decir, las nueve de la noche."}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "choice", "question": "Mes parents ___ un petit jardin.", "options": ["sont", "ont", "avons"], "correct": 1, "why": "«Tener» es *avoir*. *Mes parents* equivale a *ils*: *ils ont*."},
+            {"type": "gap", "text": "Vous ___ en vacances ?", "answers": ["êtes"], "hint": "estar", "why": "«Estar de vacaciones» es *être en vacances*. Con *vous* se dice *êtes*."},
+            {"type": "choice", "question": "Il y a ___ fleurs sur la table.", "options": ["une", "la", "des"], "correct": 2, "why": "*Fleurs* está en plural: «unas flores» es *des fleurs*."},
+            {"type": "gap", "text": "Nous ___ un hôtel calme.", "answers": ["cherchons"], "hint": "chercher, en presente", "why": "Con *nous*, los verbos en *-er* terminan en *-ons*."},
+            {"type": "choice", "question": "Il n'y a pas ___ lait dans le frigo.", "options": ["de", "du", "le"], "correct": 0, "why": "En una frase negativa, *du* se convierte en *de*: *pas de lait*."},
+            {"type": "transform", "prompt": "Pon la frase en forma negativa con *ne… pas*.", "source": "La piscine est ouverte.", "answers": ["La piscine n'est pas ouverte."], "why": "*Ne* pasa a *n'* delante de vocal, y las dos partes rodean el verbo."},
+            {"type": "gap", "text": "Dans le jardin, il y a trois ___.", "answers": ["chevaux"], "hint": "cheval", "why": "La mayoría de las palabras en *-al* forman el plural en *-aux*."},
+            {"type": "fix", "text": "Elles danse dans la rue.", "answers": ["Elles dansent dans la rue.", "Elle danse dans la rue."], "why": "Con *elles*, la terminación es *-ent*. Suena igual, pero se escribe distinto."},
+            {"type": "order", "answer": "Comment est-ce que tu prépares cette soupe ?", "translation": "¿Cómo preparas esta sopa?", "why": "La palabra interrogativa va antes de *est-ce que*, y el resto no cambia."},
+            {"type": "choice", "question": "— ___ est-ce que le film commence ? — À neuf heures.", "options": ["Où", "Quand", "Qui"], "correct": 1, "why": "La respuesta es una hora: se pregunta con *quand*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Una casa nueva",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Ahora vives en otra casa. Escribe un mensaje a tu amigo francés Hugo para contárselo.",
+          "points": [
+            "Di dónde está la casa.",
+            "Describe tu habitación.",
+            "Di qué cosa no tienes.",
+            "Hazle una pregunta."
+          ],
+          "model": "Salut Hugo ! J'ai une nouvelle maison ! Elle est près du marché, dans une rue calme. Ma chambre est petite, mais elle a une grande fenêtre. Je n'ai pas de table, alors je mange sur le lit. Est-ce que tu as une table pour moi ? Bises, Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has usado *de* después de *pas*?",
+            "¿Los adjetivos tienen el género de su nombre?",
+            "¿Has escrito la pregunta con *est-ce que* o con el orden normal?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fr-e04",
+      "level": "A2",
+      "title": "Segundo examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Un armario demasiado grande",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Salut Camille ! Samedi, j'ai acheté une vieille armoire au marché. Elle était très belle et elle coûtait seulement trente euros. Le vendeur l'a apportée jusqu'à mon immeuble, puis il est parti.",
+            "Et là, surprise : l'armoire était plus grande que l'ascenseur ! J'habite au quatrième étage. Heureusement, trois voisins sont venus m'aider. Avant, je ne les connaissais pas. Maintenant, nous allons dîner ensemble vendredi !",
+            "Dans l'armoire, j'ai trouvé un manteau rouge. Il est trop petit pour moi, mais je crois qu'il est à ta taille. Tu le veux ? Viens le chercher, et reste un peu : l'armoire est devant la porte de la salle de bains et je ne peux pas la déplacer tout seul. Bises, Théo"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué problema hubo con el armario?", "options": ["Llegó roto a casa", "Era más caro que otros", "No cabía en el ascensor"], "correct": 2, "why": "*L'armoire était plus grande que l'ascenseur*: no se podía subir en él."},
+            {"type": "choice", "question": "¿Quién ayudó a Théo a subirlo?", "options": ["Unos vecinos", "El vendedor", "Camille"], "correct": 0, "why": "*Trois voisins sont venus m'aider.* El vendedor ya se había ido."},
+            {"type": "choice", "question": "¿Qué hizo Théo con el abrigo?", "options": ["Lo compró en el mercado", "Lo encontró en el armario", "Lo perdió en la mudanza"], "correct": 1, "why": "Escribe: *Dans l'armoire, j'ai trouvé un manteau rouge.*"},
+            {"type": "choice", "question": "¿Para qué necesita Théo a Camille?", "options": ["Para mover el armario", "Para preparar la cena", "Para vender el abrigo"], "correct": 0, "why": "El armario está delante del baño y él dice: *je ne peux pas la déplacer tout seul*."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "El reloj del pueblo",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Pendant trente ans, l'horloge de notre village a eu dix minutes de retard. Tout le monde le savait. Les gens se donnaient rendez-vous « à midi, heure du village », et personne n'était pressé.",
+            "L'hiver dernier, un technicien a réparé l'horloge. Le lendemain, la moitié des élèves est arrivée en retard à l'école. À la boulangerie, les clients étaient de mauvaise humeur : ils n'avaient plus le temps de parler.",
+            "Au printemps, les habitants ont voté, et l'horloge a de nouveau dix minutes de retard. À côté, il y a maintenant un petit panneau : « Ici, vous avez le temps. » Mais attention : pour prendre le train, regardez plutôt votre téléphone !"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué le pasaba al reloj antes del invierno?", "options": ["Estaba parado", "Iba atrasado", "Iba adelantado"], "correct": 1, "why": "El reloj *a eu dix minutes de retard* durante treinta años."},
+            {"type": "choice", "question": "¿Qué pasó el día después de la reparación?", "options": ["Muchos alumnos llegaron tarde", "La escuela estaba cerrada", "La panadería abrió más tarde"], "correct": 0, "why": "*La moitié des élèves est arrivée en retard à l'école.*"},
+            {"type": "choice", "question": "¿Por qué estaba de mal humor la clientela de la panadería?", "options": ["Porque no quedaba pan", "Porque había que esperar mucho", "Porque no podía charlar"], "correct": 2, "why": "*Ils n'avaient plus le temps de parler*: ya no tenían tiempo para hablar."},
+            {"type": "choice", "question": "¿Qué decidieron los habitantes en primavera?", "options": ["Comprar un reloj nuevo", "Quitar el reloj de su sitio", "Volver a la hora de antes"], "correct": 2, "why": "Votaron, y *l'horloge a de nouveau dix minutes de retard*."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Un ruido en la bicicleta",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Bonjour ! Quel est le problème avec votre vélo ?"},
+            {"speaker": "B", "text": "Bonjour. Il fait un bruit bizarre depuis dimanche."},
+            {"speaker": "A", "text": "Vous avez eu un accident ?"},
+            {"speaker": "B", "text": "Non, j'ai fait un pique-nique au bord du lac avec des amis."},
+            {"speaker": "A", "text": "Et les freins, ils marchent bien ?"},
+            {"speaker": "B", "text": "Oui, mais le bruit est plus fort quand je vais vite."},
+            {"speaker": "A", "text": "Attendez… Ah, j'ai trouvé ! Il y avait une petite cuillère dans la roue."},
+            {"speaker": "B", "text": "Ma cuillère à dessert ! Je l'ai cherchée partout ! Ça coûte combien ?"},
+            {"speaker": "A", "text": "Rien du tout. Mais la prochaine fois, mangez plutôt une pomme !"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué hizo el domingo quien lleva la bicicleta?", "options": ["Tuvo un accidente", "Comió junto a un lago", "Compró una bicicleta"], "correct": 1, "why": "*J'ai fait un pique-nique au bord du lac avec des amis.*"},
+            {"type": "choice", "question": "¿Cuándo es más fuerte el ruido?", "options": ["Al frenar", "Al subir una cuesta", "Al ir deprisa"], "correct": 2, "why": "*Le bruit est plus fort quand je vais vite.*"},
+            {"type": "choice", "question": "¿De dónde venía el ruido?", "options": ["De una cuchara", "De los frenos", "De una rueda rota"], "correct": 0, "why": "*Il y avait une petite cuillère dans la roue.* Los frenos funcionan bien."},
+            {"type": "choice", "question": "¿Cuánto cuesta la reparación?", "options": ["Lo mismo que una cuchara", "Nada", "Lo mismo que un postre"], "correct": 1, "why": "Pregunta cuánto cuesta y la respuesta es *Rien du tout*."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Un pastel con problemas",
+          "instructions": "Escucha el mensaje de Zoé y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Salut Hugo, c'est Zoé ! J'ai un problème avec le gâteau d'anniversaire de papa."},
+            {"speaker": "A", "text": "Je l'ai mis dans le four à trois heures, puis j'ai téléphoné à une amie. Nous avons parlé longtemps, et quand je suis revenue dans la cuisine, il était tout noir !"},
+            {"speaker": "A", "text": "Est-ce que tu peux passer à la boulangerie de la gare ? La boulangerie de notre rue est fermée cette semaine. Prends une tarte aux fraises, pas au citron : papa déteste ça."},
+            {"speaker": "A", "text": "Les invités vont arriver à sept heures, alors viens un peu avant. Papa vient de rentrer et il m'a dit : « Ça sent bon, le café ! »"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué le pasó al pastel?", "options": ["Se cayó al suelo", "Se quemó en el horno", "Se quedó en la tienda"], "correct": 1, "why": "Estaba en el horno y, cuando Zoé volvió, *il était tout noir*."},
+            {"type": "choice", "question": "¿Qué hizo Zoé mientras el pastel estaba en el horno?", "options": ["Habló por teléfono", "Preparó café", "Fue a la estación"], "correct": 0, "why": "*J'ai téléphoné à une amie*, y hablaron mucho rato."},
+            {"type": "choice", "question": "¿Qué tiene que comprar Hugo?", "options": ["Una tarta de limón", "Un pastel de café", "Una tarta de fresas"], "correct": 2, "why": "*Prends une tarte aux fraises, pas au citron.*"},
+            {"type": "choice", "question": "¿Cuándo tiene que llegar Hugo?", "options": ["A las tres", "Poco antes de las siete", "Después de los invitados"], "correct": 1, "why": "*Les invités vont arriver à sept heures, alors viens un peu avant.*"}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "choice", "question": "Il faisait déjà nuit quand les invités ___.", "options": ["ont arrivé", "sont arrivés", "sont arrivé"], "correct": 1, "why": "*Arriver* forma el *passé composé* con *être*, y el participio concuerda: *arrivés*."},
+            {"type": "gap", "text": "Elles ont ___ une tarte pour la fête.", "answers": ["fait"], "hint": "faire, en participio", "why": "El participio de *faire* es *fait*. Con *avoir* no concuerda con el sujeto."},
+            {"type": "choice", "question": "— Tu vas souvent à la piscine ? — Oui, ___ vais le mardi.", "options": ["j'y", "j'en", "je la"], "correct": 0, "why": "*À la piscine* es un lugar: se sustituye por *y*."},
+            {"type": "gap", "text": "— Tu as parlé à tes parents ? — Oui, je ___ ai téléphoné hier.", "answers": ["leur"], "hint": "a ellos", "why": "*Téléphoner* va con *à*: «a ellos» es *leur*, sin *-s*."},
+            {"type": "choice", "question": "Il y a moins ___ bruit ici que dans ma rue.", "options": ["que", "du", "de"], "correct": 2, "why": "Delante de un nombre se dice *moins de*: *moins de bruit*."},
+            {"type": "transform", "prompt": "Habla del futuro cercano: usa *aller* + infinitivo.", "source": "Vous partez demain.", "answers": ["Vous allez partir demain.", "Demain, vous allez partir."], "why": "*Aller* se conjuga (*allez*) y después va el infinitivo, sin *à*."},
+            {"type": "fix", "text": "Ma tante habite à Nice et je lui vois souvent.", "answers": ["Ma tante habite à Nice et je la vois souvent."], "why": "*Voir quelqu'un* va sin *à*: el pronombre es *la*, no *lui*."},
+            {"type": "order", "answer": "Elle vient de se lever.", "translation": "Acaba de levantarse.", "why": "Después de *venir de* va el infinitivo, y *se* se coloca justo delante de él."},
+            {"type": "gap", "text": "— Tu as des sœurs ? — Oui, j'___ ai deux.", "answers": ["en"], "hint": "de ellas", "why": "Con un número, *en* sustituye al nombre: *j'en ai deux*."},
+            {"type": "transform", "prompt": "Pon la frase en *imparfait*.", "source": "Nous mangeons dehors.", "answers": ["Nous mangions dehors."], "why": "La raíz sale de *nous mangeons* y la terminación de *nous* es *-ions*. Delante de *i*, la *e* desaparece."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Un libro prestado",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "Tu amiga Léa te prestó un libro y ahora está estropeado. Escríbele un mensaje.",
+          "points": [
+            "Pídele perdón.",
+            "Cuenta qué le pasó al libro.",
+            "Explica qué vas a hacer.",
+            "Propón un día para veros."
+          ],
+          "model": "Salut Léa ! Excuse-moi, j'ai un problème avec ton livre. Hier, je lisais dans le jardin et j'ai oublié le livre sur une chaise. Il a plu toute la nuit et maintenant, il est plus gros qu'un dictionnaire ! Demain, je vais acheter le même livre pour toi. Est-ce que tu es libre jeudi soir ? On peut manger des crêpes chez moi. Bises, Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has contado lo que pasó en *passé composé*?",
+            "¿Has usado el *imparfait* para describir la situación?",
+            "¿Has usado *aller* + infinitivo sin *à*?"
+          ]
+        }
+      ]
     }
   ]
 }

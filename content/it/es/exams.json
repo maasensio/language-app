@@ -579,6 +579,239 @@
           ]
         }
       ]
+    },
+    {
+      "id": "it-e03",
+      "level": "A1",
+      "title": "Segundo examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: tres notas en la panadería",
+          "instructions": "Lee las notas de la pared y elige la respuesta correcta.",
+          "text": [
+            "Cerco il mio pappagallo. È verde e si chiama Limone. Parla molto: dice sempre «Buonanotte!», anche la mattina. Abito in via Verdi, al numero otto. Carla",
+            "Vendo una barca blu per duecento euro. È piccola, ma molto bella. Perché la vendo? Perché qui non c'è il mare! Tommaso",
+            "Domenica c'è la festa del gelato nel parco. I bambini non pagano, gli adulti pagano tre euro. Se piove, la festa è nella scuola. Amina"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué dice el loro por la mañana?", "options": ["Buenos días", "Su nombre", "Buenas noches"], "correct": 2, "why": "*Dice sempre «Buonanotte!», anche la mattina.* *Buonanotte* es «buenas noches»."},
+            {"type": "choice", "question": "¿Por qué vende Tommaso la barca?", "options": ["Porque vive lejos del mar", "Porque es demasiado pequeña", "Porque quiere una más bonita"], "correct": 0, "why": "*Perché qui non c'è il mare!* La barca es pequeña, pero ese no es el motivo."},
+            {"type": "choice", "question": "¿Cuánto paga un niño en la fiesta del helado?", "options": ["Tres euros", "Nada", "Ocho euros"], "correct": 1, "why": "*I bambini non pagano.* Tres euros pagan las personas adultas."},
+            {"type": "choice", "question": "¿Dónde es la fiesta si llueve?", "options": ["En el parque", "En casa de Amina", "En la escuela"], "correct": 2, "why": "*Se piove, la festa è nella scuola.*"}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: una postal de Dario",
+          "instructions": "Lee la postal y elige la respuesta correcta.",
+          "text": [
+            "Cara Elena,",
+            "sono in montagna con mia nonna. L'albergo è piccolo: c'è la televisione, ma non c'è internet. La mattina camminiamo due ore. Mia nonna ha ottant'anni, ma è molto veloce: io arrivo sempre dopo!",
+            "La sera lei gioca a carte con il cuoco. Il cuoco perde sempre e così noi mangiamo due dolci.",
+            "Torniamo sabato. Porto a casa un formaggio enorme. Hai fame?",
+            "Dario"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué no hay en el hotel?", "options": ["Televisión", "Internet", "Cocinero"], "correct": 1, "why": "*C'è la televisione, ma non c'è internet.*"},
+            {"type": "choice", "question": "¿Quién camina más rápido?", "options": ["La abuela", "Dario", "El cocinero"], "correct": 0, "why": "De su abuela, Dario dice: *è molto veloce: io arrivo sempre dopo!*"},
+            {"type": "choice", "question": "¿Por qué comen dos postres?", "options": ["Porque la abuela cumple años", "Porque caminan muchas horas", "Porque la abuela gana a las cartas"], "correct": 2, "why": "La abuela juega a las cartas con el cocinero y *il cuoco perde sempre e così noi mangiamo due dolci*."},
+            {"type": "choice", "question": "¿Qué lleva Dario a casa?", "options": ["Un queso", "Un dulce", "Unas cartas"], "correct": 0, "why": "*Porto a casa un formaggio enorme.*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: objetos perdidos",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Buongiorno! Cerco il mio zaino. È rosso, con due tasche."},
+            {"speaker": "B", "text": "Allora, qui ci sono tre zaini rossi. Che cosa c'è nello zaino?"},
+            {"speaker": "A", "text": "Un libro, gli occhiali e un panino al formaggio."},
+            {"speaker": "B", "text": "Ah, è questo! Il nostro gatto dorme sempre qui sopra."},
+            {"speaker": "A", "text": "Che bello! È molto grande, questo gatto."},
+            {"speaker": "B", "text": "Sì, mangia tanto. Ecco il libro, ecco gli occhiali..."},
+            {"speaker": "A", "text": "E il panino?"},
+            {"speaker": "B", "text": "Mi dispiace: il panino non c'è più!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cuántas mochilas rojas hay allí?", "options": ["Una", "Dos", "Tres"], "correct": 2, "why": "*Qui ci sono tre zaini rossi.* Dos son los bolsillos de la mochila."},
+            {"type": "choice", "question": "¿Qué hay en la mochila, además de comida?", "options": ["Un libro y unas gafas", "Un libro y unas llaves", "Unas gafas y un paraguas"], "correct": 0, "why": "Contesta: *Un libro, gli occhiali e un panino al formaggio.*"},
+            {"type": "choice", "question": "¿Qué hace siempre el gato?", "options": ["Jugar con las gafas", "Dormir sobre la mochila", "Esconderse en un bolsillo"], "correct": 1, "why": "*Il nostro gatto dorme sempre qui sopra.*"},
+            {"type": "choice", "question": "¿Qué falta al final?", "options": ["El libro", "El bocadillo", "Las gafas"], "correct": 1, "why": "*Il panino non c'è più!* Parece que alguien con bigotes tenía hambre."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: un perro en casa",
+          "instructions": "Escucha el mensaje de voz y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Ciao, sono Giulia. Grazie per il tuo aiuto! Il mio cane si chiama Professore. Mangia due volte al giorno: alle otto di mattina e alle sei di sera."},
+            {"speaker": "A", "text": "La mattina vai con lui al parco, ma non al lago: Professore ama l'acqua e poi non vuole uscire! La signora Conti, al secondo piano, ha le chiavi di casa."},
+            {"speaker": "A", "text": "Un'altra cosa: il cane dorme solo con la radio. Ascolta sempre musica classica. Io torno domenica. Ciao!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿A qué hora cena el perro?", "options": ["A las seis", "A las ocho", "A las dos"], "correct": 0, "why": "Come *alle otto di mattina e alle sei di sera*."},
+            {"type": "choice", "question": "¿Por qué es mejor no ir al lago?", "options": ["Porque el perro tiene miedo", "Porque está muy lejos", "Porque el perro no sale del agua"], "correct": 2, "why": "*Professore ama l'acqua e poi non vuole uscire!*"},
+            {"type": "choice", "question": "¿Quién tiene las llaves?", "options": ["Una vecina", "Un profesor", "Una amiga del parque"], "correct": 0, "why": "*La signora Conti, al secondo piano, ha le chiavi di casa.* Professore es el nombre del perro."},
+            {"type": "choice", "question": "¿Qué necesita el perro para dormir?", "options": ["Ver la televisión", "Escuchar música", "Estar en silencio"], "correct": 1, "why": "*Il cane dorme solo con la radio. Ascolta sempre musica classica.*"}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "gap", "text": "Tu e Matteo ___ di Napoli?", "answers": ["siete"], "hint": "essere", "why": "*Tu e Matteo* equivale a *voi*: *siete*."},
+            {"type": "choice", "question": "Completa: *___ amici di Paolo sono simpatici.*", "options": ["I", "Gli", "Le", "Lo"], "correct": 1, "why": "*Amici* es masculino plural y empieza por vocal: *gli amici*."},
+            {"type": "gap", "text": "Mia madre ___ un libro ogni settimana.", "answers": ["legge"], "hint": "leggere", "why": "Con *lei*, los verbos en *-ere* acaban en *-e*: *legge*."},
+            {"type": "choice", "question": "¿Cuál es el plural de *la chiave*?", "options": ["le chiavi", "i chiavi", "le chiave", "la chiavi"], "correct": 0, "why": "*La* pasa a *le*, y la *-e* final pasa a *-i*."},
+            {"type": "fix", "text": "Il zio di Luca abita a Genova.", "answers": ["Lo zio di Luca abita a Genova."], "why": "*Zio* es masculino y empieza por *z*: *lo zio*."},
+            {"type": "gap", "text": "In questa via ___ due farmacie.", "answers": ["ci sono"], "hint": "hay", "why": "«Hay» con un plural (*due farmacie*) es *ci sono*."},
+            {"type": "order", "answer": "Perché non mangi la torta?", "translation": "¿Por qué no comes la tarta?", "why": "La palabra interrogativa va al principio y *non*, justo delante del verbo."},
+            {"type": "choice", "question": "Completa: *— ___ è quella signora? — È mia zia.*", "options": ["Dove", "Quando", "Chi"], "correct": 2, "why": "Se pregunta por una persona: *chi* (quién). *Dove* es «dónde»."},
+            {"type": "transform", "prompt": "Cambia de *io* a *noi*.", "source": "Finisco alle otto.", "answers": ["Finiamo alle otto.", "Noi finiamo alle otto."], "why": "*Finire* lleva *-isc-* con *io*, pero no con *noi*: *finiamo*."},
+            {"type": "fix", "text": "Le finestre sono aperto.", "answers": ["Le finestre sono aperte."], "why": "*Finestre* es femenino plural, y el adjetivo también: *aperte*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Nico, un chico italiano que has conocido por internet, quiere saber cómo es tu barrio. Escríbele un mensaje.",
+          "points": [
+            "Di dónde vives.",
+            "Di qué hay y qué no hay en tu barrio.",
+            "Cuenta qué haces allí el fin de semana.",
+            "Hazle una pregunta a Nico."
+          ],
+          "model": "Ciao Nico! Abito a Valencia, in un quartiere tranquillo. Ci sono un parco, due bar e una libreria piccola, ma non c'è il cinema. Il sabato compro la frutta al mercato e poi leggo nel parco. E tu? Com'è il tuo quartiere? A presto, Carmen",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He usado *c'è* con una cosa y *ci sono* con varias?",
+            "¿He puesto *non* delante del verbo?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "it-e04",
+      "level": "A2",
+      "title": "Segundo examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: opiniones sobre un camping",
+          "instructions": "Lee las opiniones y elige la respuesta correcta.",
+          "text": [
+            "Paola: Siamo arrivati di notte e pioveva, ma il proprietario è uscito con una lampada e ha montato la tenda con noi. Le docce erano pulite. Unico problema: un gallo che canta alle quattro e mezza.",
+            "Nabil: Il posto è bellissimo, a cinque minuti dal lago. Il ristorante però era chiuso, così abbiamo mangiato panini per tre giorni. Portate qualcosa da cucinare!",
+            "Greta: Ci vado ogni estate con i miei figli. Quest'anno l'acqua della piscina era più fredda di quella del lago, ma loro non volevano mai uscire.",
+            "Il campeggio risponde: Grazie a tutti! Il ristorante ha riaperto ieri. Il gallo si chiama Tenore. Gli abbiamo spiegato l'orario molte volte, ma non ci ascolta."
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cómo ayudó el dueño a Paola y a su grupo?", "options": ["Les prestó una tienda", "Montó la tienda con ellos", "Les limpió las duchas"], "correct": 1, "why": "*È uscito con una lampada e ha montato la tenda con noi.*"},
+            {"type": "choice", "question": "¿Por qué comió Nabil bocadillos tres días?", "options": ["El restaurante estaba cerrado", "El restaurante era muy caro", "El restaurante quedaba lejos"], "correct": 0, "why": "*Il ristorante però era chiuso, così abbiamo mangiato panini per tre giorni.*"},
+            {"type": "choice", "question": "¿Cómo estaba el agua de la piscina, según Greta?", "options": ["Tan fría como la del lago", "Menos fría que la del lago", "Más fría que la del lago"], "correct": 2, "why": "*L'acqua della piscina era più fredda di quella del lago.*"},
+            {"type": "choice", "question": "¿Qué dice el camping sobre el gallo?", "options": ["Que ya no vive allí", "Que no hace caso", "Que canta más tarde"], "correct": 1, "why": "En broma, dicen que le explicaron el horario, *ma non ci ascolta*."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: un número equivocado",
+          "instructions": "Lee la entrada de un blog y elige la respuesta correcta.",
+          "text": [
+            "L'inverno scorso ho scritto a mia cugina: «La zuppa è troppo salata, che cosa faccio?». Ma il numero era sbagliato. Mi ha risposto un signore che non conoscevo, Aldo: «Deve aggiungere una patata e aspettare dieci minuti». L'ho fatto, e la zuppa era più buona di quella di mia nonna.",
+            "Da quel giorno, ogni domenica gli mandavo una foto del mio pranzo e lui mi dava un voto da uno a dieci. Non mi ha mai dato più di sette.",
+            "A marzo ci siamo incontrati per la prima volta. Per me era un cuoco, e invece ha fatto il pompiere per trent'anni. «In cucina ho visto tutti gli errori possibili», mi ha detto.",
+            "Ieri gli ho preparato le lasagne. Voto: otto. A mia nonna non l'ho ancora detto."
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué recibió Aldo el primer mensaje?", "options": ["Porque era un cocinero famoso", "Porque era amigo de la prima", "Porque el número no era correcto"], "correct": 2, "why": "El mensaje era para una prima, *ma il numero era sbagliato*."},
+            {"type": "choice", "question": "¿Cómo quedó la sopa al final?", "options": ["Mejor que la de la abuela", "Más salada que antes", "Peor que la de la prima"], "correct": 0, "why": "*La zuppa era più buona di quella di mia nonna.*"},
+            {"type": "choice", "question": "¿Qué hacía Aldo cada domingo?", "options": ["Mandaba una receta", "Ponía una nota a la comida", "Preparaba el almuerzo"], "correct": 1, "why": "*Lui mi dava un voto da uno a dieci.*"},
+            {"type": "choice", "question": "¿En qué trabajó Aldo?", "options": ["Fue bombero", "Fue cocinero", "Fue profesor"], "correct": 0, "why": "*Ha fatto il pompiere per trent'anni.* Lo de cocinero era solo una suposición."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: en la zapatería",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Buonasera, posso aiutarla?"},
+            {"speaker": "B", "text": "Sì. Sabato ho comprato queste scarpe nere. Ieri le ho messe per andare a ballare e mi faceva male un piede."},
+            {"speaker": "A", "text": "Vediamo. Che numero porta?"},
+            {"speaker": "B", "text": "Il quarantuno."},
+            {"speaker": "A", "text": "Oh! Una scarpa è un quarantuno, ma l'altra è un trentanove!"},
+            {"speaker": "B", "text": "Ecco perché ballavo così male!"},
+            {"speaker": "A", "text": "Mi dispiace molto. Nere, del suo numero, non ne abbiamo più. Ci sono queste marroni."},
+            {"speaker": "B", "text": "Sono più belle delle altre! Le prendo. Devo pagare qualcosa?"},
+            {"speaker": "A", "text": "No, costano uguale. E le regalo anche un paio di calzini."},
+            {"speaker": "B", "text": "Grazie! Sono tutti e due dello stesso numero, vero?"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué problema tienen los zapatos negros?", "options": ["Son los dos pequeños", "Uno está roto", "Son de números distintos"], "correct": 2, "why": "*Una scarpa è un quarantuno, ma l'altra è un trentanove!*"},
+            {"type": "choice", "question": "¿Para qué se puso ayer los zapatos?", "options": ["Para ir a bailar", "Para ir a una boda", "Para ir de compras"], "correct": 0, "why": "*Ieri le ho messe per andare a ballare.*"},
+            {"type": "choice", "question": "¿Por qué no se lleva otros zapatos negros?", "options": ["Porque son más caros", "Porque no quedan de su número", "Porque le parecen feos"], "correct": 1, "why": "*Nere, del suo numero, non ne abbiamo più.*"},
+            {"type": "choice", "question": "¿Qué recibe gratis?", "options": ["Unos zapatos marrones", "Una clase de baile", "Unos calcetines"], "correct": 2, "why": "*Le regalo anche un paio di calzini.* Los zapatos marrones son un cambio, no un regalo."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: a bordo de un barco",
+          "instructions": "Escucha los avisos en un barco y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Buongiorno a tutti! Andiamo all'Isola Lunga. Il viaggio dura un'ora e venti. Oggi il mare è un po' mosso: tenete i bambini per mano."},
+            {"speaker": "A", "text": "Il bar è aperto. Purtroppo non possiamo fare il caffè, perché ieri si è rotta la macchina, ma ci sono tè e cioccolata calda. Ricordate: l'ultima barca per tornare parte alle sei e un quarto, non alle sette come in estate."},
+            {"speaker": "A", "text": "E adesso un messaggio per il signore con il cappello giallo. Signore, il suo cappello è caduto in acqua. Un delfino l'ha preso e nuota verso l'isola. Forse arriva prima di noi!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cuánto dura el viaje?", "options": ["Una hora", "Una hora y veinte", "Dos horas"], "correct": 1, "why": "*Il viaggio dura un'ora e venti.*"},
+            {"type": "choice", "question": "¿Qué no se puede tomar hoy en el bar?", "options": ["Café", "Té", "Chocolate caliente"], "correct": 0, "why": "*Non possiamo fare il caffè, perché ieri si è rotta la macchina.*"},
+            {"type": "choice", "question": "¿A qué hora sale hoy el último barco de vuelta?", "options": ["A las siete", "A las seis", "A las seis y cuarto"], "correct": 2, "why": "*L'ultima barca per tornare parte alle sei e un quarto.* A las siete sale en verano."},
+            {"type": "choice", "question": "¿Qué ha pasado con el sombrero?", "options": ["Se ha quedado en la isla", "Se ha caído al mar", "Ha aparecido en el bar"], "correct": 1, "why": "*Il suo cappello è caduto in acqua* y ahora lo lleva un delfín."}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "gap", "text": "Ieri Marta ___ dormito fino a mezzogiorno.", "answers": ["ha"], "hint": "essere o avere, en presente", "why": "*Dormire* va con *avere*: *ha dormito*."},
+            {"type": "choice", "question": "Completa: *Quando telefono a mia nonna, ___ racconto tutto.*", "options": ["la", "lo", "li", "le"], "correct": 3, "why": "Se lo cuentas «a ella»: *le racconto*. *La* sería el objeto directo, como en *la vedo*."},
+            {"type": "gap", "text": "Abitiamo vicino ___ stazione.", "answers": ["alla"], "hint": "a + artículo", "why": "*A* + *la* se unen en *alla*."},
+            {"type": "fix", "text": "Conosco Anna, ma non vedo la spesso.", "answers": ["Conosco Anna, ma non la vedo spesso."], "why": "El pronombre va delante del verbo: *la vedo*."},
+            {"type": "choice", "question": "Completa: *Mentre ___, qualcuno ha suonato alla porta.*", "options": ["ho dormito", "dormo", "dormivo"], "correct": 2, "why": "Lo que estaba pasando va en *imperfetto*, como «dormía» en español: *dormivo*."},
+            {"type": "gap", "text": "Quel museo è bellissimo: ___ torno sabato con mio fratello.", "answers": ["ci", "vi"], "hint": "allí", "why": "*Ci* sustituye a un lugar ya mencionado, el museo: *ci torno*."},
+            {"type": "transform", "prompt": "Cambia *le chiavi* por un pronombre.", "source": "Ho perso le chiavi.", "answers": ["Le ho perse.", "Io le ho perse."], "why": "*Le chiavi* es femenino plural: el pronombre es *le* y el participio cambia a *perse*."},
+            {"type": "choice", "question": "Completa: *D'inverno mi piace più leggere ___ uscire.*", "options": ["di", "che", "come", "del"], "correct": 1, "why": "Se comparan dos acciones: hace falta *che*."},
+            {"type": "order", "answer": "Ne ho mangiate solo due.", "also": ["Solo due ne ho mangiate."], "translation": "Solo he comido dos (manzanas).", "why": "*Ne* acompaña a la cantidad (*due*) y va delante del verbo: *ne ho mangiate*."},
+            {"type": "fix", "text": "Le mie cugine sono partito ieri.", "answers": ["Le mie cugine sono partite ieri."], "why": "Con *essere*, el participio cambia: *le cugine* es femenino plural, *partite*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "Hace poco que vives en otra casa. Cuéntaselo a Silvia, una amiga italiana.",
+          "points": [
+            "Di cuándo cambiaste de casa.",
+            "Compara la casa nueva con la anterior.",
+            "Cuenta algo que pasó el primer día.",
+            "Invita a Silvia a verla."
+          ],
+          "model": "Ciao Silvia, come stai? La settimana scorsa ho cambiato casa! Quella nuova è più piccola di quella vecchia, ma ha un balcone e molta luce. Il primo giorno la chiave non funzionava e una vicina mi ha offerto un caffè: dopo un'ora conoscevo già tutto il palazzo. Vieni a cena sabato prossimo? Preparo la tortilla e ti presento i vicini. Un abbraccio, Carlos",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He contado lo que pasó con el *passato prossimo*?",
+            "¿He usado *più di* o *meno di* para comparar?",
+            "¿Se entiende para qué día es la invitación?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
     }
   ]
 }

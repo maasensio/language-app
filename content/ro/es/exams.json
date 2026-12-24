@@ -582,6 +582,240 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ro-e03",
+      "level": "A1",
+      "title": "Segundo examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: una invitación especial",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Dragă Maria,",
+            "Sâmbătă facem o petrecere pentru Fulga, broasca mea țestoasă. Are cincizeci de ani! Petrecerea este în grădină, la ora cinci.",
+            "Avem tort de ciocolată pentru copii și salată pentru Fulga. Fratele meu cântă la chitară. Te rog, nu aduce flori: Fulga mănâncă florile!",
+            "Dacă plouă, petrecerea este în casă.",
+            "Pe sâmbătă! Tudor"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Quién es Fulga?", "options": ["Una tortuga", "Una abuela", "Una perra"], "correct": 0, "why": "Tudor la llama *broasca mea țestoasă*, «mi tortuga»."},
+            {"type": "choice", "question": "¿Qué hay de comer para Fulga?", "options": ["Tarta", "Ensalada", "Fruta"], "correct": 1, "why": "Hay *tort de ciocolată pentru copii și salată pentru Fulga*: la tarta es para los niños."},
+            {"type": "choice", "question": "¿Por qué no hay que llevar flores?", "options": ["Porque ya hay muchas", "Porque Fulga se las come", "Porque no le gustan a Tudor"], "correct": 1, "why": "Lo explica así: *Fulga mănâncă florile!*"},
+            {"type": "choice", "question": "¿Dónde es la fiesta si llueve?", "options": ["En el jardín", "En la escuela", "En la casa"], "correct": 2, "why": "*Dacă plouă, petrecerea este în casă.* Si no llueve, es en el jardín."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: Domnul Ilie și roșiile",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Domnul Ilie are o grădină mică lângă gară. În grădină sunt zece roșii și fiecare roșie are un nume: Ana, Victor, Sofia…",
+            "Dimineața, domnul Ilie bea un ceai și vorbește cu roșiile. Soția lui râde: „Cu mine nu vorbești atât de mult!”",
+            "Astăzi, vecina vrea două roșii pentru o salată. „Nu! Ana și Victor sunt prietenii mei!”, spune domnul Ilie. Apoi merge la magazin și cumpără roșii pentru vecină."
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Dónde está el huerto?", "options": ["Al lado de la tienda", "Al lado de la escuela", "Al lado de la estación"], "correct": 2, "why": "Ilie tiene *o grădină mică lângă gară*: al lado de la estación de tren."},
+            {"type": "choice", "question": "¿Qué hace Ilie por la mañana?", "options": ["Habla con los tomates", "Prepara una ensalada", "Va a ver a la vecina"], "correct": 0, "why": "Cada mañana *bea un ceai și vorbește cu roșiile*: bebe un té y habla con los tomates."},
+            {"type": "choice", "question": "¿Quién se ríe?", "options": ["La vecina", "La mujer de Ilie", "Una amiga de Ilie"], "correct": 1, "why": "*Soția lui râde*: se ríe su esposa."},
+            {"type": "choice", "question": "¿Qué tomates recibe la vecina?", "options": ["Tomates de la tienda", "Tomates del huerto", "Tomates de otra vecina"], "correct": 0, "why": "Ilie no quiere dar los suyos: *merge la magazin și cumpără roșii pentru vecină*."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: un anuncio en el zoo",
+          "instructions": "Escucha y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Bună ziua și bine ați venit la grădina zoologică! Astăzi este deschis până la ora opt."},
+            {"speaker": "A", "text": "La ora unsprezece, elefantul Bobo face baie. Vă rog, nu stați lângă el: Bobo se joacă cu apa!"},
+            {"speaker": "A", "text": "Maimuțele dorm dimineața, dar după-amiaza cântă și dansează."},
+            {"speaker": "A", "text": "Cafeneaua este lângă lac. Vă dorim o zi frumoasă!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Hasta qué hora está abierto hoy el zoo?", "options": ["Hasta las siete", "Hasta las ocho", "Hasta las once"], "correct": 1, "why": "*Astăzi este deschis până la ora opt.* A las once es el baño del elefante."},
+            {"type": "choice", "question": "¿Qué hace Bobo a las once?", "options": ["Se baña", "Come", "Duerme"], "correct": 0, "why": "Se oye *elefantul Bobo face baie*: el elefante se baña."},
+            {"type": "choice", "question": "¿Cuándo duermen los monos?", "options": ["Por la tarde", "Por la noche", "Por la mañana"], "correct": 2, "why": "*Maimuțele dorm dimineața*. Por la tarde cantan y bailan."},
+            {"type": "choice", "question": "¿Dónde está la cafetería?", "options": ["Al lado de la entrada", "Al lado del lago", "Al lado de los monos"], "correct": 1, "why": "*Cafeneaua este lângă lac*: *lângă* es «al lado de»."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: un picnic",
+          "instructions": "Escucha la conversación entre Sorina y su amigo Paul y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Bună, Paul! Facem un picnic duminică?"},
+            {"speaker": "B", "text": "Da, foarte bine! Eu aduc mere și suc. Tu ce aduci?"},
+            {"speaker": "A", "text": "Eu aduc pâine și brânză. Vine și fratele tău?"},
+            {"speaker": "B", "text": "Nu, el este la bunici. Dar vine câinele meu, Rex."},
+            {"speaker": "A", "text": "O, nu! Rex mănâncă toată brânza!"},
+            {"speaker": "B", "text": "Nu, Rex nu mănâncă brânză. El mănâncă numai mere."},
+            {"speaker": "A", "text": "Bine! La ora unu, în parc?"},
+            {"speaker": "B", "text": "Nu, la ora două. Duminica dorm mult!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué lleva Sorina?", "options": ["Manzanas y zumo", "Manzanas y queso", "Pan y queso"], "correct": 2, "why": "Sorina dice: *Eu aduc pâine și brânză.* Las manzanas y el zumo los lleva Paul."},
+            {"type": "choice", "question": "¿Dónde está el hermano de Paul?", "options": ["Con los abuelos", "En el parque", "Con Sorina"], "correct": 0, "why": "Paul dice: *el este la bunici*, «está en casa de los abuelos»."},
+            {"type": "choice", "question": "¿Qué come Rex?", "options": ["Solo queso", "Solo manzanas", "Solo pan"], "correct": 1, "why": "*El mănâncă numai mere*: *numai* es «solo»."},
+            {"type": "choice", "question": "¿A qué hora es el picnic?", "options": ["A las doce", "A la una", "A las dos"], "correct": 2, "why": "Sorina propone la una, pero Paul responde: *Nu, la ora două.*"}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "gap", "text": "Eu ___ puțin românește.", "answers": ["vorbesc"], "hint": "a vorbi", "why": "Con *eu*, el verbo *a vorbi* es *vorbesc*."},
+            {"type": "choice", "question": "Ana și Radu … un câine mic.", "options": ["are", "au", "aveți"], "correct": 1, "why": "*Ana și Radu* son «ellos», y con *ei* el verbo *a avea* es *au*."},
+            {"type": "gap", "text": "Voi ___ la etajul doi?", "answers": ["locuiți"], "hint": "a locui", "why": "Con *voi*, el verbo *a locui* es *locuiți*."},
+            {"type": "choice", "question": "Cumpăr … mere.", "options": ["niște", "un", "o"], "correct": 0, "why": "*Mere* es plural, así que lleva *niște*. *Un* y *o* son para el singular."},
+            {"type": "fix", "text": "Am un mașină nouă.", "answers": ["Am o mașină nouă.", "Eu am o mașină nouă.", "Am mașină nouă."], "why": "*Mașină* es femenino: *o mașină*."},
+            {"type": "transform", "prompt": "Cambia *eu* por *ea*.", "source": "Eu citesc o carte.", "answers": ["Ea citește o carte.", "Citește o carte."], "why": "Con *ea*, el verbo *a citi* es *citește*."},
+            {"type": "gap", "text": "Am doi ___ și o soră.", "answers": ["frați"], "hint": "frate", "why": "El plural de *frate* es *frați*: la *t* cambia a *ț*."},
+            {"type": "choice", "question": "¿Cómo se dice «el perro»?", "options": ["un câine", "câinul", "câinele"], "correct": 2, "why": "Los nombres masculinos en *-e* llevan el artículo *-le* al final: *câinele*. *Un câine* es «un perro»."},
+            {"type": "order", "answer": "Mâine nu merg la școală.", "also": ["Nu merg mâine la școală.", "Nu merg la școală mâine.", "La școală nu merg mâine.", "Mâine la școală nu merg.", "La școală mâine nu merg."], "translation": "Mañana no voy a la escuela.", "why": "*Nu* va justo delante del verbo: *nu merg*."},
+            {"type": "gap", "text": "Tu ce ___ seara?", "answers": ["faci"], "hint": "a face", "why": "Con *tu*, el verbo *a face* es *faci*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura: una comida en casa",
+          "instructions": "Escribe entre 30 y 50 palabras.",
+          "task": "Invita a comer a un amigo rumano. Escríbele un mensaje.",
+          "points": [
+            "Di qué día y a qué hora es la comida",
+            "Di dónde vives",
+            "Cuenta qué hay de comer",
+            "Haz una pregunta a tu amigo"
+          ],
+          "model": "Bună, Andrei! Duminică fac o paella. Vii la mine la ora două? Locuiesc pe strada Florilor, la numărul opt, lângă parc. Avem și salată, pâine și o prăjitură cu mere. Vine și sora mea. Tu mănânci pește? Pe duminică! Marta",
+          "checklist": [
+            "¿Has saludado y te has despedido?",
+            "¿Has escrito el día, la hora y el lugar?",
+            "¿Concuerdan los verbos con *eu* y con *tu*?",
+            "¿Has hecho al menos una pregunta?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ro-e04",
+      "level": "A2",
+      "title": "Segundo examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: una nota para los vecinos",
+          "instructions": "Lee la nota y elige la respuesta correcta.",
+          "text": [
+            "Dragi vecini,",
+            "Mă numesc Luca și locuiesc la etajul doi. Luni am început să învăț să cânt la trompetă. Știu că m-ați auzit deja. Îmi pare rău!",
+            "Trebuie să exersez o oră pe zi. O să cânt după-amiaza, între cinci și șase. Duminica nu o să cânt deloc.",
+            "Dacă aveți un copil bolnav, puneți-mi un bilet pe ușă și o să exersez în parc. Rațele de acolo nu au spus nimic până acum.",
+            "În iunie o să dau un concert în curte. O să fie scurt, pentru că știu numai două cântece. Vă aștept cu limonadă! Luca"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Cuándo va a tocar Luca?", "options": ["Por la mañana", "Por la noche", "Por la tarde"], "correct": 2, "why": "*O să cânt după-amiaza, între cinci și șase.* *După-amiaza* es «por la tarde»."},
+            {"type": "choice", "question": "¿Qué día no va a tocar nada?", "options": ["El domingo", "El lunes", "El sábado"], "correct": 0, "why": "*Duminica nu o să cânt deloc.* El lunes es el día en que empezó."},
+            {"type": "choice", "question": "¿Qué hay que hacer si un niño está enfermo?", "options": ["Llamar por teléfono a Luca", "Dejar una nota a Luca", "Llevar al niño al parque"], "correct": 1, "why": "Luca pide *puneți-mi un bilet pe ușă*, y ese día practicará en el parque."},
+            {"type": "choice", "question": "¿Por qué va a ser corto el concierto?", "options": ["Porque Luca sabe pocas canciones", "Porque los vecinos se han quejado", "Porque en el patio hace frío"], "correct": 0, "why": "Lo explica con *știu numai două cântece*: solo sabe dos canciones."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: Lista din buzunar",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Sâmbăta trecută am cumpărat din piață o haină veche, cu buzunare mari. Acasă am găsit într-un buzunar o listă: „făină, mere, unt, un cadou pentru Nina”.",
+            "Nu știam cine este Nina, dar aveam acasă făină și mere. Am cumpărat unt și am făcut o plăcintă foarte bună.",
+            "Astăzi i-am dus o bucată de plăcintă doamnei care mi-a vândut haina. I-am arătat și lista. Ea a râs: „Haina era a mamei mele, iar Nina sunt eu! Dar cadoul nu l-am primit niciodată.”",
+            "„Ba da”, i-am spus. „L-ați primit astăzi.”"
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Dónde estaba la lista?", "options": ["En una mesa del mercado", "En un bolsillo del abrigo", "En un libro de cocina"], "correct": 1, "why": "El texto dice *am găsit într-un buzunar o listă*, y *buzunar* es «bolsillo»."},
+            {"type": "choice", "question": "¿Qué compró para hacer la tarta?", "options": ["Harina", "Manzanas", "Mantequilla"], "correct": 2, "why": "*Am cumpărat unt*. La harina y las manzanas ya las tenía en casa."},
+            {"type": "choice", "question": "¿De quién era antes el abrigo?", "options": ["De la madre de Nina", "De una amiga de Nina", "De la hija de Nina"], "correct": 0, "why": "La señora dice *Haina era a mamei mele* y después explica que ella es Nina."},
+            {"type": "choice", "question": "¿Cuál es, al final, el regalo para Nina?", "options": ["El abrigo viejo", "Un ramo de flores", "Un trozo de tarta"], "correct": 2, "why": "Le lleva *o bucată de plăcintă* y le dice: *L-ați primit astăzi.*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: un mensaje del guía",
+          "instructions": "Escucha el mensaje de voz y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Bună, Carmen! Sunt Pavel, ghidul. Te sun pentru excursia de sâmbătă."},
+            {"speaker": "A", "text": "O să plouă toată ziua, așa că nu mai mergem la lac. O să vizităm o peșteră. Acolo nu plouă niciodată!"},
+            {"speaker": "A", "text": "Autobuzul pleacă la opt și jumătate, nu la opt. Trebuie să iei o haină groasă, pentru că în peșteră este frig. Eu am o lanternă pentru tine."},
+            {"speaker": "A", "text": "Și te rog să vii cu bocanci! Data trecută, un domn a venit în papuci și l-am dus în spate până la autobuz. Pe sâmbătă!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Por qué no van al lago?", "options": ["Porque va a llover", "Porque está muy lejos", "Porque hace demasiado calor"], "correct": 0, "why": "*O să plouă toată ziua, așa că nu mai mergem la lac.* *O să plouă* es «va a llover»."},
+            {"type": "choice", "question": "¿A qué hora sale el autobús?", "options": ["A las ocho", "A las ocho y media", "A las nueve y media"], "correct": 1, "why": "*Autobuzul pleacă la opt și jumătate, nu la opt.* *Și jumătate* es «y media»."},
+            {"type": "choice", "question": "¿Qué tiene que llevar Carmen?", "options": ["Una linterna", "Un paraguas", "Un abrigo"], "correct": 2, "why": "*Trebuie să iei o haină groasă*, porque en la cueva hace frío. La linterna se la da Pavel."},
+            {"type": "choice", "question": "¿Qué pasó la última vez?", "options": ["Un señor perdió el autobús", "Pavel llevó a un señor a cuestas", "Pavel olvidó sus botas en la cueva"], "correct": 1, "why": "El señor fue en zapatillas de casa y Pavel cuenta: *l-am dus în spate până la autobuz*."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: el sofá nuevo",
+          "instructions": "Escucha la conversación entre Livia y Horia y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Horia, a venit canapeaua ta nouă?"},
+            {"speaker": "B", "text": "Da, ieri. Este foarte frumoasă, dar nu intră pe ușă!"},
+            {"speaker": "A", "text": "Nu ai măsurat-o?"},
+            {"speaker": "B", "text": "Ba da, canapeaua am măsurat-o. Am uitat să măsor ușa!"},
+            {"speaker": "A", "text": "Și unde este acum?"},
+            {"speaker": "B", "text": "În curte. Pisicile vecinei dorm deja pe ea. Joi o duc la magazin și iau una mai mică. Mă ajuți?"},
+            {"speaker": "A", "text": "Sigur, o să iau mașina fratelui meu."},
+            {"speaker": "B", "text": "Mulțumesc! După aceea mâncăm o pizza la mine."},
+            {"speaker": "A", "text": "Mai bine la restaurant. La tine nu avem pe ce să stăm!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "¿Qué problema hay con el sofá?", "options": ["Llegó roto de la tienda", "Es demasiado viejo", "No cabe por la puerta"], "correct": 2, "why": "Horia dice que es bonito, *dar nu intră pe ușă*."},
+            {"type": "choice", "question": "¿Qué olvidó Horia?", "options": ["Medir la puerta", "Medir el sofá", "Pagar el sofá"], "correct": 0, "why": "*Am uitat să măsor ușa!* El sofá sí lo midió."},
+            {"type": "choice", "question": "¿Quién duerme ahora en el sofá?", "options": ["El hermano de Livia", "Los gatos de la vecina", "El perro de Horia"], "correct": 1, "why": "*Pisicile vecinei dorm deja pe ea*: el sofá está en el patio."},
+            {"type": "choice", "question": "¿Dónde prefiere comer Livia?", "options": ["En un restaurante", "En casa de Horia", "En casa de su hermano"], "correct": 0, "why": "Livia responde *Mai bine la restaurant*, porque en casa de Horia no hay dónde sentarse."}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "gap", "text": "Aseară am ___ un film vechi.", "answers": ["văzut"], "hint": "a vedea", "why": "El participio de *a vedea* es *văzut*."},
+            {"type": "choice", "question": "Maria vrea … o bicicletă.", "options": ["cumpără", "cumpere", "să cumpere"], "correct": 2, "why": "Detrás de *vrea* hace falta *să*, y la forma de *ea* cambia a *cumpere*."},
+            {"type": "gap", "text": "Andrei, ___ dau cartea mâine.", "answers": ["îți"], "hint": "te (a ti)", "why": "«Te doy» es *îți dau*: *îți* indica a quién se da algo."},
+            {"type": "choice", "question": "— Unde sunt cheile? — Nu știu, nu … găsesc.", "options": ["îi", "le", "îl"], "correct": 1, "why": "*Cheile* es femenino plural, así que el pronombre es *le*."},
+            {"type": "fix", "text": "Îmi place filmele vechi.", "answers": ["Îmi plac filmele vechi.", "Mie îmi plac filmele vechi.", "Filmele vechi îmi plac.", "Îmi place filmul vechi.", "Mie îmi place filmul vechi.", "Filmul vechi îmi place."], "why": "*Filmele* es plural, así que el verbo es *plac*. También vale poner el nombre en singular."},
+            {"type": "gap", "text": "Mașina ___ este roșie.", "answers": ["profesorului"], "hint": "profesorul", "why": "«Del profesor» es *profesorului*: el masculino singular acaba en *-lui*."},
+            {"type": "transform", "prompt": "Pon la frase en futuro con *o să*.", "source": "Plec la munte.", "answers": ["O să plec la munte.", "Eu o să plec la munte."], "why": "*O să* no cambia y va delante del verbo: *o să plec*."},
+            {"type": "choice", "question": "Bunica va … mâine cu trenul.", "options": ["veni", "vine", "să vină"], "correct": 0, "why": "Detrás de *va* se usa el infinitivo sin *a*: *va veni*."},
+            {"type": "order", "answer": "Am văzut-o pe Ana la piață.", "also": ["Am văzut-o la piață pe Ana.", "Pe Ana am văzut-o la piață.", "La piață am văzut-o pe Ana.", "Pe Ana la piață am văzut-o.", "La piață pe Ana am văzut-o."], "translation": "He visto a Ana en el mercado.", "why": "Con una persona se usa *pe*, y el pronombre *o* va detrás del participio: *văzut-o*."},
+            {"type": "gap", "text": "Dan și Ioana ___ plecat ieri la mare.", "answers": ["au"], "hint": "auxiliar del pasado", "why": "Con «ellos», el auxiliar del pasado es *au*: *au plecat*."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura: gracias por el regalo",
+          "instructions": "Escribe entre 50 y 70 palabras.",
+          "task": "Una amiga rumana te ha mandado un regalo por tu cumpleaños. Escríbele un mensaje.",
+          "points": [
+            "Da las gracias por el regalo",
+            "Di por qué te gusta",
+            "Cuenta qué hiciste el día de tu cumpleaños",
+            "Propón un plan para veros"
+          ],
+          "model": "Dragă Ilinca, îți mulțumesc mult pentru ceainic! Îmi place foarte mult, pentru că este galben și beau ceai în fiecare zi. De ziua mea am fost cu prietenii la un restaurant. Au cântat foarte tare și a venit bucătarul să vadă ce se întâmplă! Vrei să vii la mine în martie? O să facem o plimbare și o să bem ceai. Te îmbrățișez, Pablo",
+          "checklist": [
+            "¿Has dado las gracias (*îți mulțumesc*)?",
+            "¿Has usado *îmi place* o *îmi plac*?",
+            "¿Has contado en pasado qué hiciste?",
+            "¿Has propuesto un plan?"
+          ]
+        }
+      ]
     }
   ]
 }
