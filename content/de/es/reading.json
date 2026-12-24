@@ -1844,6 +1844,114 @@
         {"type": "choice", "question": "Wie reagierte der Kunde auf die Schirme?", "options": ["Er verlangte sein Geld zurück.", "Er war so zufrieden, dass er mehr wollte.", "Er beschwerte sich über die Farbe."], "correct": 1, "why": "*Der Kunde bestellte sofort noch einmal zweihundert.*"},
         {"type": "choice", "question": "Was deutet das Zelt am Schluss an?", "options": ["Sie will es verkaufen.", "Sie hat keine Lust mehr zu arbeiten.", "Sie kann sich vorstellen, wieder wegzufahren."], "correct": 2, "why": "Lo deja junto a la puerta *falls man es wieder einmal brauchen sollte*."}
       ]
+    },
+    {
+      "id": "de-r36",
+      "level": "B1",
+      "topic": "relationships",
+      "title": "Der falsche Tisch",
+      "can": "Puedo entender un relato sobre un encuentro inesperado.",
+      "text": ["Am Freitag war ich mit meiner Freundin Tilda zum Essen verabredet. Weil der Bus Verspätung hatte, kam ich zehn Minuten zu spät ins Restaurant. An einem Tisch am Fenster saß eine Frau mit kurzen roten Haaren, die mir den Rücken zudrehte. Ich legte ihr die Hand auf die Schulter und sagte: „Entschuldige, ich habe einen Riesenhunger!“", "Die Frau drehte sich um. Es war nicht Tilda. Sie sah mich kurz an und antwortete dann ganz ruhig: „Ich auch. Setzen Sie sich doch.“ In diesem Moment bekam ich eine Nachricht. Tilda schrieb, dass sie noch im Büro ist und erst in einer Stunde kommen kann.", "Also setzte ich mich. Die Frau hieß Hedda und wartete auf ihren Bruder, der oft zu spät kommt. Wir bestellten schon einmal eine Suppe. Als Heddas Bruder endlich da war, kannten wir uns so gut, dass er dachte, wir wären alte Schulfreundinnen.", "Um neun kam auch Tilda. Heute sind wir eine feste Gruppe und essen einmal im Monat zusammen, immer am Tisch am Fenster. Und eines hat sich nicht geändert: Heddas Bruder kommt immer noch als Letzter."],
+      "glossary": [
+        {"word": "der Riesenhunger", "translation": "un hambre enorme"},
+        {"word": "verabredet sein", "translation": "haber quedado"},
+        {"word": "die Verspätung", "translation": "el retraso"},
+        {"word": "jemandem den Rücken zudrehen", "translation": "dar la espalda a alguien"},
+        {"word": "die Schulter", "translation": "el hombro"},
+        {"word": "sich umdrehen", "translation": "darse la vuelta"},
+        {"word": "bestellen", "translation": "pedir"},
+        {"word": "fest", "translation": "fijo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum sprach die Erzählerin Hedda an?", "options": ["Sie kannte sie aus der Schule.", "Sie hielt sie für Tilda.", "Es war kein anderer Platz frei."], "correct": 1, "why": "De espaldas la confundió con su amiga: *Es war nicht Tilda.*"},
+        {"type": "choice", "question": "Wie reagierte Hedda?", "options": ["Freundlich", "Ängstlich", "Verärgert"], "correct": 0, "why": "Contestó con calma y la invitó a sentarse: *Setzen Sie sich doch.*"},
+        {"type": "choice", "question": "Warum war Tilda noch nicht da?", "options": ["Ihr Bus hatte Verspätung.", "Sie hatte den Termin vergessen.", "Sie musste länger arbeiten."], "correct": 2, "why": "Tilda escribió que *sie noch im Büro ist*. El autobús con retraso era el de quien cuenta la historia."},
+        {"type": "choice", "question": "Was glaubte Heddas Bruder?", "options": ["Die Frauen sind alte Freundinnen.", "Er ist im falschen Restaurant.", "Die Suppe ist für ihn."], "correct": 0, "why": "Pensó que eran *alte Schulfreundinnen*."},
+        {"type": "choice", "question": "Was ist heute noch genauso wie an diesem Abend?", "options": ["Tilda arbeitet freitags lange.", "Heddas Bruder ist unpünktlich.", "Sie essen nur eine Suppe."], "correct": 1, "why": "*Heddas Bruder kommt immer noch als Letzter.*"}
+      ]
+    },
+    {
+      "id": "de-r37",
+      "level": "B1",
+      "topic": "society",
+      "title": "Bitte leise lachen",
+      "can": "Puedo entender normas de convivencia y las opiniones sobre ellas.",
+      "text": ["In unserem Haus hängt neben den Briefkästen eine Hausordnung. Sie ist von 1968, und niemand hat sie je geändert. Man darf zum Beispiel zwischen 13 und 15 Uhr nicht Klavier spielen. Teppiche muss man freitags im Hof reinigen. Und auf dem Balkon soll man „nur leise lachen“.", "Lange hat das keinen gestört, weil niemand das Papier gelesen hat. Dann zog Herr Okoye ein. Er nahm die Regeln ernst. Am ersten Freitag trug er seinen Teppich in den Hof und wunderte sich, dass er dort allein war. Danach klingelte er bei allen und fragte höflich, ob er den Termin falsch verstanden hatte.", "Uns war das ziemlich peinlich. Wir trafen uns deshalb im Hof und schrieben eine neue Ordnung. Jede Wohnung durfte eine Regel vorschlagen. Am Ende waren es nur sechs. Zum Beispiel muss man die Haustür nachts schließen, man darf im Hof grillen, wenn man die anderen einlädt, und Pakete für die Nachbarn soll man annehmen.", "Die Regel mit dem Lachen haben wir behalten, aber ein Wort gestrichen. Und jeden ersten Freitag im Monat reinigen wir nun wirklich zusammen unsere Teppiche. Herr Okoye bringt den Kaffee mit."],
+      "glossary": [
+        {"word": "die Hausordnung", "translation": "las normas del edificio"},
+        {"word": "der Hof", "translation": "el patio"},
+        {"word": "der Teppich", "translation": "la alfombra"},
+        {"word": "einziehen", "translation": "mudarse a una casa"},
+        {"word": "ernst nehmen", "translation": "tomar en serio"},
+        {"word": "sich wundern", "translation": "extrañarse"},
+        {"word": "peinlich", "translation": "que da vergüenza"},
+        {"word": "vorschlagen", "translation": "proponer"},
+        {"word": "streichen", "translation": "tachar"},
+        {"word": "annehmen", "translation": "aceptar, recoger"},
+        {"word": "behalten", "translation": "conservar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum gab es lange keinen Streit über die alten Regeln?", "options": ["Alle fanden sie gut.", "Keiner kannte sie wirklich.", "Sie wurden jedes Jahr geändert."], "correct": 1, "why": "*… weil niemand das Papier gelesen hat*."},
+        {"type": "choice", "question": "Was dachte Herr Okoye, als er allein im Hof stand?", "options": ["Die Nachbarn mögen ihn nicht.", "Die Nachbarn sind alle verreist.", "Vielleicht ist es der falsche Tag."], "correct": 2, "why": "Preguntó *ob er den Termin falsch verstanden hatte*."},
+        {"type": "choice", "question": "Wie entstand die neue Hausordnung?", "options": ["Alle Wohnungen machten Vorschläge.", "Herr Okoye schrieb sie allein.", "Der Besitzer des Hauses schickte sie."], "correct": 0, "why": "*Jede Wohnung durfte eine Regel vorschlagen.*"},
+        {"type": "choice", "question": "Wann darf man im Hof grillen?", "options": ["Nur am ersten Freitag im Monat", "Nur zwischen 13 und 15 Uhr", "Wenn die Nachbarn auch kommen dürfen"], "correct": 2, "why": "*… wenn man die anderen einlädt.*"},
+        {"type": "choice", "question": "Welches Wort wurde wahrscheinlich gestrichen?", "options": ["leise", "lachen", "Balkon"], "correct": 0, "why": "La regla sobre reír sigue, así que *lachen* no se quitó. Sin *leise*, ya no hay que bajar la voz."}
+      ]
+    },
+    {
+      "id": "de-r38",
+      "level": "B1",
+      "topic": "shopping",
+      "title": "Zu verschenken",
+      "can": "Puedo entender anuncios y mensajes amables entre particulares.",
+      "text": ["Anzeige: Ich verschenke ein grünes Sofa. Es ist zwanzig Jahre alt, sehr bequem und leider zu groß für meine neue Wohnung. Ein Bein ist etwas kürzer als die anderen, darunter liegt ein Kochbuch. Das Kochbuch gebe ich gern dazu. Sie müssten das Sofa selbst abholen, am besten zu zweit. Gerda Lind", "Liebe Frau Lind, ich hätte großes Interesse an dem Sofa. Könnten Sie mir bitte sagen, wie breit es ist? Unsere Tür ist nämlich ziemlich schmal. Außerdem würde ich gern wissen, ob Sie Haustiere haben, denn mein Sohn ist gegen Katzen allergisch. Wäre es möglich, am Samstag vorbeizukommen? Mit freundlichen Grüßen, Matteo Ruiz", "Lieber Herr Ruiz, das Sofa ist zwei Meter zehn lang und neunzig Zentimeter breit. Eine Katze habe ich nicht, nur einen Papagei, und der darf nicht auf das Sofa. Samstag passt gut, aber bitte erst ab elf. Eine Bitte hätte ich noch: Würden Sie mir ein Foto schicken, wenn das Sofa bei Ihnen steht? Meine drei Kinder sind damit groß geworden, und ich würde mich freuen, wenn es wieder in einem lauten Zimmer steht.", "Liebe Frau Lind, das Foto kommt am Samstagabend. Laut wird es bestimmt: Wir haben vier Kinder. Und das Kochbuch nehmen wir auch!"],
+      "glossary": [
+        {"word": "verschenken", "translation": "regalar"},
+        {"word": "die Anzeige", "translation": "el anuncio"},
+        {"word": "bequem", "translation": "cómodo"},
+        {"word": "dazugeben", "translation": "dar además"},
+        {"word": "abholen", "translation": "recoger"},
+        {"word": "breit", "translation": "ancho"},
+        {"word": "schmal", "translation": "estrecho"},
+        {"word": "das Haustier", "translation": "el animal doméstico"},
+        {"word": "der Papagei", "translation": "el loro"},
+        {"word": "groß werden", "translation": "hacerse mayor"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum gibt Frau Lind das Sofa weg?", "options": ["Es ist unbequem.", "Sie hat dafür keinen Platz mehr.", "Sie hat schon ein neues Sofa gekauft."], "correct": 1, "why": "El sofá es *zu groß für meine neue Wohnung*."},
+        {"type": "choice", "question": "Wozu dient das Kochbuch?", "options": ["Es ist ein Geschenk für den Sohn.", "Es zeigt, wie man das Sofa reinigt.", "Es macht ein kurzes Bein länger."], "correct": 2, "why": "Una pata es más corta y *darunter liegt ein Kochbuch*."},
+        {"type": "choice", "question": "Warum fragt Herr Ruiz nach Haustieren?", "options": ["Sein Sohn verträgt keine Katzen.", "Er hat Angst vor Hunden.", "Er hat selbst einen Papagei."], "correct": 0, "why": "Su hijo *ist gegen Katzen allergisch*."},
+        {"type": "choice", "question": "Wann soll Herr Ruiz kommen?", "options": ["Am Sonntag ab elf Uhr", "Am Samstag ab elf Uhr", "Am Samstag vor elf Uhr"], "correct": 1, "why": "*Bitte erst ab elf*: a partir de las once."},
+        {"type": "choice", "question": "Was wünscht sich Frau Lind?", "options": ["Einen kleinen Geldbetrag", "Einen Besuch bei der Familie", "Ein Foto von ihrem alten Sofa"], "correct": 2, "why": "*Würden Sie mir ein Foto schicken* cuando el sofá ya esté allí."}
+      ]
+    },
+    {
+      "id": "de-r39",
+      "level": "B1",
+      "topic": "sport",
+      "title": "Die Langsamsten im Park",
+      "can": "Puedo entender un texto sobre deporte, costumbres y cómo se siente la gente.",
+      "text": ["Jeden Sonntag um neun Uhr treffen sich im Stadtpark etwa zwanzig Menschen, um zu laufen. Das ist nichts Besonderes. Besonders ist nur ihre einzige Regel: Niemand darf schneller sein als die langsamste Person.", "Gegründet hat die Gruppe Pavel, der früher bei großen Rennen gestartet ist. „Ich habe mich immer nur über meine Zeiten geärgert“, erzählt er. „Irgendwann habe ich mich gefragt, ob ich mich überhaupt noch auf das Laufen freue.“ Er gab seine Uhr seinem Neffen und suchte Leute, die sich beim Sport gern unterhalten.", "Seitdem bestimmt immer die langsamste Person das Tempo. Zurzeit ist das oft Frau Mbeki, die sich nach einer Operation am Knie erst wieder an die Bewegung gewöhnen muss. „Am Anfang habe ich mich geschämt, weil alle auf mich gewartet haben“, sagt sie. „Aber sie wollten sich gar nicht beeilen.“", "Eine Runde durch den Park dauert ungefähr eine Stunde. Einmal wurde die Gruppe von einem Mann mit Kinderwagen überholt. Alle haben geklatscht, und er hat sich so gefreut, dass er seitdem mitläuft."],
+      "glossary": [
+        {"word": "das Rennen", "translation": "la carrera"},
+        {"word": "gründen", "translation": "fundar"},
+        {"word": "sich ärgern", "translation": "enfadarse"},
+        {"word": "der Neffe", "translation": "el sobrino"},
+        {"word": "das Tempo", "translation": "el ritmo"},
+        {"word": "sich gewöhnen an", "translation": "acostumbrarse a"},
+        {"word": "sich schämen", "translation": "sentir vergüenza"},
+        {"word": "sich beeilen", "translation": "darse prisa"},
+        {"word": "überholen", "translation": "adelantar"},
+        {"word": "klatschen", "translation": "aplaudir"},
+        {"word": "der Kinderwagen", "translation": "el cochecito de bebé"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was ist an der Gruppe ungewöhnlich?", "options": ["Sie trifft sich mitten in der Nacht.", "Sie läuft nur im Winter im Park.", "Die Langsamsten bestimmen das Tempo."], "correct": 2, "why": "Su única regla: *Niemand darf schneller sein als die langsamste Person.*"},
+        {"type": "choice", "question": "Warum hat Pavel sein Training geändert?", "options": ["Er hatte sich am Knie verletzt.", "Er hatte keine Freude mehr am Laufen.", "Er hatte keine Zeit mehr für Rennen."], "correct": 1, "why": "Se preguntó si todavía le hacía ilusión correr: *ob ich mich überhaupt noch auf das Laufen freue*."},
+        {"type": "choice", "question": "Was hat Pavel mit seiner Uhr gemacht?", "options": ["Er hat sie verschenkt.", "Er hat sie verloren.", "Er benutzt sie nur sonntags."], "correct": 0, "why": "*Er gab seine Uhr seinem Neffen.*"},
+        {"type": "choice", "question": "Wie ging es Frau Mbeki am Anfang?", "options": ["Sie war stolz auf sich.", "Sie langweilte sich.", "Es war ihr unangenehm."], "correct": 2, "why": "*Am Anfang habe ich mich geschämt*, porque la esperaban."},
+        {"type": "choice", "question": "Was wissen wir über den Mann mit dem Kinderwagen?", "options": ["Er hat sich über die Gruppe geärgert.", "Er gehört jetzt zur Gruppe.", "Er ist Pavels Neffe."], "correct": 1, "why": "Desde aquel día *mitläuft*: corre con el grupo."}
+      ]
     }
   ]
 }

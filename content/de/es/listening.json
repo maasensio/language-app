@@ -2377,6 +2377,120 @@
         {"type": "choice", "question": "Was wird am Ende vereinbart?", "options": ["Die Entscheidung fällt am Montag.", "Der Vorschlag wird abgelehnt.", "Es gibt zunächst eine Testphase."], "correct": 2, "why": "*Wir probieren es drei Monate lang aus.* La decisión definitiva llegará después."}
       ],
       "dictation": ["Herr Lorenz, darf ich Ihnen eine Frage stellen?", "Die kostet uns jede Woche drei Stunden.", "Danach treffen wir eine endgültige Entscheidung."]
+    },
+    {
+      "id": "de-l36",
+      "level": "B1",
+      "topic": "home",
+      "title": "Das Klavier muss in den Keller",
+      "situation": "Leonie y Bruno intentan cambiar los muebles de sitio.",
+      "can": "Puedo entender dónde se pone cada cosa en una casa.",
+      "lines": [
+        {"speaker": "A", "text": "Bruno, hilf mir mal. Ich möchte den Schreibtisch vor das Fenster stellen."},
+        {"speaker": "B", "text": "Aber vor dem Fenster steht doch das Klavier."},
+        {"speaker": "A", "text": "Das Klavier kommt in den Keller. Es spielt ja niemand mehr darauf."},
+        {"speaker": "B", "text": "In den Keller? Dort ist es viel zu feucht. Da geht es kaputt."},
+        {"speaker": "A", "text": "Dann stellen wir es in den Flur, neben die Garderobe."},
+        {"speaker": "B", "text": "Und wie kommen wir dann ins Bad?"},
+        {"speaker": "A", "text": "Stimmt. Und wenn wir das Regal an die andere Wand schieben?"},
+        {"speaker": "B", "text": "Dann passt das Klavier in die Ecke, und du hast Platz am Fenster."},
+        {"speaker": "A", "text": "Perfekt! Nimmst du die Bücher aus dem Regal? Leg sie einfach auf das Sofa."},
+        {"speaker": "B", "text": "Moment mal, hier liegt ein Brief hinter den Büchern. Der ist an mich, von 2019!"},
+        {"speaker": "A", "text": "Oh. Den wollte ich dir noch geben."}
+      ],
+      "glossary": [
+        {"word": "der Keller", "translation": "el sótano"},
+        {"word": "feucht", "translation": "húmedo"},
+        {"word": "der Flur", "translation": "el pasillo"},
+        {"word": "die Garderobe", "translation": "el perchero"},
+        {"word": "das Bad", "translation": "el baño"},
+        {"word": "schieben", "translation": "empujar"},
+        {"word": "die Ecke", "translation": "el rincón"},
+        {"word": "passen", "translation": "caber"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was möchte Leonie vor das Fenster stellen?", "options": ["Den Schreibtisch", "Das Regal", "Das Sofa"], "correct": 0, "why": "*Ich möchte den Schreibtisch vor das Fenster stellen.*"},
+        {"type": "choice", "question": "Warum soll das Klavier nicht in den Keller?", "options": ["Es ist zu schwer für die Treppe.", "Die feuchte Luft schadet ihm.", "Bruno spielt jeden Tag darauf."], "correct": 1, "why": "*Dort ist es viel zu feucht. Da geht es kaputt.*"},
+        {"type": "choice", "question": "Welches Problem gibt es im Flur?", "options": ["Dort steht schon ein Regal.", "Dort ist es zu dunkel.", "Man kommt nicht mehr ins Bad."], "correct": 2, "why": "El piano cerraría el paso: *Und wie kommen wir dann ins Bad?*"},
+        {"type": "choice", "question": "Wohin soll das Klavier am Ende?", "options": ["Vor das Fenster", "In die Ecke", "In den Keller"], "correct": 1, "why": "*Dann passt das Klavier in die Ecke.*"},
+        {"type": "choice", "question": "Was findet Bruno?", "options": ["Alte Post für ihn", "Ein verlorenes Buch", "Geld von Leonie"], "correct": 0, "why": "Una carta de 2019 dirigida a él, que Leonie no le había dado."}
+      ],
+      "dictation": ["Dort ist es viel zu feucht.", "Leg sie einfach auf das Sofa.", "Den wollte ich dir noch geben."]
+    },
+    {
+      "id": "de-l37",
+      "level": "B1",
+      "topic": "family",
+      "title": "Der Mann auf dem Foto",
+      "situation": "Una nieta mira fotos antiguas con su abuelo.",
+      "can": "Puedo entender recuerdos de familia y quién es quién.",
+      "lines": [
+        {"speaker": "A", "text": "Opa, wer ist denn die Frau, die vor dir auf dem Motorrad sitzt?"},
+        {"speaker": "B", "text": "Das ist deine Großtante Wilma. Von ihr habe ich das Fahren gelernt."},
+        {"speaker": "A", "text": "Und der Mann, der im Hintergrund winkt?"},
+        {"speaker": "B", "text": "Das weiß ich bis heute nicht. Er ist auf vier Fotos zu sehen, die wir damals im Urlaub gemacht haben."},
+        {"speaker": "A", "text": "Auf vier Fotos? Und niemand kennt ihn?"},
+        {"speaker": "B", "text": "Niemand. Deine Oma glaubte, er wäre ein Freund von Wilma. Wilma glaubte, er wäre ein Freund von mir."},
+        {"speaker": "A", "text": "Vielleicht wollte er einfach nur auf die Bilder."},
+        {"speaker": "B", "text": "Das haben wir später auch gedacht. Wir nannten ihn Onkel Niemand."},
+        {"speaker": "A", "text": "Wo war das eigentlich?"},
+        {"speaker": "B", "text": "Am Bodensee, 1971. Das war der Urlaub, in dem ich deine Oma kennengelernt habe. Sie hat das Foto gemacht."},
+        {"speaker": "A", "text": "Dann war Onkel Niemand also dabei, als ihr euch kennengelernt habt!"}
+      ],
+      "glossary": [
+        {"word": "die Großtante", "translation": "la tía abuela"},
+        {"word": "der Hintergrund", "translation": "el fondo"},
+        {"word": "winken", "translation": "saludar con la mano"},
+        {"word": "der Bodensee", "translation": "el lago de Constanza"},
+        {"word": "kennenlernen", "translation": "conocer a alguien"},
+        {"word": "nennen", "translation": "llamar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Wer ist Wilma?", "options": ["Die Großmutter", "Eine Verwandte der Enkelin", "Eine Freundin aus der Schule"], "correct": 1, "why": "Es la *Großtante* de la nieta, y con ella aprendió el abuelo a conducir."},
+        {"type": "choice", "question": "Was ist an dem Mann seltsam?", "options": ["Er sieht aus wie Opa.", "Er sitzt auf jedem Motorrad.", "Keiner weiß, wer er ist."], "correct": 2, "why": "Sale *auf vier Fotos* y nadie sabe quién es."},
+        {"type": "choice", "question": "Was glaubte Wilma?", "options": ["Er war ein Freund von Opa.", "Er war ein Freund von Oma.", "Er war Fotograf."], "correct": 0, "why": "*Wilma glaubte, er wäre ein Freund von mir*, dice el abuelo."},
+        {"type": "choice", "question": "Was passierte in diesem Urlaub noch?", "options": ["Opa kaufte sein erstes Motorrad.", "Opa traf Oma zum ersten Mal.", "Opa und Oma heirateten."], "correct": 1, "why": "*Das war der Urlaub, in dem ich deine Oma kennengelernt habe.*"},
+        {"type": "choice", "question": "Wer hat das Foto gemacht?", "options": ["Wilma", "Onkel Niemand", "Oma"], "correct": 2, "why": "*Sie hat das Foto gemacht*: *sie* es la abuela."}
+      ],
+      "dictation": ["Das weiß ich bis heute nicht.", "Wir nannten ihn Onkel Niemand.", "Sie hat das Foto gemacht."]
+    },
+    {
+      "id": "de-l38",
+      "level": "B1",
+      "topic": "technology",
+      "title": "Das einfachste Telefon",
+      "situation": "Una clienta busca un teléfono en una tienda.",
+      "can": "Puedo entender comparaciones y elegir un producto.",
+      "lines": [
+        {"speaker": "A", "text": "Guten Tag! Ich suche ein neues Telefon. Es soll so einfach wie möglich sein."},
+        {"speaker": "B", "text": "Dieses hier ist unser beliebtestes. Die Kamera ist besser als bei allen anderen."},
+        {"speaker": "A", "text": "Eine Kamera habe ich schon. Kann man damit auch telefonieren?"},
+        {"speaker": "B", "text": "Natürlich. Oder dieses: Es ist leichter und etwas billiger, aber der Akku hält nicht so lange."},
+        {"speaker": "A", "text": "Wie lange denn?"},
+        {"speaker": "B", "text": "Einen Tag. Bei dem größeren sind es zwei."},
+        {"speaker": "A", "text": "Mein altes Telefon hält eine Woche."},
+        {"speaker": "B", "text": "Eine Woche? Was ist denn das für ein Modell?"},
+        {"speaker": "A", "text": "Hier, sehen Sie. Es hat Tasten. Leider ist die Drei kaputt, und meine Schwester hat drei Dreien in ihrer Nummer."},
+        {"speaker": "B", "text": "Wissen Sie was? Eine neue Taste kostet vier Euro. Das ist die günstigste Lösung."},
+        {"speaker": "A", "text": "Und die beste. Sie sind ein schlechter Verkäufer, aber ein sehr netter Mensch!"}
+      ],
+      "glossary": [
+        {"word": "beliebt", "translation": "popular, muy pedido"},
+        {"word": "der Akku", "translation": "la batería"},
+        {"word": "halten", "translation": "durar"},
+        {"word": "die Taste", "translation": "la tecla"},
+        {"word": "günstig", "translation": "económico"},
+        {"word": "die Lösung", "translation": "la solución"},
+        {"word": "der Verkäufer", "translation": "el vendedor"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was ist der Kundin am wichtigsten?", "options": ["Eine gute Kamera", "Ein niedriger Preis", "Ein einfaches Gerät"], "correct": 2, "why": "*Es soll so einfach wie möglich sein.*"},
+        {"type": "choice", "question": "Welchen Nachteil hat das leichtere Modell?", "options": ["Der Akku ist schneller leer.", "Es ist teurer.", "Man kann damit keine Fotos machen."], "correct": 0, "why": "*Der Akku hält nicht so lange*: solo un día."},
+        {"type": "choice", "question": "Was funktioniert am alten Telefon nicht?", "options": ["Der Akku", "Eine Taste", "Die Kamera"], "correct": 1, "why": "*Leider ist die Drei kaputt*: falla la tecla del tres."},
+        {"type": "choice", "question": "Was kann die Kundin zurzeit nicht?", "options": ["Fotos machen", "Ihren Akku laden", "Ihre Schwester anrufen"], "correct": 2, "why": "El número de su hermana tiene tres treses."},
+        {"type": "choice", "question": "Was empfiehlt der Verkäufer am Ende?", "options": ["Das alte Telefon zu reparieren", "Das größere Modell zu kaufen", "Noch eine Woche zu warten"], "correct": 0, "why": "*Eine neue Taste kostet vier Euro.*"}
+      ],
+      "dictation": ["Mein altes Telefon hält eine Woche.", "Das ist die günstigste Lösung.", "Bei dem größeren sind es zwei."]
     }
   ]
 }
