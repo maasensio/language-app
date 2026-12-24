@@ -21,3 +21,15 @@ because the browser blocks reading the content file that way.
 - `content/`: one JSON file per language to learn. No code.
 - `index.html`, `css/`, `js/`: the app. No language content.
 - `PROGRESS.md`: decisions, status and next step.
+
+## Tests
+
+Tests need Node.js, Python and Microsoft Edge. The first time:
+
+```
+npm install
+npx playwright install webkit
+```
+
+Then run `npm test`. It checks the content files and uses the app in Edge and in WebKit,
+the engine behind Safari. The real voices of each device still have to be heard by a person.

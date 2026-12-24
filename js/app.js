@@ -1,3 +1,5 @@
+import { speak, stop } from "./speech.js";
+
 // This file holds no sentences and knows nothing about a specific language:
 // it only reads a file from "content/" and shows its cards.
 const CONTENT_FILE = "content/de.json";
@@ -16,9 +18,22 @@ function flip(showBack) {
   // Screen readers must not read the face that is out of sight.
   $("front").setAttribute("aria-hidden", showBack);
   $("back").setAttribute("aria-hidden", !showBack);
+  // Listening before flipping would give the answer away.
+  $("listen").disabled = !showBack;
+}
+
+function listen() {
+  const available = speak(content.cards[current].sentence, content.speechLocale, () => {
+    $("audio-message").textContent = "No se ha podido reproducir el audio. Inténtalo de nuevo.";
+  });
+  $("audio-message").textContent = available
+    ? ""
+    : "Este dispositivo o navegador no tiene una voz para este idioma.";
 }
 
 function show(index) {
+  stop();
+  $("audio-message").textContent = "";
   current = index;
   const { topic, sentence, noun, translations } = content.cards[current];
   const translation = translations[SOURCE_LANGUAGE];
@@ -64,6 +79,7 @@ async function start() {
     show(0);
     $("status").hidden = true;
     $("card").hidden = false;
+    $("audio").hidden = false;
     $("controls").hidden = false;
   } catch (error) {
     console.error(error);
@@ -74,6 +90,7 @@ async function start() {
   $("card").addEventListener("click", () => {
     flip(!$("card").classList.contains("flipped"));
   });
+  $("listen").addEventListener("click", listen);
   $("previous").addEventListener("click", () => move(-1));
   $("next").addEventListener("click", () => move(1));
   document.addEventListener("keydown", (event) => {

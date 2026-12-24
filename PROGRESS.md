@@ -2,17 +2,17 @@
 
 ## Status
 
-Stage 1 (cards) is done. Stage 2 (publishing) is in progress.
+Stages 0 to 2 are done. Stage 3 (audio) is published and waiting to be heard on a real iPhone.
 
 ## Next step
 
-Publish on GitHub Pages and test on a real iPhone.
+Check the German voice on an iPhone. Then stage 4: spaced repetition and saved progress.
 
 ## Stages
 
 - [x] 0. Base: Git and progress log
 - [x] 1. Cards: 20 sentences that flip
-- [ ] 2. Publish on GitHub Pages
+- [x] 2. Publish on GitHub Pages: <https://maasensio.github.io/language-app/>
 - [ ] 3. Audio with the browser voice
 - [ ] 4. Spaced repetition and saved progress
 - [ ] 5. Manual backup: export and import progress
@@ -42,6 +42,10 @@ A second language comes after stage 7.
 | Progress stays on each device, with a manual backup | No accounts or servers |
 | Importing a backup replaces progress, it does not merge | Simple and predictable |
 | Publish before adding audio | Audio and installation must be tested on a real iPhone |
+| Audio uses the voices of the device or browser | Free, with nothing to download or host |
+| No German voice means a message, not another accent | A Spanish voice reading German would teach a wrong pronunciation |
+| Listening is only possible after flipping the card | Hearing the sentence first would give the answer away |
+| Automatic tests with Playwright, only for development | They cover Edge and WebKit, the engine behind Safari; the app itself still has no libraries |
 
 ## Ideas for later
 

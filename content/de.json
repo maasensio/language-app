@@ -1,5 +1,6 @@
 {
   "language": "de",
+  "speechLocale": "de-DE",
   "names": { "es": "Alemán" },
   "topics": {
     "paperwork": { "es": "Trámites" },
