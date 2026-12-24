@@ -41,6 +41,7 @@ test("shows which words are wrong, compared with the closest answer", async () =
   expect(result.typed.filter(({ ok }) => !ok).map(({ word }) => word)).toEqual(["für"]);
   expect(result.expected.filter(({ ok }) => !ok).map(({ word }) => word)).toEqual(["auf"]);
   expect(checkText("Hauss", ["Haus"], "de").close).toBe(true);
+  expect(checkText("", ["a"], "fr").close, "nothing written").toBe(false);
 });
 
 test("the daily session mixes reviews, mistakes, new cards and one activity", async () => {
@@ -55,6 +56,9 @@ test("the daily session mixes reviews, mistakes, new cards and one activity", as
   const faster = planToday(course, progress({ cards }), "B2", DAY, null, "steady");
   expect([faster.reviews.length, faster.moreReviews, faster.fresh.length]).toEqual([15, 0, 10]);
   expect(planToday(course, progress({ cards }), "B2", DAY, null, "unknown").fresh).toHaveLength(5);
+  // Coming back after ten reviews leaves two of the twelve.
+  const resumed = planToday(course, progress({ cards, today: { day: DAY, reviewed: 10 } }), "B2", DAY);
+  expect([resumed.reviews.length, resumed.moreReviews]).toEqual([2, 13]);
 });
 
 test("the activity changes of skill, and stays the same during the day", async () => {

@@ -61,7 +61,7 @@ function compare(text, answer, language, strict) {
     pairs: pairs.map(([i, j]) => [typed[i], expected[j]]),
     ok: typed.length === expected.length && pairs.length === expected.length,
     errors: typed.length + expected.length - 2 * pairs.length,
-    close: distance(typed.map(spelling).join(" "), expected.map(spelling).join(" ")) <= 1,
+    close: typed.length > 0 && distance(typed.map(spelling).join(" "), expected.map(spelling).join(" ")) <= 1,
     typed: typed.map((word, index) => ({ word, ok: typedOk.has(index) })),
     expected: expected.map((word, index) => ({ word, ok: expectedOk.has(index) })),
   };

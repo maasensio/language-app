@@ -42,7 +42,7 @@ export function speakingTask(app, id) {
 }
 
 // Button to record oneself, with the audio to listen to it. It asks for permission when pressed.
-function recording() {
+function recording(listenText = "Escúchate y compara con el modelo.") {
   const message = h("p", { class: "message", role: "status" });
   const own = h("audio", { controls: true, hidden: true, "aria-label": "Tu grabación" });
   let active = false;
@@ -58,7 +58,7 @@ function recording() {
         label("Grabar otra vez");
         own.src = url;
         own.hidden = false;
-        message.textContent = "Escúchate y compara con el modelo.";
+        message.textContent = listenText;
       });
       if (!started) return;
       active = true;
@@ -86,7 +86,7 @@ function repeating(app) {
   const { course, progress } = app;
   const seen = course.cards.filter(({ id }) => progress.cards[id]);
   const others = course.cards.filter(({ id, level }) => !progress.cards[id] && level === app.level);
-  const cards = [...shuffle(seen), ...others].slice(0, ROUND);
+  const cards = [...shuffle(seen), ...shuffle(others)].slice(0, ROUND);
   const box = h("section", { class: "runner" });
   const show = (index) => {
     stop();
@@ -132,7 +132,7 @@ function talk(app, { title, task, points, useful, model, checklist: questions })
       h("details", { class: "glossary" }, h("summary", {}, "Expresiones útiles"),
         h("dl", {}, useful.map(({ text, translation }) => h("div", {}, h("dt", {}, target(course.id, text)), h("dd", {}, translation))))),
       h("p", { class: "hint" }, `Prepárate un minuto: apunta solo palabras sueltas. Después habla en voz alta. ${canRecord() ? PRIVACY : ""}`),
-      recording(), h("div", { class: "row actions" }, compare), example));
+      recording("Escúchate y luego compara con el ejemplo."), h("div", { class: "row actions" }, compare), example));
 }
 
 // The learner is the second person. Their line stays hidden until they have tried.

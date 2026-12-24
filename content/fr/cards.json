@@ -203,7 +203,7 @@
       "noun": { "article": "une", "singular": "rue", "plural": "des rues", "gender": "f" },
       "translations": { "es": { "sentence": "Vivo en esta calle.", "noun": "la calle" } }
     },
-    {"id": "fr-267", "level": "A1", "topic": "city", "sentence": "Il y a un vieux pont dans notre village.", "word": {"base": "vieux", "opposite": "neuf", "used": "vieux"}, "translations": {"es": {"sentence": "Hay un puente viejo en nuestro pueblo.", "word": "viejo", "note": "Femenino: «vieille»; ante vocal: «vieil»"}}},
+    {"id": "fr-267", "level": "A1", "topic": "city", "sentence": "Il y a un vieux pont dans notre village.", "word": {"base": "vieux", "opposite": "neuf", "oppositeAlso": ["nouveau"], "used": "vieux"}, "translations": {"es": {"sentence": "Hay un puente viejo en nuestro pueblo.", "word": "viejo", "note": "Femenino: «vieille»; ante vocal: «vieil»"}}},
     {
       "id": "fr-206",
       "level": "A1",

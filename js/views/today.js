@@ -88,7 +88,7 @@ export function session(app) {
   const practised = [];
   let part = 0;
 
-  const countCard = () => markToday(app, day, { count: (app.progress.today?.count ?? 0) + 1 });
+  const add = (...names) => () => markToday(app, day, Object.fromEntries(names.map((name) => [name, (app.progress.today?.[name] ?? 0) + 1])));
   const stage = (title, content) => {
     part += 1;
     const element = h("h1", { tabindex: "-1" }, title);
@@ -106,7 +106,7 @@ export function session(app) {
     const isReview = plan.reviews.length > 0 && !practised.includes("reviews");
     if (isReview) {
       practised.push("reviews");
-      return stage("Repasar", runCards(app, plan.reviews, { onEnd: next, onCard: countCard, day }));
+      return stage("Repasar", runCards(app, plan.reviews, { onEnd: next, onCard: add("count", "reviewed"), day }));
     }
     if (plan.mistakes.length > 0 && !practised.includes("mistakes")) {
       practised.push("mistakes");
@@ -118,7 +118,7 @@ export function session(app) {
       }
     }
     if (plan.fresh.length > 0) {
-      return stage("Aprender frases nuevas", runCards(app, plan.fresh, { onEnd: next, onCard: countCard, day }));
+      return stage("Aprender frases nuevas", runCards(app, plan.fresh, { onEnd: next, onCard: add("count"), day }));
     }
     const activity = activityOf(app, plan);
     if (activity && !plan.activityDone) {

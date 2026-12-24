@@ -1642,7 +1642,7 @@
       "verb": { "infinitive": "scegliere", "present": "sceglie", "perfect": "ha scelto", "used": "scelto" },
       "translations": { "es": { "sentence": "El pueblo ha elegido una nueva alcaldesa.", "verb": "elegir" } }
     },
-    {"id": "it-301", "level": "A2", "topic": "society", "sentence": "Pioveva e una signora gentile mi ha dato il suo ombrello.", "word": {"base": "gentile", "with": "con", "opposite": "scortese", "used": "gentile"}, "translations": {"es": {"sentence": "Llovía y una señora amable me dio su paraguas.", "word": "amable"}}},
+    {"id": "it-301", "level": "A2", "topic": "society", "sentence": "Pioveva e una signora gentile mi ha dato il suo ombrello.", "word": {"base": "gentile", "with": "con", "opposite": "scortese", "oppositeAlso": ["sgarbato"], "used": "gentile"}, "translations": {"es": {"sentence": "Llovía y una señora amable me dio su paraguas.", "word": "amable"}}},
     {
       "id": "it-138",
       "level": "A2",

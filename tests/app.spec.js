@@ -319,6 +319,7 @@ test("exports and imports progress, asking first, and it can be undone", async (
   expect(backup.progress.de.cards[cards[0].id].step).toBe(3);
 
   backup.settings.guided = { de: true };
+  backup.settings.pace = "intense";
   // A backup made from version 1 data is also valid.
   backup.progress.de = { version: 1, cards: { [cards[4].id]: card(5), [cards[5].id]: card(5) } };
   const file = (text) => ({ name: "copia.json", mimeType: "application/json", buffer: Buffer.from(text) });
@@ -334,7 +335,7 @@ test("exports and imports progress, asking first, and it can be undone", async (
   const back = button(page, "Volver a los datos de antes de importar");
   await back.waitFor();
   expect(Object.keys((await saved(page)).cards)).toEqual([cards[4].id, cards[5].id]);
-  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")).guided)).toEqual({ de: true });
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")))).toMatchObject({ guided: { de: true }, pace: "intense" });
   // Going back also asks first, and what is replaced is kept.
   await back.click();
   await expect(page.locator(".confirm")).toContainText("1 frase.");

@@ -208,7 +208,11 @@ async function start() {
       refresh();
     }
   });
-  window.addEventListener("storage", refresh);
+  window.addEventListener("storage", () => {
+    // Only the pace: the language of this tab must still match the course it has loaded.
+    app.settings.pace = loadSettings().pace;
+    refresh();
+  });
   watchForUpdates(app);
 }
 

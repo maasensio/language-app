@@ -4,10 +4,11 @@
 //   cards:    { "de-001": { step, due, started } }           see schedule.js
 //   results:  { "de-g01": { best, last, day, times } }       scores from 0 to 1
 //   mistakes: { "de-g01:3": "2027-01-30" }                   exercises to repeat
-//   today:    { day, activity, finished }                    guided session of that day
+//   today:    { day, activity, reviewed, finished }          guided session of that day
 //   drafts:   { "de-w01": "text" }                           writing tasks
 // Version 1 only had "cards".
 import { INTERVALS } from "./schedule.js";
+import { PACES } from "./session.js";
 
 export const VERSION = 2;
 const PREFIX = "language-app:";
@@ -127,12 +128,13 @@ export function readBackup(text) {
     if (!/^[a-z]{2}$/.test(language)) throw new Error("Not a backup");
     progress[language] = migrate(data);
   }
-  const { language, levels, guided, theme } = isObject(backup.settings) ? backup.settings : {};
+  const { language, levels, guided, theme, pace } = isObject(backup.settings) ? backup.settings : {};
   const settings = {
     ...(typeof language === "string" && { language }),
     levels: isObject(levels) ? levels : {},
     guided: isObject(guided) ? guided : {},
     theme: ["auto", "light", "dark"].includes(theme) ? theme : "auto",
+    ...(Object.keys(PACES).includes(pace) && { pace }),
   };
   return { ...backup, settings, progress };
 }

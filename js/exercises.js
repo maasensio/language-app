@@ -124,7 +124,8 @@ export function createField(exercise, course) {
     input.addEventListener("keydown", (event) => {
       if (event.key !== "Enter" || event.shiftKey || event.isComposing) return;
       event.preventDefault();
-      input.form?.requestSubmit();
+      // Without "requestSubmit()": iPhones before iOS 16 do not have it.
+      input.form?.querySelector('[type="submit"]')?.click();
     });
   }
   const parts = {

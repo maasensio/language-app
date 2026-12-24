@@ -155,10 +155,10 @@ const pastExercise = ({ past: { name, subjects } }, card) => ({
   why: `Apréndelos juntos: ${[card.verb.infinitive, card.verb.past, card.verb.perfect].filter(Boolean).map((form) => `*${form}*`).join(", ")}.`,
 });
 
-// The first letter rules out other opposites that would also fit.
+// The first letter rules out most of the other opposites that would also fit. The card lists the rest.
 const oppositeExercise = ({ word, sentence, translations }) => ({
   type: "transform", prompt: `Escribe lo contrario de «${translations[SOURCE].word}». Empieza por *${word.opposite[0]}*`, source: word.base,
-  answers: [word.opposite],
+  answers: [word.opposite, ...(word.oppositeAlso ?? [])],
   why: `*${word.base}* (${translations[SOURCE].word}) es lo contrario de *${word.opposite}*. Ejemplo: *${sentence}*`,
 });
 
@@ -213,7 +213,7 @@ export function words(app, id) {
   if (usable.length === 0) return null; // Not every language and level has verbs in the past.
   const seen = usable.filter((card) => progress.cards[card.id]);
   const others = usable.filter((card) => !progress.cards[card.id]);
-  const cards = shuffle([...shuffle(seen), ...others].slice(0, SET));
+  const cards = shuffle([...shuffle(seen), ...shuffle(others)].slice(0, SET));
   const box = h("div", {});
   box.append(heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
     runExercises(cards.map((card) => ({ key: card.id, exercise: make(card, course) })), course, {

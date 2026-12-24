@@ -1159,7 +1159,7 @@
       "verb": { "infinitive": "a ajuta", "present": "ajută", "used": "ajută" },
       "translations": { "es": { "sentence": "Ella ayuda a una vecina mayor.", "verb": "ayudar" } }
     },
-    {"id": "ro-282", "level": "A1", "topic": "society", "sentence": "Vecinii noștri sunt foarte amabili.", "word": {"base": "amabil", "opposite": "nepoliticos", "used": "amabili"}, "translations": {"es": {"sentence": "Nuestros vecinos son muy amables.", "word": "amables"}}},
+    {"id": "ro-282", "level": "A1", "topic": "society", "sentence": "Vecinii noștri sunt foarte amabili.", "word": {"base": "amabil", "opposite": "nepoliticos", "oppositeAlso": ["neprietenos", "neamabil"], "used": "amabili"}, "translations": {"es": {"sentence": "Nuestros vecinos son muy amables.", "word": "amables"}}},
     {
       "id": "ro-101",
       "level": "A2",

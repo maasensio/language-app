@@ -68,14 +68,16 @@ export function planToday(course, progress, level, today, guide = null, pace = "
   const cards = buildSession(course.cards, progress.cards, today, level, guide?.words, most.fresh);
   const due = cards.filter(({ id }) => progress.cards[id]);
   const saved = progress.today?.day === today ? progress.today : null;
+  // Leaving the session and coming back does not start the reviews of the day again.
+  const reviews = due.slice(0, Math.max(0, most.reviews - (saved?.reviewed ?? 0)));
   const lesson = saved?.activity && course[saved.activity.kind]?.find(({ id }) => id === saved.activity.id);
   // An activity that was not finished gives way to the next step of the plan, or to another one if the level changes.
   const keep = lesson && (saved.activityDone || (!guide?.activity && lesson.level === level));
   const activity = keep ? saved.activity : guide?.activity ?? pickActivity(course, progress.results, level);
   const activityDone = Boolean(keep && saved.activityDone);
   const plan = {
-    reviews: due.slice(0, most.reviews),
-    moreReviews: Math.max(0, due.length - most.reviews),
+    reviews,
+    moreReviews: due.length - reviews.length,
     // Mistakes from earlier days: repeating them at once would only test short-term memory.
     mistakes: pendingMistakes(course, progress.mistakes).filter((key) => progress.mistakes[key] < today).slice(0, MAX_MISTAKES),
     fresh: cards.filter(({ id }) => !progress.cards[id]),
