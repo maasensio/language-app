@@ -1571,6 +1571,170 @@
         {"type": "choice", "question": "¿Cuándo se levanta el cisne?", "options": ["Cuando llega otro cisne", "Cuando le dan pan", "Cuando suena el tren"], "correct": 0, "why": "*Nach zwanzig Minuten kommt ein zweiter Schwan*, y entonces el primero se levanta."},
         {"type": "choice", "question": "¿Qué tiene de gracioso el letrero?", "options": ["Tiene una falta", "Dice que el retraso es por amor", "Anuncia un tren para cisnes"], "correct": 1, "why": "*Grund: Liebe*: el motivo del retraso es el amor."}
       ]
+    },
+    {
+      "id": "de-r26",
+      "level": "A2",
+      "topic": "city",
+      "title": "Gelb bringt Glück",
+      "can": "Puedo seguir una historia breve contada en pasado.",
+      "text": ["Vor zwei Wochen hat Herr Adam sein altes Fahrrad vor dem Haus vergessen. Am nächsten Morgen war es weg. Er hat die Nachbarn gefragt, aber niemand hat etwas gesehen.", "Drei Tage später ist er zur Arbeit gegangen und plötzlich stehen geblieben. Da war sein Fahrrad! Jemand hat es repariert und neu gestrichen. Jetzt ist es gelb.", "Am Fahrrad hat er einen Zettel gefunden: „Entschuldigung! Mein Bus ist nicht gekommen, und ich hatte eine Prüfung in einer anderen Stadt. Ich habe Ihr Fahrrad genommen und die Prüfung geschafft. Danke! Gelb bringt Glück.“", "Herr Adam hat gelacht. Dann hat er auch einen Zettel geschrieben und an die Haustür gehängt: „Haben Sie bald wieder eine Prüfung? Mein Auto ist auch alt.“"],
+      "glossary": [
+        {"word": "vergessen", "translation": "olvidar"},
+        {"word": "es war", "translation": "era, estaba"},
+        {"word": "ich hatte", "translation": "tenía"},
+        {"word": "niemand", "translation": "nadie"},
+        {"word": "plötzlich", "translation": "de repente"},
+        {"word": "stehen bleiben", "translation": "pararse"},
+        {"word": "jemand", "translation": "alguien"},
+        {"word": "neu gestrichen", "translation": "pintado de nuevo"},
+        {"word": "der Zettel", "translation": "la nota"},
+        {"word": "die Prüfung schaffen", "translation": "aprobar el examen"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde estaba la bicicleta la noche en que desapareció?", "options": ["En el garaje", "Delante de la casa", "En la estación"], "correct": 1, "why": "La olvidó *vor dem Haus*."},
+        {"type": "choice", "question": "¿Cómo vuelve la bicicleta?", "options": ["Rota", "Arreglada y de otro color", "Con una rueda menos"], "correct": 1, "why": "*Jemand hat es repariert und neu gestrichen.* Ahora es amarilla."},
+        {"type": "choice", "question": "¿Por qué la cogió esa persona?", "options": ["Porque quería venderla", "Porque pensaba que era suya", "Porque se quedó sin autobús un día importante"], "correct": 2, "why": "*Mein Bus ist nicht gekommen, und ich hatte eine Prüfung.*"},
+        {"type": "choice", "question": "¿Cómo reacciona el señor Adam?", "options": ["Se enfada", "Llama a la policía", "Le hace gracia"], "correct": 2, "why": "*Herr Adam hat gelacht.*"},
+        {"type": "choice", "question": "¿Qué insinúa con su propia nota?", "options": ["Que le gustaría tener también el coche arreglado", "Que quiere aprobar un examen", "Que vende el coche"], "correct": 0, "why": "*Mein Auto ist auch alt*: sugiere, en broma, que también se lo lleve y lo arregle."}
+      ]
+    },
+    {
+      "id": "de-r27",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Karl hat eine Monatskarte",
+      "can": "Puedo entender una noticia curiosa sobre la vida en la ciudad.",
+      "text": ["Jeden Morgen steigt am Marktplatz ein besonderer Gast in den Bus. Er heißt Karl, hat vier Beine und ist allein unterwegs. Er sitzt immer vorne, gleich hinter dem Fahrer.", "Seit einem Jahr fährt Karl ohne Begleitung zum Stadtpark. Nach drei Stationen steigt er aus, spielt mit den anderen Hunden und fährt um elf Uhr mit dem gleichen Bus zurück.", "Seine Besitzerin, Frau Haas, wohnt im fünften Stock und hat Probleme mit dem Knie. „Früher bin ich mit ihm gefahren“, erzählt sie. „Einmal war ich zu langsam, und der Bus ist mit Karl weggefahren. Der Fahrer hat mich später vom Park aus angerufen: Karl geht es gut!“", "Heute hat Karl eine Monatskarte mit Foto. Nur bei Regen bleibt er zu Hause."],
+      "glossary": [
+        {"word": "besonderer", "translation": "especial"},
+        {"word": "unterwegs sein", "translation": "estar de camino, viajar"},
+        {"word": "vorne", "translation": "delante"},
+        {"word": "gleich hinter", "translation": "justo detrás de"},
+        {"word": "war", "translation": "era, estaba"},
+        {"word": "ohne Begleitung", "translation": "sin compañía"},
+        {"word": "die Station", "translation": "la parada"},
+        {"word": "der gleiche", "translation": "el mismo"},
+        {"word": "die Besitzerin", "translation": "la dueña"},
+        {"word": "das Knie", "translation": "la rodilla"},
+        {"word": "die Monatskarte", "translation": "el abono mensual"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Quién es Karl?", "options": ["Un conductor", "Un niño", "Un perro"], "correct": 2, "why": "Tiene *vier Beine* y juega *mit den anderen Hunden*."},
+        {"type": "choice", "question": "¿Dónde se sienta?", "options": ["Cerca del conductor", "Al fondo", "Al lado de su dueña"], "correct": 0, "why": "*Gleich hinter dem Fahrer*, en la parte de delante."},
+        {"type": "choice", "question": "¿Por qué no lo acompaña su dueña?", "options": ["Porque trabaja por la mañana", "Porque le cuesta caminar", "Porque no le gusta el parque"], "correct": 1, "why": "Tiene *Probleme mit dem Knie*."},
+        {"type": "choice", "question": "¿Cómo empezó Karl a viajar solo?", "options": ["Su dueña se lo enseñó", "El conductor lo invitó", "Por casualidad: el autobús salió antes de que ella subiera"], "correct": 2, "why": "*Einmal war ich zu langsam, und der Bus ist mit Karl weggefahren.*"},
+        {"type": "choice", "question": "¿Cuándo no coge Karl el autobús?", "options": ["Los domingos", "Cuando llueve", "En verano"], "correct": 1, "why": "*Nur bei Regen bleibt er zu Hause.*"}
+      ]
+    },
+    {
+      "id": "de-r28",
+      "level": "A2",
+      "topic": "family",
+      "title": "Drei Meter Wolle",
+      "can": "Puedo entender quién da algo a quién en una historia.",
+      "text": ["Oma Lotte hat ihrem Enkel Finn einen Schal geschenkt. Er ist grün, orange und drei Meter lang. „Er gefällt mir“, hat Finn gesagt. Aber er hat ihn nie getragen.", "Im Dezember hat Finn den Schal seiner Cousine geschenkt. Die Cousine hat ihn ihrem Vater gegeben, und der Vater hat ihn einer Kollegin geschenkt. Niemand hat Oma etwas gesagt.", "Im Februar war Oma auf dem Markt. Am Blumenstand hat ihr eine junge Verkäuferin stolz ihren Schal gezeigt: grün, orange, drei Meter lang! „Den hat mir meine Mutter gegeben“, hat sie erzählt. „Hier ist es immer so kalt. Der Schal hilft mir sehr. Ich liebe ihn!“", "Oma hat gelächelt und ihr nichts erklärt. Am Abend hat sie Finn angerufen: „Dein Schal ist jetzt bei der richtigen Person. Dir mache ich lieber Socken.“"],
+      "glossary": [
+        {"word": "der Schal", "translation": "la bufanda"},
+        {"word": "tragen, getragen", "translation": "llevar puesto"},
+        {"word": "nie", "translation": "nunca"},
+        {"word": "niemand", "translation": "nadie"},
+        {"word": "der Blumenstand", "translation": "el puesto de flores"},
+        {"word": "lieber", "translation": "mejor, más bien"},
+        {"word": "stolz", "translation": "con orgullo"},
+        {"word": "lächeln", "translation": "sonreír"},
+        {"word": "die Socke", "translation": "el calcetín"},
+        {"word": "die Wolle", "translation": "la lana"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Le gusta la bufanda a Finn?", "options": ["Sí, la lleva cada día", "Dice que sí, pero no la usa", "No, y se lo dice a su abuela"], "correct": 1, "why": "Dijo *Er gefällt mir*, pero *er hat ihn nie getragen*."},
+        {"type": "choice", "question": "¿A quién se la dio Finn?", "options": ["A su padre", "A una vendedora", "A su prima"], "correct": 2, "why": "*Im Dezember hat Finn den Schal seiner Cousine geschenkt.*"},
+        {"type": "choice", "question": "¿De quién recibió la bufanda la vendedora?", "options": ["De su madre", "De la abuela", "De Finn"], "correct": 0, "why": "*Den hat mir meine Mutter gegeben.* La madre es la compañera de trabajo."},
+        {"type": "choice", "question": "¿Por qué está contenta con ella?", "options": ["Porque es muy cara", "Porque pasa frío en su trabajo", "Porque la ha hecho su madre"], "correct": 1, "why": "*Hier ist es immer so kalt. Der Schal hilft mir sehr.*"},
+        {"type": "choice", "question": "¿Qué hace la abuela con la vendedora?", "options": ["Le pide la bufanda", "Le cuenta toda la historia", "Sonríe y no le dice nada"], "correct": 2, "why": "*Oma hat gelächelt und ihr nichts erklärt.*"}
+      ]
+    },
+    {
+      "id": "de-r29",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Das Telefon in der Bäckerei",
+      "can": "Puedo entender cómo era la vida antes en un pueblo.",
+      "text": ["Früher gab es in unserem Dorf nur ein Telefon. Es war in der Bäckerei von Frau Lindner. Man musste zwischen dem Brot und den Kuchen sprechen, und alle konnten zuhören. Niemand hatte Geheimnisse.", "An einem Samstag wollte Erich seine Freundin in der Stadt anrufen. Die Bäckerei war voll, und er hatte nur wenig Geld. „Willst du mich heiraten?“, hat er ganz leise gefragt.", "Dann war es still. Die Verbindung war schlecht, und Erich konnte die Antwort nicht hören. Da hat Frau Lindner das Telefon genommen und laut gerufen: „Fräulein, sagen Sie bitte Ja oder Nein! Hier warten zwölf Leute!“", "Sie hat Ja gesagt. Die zwölf Leute durften natürlich alle zur Hochzeit kommen. Und Frau Lindner musste den Kuchen backen."],
+      "glossary": [
+        {"word": "es gab", "translation": "había"},
+        {"word": "zuhören", "translation": "escuchar"},
+        {"word": "das Geheimnis", "translation": "el secreto"},
+        {"word": "heiraten", "translation": "casarse (con)"},
+        {"word": "leise", "translation": "en voz baja"},
+        {"word": "die Verbindung", "translation": "la conexión"},
+        {"word": "rufen, gerufen", "translation": "llamar, gritar"},
+        {"word": "Fräulein", "translation": "señorita (palabra antigua)"},
+        {"word": "die Hochzeit", "translation": "la boda"},
+        {"word": "backen", "translation": "hornear"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no había secretos en el pueblo?", "options": ["Porque todo el mundo oía las llamadas", "Porque la panadera leía las cartas", "Porque vivía muy poca gente"], "correct": 0, "why": "El único teléfono estaba en la panadería y *alle konnten zuhören*."},
+        {"type": "choice", "question": "¿Para qué llamó Erich?", "options": ["Para encargar un pastel", "Para pedir matrimonio", "Para despedirse"], "correct": 1, "why": "*Willst du mich heiraten?*"},
+        {"type": "choice", "question": "¿Por qué no supo la respuesta enseguida?", "options": ["Porque se le acabó el dinero", "Porque ella no contestó al teléfono", "Porque se oía mal"], "correct": 2, "why": "*Die Verbindung war schlecht, und Erich konnte die Antwort nicht hören.*"},
+        {"type": "choice", "question": "¿Qué hizo la señora Lindner?", "options": ["Pidió silencio", "Preguntó ella misma", "Colgó el teléfono"], "correct": 1, "why": "Cogió el teléfono y dijo: *sagen Sie bitte Ja oder Nein!*"},
+        {"type": "choice", "question": "¿Quién fue a la boda?", "options": ["Solo la familia", "Las personas que esperaban en la panadería", "Nadie del pueblo"], "correct": 1, "why": "*Die zwölf Leute durften natürlich alle zur Hochzeit kommen.*"}
+      ]
+    },
+    {
+      "id": "de-r30",
+      "level": "A2",
+      "topic": "society",
+      "title": "Der Club der Langsamen",
+      "can": "Puedo entender la presentación de un grupo y sus razones.",
+      "text": ["In unserer Stadt gibt es einen neuen Club. Man kann mitmachen, wenn man Zeit hat. Mehr braucht man nicht.", "Jeden Mittwoch gehen die Mitglieder zusammen durch die Stadt. Für einen Kilometer brauchen sie zwei Stunden. „Wir bleiben oft stehen, weil wir alles sehen wollen“, sagt Herr Yilmaz. Er hat den Club gegründet. „Ich wohne seit zwanzig Jahren hier. Aber ich habe nicht gewusst, dass über der Apotheke ein kleiner Engel aus Stein sitzt.“", "Der Club hat nur eine Regel: Wenn jemand auf die Uhr sieht, muss er ein Lied singen. Deshalb ist die Gruppe manchmal ziemlich laut.", "Im Mai wollen die Langsamen beim Stadtlauf mitmachen. „Wir wissen, dass wir nicht gewinnen“, sagt Herr Yilmaz. „Aber wir kennen dann jeden Baum auf dem Weg.“"],
+      "glossary": [
+        {"word": "langsam", "translation": "lento"},
+        {"word": "mitmachen", "translation": "participar"},
+        {"word": "das Mitglied", "translation": "el miembro"},
+        {"word": "stehen bleiben", "translation": "pararse"},
+        {"word": "gründen", "translation": "fundar"},
+        {"word": "der Engel", "translation": "el ángel"},
+        {"word": "der Stein", "translation": "la piedra"},
+        {"word": "deshalb", "translation": "por eso"},
+        {"word": "ziemlich", "translation": "bastante"},
+        {"word": "der Stadtlauf", "translation": "la carrera popular"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hace falta para entrar en el club?", "options": ["Tener tiempo", "Caminar rápido", "Pagar"], "correct": 0, "why": "*Man kann mitmachen, wenn man Zeit hat.*"},
+        {"type": "choice", "question": "¿Por qué tardan dos horas en hacer un kilómetro?", "options": ["Porque son personas mayores", "Porque se pierden", "Porque se paran a mirarlo todo"], "correct": 2, "why": "*Wir bleiben oft stehen, weil wir alles sehen wollen.*"},
+        {"type": "choice", "question": "¿Qué descubrió el señor Yilmaz?", "options": ["Una farmacia nueva", "Una figura de piedra", "Una calle sin nombre"], "correct": 1, "why": "*Über der Apotheke* hay *ein kleiner Engel aus Stein*."},
+        {"type": "choice", "question": "¿Qué pasa si alguien mira la hora?", "options": ["Tiene que irse", "Invita a café", "Tiene que cantar"], "correct": 2, "why": "*Wenn jemand auf die Uhr sieht, muss er ein Lied singen.*"},
+        {"type": "choice", "question": "¿Qué esperan de la carrera?", "options": ["Ganar", "Conocer bien el recorrido", "Llegar antes que el año pasado"], "correct": 1, "why": "Saben que no van a ganar, *aber wir kennen dann jeden Baum auf dem Weg*."}
+      ]
+    },
+    {
+      "id": "de-r31",
+      "level": "A2",
+      "topic": "culture",
+      "title": "Neun Plätze",
+      "can": "Puedo entender la descripción de un lugar con comparaciones.",
+      "text": ["Unser Theater ist kleiner als eine Garage. Es hat nur neun Plätze. Der bequemste Platz ist ein alter Autositz, und der schlechteste ist ein Stuhl hinter einer Säule.", "Die Stücke sind kürzer als im großen Stadttheater: Sie dauern genau zehn Minuten. Aber die Schlange vor der Tür ist länger! Am liebsten sehen die Leute das Stück „Der Löffel“. Dort spielt die Direktorin alle sechs Rollen allein.", "„Im Stadttheater habe ich mehr verdient“, sagt sie. „Aber hier sehe ich jedes Gesicht. Das ist mir wichtiger als Geld.“", "Eine Karte darf nicht teurer sein als ein Eis. Das ist die wichtigste Regel im Haus. Deshalb fragt die Direktorin jeden Sommer zuerst in der Eisdiele, was eine Kugel kostet."],
+      "glossary": [
+        {"word": "bequem", "translation": "cómodo"},
+        {"word": "der Autositz", "translation": "el asiento de coche"},
+        {"word": "die Säule", "translation": "la columna"},
+        {"word": "das Stück", "translation": "la obra (de teatro)"},
+        {"word": "dauern", "translation": "durar"},
+        {"word": "die Schlange", "translation": "la cola"},
+        {"word": "die Rolle", "translation": "el papel"},
+        {"word": "verdienen", "translation": "ganar (dinero)"},
+        {"word": "das Gesicht", "translation": "la cara"},
+        {"word": "die Eisdiele", "translation": "la heladería"},
+        {"word": "die Kugel", "translation": "la bola"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuál es el asiento más cómodo?", "options": ["Una silla detrás de una columna", "Un asiento de coche", "El de la directora"], "correct": 1, "why": "*Der bequemste Platz ist ein alter Autositz.*"},
+        {"type": "choice", "question": "¿En qué supera este teatro al grande?", "options": ["En el número de asientos", "En la duración de las obras", "En la cola de la entrada"], "correct": 2, "why": "*Die Schlange vor der Tür ist länger!* Las obras son más cortas y la sala es más pequeña."},
+        {"type": "choice", "question": "¿Qué tiene de especial «Der Löffel»?", "options": ["Una sola persona hace todos los papeles", "Dura una hora", "Se representa en la calle"], "correct": 0, "why": "*Dort spielt die Direktorin alle sechs Rollen allein.*"},
+        {"type": "choice", "question": "¿Por qué prefiere la directora este teatro?", "options": ["Porque gana más", "Porque ve de cerca al público", "Porque trabaja menos"], "correct": 1, "why": "*Hier sehe ich jedes Gesicht. Das ist mir wichtiger als Geld.*"},
+        {"type": "choice", "question": "¿De qué depende el precio de la entrada?", "options": ["Del asiento", "De la obra", "Del precio de un helado"], "correct": 2, "why": "*Eine Karte darf nicht teurer sein als ein Eis.*"}
+      ]
     }
   ]
 }

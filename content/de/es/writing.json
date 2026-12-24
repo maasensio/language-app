@@ -321,7 +321,7 @@
         {"text": "Ich bin aus…", "translation": "Soy de…"},
         {"text": "Und du?", "translation": "¿Y tú?"}
       ],
-      "model": "Hallo! Ich heiße Alex und ich bin dreißig Jahre alt. Ich bin aus Spanien, aus Valencia. Ich habe eine Schwester und einen Hund. Der Hund ist klein und heißt Coco. Bist du aus Wien? Viele Grüße, Alex",
+      "model": "Hallo! Ich heiße Alex und ich bin dreißig Jahre alt. Ich bin aus Spanien, aus Valencia. Ich habe eine Schwester und einen Hund. Der Hund ist klein und heißt Coco. Bist du aus Wien? Viele Grüße\nAlex",
       "checklist": ["¿Has dicho la edad con *sein*?", "¿Todos los verbos tienen sujeto (*ich*, *er*…)?", "¿Has escrito los nombres con mayúscula?", "¿Has terminado con una pregunta?"]
     },
     {
@@ -355,8 +355,59 @@
         {"text": "Du musst … mitbringen.", "translation": "Tienes que traer…"},
         {"text": "Kannst du mitkommen?", "translation": "¿Puedes venir conmigo?"}
       ],
-      "model": "Hallo Eva! Am Samstag möchte ich an den See fahren. Der Zug fährt um neun Uhr ab. Wir können dort schwimmen und einen Spaziergang machen. Du musst nur ein Brot und Wasser mitbringen. Kannst du mitkommen? Liebe Grüße, Toni",
+      "model": "Hallo Eva! Am Samstag möchte ich an den See fahren. Der Zug fährt um neun Uhr ab. Wir können dort schwimmen und einen Spaziergang machen. Du musst nur ein Brot und Wasser mitbringen. Kannst du mitkommen? Liebe Grüße\nToni",
       "checklist": ["¿Está el segundo verbo al final con *möchten*, *können* y *müssen*?", "¿Has separado bien *abfahren* (*fährt … ab*)?", "¿Aparecen el día y la hora?", "¿Has hecho una pregunta?"]
+    },
+    {
+      "id": "de-w14",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "Mein Wochenende",
+      "can": "Puedo contar por escrito qué hice el fin de semana.",
+      "task": "Una amiga te pregunta por tu fin de semana. Contéstale con un mensaje de 40 a 60 palabras.",
+      "points": ["Di adónde fuiste y con quién.", "Cuenta dos cosas que hiciste.", "Cuenta algo que salió mal o fue una sorpresa.", "Pregúntale por su fin de semana."],
+      "useful": [
+        {"text": "Am Samstag bin ich … gefahren.", "translation": "El sábado fui a…"},
+        {"text": "Zuerst haben wir…", "translation": "Primero…"},
+        {"text": "Leider…", "translation": "Por desgracia…"},
+        {"text": "Und was hast du gemacht?", "translation": "¿Y tú qué hiciste?"}
+      ],
+      "model": "Liebe Jana, am Samstag bin ich mit meinem Bruder in die Berge gefahren. Zuerst haben wir eine kleine Wanderung gemacht, dann haben wir am See gegessen. Leider hat ein Esel mein Brot gestohlen! Wir haben sehr gelacht. Am Sonntag bin ich zu Hause geblieben und habe gelesen. Und was hast du gemacht? Liebe Grüße\nKai",
+      "checklist": ["¿Has usado *sein* con *fahren*, *gehen* y *bleiben*?", "¿Están los participios al final?", "¿Aparece la sorpresa o el problema?", "¿Has terminado con una pregunta?"]
+    },
+    {
+      "id": "de-w15",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Danke für das Geschenk!",
+      "can": "Puedo dar las gracias por un regalo y decir por qué me gusta.",
+      "task": "Tu tía alemana te ha enviado un paquete por tu cumpleaños. Escríbele un mensaje de 40 a 60 palabras.",
+      "points": ["Da las gracias.", "Di qué te gusta del regalo.", "Cuenta cómo celebraste el día.", "Propón una visita."],
+      "useful": [
+        {"text": "Vielen Dank für…", "translation": "Muchas gracias por…"},
+        {"text": "… gefällt mir sehr.", "translation": "… me gusta mucho."},
+        {"text": "… passt mir gut.", "translation": "… me queda bien."},
+        {"text": "Besuch uns bald!", "translation": "¡Ven a vernos pronto!"}
+      ],
+      "model": "Liebe Tante Inge, vielen Dank für das Paket! Der Pullover gefällt mir sehr, und er passt mir genau. Das Buch habe ich schon meiner Freundin gezeigt. Sie möchte es auch lesen. An meinem Geburtstag habe ich mit meinen Freunden gekocht. Es war sehr lustig. Besuch uns bald! Wir zeigen dir gern die Stadt. Viele Grüße\nNoa",
+      "checklist": ["¿Has usado el dativo con *gefallen* y *passen* (*mir*)?", "¿Llevan los posesivos la terminación correcta (*meiner Freundin*, *mit meinen Freunden*)?", "¿Has contado algo en pasado?", "¿Has propuesto una visita?"]
+    },
+    {
+      "id": "de-w16",
+      "level": "A2",
+      "topic": "paperwork",
+      "title": "Ich kann leider nicht kommen",
+      "can": "Puedo cancelar una cita, explicar el motivo y proponer otra fecha.",
+      "task": "Mañana tienes clase de alemán, pero no puedes ir. Escribe un correo formal a tu profesora, la señora Kaiser, de 40 a 60 palabras.",
+      "points": ["Saluda y di que no puedes ir.", "Explica el motivo.", "Pregunta por la tarea y propón otro día.", "Despídete con cortesía."],
+      "useful": [
+        {"text": "Sehr geehrte Frau Kaiser,", "translation": "Estimada señora Kaiser:"},
+        {"text": "Ich kann leider nicht kommen, weil…", "translation": "Por desgracia no puedo ir porque…"},
+        {"text": "Könnten Sie mir bitte sagen, …?", "translation": "¿Podría decirme…?"},
+        {"text": "Mit freundlichen Grüßen", "translation": "Un cordial saludo"}
+      ],
+      "model": "Sehr geehrte Frau Kaiser, ich kann morgen leider nicht zum Kurs kommen, weil ich einen Termin beim Arzt habe. Könnten Sie mir bitte sagen, welche Übungen ich machen muss? Wenn es möglich ist, komme ich am Freitag in den anderen Kurs. Ich hoffe, dass das kein Problem ist. Mit freundlichen Grüßen\nSam Ortega",
+      "checklist": ["¿Está el verbo al final detrás de *weil*, *dass* y *wenn*?", "¿Has usado *Sie* e *Ihnen* con mayúscula?", "¿Se entiende el motivo?", "¿Es formal la despedida?"]
     }
   ]
 }

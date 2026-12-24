@@ -2019,6 +2019,150 @@
         {"type": "transform", "prompt": "Añade *müssen* a la frase.", "source": "Ich stehe früh auf.", "answers": ["Ich muss früh aufstehen."], "why": "Con *müssen*, las dos piezas se juntan al final: *aufstehen*."},
         {"type": "transform", "prompt": "Cambia *ich* por *sie* (ella).", "source": "Ich will nach Hause gehen.", "answers": ["Sie will nach Hause gehen."], "why": "*Will* es igual con *ich* y con *sie*."}
       ]
+    },
+    {
+      "id": "de-g28",
+      "level": "A2",
+      "title": "Contar el pasado: ich habe gekauft, ich bin gefahren",
+      "can": "Puedo contar qué hice ayer o el fin de semana.",
+      "explanation": ["Para contar algo pasado, al hablar se usa casi siempre el *Perfekt*: *haben* o *sein* en segundo lugar y el participio **al final**. *Ich habe gestern Brot gekauft*.", "Muchos participios se forman con *ge-…-t*: *machen → gemacht, kaufen → gekauft*. Otros terminan en *-en* y pueden cambiar la vocal: *sehen → gesehen, trinken → getrunken*. Con los verbos que se parten, *ge* va en medio: *eingekauft*. Con *be-, er-, ver-* o *-ieren* no hay *ge*: *besucht, telefoniert*.", "Se usa *sein* cuando alguien va de un lugar a otro o cambia de estado: *Ich bin nach Rom gefahren, Er ist eingeschlafen*. También con *bleiben* y *sein*. Con el resto, *haben*."],
+      "table": {"head": ["Verbo", "Perfekt"], "rows": [["machen", "ich habe gemacht"], ["essen", "ich habe gegessen"], ["einkaufen", "ich habe eingekauft"], ["besuchen", "ich habe besucht"], ["fahren", "ich bin gefahren"], ["bleiben", "ich bin geblieben"]]},
+      "examples": [
+        {"text": "Gestern habe ich lange geschlafen.", "translation": "Ayer dormí mucho."},
+        {"text": "Wir sind zu Fuß gegangen.", "translation": "Fuimos a pie."},
+        {"text": "Hast du schon gegessen?", "translation": "¿Ya has comido?"}
+      ],
+      "tip": "No hay que elegir entre «he comido» y «comí»: *Ich habe gegessen* sirve para los dos.",
+      "exercises": [
+        {"type": "gap", "text": "Wir haben einen Film ___.", "answers": ["gesehen"], "hint": "sehen", "why": "El participio de *sehen* es *gesehen* y va al final."},
+        {"type": "choice", "question": "Sie ___ nach Hamburg gefahren.", "options": ["hat", "ist", "haben"], "correct": 1, "why": "Ir de un lugar a otro se cuenta con *sein*: *sie ist gefahren*."},
+        {"type": "choice", "question": "Ich ___ gestern viel gearbeitet.", "options": ["habe", "bin", "war"], "correct": 0, "why": "*Arbeiten* no expresa un cambio de lugar: lleva *haben*."},
+        {"type": "gap", "text": "Am Samstag habe ich im Supermarkt ___.", "answers": ["eingekauft"], "hint": "einkaufen", "why": "En *einkaufen*, *ge* va en medio: *eingekauft*."},
+        {"type": "fix", "text": "Ich habe gegangen nach Hause.", "answers": ["Ich bin nach Hause gegangen.", "Nach Hause bin ich gegangen."], "why": "*Gehen* lleva *sein*, y el participio va al final."},
+        {"type": "transform", "prompt": "Pon la frase en *Perfekt*.", "source": "Ich kaufe Brot.", "answers": ["Ich habe Brot gekauft."], "why": "*Kaufen* es regular: *gekauft*."},
+        {"type": "transform", "prompt": "Pon la frase en *Perfekt*.", "source": "Er bleibt zu Hause.", "answers": ["Er ist zu Hause geblieben."], "why": "*Bleiben* lleva *sein*, aunque nadie se mueva."},
+        {"type": "order", "answer": "Gestern haben wir meine Tante besucht.", "also": ["Wir haben gestern meine Tante besucht.", "Meine Tante haben wir gestern besucht.", "Wir haben meine Tante gestern besucht."], "translation": "Ayer visitamos a mi tía.", "why": "*Haben* va en segundo lugar y *besucht*, al final, sin *ge*."}
+      ]
+    },
+    {
+      "id": "de-g29",
+      "level": "A2",
+      "title": "El dativo con preposiciones: mit dem Bus, bei der Ärztin",
+      "can": "Puedo decir cómo voy, dónde estoy y desde cuándo pasa algo.",
+      "explanation": ["Detrás de *mit, bei, zu, von, aus, nach* y *seit* se usa siempre el **dativo**. El artículo cambia: *der* y *das* pasan a *dem*, *die* pasa a *der*, y el plural es *den*: *mit dem Bus, bei der Ärztin, mit den Kindern*.", "En plural, el nombre añade una *-n* si no la tiene ya: *die Freunde → mit den Freunden*. No la añaden los plurales en *-s*: *mit den Autos*.", "Algunas parejas se unen: *zu dem → zum*, *zu der → zur*, *bei dem → beim*, *von dem → vom*. Para decir **dónde** está algo, *in, an, auf, neben, unter, hinter…* también llevan dativo: *im Park* (*in dem*), *neben der Bank*."],
+      "table": {"head": ["Género", "un nombre", "con dativo"], "rows": [["masculino", "der / ein Bus", "mit dem / einem Bus"], ["femenino", "die / eine Ärztin", "bei der / einer Ärztin"], ["neutro", "das / ein Auto", "mit dem / einem Auto"], ["plural", "die Kinder", "mit den Kindern"]]},
+      "examples": [
+        {"text": "Ich fahre mit der U-Bahn zur Arbeit.", "translation": "Voy al trabajo en metro."},
+        {"text": "Sie wohnt seit einem Jahr hier.", "translation": "Vive aquí desde hace un año."},
+        {"text": "Der Schlüssel ist beim Nachbarn.", "translation": "La llave está en casa del vecino."}
+      ],
+      "tip": "«Desde hace» se dice con *seit* y el presente: *Ich lerne seit einem Jahr Deutsch*.",
+      "exercises": [
+        {"type": "choice", "question": "Wir fahren mit ___ Bus.", "options": ["den", "der", "dem"], "correct": 2, "why": "*Mit* lleva dativo: *der Bus* pasa a *dem Bus*."},
+        {"type": "gap", "text": "Ich war gestern bei ___ Ärztin.", "answers": ["der", "einer", "meiner"], "hint": "la", "why": "*Bei* lleva dativo: *die Ärztin* pasa a *der Ärztin*."},
+        {"type": "choice", "question": "Er geht ___ Bahnhof.", "options": ["zur", "zum", "zu"], "correct": 1, "why": "*Der Bahnhof* con *zu*: *zu dem* se une en *zum*."},
+        {"type": "gap", "text": "Die Praxis ist neben ___ Apotheke.", "answers": ["der", "einer"], "hint": "la", "why": "Dice dónde está algo: dativo. *Die Apotheke* pasa a *der Apotheke*."},
+        {"type": "fix", "text": "Ich spiele mit die Kinder.", "answers": ["Ich spiele mit den Kindern."], "why": "En plural, *mit den* y el nombre con *-n*: *Kindern*."},
+        {"type": "transform", "prompt": "Cambia *das Auto* por *die Straßenbahn*.", "source": "Wir fahren mit dem Auto.", "answers": ["Wir fahren mit der Straßenbahn."], "why": "*Die Straßenbahn* es femenino: en dativo, *der*."},
+        {"type": "order", "answer": "Ich wohne seit einem Jahr in Berlin.", "also": ["Seit einem Jahr wohne ich in Berlin.", "In Berlin wohne ich seit einem Jahr.", "Ich wohne in Berlin seit einem Jahr."], "translation": "Vivo en Berlín desde hace un año.", "why": "*Seit* lleva dativo y el verbo va en presente."},
+        {"type": "choice", "question": "Der Aufzug ist ___ einer Woche kaputt.", "options": ["seit", "von", "mit"], "correct": 0, "why": "*Seit* indica desde cuándo pasa algo que sigue pasando."}
+      ]
+    },
+    {
+      "id": "de-g30",
+      "level": "A2",
+      "title": "Mir, dir, ihm… y mein, dein, sein",
+      "can": "Puedo decir a quién le doy algo, qué me gusta y de quién es.",
+      "explanation": ["La persona que **recibe** algo va en dativo: *Ich schenke meiner Mutter ein Buch*. Con pronombres: *Ich schenke ihr ein Buch* (le regalo un libro a ella).", "Algunos verbos llevan siempre dativo: *helfen* (ayudar), *gefallen* (gustar), *gehören* (pertenecer), *passen* (quedar bien de talla) y *danken* (dar las gracias). *Das Kleid gefällt mir* funciona como «el vestido me gusta».", "Los posesivos llevan las mismas terminaciones que *ein*: *mein Bruder, meine Schwester, mit meinem Bruder*. *Sein* es «su» de él; *ihr*, «su» de ella o de ellos."],
+      "table": {"head": ["Persona", "Ve a… (acusativo)", "Ayuda a… (dativo)", "Mi, tu, su"], "rows": [["ich", "mich", "mir", "mein"], ["du", "dich", "dir", "dein"], ["er / es", "ihn / es", "ihm", "sein"], ["sie", "sie", "ihr", "ihr"], ["wir", "uns", "uns", "unser"], ["ihr", "euch", "euch", "euer"], ["sie / Sie", "sie / Sie", "ihnen / Ihnen", "ihr / Ihr"]]},
+      "examples": [
+        {"text": "Kannst du mir helfen?", "translation": "¿Me puedes ayudar?"},
+        {"text": "Die Jacke gefällt ihm nicht.", "translation": "No le gusta la chaqueta (a él)."},
+        {"text": "Anna besucht ihren Bruder.", "translation": "Anna visita a su hermano."}
+      ],
+      "tip": "Fíjate en de quién es la cosa: *Anna und ihr Hund, Paul und sein Hund*.",
+      "exercises": [
+        {"type": "choice", "question": "Der Film gefällt ___.", "options": ["mich", "mir", "ich"], "correct": 1, "why": "*Gefallen* lleva dativo: *mir*."},
+        {"type": "gap", "text": "Mein Bruder hat Geburtstag. Ich schenke ___ ein Spiel.", "answers": ["ihm"], "hint": "a él", "why": "Se regala a alguien: dativo. *Er* pasa a *ihm*."},
+        {"type": "choice", "question": "Paul sucht ___ Schlüssel.", "options": ["seinem", "sein", "seinen"], "correct": 2, "why": "La llave es de Paul: *sein*. *Der Schlüssel* en acusativo es *seinen Schlüssel*."},
+        {"type": "gap", "text": "Lisa kommt mit ___ Mann.", "answers": ["ihrem"], "hint": "su (de ella)", "why": "Es el marido de Lisa: *ihr*. Detrás de *mit*, dativo: *ihrem*."},
+        {"type": "fix", "text": "Ich helfe dich gern.", "answers": ["Ich helfe dir gern."], "why": "*Helfen* lleva dativo: *dir*."},
+        {"type": "transform", "prompt": "Cambia *meiner Schwester* por un pronombre.", "source": "Ich gebe meiner Schwester das Buch.", "answers": ["Ich gebe ihr das Buch.", "Ich gebe es ihr."], "why": "*Meiner Schwester* es dativo femenino: *ihr*."},
+        {"type": "transform", "prompt": "Cambia *du* por *Sie* (usted).", "source": "Gefällt dir das Hotel?", "answers": ["Gefällt Ihnen das Hotel?"], "why": "El dativo de *Sie* es *Ihnen*, con mayúscula."},
+        {"type": "order", "answer": "Diese Tasche gehört meiner Tante.", "also": ["Meiner Tante gehört diese Tasche."], "translation": "Este bolso es de mi tía.", "why": "*Gehören* lleva dativo: *meiner Tante*."}
+      ]
+    },
+    {
+      "id": "de-g31",
+      "level": "A2",
+      "title": "Antes: war, hatte, konnte, musste",
+      "can": "Puedo contar cómo eran las cosas antes.",
+      "explanation": ["Con *sein*, *haben* y los verbos como *können* o *müssen* no se suele usar el *Perfekt*, sino una forma corta: *ich war* (estaba, era, estuve), *ich hatte* (tenía), *ich konnte* (podía).", "Los verbos como *können* pierden la diéresis, si la tienen, y añaden *-te*: *können → konnte, müssen → musste, dürfen → durfte, wollen → wollte*.", "*Ich* y *er / sie* llevan siempre la misma forma: *ich war, sie war*. El otro verbo sigue al final: *Ich musste früh aufstehen*."],
+      "table": {"head": ["Persona", "sein", "haben", "können"], "rows": [["ich", "war", "hatte", "konnte"], ["du", "warst", "hattest", "konntest"], ["er / sie / es", "war", "hatte", "konnte"], ["wir", "waren", "hatten", "konnten"], ["ihr", "wart", "hattet", "konntet"], ["sie / Sie", "waren", "hatten", "konnten"]]},
+      "examples": [
+        {"text": "Als Kind hatte ich einen Hund.", "translation": "De pequeño tenía un perro. / De pequeña tenía un perro."},
+        {"text": "Wo wart ihr gestern?", "translation": "¿Dónde estuvisteis ayer?"},
+        {"text": "Wir durften nicht ins Wasser.", "translation": "No nos dejaban entrar en el agua."}
+      ],
+      "tip": "*Es gab* es el pasado de *es gibt*: «había, hubo».",
+      "exercises": [
+        {"type": "gap", "text": "Gestern ___ ich krank.", "answers": ["war"], "hint": "sein", "why": "El pasado de *ich bin* es *ich war*."},
+        {"type": "gap", "text": "Wir ___ früher keinen Fernseher.", "answers": ["hatten"], "hint": "haben", "why": "El pasado de *wir haben* es *wir hatten*."},
+        {"type": "choice", "question": "Er ___ als Kind sehr gut singen.", "options": ["könnte", "konnte", "kannte"], "correct": 1, "why": "El pasado de *kann* es *konnte*, sin diéresis. *Könnte* significa «podría»."},
+        {"type": "choice", "question": "Ihr ___ gestern nicht zu Hause.", "options": ["waren", "war", "wart"], "correct": 2, "why": "Con *ihr*, el pasado de *sein* es *wart*."},
+        {"type": "transform", "prompt": "Pon la frase en pasado con la forma corta (*war*, *hatte*, *musste*…).", "source": "Ich muss lange warten.", "answers": ["Ich musste lange warten."], "why": "*Müssen* pierde la diéresis: *musste*."},
+        {"type": "transform", "prompt": "Pon la frase en pasado con la forma corta (*war*, *hatte*, *musste*…).", "source": "Sie hat keine Zeit.", "answers": ["Sie hatte keine Zeit."], "why": "El pasado de *hat* es *hatte*, con dos tes."},
+        {"type": "fix", "text": "Er wolltet Pilot werden.", "answers": ["Er wollte Pilot werden."], "why": "Con *er* la forma es *wollte*, igual que con *ich*."},
+        {"type": "order", "answer": "Früher gab es hier ein Kino.", "also": ["Hier gab es früher ein Kino.", "Es gab hier früher ein Kino.", "Es gab früher hier ein Kino.", "Ein Kino gab es hier früher.", "Ein Kino gab es früher hier."], "translation": "Antes había aquí un cine.", "why": "*Es gab* es el pasado de *es gibt*. El verbo va en segundo lugar."}
+      ]
+    },
+    {
+      "id": "de-g32",
+      "level": "A2",
+      "title": "Unir ideas: weil, dass, wenn",
+      "can": "Puedo dar una razón, decir qué pienso y poner una condición.",
+      "explanation": ["*Weil* (porque), *dass* (que) y *wenn* (si, cuando) mandan el verbo **al final** de su parte: *Ich bleibe zu Hause, weil ich müde bin*.", "Una coma separa siempre las dos partes. Si la parte de *wenn* va primero, la otra empieza por el verbo: *Wenn es regnet, bleibe ich zu Hause*.", "Con dos verbos, el conjugado es el último: *…, weil ich arbeiten muss*. Y los verbos que se parten se juntan: *…, dass der Zug um acht abfährt*."],
+      "table": {"head": ["Palabra", "Para qué", "Ejemplo"], "rows": [["weil", "dar una razón", "…, weil ich Hunger habe."], ["dass", "decir qué piensas o sabes", "Ich glaube, dass er kommt."], ["wenn", "condición o repetición", "Wenn ich Zeit habe, lese ich."]]},
+      "examples": [
+        {"text": "Ich komme später, weil ich noch arbeiten muss.", "translation": "Llego más tarde porque todavía tengo que trabajar."},
+        {"text": "Ich weiß, dass du recht hast.", "translation": "Sé que tienes razón."},
+        {"text": "Wenn du willst, koche ich.", "translation": "Si quieres, cocino yo."}
+      ],
+      "tip": "*Denn* también es «porque», pero no cambia el orden: *…, denn ich bin müde*.",
+      "exercises": [
+        {"type": "choice", "question": "Ich trinke Tee, weil ich krank ___.", "options": ["bin", "habe", "ist"], "correct": 0, "why": "Con *weil*, el verbo va al final. Estar enfermo se dice con *sein*."},
+        {"type": "gap", "text": "Ich glaube, ___ der Film gut ist.", "answers": ["dass"], "hint": "que", "why": "Detrás de *ich glaube* se une la idea con *dass*."},
+        {"type": "choice", "question": "Wenn es regnet, ___.", "options": ["wir bleiben zu Hause", "bleiben wir zu Hause", "wir zu Hause bleiben"], "correct": 1, "why": "Si *wenn* va primero, la segunda parte empieza por el verbo."},
+        {"type": "gap", "text": "___ du Zeit hast, können wir spazieren gehen.", "answers": ["Wenn", "Falls"], "hint": "si", "why": "Expresa una condición: *wenn*."},
+        {"type": "fix", "text": "Er kommt nicht, weil er hat keine Zeit.", "answers": ["Er kommt nicht, weil er keine Zeit hat.", "Er kommt nicht, denn er hat keine Zeit.", "Weil er keine Zeit hat, kommt er nicht."], "why": "Con *weil*, el verbo va al final."},
+        {"type": "transform", "prompt": "Une las dos frases con *weil*.", "source": "Ich schlafe schlecht. Mein Bett ist alt.", "answers": ["Ich schlafe schlecht, weil mein Bett alt ist.", "Weil mein Bett alt ist, schlafe ich schlecht."], "why": "El verbo *ist* pasa al final."},
+        {"type": "transform", "prompt": "Empieza por *Ich weiß, dass*.", "source": "Der Zug fährt um acht ab.", "answers": ["Ich weiß, dass der Zug um acht abfährt."], "why": "Al final, *abfahren* se junta: *abfährt*."},
+        {"type": "order", "answer": "Ich lerne Deutsch, weil es Spaß macht.", "also": ["Deutsch lerne ich, weil es Spaß macht.", "Weil es Spaß macht, lerne ich Deutsch."], "translation": "Aprendo alemán porque es divertido.", "why": "Detrás de *weil*, el verbo *macht* va al final."}
+      ]
+    },
+    {
+      "id": "de-g33",
+      "level": "A2",
+      "title": "Comparar: größer als, am schönsten",
+      "can": "Puedo comparar personas, lugares y cosas.",
+      "explanation": ["Para decir «más», añade *-er* al adjetivo, sin otra palabra: *schnell → schneller*. «Que» es *als*: *Der Zug ist schneller als der Bus*.", "Muchos adjetivos cortos llevan diéresis: *groß → größer, alt → älter, warm → wärmer*. Para decir «igual de… que» se usa *so … wie*: *Sie ist so groß wie ich*.", "Para decir «el que más», usa *am …sten*: *Das Auto ist am schnellsten*. Delante de un nombre: *der schnellste Zug*. Hay tres irregulares muy útiles: *gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten*."],
+      "table": {"head": ["Adjetivo", "Más…", "El que más…"], "rows": [["klein", "kleiner", "am kleinsten"], ["alt", "älter", "am ältesten"], ["groß", "größer", "am größten"], ["teuer", "teurer", "am teuersten"], ["gut", "besser", "am besten"], ["gern", "lieber", "am liebsten"]]},
+      "examples": [
+        {"text": "Mein Bruder ist älter als ich.", "translation": "Mi hermano es mayor que yo."},
+        {"text": "Hier ist es so kalt wie im Winter.", "translation": "Aquí hace tanto frío como en invierno."},
+        {"text": "Am liebsten esse ich Suppe.", "translation": "Lo que más me gusta comer es sopa."}
+      ],
+      "tip": "No digas *mehr schnell*. «Más rápido» es una sola palabra: *schneller*.",
+      "exercises": [
+        {"type": "gap", "text": "Das Haus ist ___ als die Wohnung.", "answers": ["größer"], "hint": "groß", "why": "*Groß* lleva diéresis: *größer*."},
+        {"type": "choice", "question": "Meine Schwester ist jünger ___ ich.", "options": ["wie", "als", "dass"], "correct": 1, "why": "Detrás de *-er*, «que» se dice *als*."},
+        {"type": "choice", "question": "Er ist so alt ___ sein Freund.", "options": ["wie", "als", "so"], "correct": 0, "why": "Con *so … wie* se dice que dos cosas son iguales."},
+        {"type": "gap", "text": "Ich trinke gern Kaffee, aber noch ___ Tee.", "answers": ["lieber"], "hint": "gern", "why": "*Gern* tiene una forma irregular: *lieber*."},
+        {"type": "fix", "text": "Der Zug ist mehr schnell als der Bus.", "answers": ["Der Zug ist schneller als der Bus."], "why": "«Más rápido» es una sola palabra: *schneller*."},
+        {"type": "transform", "prompt": "Compara: el té es más barato. Usa *billiger als*.", "source": "Der Kaffee kostet drei Euro, der Tee kostet zwei Euro.", "answers": ["Der Tee ist billiger als der Kaffee.", "Tee ist billiger als Kaffee."], "why": "*Billig* añade *-er*, y «que» es *als*."},
+        {"type": "choice", "question": "Von allen Kuchen schmeckt dieser ___.", "options": ["besser", "gut", "am besten"], "correct": 2, "why": "Se compara con todos: *am besten*."},
+        {"type": "order", "answer": "Im Sommer ist es wärmer als im Frühling.", "also": ["Es ist im Sommer wärmer als im Frühling."], "translation": "En verano hace más calor que en primavera.", "why": "*Warm* lleva diéresis: *wärmer*."}
+      ]
     }
   ]
 }

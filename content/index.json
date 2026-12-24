@@ -8,7 +8,7 @@
       },
       "nativeName": "Deutsch",
       "articles": ["der", "die", "das"],
-      "levels": ["A1", "B1", "B2"], "defaultLevel": "B1",
+      "levels": ["A1", "A2", "B1", "B2"], "defaultLevel": "B1",
       "questionsInTarget": true,
       "reviewedByNatives": false,
       "pictures": [

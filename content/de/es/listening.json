@@ -1980,6 +1980,240 @@
         {"type": "choice", "question": "¿Qué descubren al final?", "options": ["Que el tren va con retraso", "Que se han equivocado de día", "Que han perdido los billetes"], "correct": 1, "why": "Es sábado y *unser Zug fährt am Sonntag ab*."}
       ],
       "dictation": ["Wie spät ist es?", "Ich muss noch den Koffer packen.", "Der Koffer ist fertig."]
+    },
+    {
+      "id": "de-l26",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Und der See?",
+      "situation": "Una persona pregunta a otra por su excursión.",
+      "can": "Puedo entender qué pasó en una excursión.",
+      "lines": [
+        {"speaker": "A", "text": "Na, wie war euer Ausflug an den See?"},
+        {"speaker": "B", "text": "Wir sind nie am See angekommen!"},
+        {"speaker": "A", "text": "Was ist passiert?"},
+        {"speaker": "B", "text": "Wir haben den falschen Zug genommen."},
+        {"speaker": "A", "text": "Oh nein! Wo seid ihr ausgestiegen?"},
+        {"speaker": "B", "text": "In einem kleinen Dorf. Dort haben wir vor der Kirche eine Hochzeit gesehen."},
+        {"speaker": "A", "text": "Und dann?"},
+        {"speaker": "B", "text": "Die Leute haben uns eingeladen! Wir haben Kuchen gegessen und bis Mitternacht getanzt."},
+        {"speaker": "A", "text": "Ihr habt mit fremden Leuten gefeiert?"},
+        {"speaker": "B", "text": "Ja, und gestern haben sie uns Fotos geschickt."},
+        {"speaker": "A", "text": "Und der See?"},
+        {"speaker": "B", "text": "Da fahren wir nächsten Sonntag hin. Vielleicht!"}
+      ],
+      "glossary": [
+        {"word": "der Ausflug", "translation": "la excursión"},
+        {"word": "ankommen, angekommen", "translation": "llegar"},
+        {"word": "passieren", "translation": "pasar, ocurrir"},
+        {"word": "falsch", "translation": "equivocado"},
+        {"word": "aussteigen, ausgestiegen", "translation": "bajarse"},
+        {"word": "einladen, eingeladen", "translation": "invitar"},
+        {"word": "fremd", "translation": "desconocido"},
+        {"word": "feiern", "translation": "celebrar"},
+        {"word": "vielleicht", "translation": "quizá"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no llegaron al lago?", "options": ["Porque llovía", "Porque se equivocaron de tren", "Porque se durmieron"], "correct": 1, "why": "*Wir haben den falschen Zug genommen.*"},
+        {"type": "choice", "question": "¿Qué encontraron en el pueblo?", "options": ["Un mercado", "Una feria", "Una boda"], "correct": 2, "why": "*Dort haben wir vor der Kirche eine Hochzeit gesehen.*"},
+        {"type": "choice", "question": "¿Qué hicieron allí?", "options": ["Bailar hasta tarde", "Hacer fotos y marcharse", "Buscar un hotel"], "correct": 0, "why": "*Wir haben Kuchen gegessen und bis Mitternacht getanzt.*"},
+        {"type": "choice", "question": "¿Qué recibieron ayer?", "options": ["Una carta", "Unas fotos", "Un trozo de pastel"], "correct": 1, "why": "*Gestern haben sie uns Fotos geschickt.*"}
+      ],
+      "dictation": ["Was ist passiert?", "Wo seid ihr ausgestiegen?", "Die Leute haben uns eingeladen!"]
+    },
+    {
+      "id": "de-l27",
+      "level": "A2",
+      "topic": "health",
+      "title": "Der Weg zur Zahnärztin",
+      "situation": "Una persona pregunta por una consulta en la calle.",
+      "can": "Puedo entender indicaciones detalladas para llegar a un sitio.",
+      "lines": [
+        {"speaker": "A", "text": "Entschuldigung, wie komme ich zur Praxis von Doktor Blau?"},
+        {"speaker": "B", "text": "Zur Zahnärztin? Gehen Sie über die Straße, bis zur Bank."},
+        {"speaker": "A", "text": "Ich war schon bei der Bank. Dort ist nur ein Blumenladen."},
+        {"speaker": "B", "text": "Die Praxis ist hinter dem Blumenladen, im dritten Stock."},
+        {"speaker": "A", "text": "Ach so! Gibt es einen Aufzug?"},
+        {"speaker": "B", "text": "Ja, aber der ist seit einer Woche kaputt."},
+        {"speaker": "A", "text": "Oje! Ich habe seit drei Tagen Zahnschmerzen."},
+        {"speaker": "B", "text": "Um wie viel Uhr haben Sie Ihren Termin?"},
+        {"speaker": "A", "text": "Um halb zehn."},
+        {"speaker": "B", "text": "Dann haben Sie noch Zeit. Es ist erst neun."},
+        {"speaker": "A", "text": "Sie kennen die Praxis aber gut!"},
+        {"speaker": "B", "text": "Natürlich. Ich bin Doktor Blau. Ich hole nur schnell einen Kaffee!"}
+      ],
+      "glossary": [
+        {"word": "die Praxis", "translation": "la consulta"},
+        {"word": "die Bank", "translation": "el banco"},
+        {"word": "über die Straße gehen", "translation": "cruzar la calle"},
+        {"word": "bis zu", "translation": "hasta"},
+        {"word": "der Aufzug", "translation": "el ascensor"},
+        {"word": "die Zahnschmerzen", "translation": "el dolor de muelas"},
+        {"word": "halb zehn", "translation": "las nueve y media"},
+        {"word": "erst neun", "translation": "solo las nueve"},
+        {"word": "holen", "translation": "ir a buscar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde está la consulta?", "options": ["Dentro del banco", "Detrás de una tienda de flores", "Al lado de una cafetería"], "correct": 1, "why": "*Die Praxis ist hinter dem Blumenladen.*"},
+        {"type": "choice", "question": "¿Cómo tiene que subir A?", "options": ["Por la escalera", "En ascensor", "No hay que subir"], "correct": 0, "why": "Es el tercer piso y el ascensor *ist seit einer Woche kaputt*."},
+        {"type": "choice", "question": "¿A qué hora es la cita?", "options": ["A las diez y media", "A las nueve", "A las nueve y media"], "correct": 2, "why": "*Halb zehn* significa «media para las diez»: las nueve y media."},
+        {"type": "choice", "question": "¿Quién es B?", "options": ["Una paciente", "Una vendedora de flores", "La dentista"], "correct": 2, "why": "*Ich bin Doktor Blau. Ich hole nur schnell einen Kaffee!*"}
+      ],
+      "dictation": ["Gibt es einen Aufzug?", "Ich habe seit drei Tagen Zahnschmerzen.", "Dann haben Sie noch Zeit."]
+    },
+    {
+      "id": "de-l28",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Ein Geschenk für Papa",
+      "situation": "Dos hermanos piensan en un regalo.",
+      "can": "Puedo entender propuestas y opiniones sobre un regalo.",
+      "lines": [
+        {"speaker": "A", "text": "Was schenken wir Papa zum Geburtstag?"},
+        {"speaker": "B", "text": "Vielleicht ein Buch?"},
+        {"speaker": "A", "text": "Bücher gefallen ihm, aber er hat schon so viele."},
+        {"speaker": "B", "text": "Und ein Hemd?"},
+        {"speaker": "A", "text": "Das alte passt ihm noch. Er braucht kein neues."},
+        {"speaker": "B", "text": "Dann geben wir ihm einen Gutschein für ein Abendessen bei uns."},
+        {"speaker": "A", "text": "Gute Idee! Aber du kannst nicht kochen."},
+        {"speaker": "B", "text": "Du auch nicht."},
+        {"speaker": "A", "text": "Stimmt. Wer kann uns helfen?"},
+        {"speaker": "B", "text": "Papa! Er kocht am besten."},
+        {"speaker": "A", "text": "Wir schenken ihm ein Essen, und er muss es kochen?"},
+        {"speaker": "B", "text": "Ja, aber wir waschen das Geschirr ab!"}
+      ],
+      "glossary": [
+        {"word": "schenken", "translation": "regalar"},
+        {"word": "zum Geburtstag", "translation": "por su cumpleaños"},
+        {"word": "passen", "translation": "quedar bien (de talla)"},
+        {"word": "der Gutschein", "translation": "el vale"},
+        {"word": "das Abendessen", "translation": "la cena"},
+        {"word": "stimmt", "translation": "es verdad"},
+        {"word": "am besten", "translation": "el que mejor"},
+        {"word": "das Geschirr abwaschen", "translation": "fregar los platos"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no le regalan un libro?", "options": ["Porque no le gusta leer", "Porque ya tiene muchos", "Porque son caros"], "correct": 1, "why": "*Bücher gefallen ihm, aber er hat schon so viele.*"},
+        {"type": "choice", "question": "¿Qué deciden regalarle?", "options": ["Una camisa", "Un curso de cocina", "Una cena"], "correct": 2, "why": "Le darán *einen Gutschein für ein Abendessen*."},
+        {"type": "choice", "question": "¿Qué problema tiene la idea?", "options": ["Que ninguno de los dos sabe cocinar", "Que el padre está de viaje", "Que no tienen dinero"], "correct": 0, "why": "*Du kannst nicht kochen. Du auch nicht.*"},
+        {"type": "choice", "question": "¿Qué harán ellos esa noche?", "options": ["Cocinar", "Fregar los platos", "Hacer la compra"], "correct": 1, "why": "*Wir waschen das Geschirr ab!* Cocinará el padre."}
+      ],
+      "dictation": ["Bücher gefallen ihm, aber er hat schon so viele.", "Wer kann uns helfen?", "Er kocht am besten."]
+    },
+    {
+      "id": "de-l29",
+      "level": "A2",
+      "topic": "work",
+      "title": "Oma wollte fliegen",
+      "situation": "Un nieto habla con su abuela.",
+      "can": "Puedo entender a alguien que habla de sus deseos de antes.",
+      "lines": [
+        {"speaker": "A", "text": "Oma, was wolltest du als Kind werden?"},
+        {"speaker": "B", "text": "Ich wollte Pilotin werden."},
+        {"speaker": "A", "text": "Wirklich? Und warum bist du keine Pilotin geworden?"},
+        {"speaker": "B", "text": "Meine Eltern hatten kein Geld. Ich musste mit sechzehn in einem Hotel arbeiten."},
+        {"speaker": "A", "text": "Warst du traurig?"},
+        {"speaker": "B", "text": "Am Anfang ja. Aber das Hotel war am Flughafen. Ich konnte jeden Tag mit den Piloten sprechen."},
+        {"speaker": "A", "text": "Und dann?"},
+        {"speaker": "B", "text": "Mit fünfzig hatte ich endlich Zeit und Geld. Da habe ich fliegen gelernt."},
+        {"speaker": "A", "text": "Du kannst fliegen? Und wo ist dein Flugzeug?"},
+        {"speaker": "B", "text": "In Opas Garage. Deshalb steht sein Auto immer auf der Straße!"}
+      ],
+      "glossary": [
+        {"word": "werden", "translation": "llegar a ser"},
+        {"word": "die Pilotin", "translation": "la piloto"},
+        {"word": "geworden", "translation": "llegado a ser"},
+        {"word": "mit sechzehn", "translation": "con dieciséis años"},
+        {"word": "am Anfang", "translation": "al principio"},
+        {"word": "der Flughafen", "translation": "el aeropuerto"},
+        {"word": "endlich", "translation": "por fin"},
+        {"word": "das Flugzeug", "translation": "el avión"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no fue piloto la abuela de joven?", "options": ["Porque tenía miedo", "Porque sus padres no querían", "Porque no había dinero"], "correct": 2, "why": "*Meine Eltern hatten kein Geld.*"},
+        {"type": "choice", "question": "¿Dónde estaba el hotel?", "options": ["En el aeropuerto", "En la playa", "En el centro"], "correct": 0, "why": "*Das Hotel war am Flughafen.*"},
+        {"type": "choice", "question": "¿Cuándo aprendió a volar?", "options": ["A los quince años", "A los dieciséis años", "A los cincuenta años"], "correct": 2, "why": "*Mit fünfzig.* *Fünfzehn* sería quince."},
+        {"type": "choice", "question": "¿Por qué está siempre en la calle el coche del abuelo?", "options": ["Porque es muy grande", "Porque el garaje está ocupado", "Porque lo usa mucho"], "correct": 1, "why": "El avión está *in Opas Garage*."}
+      ],
+      "dictation": ["Ich wollte Pilotin werden.", "Meine Eltern hatten kein Geld.", "Und wo ist dein Flugzeug?"]
+    },
+    {
+      "id": "de-l30",
+      "level": "A2",
+      "topic": "home",
+      "title": "Der Nachbar von unten",
+      "situation": "Un vecino llama a la puerta por la noche.",
+      "can": "Puedo entender por qué alguien pide algo.",
+      "lines": [
+        {"speaker": "A", "text": "Guten Abend. Ich wohne unter Ihnen."},
+        {"speaker": "B", "text": "Oh, guten Abend! Kommen Sie, weil wir zu laut sind?"},
+        {"speaker": "A", "text": "Nein. Ich komme, weil es heute so still ist."},
+        {"speaker": "B", "text": "Das verstehe ich nicht."},
+        {"speaker": "A", "text": "Ihre Tochter spielt jeden Abend Klavier. Wenn ich die Musik höre, schlafe ich sofort ein."},
+        {"speaker": "B", "text": "Ach so! Sie kann heute nicht spielen, weil sie Fieber hat."},
+        {"speaker": "A", "text": "Das tut mir leid. Sagen Sie ihr bitte, dass ich ihr morgen eine Suppe bringe."},
+        {"speaker": "B", "text": "Das ist sehr nett von Ihnen!"},
+        {"speaker": "A", "text": "Und wenn sie wieder gesund ist, möchte ich das lange Lied hören."},
+        {"speaker": "B", "text": "Das lange Lied? Das ist eigentlich kurz. Sie beginnt nur immer wieder von vorne!"}
+      ],
+      "glossary": [
+        {"word": "unter Ihnen", "translation": "debajo de ustedes"},
+        {"word": "still", "translation": "silencioso"},
+        {"word": "das Klavier", "translation": "el piano"},
+        {"word": "einschlafen", "translation": "dormirse"},
+        {"word": "sofort", "translation": "enseguida"},
+        {"word": "das Fieber", "translation": "la fiebre"},
+        {"word": "gesund", "translation": "sano"},
+        {"word": "eigentlich", "translation": "en realidad"},
+        {"word": "von vorne", "translation": "desde el principio"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué sube el vecino?", "options": ["Porque hay demasiado ruido", "Porque echa de menos la música", "Porque ha perdido la llave"], "correct": 1, "why": "*Ich komme, weil es heute so still ist.*"},
+        {"type": "choice", "question": "¿Qué le pasa a la hija?", "options": ["Está enferma", "Está de viaje", "Ya no quiere tocar"], "correct": 0, "why": "No puede tocar *weil sie Fieber hat*."},
+        {"type": "choice", "question": "¿Qué va a llevar el vecino mañana?", "options": ["Un medicamento", "Un libro de música", "Una sopa"], "correct": 2, "why": "*Dass ich ihr morgen eine Suppe bringe.*"},
+        {"type": "choice", "question": "¿Por qué le parece larga la canción?", "options": ["Porque la hija la empieza muchas veces", "Porque tiene muchas partes", "Porque la toca despacio"], "correct": 0, "why": "*Sie beginnt nur immer wieder von vorne!*"}
+      ],
+      "dictation": ["Das verstehe ich nicht.", "Das ist sehr nett von Ihnen!", "Das ist eigentlich kurz."]
+    },
+    {
+      "id": "de-l31",
+      "level": "A2",
+      "topic": "home",
+      "title": "Größer oder heller?",
+      "situation": "Dos personas hablan por teléfono de pisos.",
+      "can": "Puedo entender una comparación entre dos pisos.",
+      "lines": [
+        {"speaker": "A", "text": "Hast du die zwei Wohnungen gesehen?"},
+        {"speaker": "B", "text": "Ja. Die erste ist größer, aber die zweite ist heller."},
+        {"speaker": "A", "text": "Und welche ist billiger?"},
+        {"speaker": "B", "text": "Die erste. Sie kostet hundert Euro weniger."},
+        {"speaker": "A", "text": "Dann nimm die erste!"},
+        {"speaker": "B", "text": "Aber sie liegt neben der Feuerwehr. Dort ist es viel lauter."},
+        {"speaker": "A", "text": "Und die zweite?"},
+        {"speaker": "B", "text": "Die ist ruhig. Aber sie ist im sechsten Stock, und es gibt keinen Aufzug."},
+        {"speaker": "A", "text": "Treppen sind gesünder als ein Aufzug."},
+        {"speaker": "B", "text": "Das Beste weißt du noch nicht: Im fünften Stock wohnst du!"},
+        {"speaker": "A", "text": "Moment… Dann ist die erste vielleicht doch besser!"},
+        {"speaker": "B", "text": "Zu spät. Ich habe den Vertrag schon unterschrieben!"}
+      ],
+      "glossary": [
+        {"word": "die erste, die zweite", "translation": "la primera, la segunda"},
+        {"word": "hell", "translation": "luminoso"},
+        {"word": "weniger", "translation": "menos"},
+        {"word": "liegen", "translation": "estar situado"},
+        {"word": "die Feuerwehr", "translation": "los bomberos"},
+        {"word": "die Treppe", "translation": "la escalera"},
+        {"word": "doch", "translation": "al final, sí"},
+        {"word": "der Vertrag", "translation": "el contrato"},
+        {"word": "unterschreiben", "translation": "firmar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué ventaja tiene el primer piso que vio?", "options": ["Es más luminoso", "Es más tranquilo", "Es más barato"], "correct": 2, "why": "*Sie kostet hundert Euro weniger.* También es más grande."},
+        {"type": "choice", "question": "¿Qué inconveniente tiene ese piso?", "options": ["El ruido", "La escalera", "El tamaño"], "correct": 0, "why": "Está *neben der Feuerwehr* y *dort ist es viel lauter*."},
+        {"type": "choice", "question": "¿En qué planta está la segunda vivienda?", "options": ["En la quinta", "En la sexta", "En la primera"], "correct": 1, "why": "*Sie ist im sechsten Stock.* En la quinta vive A."},
+        {"type": "choice", "question": "¿Qué ha decidido B?", "options": ["Alquilar el primero", "Seguir buscando", "Alquilar el segundo"], "correct": 2, "why": "B ya ha firmado, y antes dice que A vive justo debajo."}
+      ],
+      "dictation": ["Und welche ist billiger?", "Sie kostet hundert Euro weniger.", "Treppen sind gesünder als ein Aufzug."]
     }
   ]
 }
