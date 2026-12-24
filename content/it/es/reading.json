@@ -620,6 +620,134 @@
         {"type": "choice", "question": "¿Qué le pasó al cartero?", "options": ["Se cayó por las escaleras", "Perdió unas cartas", "Bajó al sótano por error"], "correct": 2, "why": "*È finito tre volte in cantina.* *Cantina* es «sótano» o «bodega», no «bar»."},
         {"type": "choice", "question": "¿Qué propone Carla?", "options": ["Llevar la planta al portal", "Regalar la planta", "Cambiar el ascensor"], "correct": 0, "why": "*Propongo di mettere la pianta all'ingresso*, donde hay más luz."}
       ]
+    },
+    {
+      "id": "it-r13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Il portiere elegante",
+      "can": "Puedo entender una historia sencilla sobre un partido.",
+      "text": [
+        "Ugo fa il portiere nella squadra del paese. Domenica c'è una partita importante, ma Ugo non può giocare: deve andare al matrimonio della sorella.",
+        "«Che cosa facciamo?» chiede Mario alla squadra. «Io non posso parare: ho paura del pallone!»",
+        "Alle quattro arriva un autobus. Scendono Ugo, gli sposi e sessanta invitati. «La sposa vuole vedere la partita» dice Ugo. «Posso giocare, ma alle sei dobbiamo tagliare la torta.»",
+        "Ugo para tutto in giacca e cravatta. La partita finisce zero a zero. E adesso dove vanno le due squadre? Vanno a mangiare la torta!"
+      ],
+      "glossary": [
+        {"word": "il portiere", "translation": "el portero, la portera (en deporte)"},
+        {"word": "la squadra", "translation": "el equipo"},
+        {"word": "la partita", "translation": "el partido"},
+        {"word": "il matrimonio", "translation": "la boda"},
+        {"word": "parare", "translation": "parar (el balón)"},
+        {"word": "avere paura", "translation": "tener miedo"},
+        {"word": "gli sposi", "translation": "los novios (en una boda)"},
+        {"word": "l'invitato", "translation": "el invitado"},
+        {"word": "tagliare", "translation": "cortar"},
+        {"word": "la cravatta", "translation": "la corbata"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no puede jugar Ugo al principio?", "options": ["Tiene que trabajar", "Le duele un pie", "Tiene que ir a una boda"], "correct": 2, "why": "*Deve andare al matrimonio della sorella.*"},
+        {"type": "choice", "question": "¿Por qué dice Mario que no puede ser portero?", "options": ["Le da miedo el balón", "Prefiere mirar", "Tiene que irse a las seis"], "correct": 0, "why": "Lo dice él: *Ho paura del pallone!*"},
+        {"type": "choice", "question": "¿Quién quiere ver el partido?", "options": ["El conductor del autobús", "La novia", "La madre de Ugo"], "correct": 1, "why": "Ugo explica: *La sposa vuole vedere la partita.*"},
+        {"type": "choice", "question": "¿Verdadero o falso? El equipo de Ugo gana el partido.", "options": ["Verdadero", "Falso"], "correct": 1, "why": "El partido acaba *zero a zero*: no gana nadie."},
+        {"type": "choice", "question": "¿Qué hacen los dos equipos al final?", "options": ["Juegan otra vez", "Vuelven a casa", "Van a comer tarta"], "correct": 2, "why": "*Vanno a mangiare la torta!* Van los dos equipos."}
+      ]
+    },
+    {
+      "id": "it-r14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Tre galline sullo schermo",
+      "can": "Puedo entender de quién es cada cosa en una historia sencilla.",
+      "text": [
+        "Diana torna a casa e accende il computer. Sullo schermo ci sono tre galline. «Ma questo non è il mio computer!» dice. «Dov'è la foto del mio gatto?»",
+        "Suona il telefono. «Buonasera, sono Fabio. Ho il Suo computer, con il Suo numero. I nostri computer sono uguali!»",
+        "«E quelle galline sono Sue?» chiede Diana. «No, sono di mia madre» risponde Fabio. «I loro video sono famosi!»",
+        "Il giorno dopo Fabio porta il computer di Diana e una scatola con sei uova. «Queste sono per Lei» dice. «E questa foto delle galline è per il Suo gatto.»"
+      ],
+      "glossary": [
+        {"word": "accendere", "translation": "encender"},
+        {"word": "lo schermo", "translation": "la pantalla"},
+        {"word": "la gallina", "translation": "la gallina"},
+        {"word": "il Suo, la Sua", "translation": "su (de usted)"},
+        {"word": "uguale", "translation": "igual"},
+        {"word": "famoso, famosa", "translation": "famoso, famosa"},
+        {"word": "la scatola", "translation": "la caja"},
+        {"word": "le uova", "translation": "los huevos"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué ve Diana en la pantalla?", "options": ["La foto de su gato", "Tres gallinas", "Un tren"], "correct": 1, "why": "*Sullo schermo ci sono tre galline.* La foto de su gato no está."},
+        {"type": "choice", "question": "¿Cómo sabe Fabio a quién llamar?", "options": ["El número está en el ordenador", "Conoce a Diana", "Pregunta a una vecina"], "correct": 0, "why": "Fabio tiene el ordenador *con il Suo numero*: el número de Diana."},
+        {"type": "choice", "question": "¿De quién son las gallinas?", "options": ["De Fabio", "De una vecina de Diana", "De la madre de Fabio"], "correct": 2, "why": "Fabio dice: *Sono di mia madre.*"},
+        {"type": "choice", "question": "¿Verdadero o falso? Los dos ordenadores son iguales.", "options": ["Verdadero", "Falso"], "correct": 0, "why": "*I nostri computer sono uguali!* Por eso se han confundido."},
+        {"type": "choice", "question": "¿Qué hay en la caja de Fabio?", "options": ["Una gallina", "Huevos", "Un ordenador nuevo"], "correct": 1, "why": "Es *una scatola con sei uova*, un regalo para Diana."}
+      ]
+    },
+    {
+      "id": "it-r15",
+      "level": "A2",
+      "topic": "health",
+      "title": "Una settimana senza sveglia",
+      "can": "Puedo entender un texto sobre los hábitos de una persona.",
+      "text": [
+        "Mi chiamo Tommaso e dormo male. Così ho fatto una prova: una settimana di vacanza senza sveglia e senza telefono in camera.",
+        "Lunedì mi sono addormentato alle due e mi sono svegliato a mezzogiorno. Martedì, senza telefono, mi sono annoiato. Allora ho preso un libro sulle api e dopo dieci pagine mi sono addormentato.",
+        "Da giovedì mi alzo alle sette e mezza. Non è magia: a quell'ora si sveglia Olivia, la bambina del piano di sopra. Si mette gli stivali e balla.",
+        "Sabato ci siamo incontrati sulle scale. «Ti sei riposato in vacanza?», ha chiesto lei. «Sì, molto. E tu, quando ti riposi?» «Mai», ha risposto Olivia. «Devo allenarmi!»",
+        "Adesso mi addormento sempre con le api. Sono a pagina quaranta e non voglio finire il libro troppo presto."
+      ],
+      "glossary": [
+        {"word": "la sveglia", "translation": "el despertador"},
+        {"word": "la prova", "translation": "la prueba"},
+        {"word": "addormentarsi", "translation": "dormirse"},
+        {"word": "annoiarsi", "translation": "aburrirse"},
+        {"word": "l'ape, le api", "translation": "la abeja, las abejas"},
+        {"word": "il piano di sopra", "translation": "el piso de arriba"},
+        {"word": "gli stivali", "translation": "las botas"},
+        {"word": "ha chiesto", "translation": "preguntó"},
+        {"word": "ha risposto", "translation": "contestó"},
+        {"word": "allenarsi", "translation": "entrenarse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué prueba hace Tommaso?", "options": ["Dormir una semana sin despertador", "Acostarse cada día a las dos", "Leer un libro entero en una semana"], "correct": 0, "why": "*Una settimana di vacanza senza sveglia e senza telefono in camera.*"},
+        {"type": "choice", "question": "¿Qué hizo el martes antes de dormirse?", "options": ["Llamó por teléfono", "Bailó un rato", "Leyó unas páginas"], "correct": 2, "why": "Cogió un libro y *dopo dieci pagine mi sono addormentato*."},
+        {"type": "choice", "question": "¿Por qué se levanta a las siete y media?", "options": ["Porque le llama Olivia", "Porque oye a una niña que baila", "Porque entra el sol en su cuarto"], "correct": 1, "why": "A esa hora Olivia, la niña de arriba, *si mette gli stivali e balla*."},
+        {"type": "choice", "question": "¿Verdadero o falso? Olivia dice que nunca descansa.", "options": ["Verdadero", "Falso"], "correct": 0, "why": "Tommaso pregunta *quando ti riposi?*, y ella contesta: *Mai*."},
+        {"type": "choice", "question": "¿Por qué no quiere terminar pronto el libro?", "options": ["Porque es un regalo", "Porque es muy difícil", "Porque le ayuda a dormirse"], "correct": 2, "why": "*Adesso mi addormento sempre con le api*: el libro sobre abejas le da sueño."}
+      ]
+    },
+    {
+      "id": "it-r16",
+      "level": "A2",
+      "topic": "society",
+      "title": "Un mese senza macchine",
+      "can": "Puedo entender una noticia sobre los cambios de un barrio.",
+      "text": [
+        "Dal primo maggio via dei Tigli sarà una strada senza macchine, ma solo per un mese. È una prova: a giugno gli abitanti della via voteranno e decideranno il suo futuro.",
+        "«Metterò i tavoli fuori e i bambini potranno giocare davanti a casa», dice Fatima, che ha un panificio. La biblioteca porterà libri e sedie sotto gli alberi. Ogni venerdì ci sarà un film all'aperto.",
+        "Non tutti sono contenti. «E io dove lascerò la macchina?», chiede Egidio, settantanove anni. Ci sarà un parcheggio gratuito, a cinque minuti a piedi.",
+        "Egidio però ha già un piano: «Se la strada sarà vuota, imparerò a pattinare. Mia nipote mi aiuterà. E se cado, non arriverà nessuna macchina!»",
+        "A giugno come voterà? «Vedremo», risponde. Ma il casco l'ha già comprato."
+      ],
+      "glossary": [
+        {"word": "la prova", "translation": "la prueba"},
+        {"word": "l'abitante", "translation": "el habitante, la habitante"},
+        {"word": "votare", "translation": "votar"},
+        {"word": "il panificio", "translation": "la panadería"},
+        {"word": "all'aperto", "translation": "al aire libre"},
+        {"word": "il parcheggio", "translation": "el aparcamiento"},
+        {"word": "vuoto", "translation": "vacío"},
+        {"word": "pattinare", "translation": "patinar"},
+        {"word": "la nipote", "translation": "la nieta, la sobrina"},
+        {"word": "il casco", "translation": "el casco"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuánto durará la prueba?", "options": ["Una semana", "Un mes", "Un año"], "correct": 1, "why": "La calle estará sin coches *solo per un mese*."},
+        {"type": "choice", "question": "¿Quién decidirá qué pasa después?", "options": ["La biblioteca", "Los comercios", "La gente que vive en la calle"], "correct": 2, "why": "*A giugno gli abitanti della via voteranno e decideranno il suo futuro.*"},
+        {"type": "choice", "question": "¿Qué llevará la biblioteca a la calle?", "options": ["Libros y sillas", "Películas", "Mesas"], "correct": 0, "why": "*La biblioteca porterà libri e sedie sotto gli alberi.* Las mesas las pone Fatima."},
+        {"type": "choice", "question": "¿Verdadero o falso? Egidio tendrá que pagar para aparcar cerca.", "options": ["Verdadero", "Falso"], "correct": 1, "why": "*Ci sarà un parcheggio gratuito*: no cuesta nada."},
+        {"type": "choice", "question": "¿Qué quiere hacer Egidio en la calle vacía?", "options": ["Aprender a patinar", "Enseñar a conducir a su nieta", "Ver películas"], "correct": 0, "why": "*Se la strada sarà vuota, imparerò a pattinare.*"}
+      ]
     }
   ]
 }

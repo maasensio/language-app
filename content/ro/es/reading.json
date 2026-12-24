@@ -620,6 +620,139 @@
         {"type": "choice", "question": "¿Cómo imagina Sonia la ciudad?", "options": ["Con coches que vuelan", "Con más árboles", "Con más autobuses"], "correct": 1, "why": "*Orașul va avea mai mulți copaci.* Lo de los coches lo dice Matei."},
         {"type": "choice", "question": "¿Qué deberá hacer quien abra la caja?", "options": ["Llevarla a un museo", "Buscar a la profesora", "Añadir algo y volver a enterrarla"], "correct": 2, "why": "*Va pune în ea un obiect nou și o va îngropa din nou.*"}
       ]
+    },
+    {
+      "id": "ro-r13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Cine este antrenorul?",
+      "can": "Puedo entender un texto sencillo sobre un grupo que hace deporte.",
+      "text": [
+        "Sâmbăta, la ora nouă, fac sport în parc cu trei prieteni. Eu vin cu bicicleta, Dan vine pe jos, iar Mara și Ilie iau tramvaiul.",
+        "Mai întâi alergăm. Lângă lac stă o gâscă mare și albă. Când alergăm noi, ea vine repede după noi! Cu ea, toată lumea aleargă foarte bine.",
+        "După sport, stăm pe iarbă. Eu beau apă, Dan bea un ceai, iar Mara și Ilie mănâncă banane.",
+        "Azi vine și o vecină. „Aveți un antrenor?”, întreabă ea.",
+        "„Da”, spune Dan. „Este acolo, lângă lac. Are două picioare și un cioc. Vine acum!”"
+      ],
+      "glossary": [
+        {"word": "pe jos", "translation": "a pie"},
+        {"word": "iar", "translation": "y, mientras que"},
+        {"word": "mai întâi", "translation": "primero"},
+        {"word": "alergăm", "translation": "corremos"},
+        {"word": "o gâscă", "translation": "una oca, un ganso"},
+        {"word": "repede", "translation": "rápido, deprisa"},
+        {"word": "după noi", "translation": "detrás de nosotros"},
+        {"word": "toată lumea", "translation": "todo el mundo"},
+        {"word": "iarbă", "translation": "hierba"},
+        {"word": "antrenor", "translation": "entrenador"},
+        {"word": "cioc", "translation": "pico"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo llega Dan al parque?", "options": ["En bicicleta", "A pie", "En tranvía"], "correct": 1, "why": "*Dan vine pe jos.* En bicicleta va quien cuenta la historia."},
+        {"type": "choice", "question": "¿Dónde está la oca?", "options": ["Junto al lago", "En la calle", "En un jardín"], "correct": 0, "why": "*Lângă lac stă o gâscă mare și albă.*"},
+        {"type": "choice", "question": "¿Por qué corre tan bien todo el mundo?", "options": ["Porque el parque es pequeño", "Porque Dan es un gran deportista", "Porque la oca va detrás"], "correct": 2, "why": "Cuando corren, la oca *vine repede după noi*: va deprisa detrás del grupo."},
+        {"type": "choice", "question": "¿Qué toma Dan después del deporte?", "options": ["Agua", "Un té", "Un plátano"], "correct": 1, "why": "*Dan bea un ceai.* El agua es de quien cuenta la historia y los plátanos, de Mara e Ilie."},
+        {"type": "choice", "question": "¿A quién presenta Dan como entrenador?", "options": ["A la oca", "A Ilie", "A la vecina"], "correct": 0, "why": "Dan bromea: está junto al lago y tiene *un cioc*, un pico. ¡Es la oca!"}
+      ]
+    },
+    {
+      "id": "ro-r14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Rețelele din bloc",
+      "can": "Puedo entender una historia corta sobre los mensajes de unos vecinos.",
+      "text": [
+        "Vecinii mei vorbesc puțin pe scări, dar vorbesc mult prin wifi!",
+        "Eu cânt la vioară seara. Azi văd pe telefonul meu aceste rețele: „Vioara ta este tristă”, „Copiii mei dorm la nouă” și „Unde este pizza mea?”.",
+        "Doamna Irina locuiește la etajul unu. Prima rețea este rețeaua ei. Domnul Petre are doi copii mici, deci a doua este rețeaua lui.",
+        "Scriu un nume nou pentru rețeaua mea: „Cânt vesel, până la opt”.",
+        "Dimineața, rețeaua ei se numește „Mulțumesc!” și rețeaua lui, „Noapte bună!”. Numai o rețea are același nume: „Unde este pizza mea?”.",
+        "O, nu! Această pizza este în frigiderul meu!"
+      ],
+      "glossary": [
+        {"word": "pe scări", "translation": "en la escalera"},
+        {"word": "prin wifi", "translation": "por wifi"},
+        {"word": "cânt la vioară", "translation": "toco el violín"},
+        {"word": "o rețea, două rețele", "translation": "una red, dos redes"},
+        {"word": "un nume", "translation": "un nombre"},
+        {"word": "prima", "translation": "la primera"},
+        {"word": "a doua", "translation": "la segunda"},
+        {"word": "deci", "translation": "así que"},
+        {"word": "până la opt", "translation": "hasta las ocho"},
+        {"word": "același nume", "translation": "el mismo nombre"},
+        {"word": "frigiderul", "translation": "la nevera"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué afición tiene la persona que cuenta la historia?", "options": ["Cantar en un coro", "Escuchar la radio", "Tocar el violín"], "correct": 2, "why": "*Eu cânt la vioară seara.* Con instrumentos, *a cânta la* significa «tocar»."},
+        {"type": "choice", "question": "¿Qué piensa Irina de esa música?", "options": ["Que es triste", "Que es muy moderna", "Que es bonita"], "correct": 0, "why": "La primera red es la suya (*rețeaua ei*) y se llama *Vioara ta este tristă*."},
+        {"type": "choice", "question": "¿Qué cuenta Petre en el nombre de su red?", "options": ["Que trabaja de noche", "Que sus hijos duermen a las nueve", "Que busca un violín"], "correct": 1, "why": "Su red (*rețeaua lui*) se llama *Copiii mei dorm la nouă*."},
+        {"type": "choice", "question": "¿Qué anuncia el nombre nuevo de la red?", "options": ["Que la música termina a las ocho", "Que hay un concierto en la escalera", "Que ya no hay más música"], "correct": 0, "why": "*Cânt vesel, până la opt*: toca música alegre, pero solo hasta las ocho."},
+        {"type": "choice", "question": "¿Dónde está la pizza?", "options": ["En casa de Petre", "En la escalera", "En la nevera de quien cuenta la historia"], "correct": 2, "why": "Lo confiesa al final: *Această pizza este în frigiderul meu!*"}
+      ]
+    },
+    {
+      "id": "ro-r15",
+      "level": "A2",
+      "topic": "health",
+      "title": "Concursul de somn",
+      "can": "Puedo entender una anécdota sobre una costumbre divertida.",
+      "text": [
+        "În fiecare vară, în satul meu este un concurs de somn. Regula este simplă: după prânz te culci pe o pătură, sub un copac, și te odihnești. Cine se trezește ultimul câștigă o pernă nouă.",
+        "Anul acesta au venit treizeci de oameni. La ora două s-au culcat toți. Apoi a sunat un telefon și șase oameni s-au trezit. La ora trei a venit o vacă. Eu m-am trezit cu ea lângă mine!",
+        "La ora patru s-a trezit și doamna Aurica, ultima. Dar nimeni nu a spus nimic: arbitrul, domnul Grigore, dormea pe scaunul lui.",
+        "Domnul Grigore s-a trezit la șase și a câștigat perna. „M-am odihnit bine”, a spus el, „dar la anul vreau să mă culc și eu pe o pătură.”"
+      ],
+      "glossary": [
+        {"word": "un concurs de somn", "translation": "un concurso de dormir"},
+        {"word": "o pătură", "translation": "una manta"},
+        {"word": "un copac", "translation": "un árbol"},
+        {"word": "ultimul", "translation": "el último"},
+        {"word": "câștigă", "translation": "gana"},
+        {"word": "o pernă", "translation": "una almohada"},
+        {"word": "a sunat", "translation": "sonó"},
+        {"word": "o vacă", "translation": "una vaca"},
+        {"word": "arbitrul", "translation": "el árbitro"},
+        {"word": "dormea", "translation": "dormía"},
+        {"word": "la anul", "translation": "el año que viene"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Quién gana el concurso?", "options": ["Quien se despierta después que los demás", "Quien se duerme primero", "Quien trae la mejor manta"], "correct": 0, "why": "*Cine se trezește ultimul câștigă*: gana quien se despierta en último lugar."},
+        {"type": "choice", "question": "¿Qué despertó a seis personas?", "options": ["Una vaca", "Un teléfono", "El árbitro"], "correct": 1, "why": "*A sunat un telefon și șase oameni s-au trezit.* La vaca llegó más tarde."},
+        {"type": "choice", "question": "¿Qué encontró a su lado quien cuenta la historia?", "options": ["Una almohada", "A Aurica", "Una vaca"], "correct": 2, "why": "*A venit o vacă. Eu m-am trezit cu ea lângă mine!*"},
+        {"type": "choice", "question": "¿Por qué nadie dijo nada cuando se despertó Aurica?", "options": ["Porque todavía eran las tres", "Porque el árbitro estaba durmiendo", "Porque la gente ya se había ido"], "correct": 1, "why": "*Arbitrul, domnul Grigore, dormea pe scaunul lui.* Y se despertó dos horas más tarde que ella."},
+        {"type": "choice", "question": "¿Qué quiere hacer Grigore el año que viene?", "options": ["Acostarse en una manta", "Dormir otra vez en la silla", "Regalar la almohada"], "correct": 0, "why": "Lo dice al final: *vreau să mă culc și eu pe o pătură*."}
+      ]
+    },
+    {
+      "id": "ro-r16",
+      "level": "A2",
+      "topic": "culture",
+      "title": "Un tablou pentru o noapte",
+      "can": "Puedo entender qué harían otras personas en una situación imaginaria.",
+      "text": [
+        "Muzeul din orașul nostru a pus o întrebare pe perete: „Dacă ați putea să luați acasă un tablou pentru o noapte, ce ați alege?” Vizitatorii au răspuns pe bilete.",
+        "„Aș lua tabloul cu marea și l-aș pune în baie”, a scris un copil. O studentă ar alege portretul reginei, care pare supărată: „Cu ea în cameră, m-aș trezi mai repede dimineața.”",
+        "Domnul Anton a scris: „Aș lua tabloul cu opt prieteni la masă. Locuiesc singur și nu-mi place să mănânc în liniște.”",
+        "Muzeul nu i-a dat tabloul, dar i-a trimis o invitație. Acum, în prima vineri din lună, domnul Anton mănâncă la muzeu cu paznicii și cu vizitatorii, în fața tabloului. „Dacă ar putea, ar veni și cei opt la masa noastră”, spune el."
+      ],
+      "glossary": [
+        {"word": "un tablou", "translation": "un cuadro"},
+        {"word": "ați alege", "translation": "elegiría"},
+        {"word": "marea", "translation": "el mar"},
+        {"word": "portretul reginei", "translation": "el retrato de la reina"},
+        {"word": "pare supărată", "translation": "parece enfadada"},
+        {"word": "în liniște", "translation": "en silencio"},
+        {"word": "paznicii", "translation": "los vigilantes"},
+        {"word": "în fața", "translation": "delante de"},
+        {"word": "cei opt", "translation": "los ocho"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué preguntaba el museo?", "options": ["Qué cuadro comprarías", "Qué cuadro te llevarías a casa una noche", "Qué cuadro falta en el museo"], "correct": 1, "why": "*Dacă ați putea să luați acasă un tablou pentru o noapte, ce ați alege?*"},
+        {"type": "choice", "question": "¿Dónde pondría el niño el cuadro del mar?", "options": ["En el dormitorio", "En la cocina", "En el baño"], "correct": 2, "why": "*L-aș pune în baie*: «lo pondría en el baño»."},
+        {"type": "choice", "question": "¿Para qué quiere la estudiante el retrato de la reina?", "options": ["Para despertarse más rápido", "Para aprender a pintar", "Para no cenar sin compañía"], "correct": 0, "why": "Con la reina en su cuarto, *m-aș trezi mai repede dimineața*."},
+        {"type": "choice", "question": "¿Por qué eligió Anton ese cuadro?", "options": ["Porque conoce a los ocho amigos", "Porque no le gusta comer en silencio", "Porque su mesa es igual"], "correct": 1, "why": "*Locuiesc singur și nu-mi place să mănânc în liniște.*"},
+        {"type": "choice", "question": "¿Qué pasa ahora un viernes al mes?", "options": ["El museo presta un cuadro", "Anton enseña el museo", "Anton come en el museo con más gente"], "correct": 2, "why": "*Domnul Anton mănâncă la muzeu cu paznicii și cu vizitatorii.* El cuadro no se lo dieron."}
+      ]
     }
   ]
 }

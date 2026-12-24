@@ -696,6 +696,179 @@
         "Bunicul nu are umbrelă.",
         "Dar Radu ești tu!"
       ]
+    },
+    {
+      "id": "ro-l13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Sport în bucătărie",
+      "situation": "Carmen llama por teléfono a su amigo Sorin.",
+      "can": "Puedo entender una conversación sencilla para quedar y hacer deporte.",
+      "lines": [
+        {"speaker": "A", "text": "Alo, Sorin? Ce faci?"},
+        {"speaker": "B", "text": "Bună, Carmen! Fac sport."},
+        {"speaker": "A", "text": "Foarte bine! Unde?"},
+        {"speaker": "B", "text": "În bucătărie. Iau o farfurie de sus și o ceașcă de jos."},
+        {"speaker": "A", "text": "Sorin! Eu sunt la sală. Tu vii?"},
+        {"speaker": "B", "text": "Da, vin! Mănânc o banană și vin."},
+        {"speaker": "A", "text": "Iei autobuzul?"},
+        {"speaker": "B", "text": "Merg pe jos. Vine și Radu?"},
+        {"speaker": "A", "text": "Da, vine cu două colege. Ele fac sport în fiecare zi."},
+        {"speaker": "B", "text": "Atunci eu iau apa și stau pe bancă!"},
+        {"speaker": "A", "text": "Pe bancă stă geanta mea. Tu vii și joci cu noi!"}
+      ],
+      "glossary": [
+        {"word": "o farfurie", "translation": "un plato"},
+        {"word": "de sus", "translation": "de arriba"},
+        {"word": "o ceașcă", "translation": "una taza"},
+        {"word": "de jos", "translation": "de abajo"},
+        {"word": "la sală", "translation": "en el gimnasio"},
+        {"word": "colege", "translation": "compañeras"},
+        {"word": "în fiecare zi", "translation": "todos los días"},
+        {"word": "atunci", "translation": "entonces"},
+        {"word": "pe bancă", "translation": "en el banquillo"},
+        {"word": "geanta mea", "translation": "mi bolso"},
+        {"word": "joci", "translation": "juegas"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué «deporte» hace Sorin?", "options": ["Juega con una pelota", "Corre en el parque", "Coge cosas en la cocina"], "correct": 2, "why": "Está *în bucătărie* y coge *o farfurie de sus și o ceașcă de jos*."},
+        {"type": "choice", "question": "¿Cómo va Sorin al gimnasio?", "options": ["A pie", "En autobús", "En coche"], "correct": 0, "why": "Carmen pregunta por el autobús, pero él contesta: *Merg pe jos.*"},
+        {"type": "choice", "question": "¿Quién hace deporte todos los días?", "options": ["Sorin", "Las compañeras de Radu", "El hermano de Carmen"], "correct": 1, "why": "Radu viene *cu două colege* y *ele fac sport în fiecare zi*."},
+        {"type": "choice", "question": "¿Qué hay en el banquillo, según Carmen?", "options": ["Una pelota", "El agua", "Su bolso"], "correct": 2, "why": "*Pe bancă stă geanta mea.* Para Sorin no hay sitio: ¡tiene que jugar!"}
+      ],
+      "dictation": [
+        "Mănânc o banană și vin.",
+        "Merg pe jos.",
+        "Ele fac sport în fiecare zi."
+      ]
+    },
+    {
+      "id": "ro-l14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Văd doar tavanul tău",
+      "situation": "Marius y Doina hablan por videollamada.",
+      "can": "Puedo entender una videollamada sencilla.",
+      "lines": [
+        {"speaker": "A", "text": "Bună, Doina! Văd doar tavanul tău."},
+        {"speaker": "B", "text": "Bună, Marius! Telefonul meu este pe masă. Și acum?"},
+        {"speaker": "A", "text": "Acum văd urechea ta. Este foarte frumoasă!"},
+        {"speaker": "B", "text": "Of, această aplicație este nouă. Și acum?"},
+        {"speaker": "A", "text": "Perfect! Cine sunt acești copii?"},
+        {"speaker": "B", "text": "Sunt verii mei, Luca și Tudor."},
+        {"speaker": "A", "text": "De ce au pantofii tăi pe cap?"},
+        {"speaker": "B", "text": "Este jocul lor. Astăzi, pantofii mei sunt pălării."},
+        {"speaker": "A", "text": "Dar și tu ai ceva pe cap!"},
+        {"speaker": "B", "text": "Da, o oală. Eu sunt regina lor!"}
+      ],
+      "glossary": [
+        {"word": "doar", "translation": "solo"},
+        {"word": "tavanul", "translation": "el techo"},
+        {"word": "urechea", "translation": "la oreja"},
+        {"word": "verii mei", "translation": "mis primos"},
+        {"word": "pe cap", "translation": "en la cabeza"},
+        {"word": "jocul", "translation": "el juego"},
+        {"word": "pălării", "translation": "sombreros"},
+        {"word": "ceva", "translation": "algo"},
+        {"word": "o oală", "translation": "una olla"},
+        {"word": "regina", "translation": "la reina"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué ve Marius al principio?", "options": ["Una oreja", "El techo", "A dos niños"], "correct": 1, "why": "Lo primero que dice es *Văd doar tavanul tău*: solo ve el techo."},
+        {"type": "choice", "question": "¿Quiénes son los niños?", "options": ["Los hijos de Doina", "Los vecinos de Doina", "Los primos de Doina"], "correct": 2, "why": "Doina contesta: *Sunt verii mei.*"},
+        {"type": "choice", "question": "¿Qué llevan los niños en la cabeza?", "options": ["Los zapatos de Doina", "Unas ollas", "Unos teléfonos"], "correct": 0, "why": "Marius pregunta por qué tienen *pantofii tăi pe cap*. La olla la lleva Doina."},
+        {"type": "choice", "question": "¿Quién es Doina en el juego?", "options": ["La cocinera", "La reina", "La profesora"], "correct": 1, "why": "*Eu sunt regina lor!* La olla es su corona."}
+      ],
+      "dictation": [
+        "Văd doar tavanul tău.",
+        "Cine sunt acești copii?",
+        "Astăzi, pantofii mei sunt pălării."
+      ]
+    },
+    {
+      "id": "ro-l15",
+      "level": "A2",
+      "topic": "health",
+      "title": "Gimnastică la ora șase",
+      "situation": "Una amiga se encuentra con Victor y lo ve cambiado.",
+      "can": "Puedo entender a alguien que habla de su rutina.",
+      "lines": [
+        {"speaker": "A", "text": "Victor, te-ai schimbat! Arăți bine!"},
+        {"speaker": "B", "text": "Mulțumesc! Acum mă trezesc la șase și fac gimnastică în parc."},
+        {"speaker": "A", "text": "La șase? Singur?"},
+        {"speaker": "B", "text": "Nu, cu bunica mea. Are optzeci de ani și nu se oprește niciodată!"},
+        {"speaker": "A", "text": "Și când te odihnești?"},
+        {"speaker": "B", "text": "Seara. Mă culc la zece, fără telefon."},
+        {"speaker": "A", "text": "Și azi te-ai trezit la șase?"},
+        {"speaker": "B", "text": "Nu, azi m-am trezit la opt și bunica s-a supărat. A sunat la ușa mea zece minute!"},
+        {"speaker": "A", "text": "Și tu ce ai făcut?"},
+        {"speaker": "B", "text": "M-am spălat pe față și am mers în parc în pijama. Vrei să vii și tu mâine?"},
+        {"speaker": "A", "text": "Nu, mulțumesc. Mâine vreau să mă odihnesc!"}
+      ],
+      "glossary": [
+        {"word": "te-ai schimbat", "translation": "has cambiado"},
+        {"word": "arăți bine", "translation": "tienes buen aspecto"},
+        {"word": "singur", "translation": "solo, sin compañía"},
+        {"word": "nu se oprește", "translation": "no para"},
+        {"word": "s-a supărat", "translation": "se enfadó"},
+        {"word": "a sunat la ușă", "translation": "llamó al timbre"},
+        {"word": "față", "translation": "cara"},
+        {"word": "în pijama", "translation": "en pijama"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Con quién hace gimnasia Victor?", "options": ["Sin compañía", "Con su abuela", "Con un grupo de amigos"], "correct": 1, "why": "Se lo preguntan y contesta: *Nu, cu bunica mea.*"},
+        {"type": "choice", "question": "¿Qué hace Victor por la noche?", "options": ["Se acuesta a las diez", "Mira el teléfono en la cama", "Va al parque"], "correct": 0, "why": "*Mă culc la zece, fără telefon.*"},
+        {"type": "choice", "question": "¿Por qué se enfadó la abuela?", "options": ["Porque Victor hacía ruido", "Porque el parque estaba cerrado", "Porque Victor se despertó tarde"], "correct": 2, "why": "*Azi m-am trezit la opt și bunica s-a supărat.* Lo normal es a las seis."},
+        {"type": "choice", "question": "¿Qué contesta la amiga a la invitación?", "options": ["Que irá en pijama", "Que prefiere descansar", "Que irá más tarde"], "correct": 1, "why": "*Nu, mulțumesc. Mâine vreau să mă odihnesc!*"}
+      ],
+      "dictation": [
+        "Mă culc la zece, fără telefon.",
+        "Și azi te-ai trezit la șase?",
+        "Mâine vreau să mă odihnesc!"
+      ]
+    },
+    {
+      "id": "ro-l16",
+      "level": "A2",
+      "topic": "culture",
+      "title": "Un loc pe scenă",
+      "situation": "Una persona llega a la taquilla de un concierto.",
+      "can": "Puedo pedir algo con amabilidad y entender una propuesta.",
+      "lines": [
+        {"speaker": "A", "text": "Bună seara! Aș vrea un bilet pentru concertul de diseară, vă rog."},
+        {"speaker": "B", "text": "Îmi pare rău, nu mai avem bilete."},
+        {"speaker": "A", "text": "Ce păcat! Mi-ar plăcea mult să ascult corul."},
+        {"speaker": "B", "text": "Ați putea să veniți mâine?"},
+        {"speaker": "A", "text": "Dacă aș putea, aș veni. Dar mâine plec acasă."},
+        {"speaker": "B", "text": "Stați puțin! Știți să cântați?"},
+        {"speaker": "A", "text": "Eu? Numai în baie. De ce?"},
+        {"speaker": "B", "text": "Un domn din cor s-a îmbolnăvit. Ați avea un loc foarte bun, chiar pe scenă!"},
+        {"speaker": "A", "text": "Dar nu știu cântecele!"},
+        {"speaker": "B", "text": "Nu-i nimic. Ați sta în spate și ați deschide gura."},
+        {"speaker": "A", "text": "Și cât ar costa?"},
+        {"speaker": "B", "text": "Nimic. Dar v-aș ruga să nu cântați!"}
+      ],
+      "glossary": [
+        {"word": "ce păcat!", "translation": "¡qué pena!"},
+        {"word": "corul", "translation": "el coro"},
+        {"word": "stați puțin", "translation": "espere un momento"},
+        {"word": "s-a îmbolnăvit", "translation": "se ha puesto enfermo"},
+        {"word": "pe scenă", "translation": "en el escenario"},
+        {"word": "în spate", "translation": "detrás"},
+        {"word": "gura", "translation": "la boca"},
+        {"word": "v-aș ruga", "translation": "le pediría"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué quiere A al principio?", "options": ["Cantar en el coro", "Una entrada para esa noche", "Cambiar una entrada"], "correct": 1, "why": "*Aș vrea un bilet pentru concertul de diseară.* Lo del coro es idea de B."},
+        {"type": "choice", "question": "¿Por qué no puede ir al día siguiente?", "options": ["Porque no hay concierto", "Porque no hay entradas", "Porque vuelve a casa"], "correct": 2, "why": "*Dar mâine plec acasă.* Las entradas que faltan son las de esta noche."},
+        {"type": "choice", "question": "¿Qué problema tiene el coro?", "options": ["Una persona está enferma", "El escenario es pequeño", "Nadie sabe las canciones"], "correct": 0, "why": "*Un domn din cor s-a îmbolnăvit.* Quien no sabe las canciones es A."},
+        {"type": "choice", "question": "¿Qué tendría que hacer A en el escenario?", "options": ["Cantar muy alto", "Abrir la boca, pero sin cantar", "Presentar el concierto"], "correct": 1, "why": "*Ați deschide gura*, pero al final B le pide *să nu cântați*."}
+      ],
+      "dictation": [
+        "Mi-ar plăcea mult să ascult corul.",
+        "Dacă aș putea, aș veni.",
+        "Un domn din cor s-a îmbolnăvit."
+      ]
     }
   ]
 }

@@ -1037,6 +1037,126 @@
           "why": "Con un nombre, la igualdad se expresa con *autant de*."
         }
       ]
+    },
+    {
+      "id": "fr-g13",
+      "level": "A1",
+      "title": "Verbos irregulares: ir, hacer, querer, poder",
+      "can": "Puedo decir adónde voy y qué hago, qué quiero y qué puedo hacer.",
+      "explanation": [
+        "Los verbos más usados son irregulares, como «ir» o «hacer» en español. La consonante final no se oye: *fais* y *fait* suenan igual, y *veux* y *veut* también.",
+        "*Vouloir* (querer) y *pouvoir* (poder) funcionan como en español: el segundo verbo va en infinitivo, sin nada en medio. *Je veux nager. Tu peux entrer.* La raíz cambia, como en «quiero, queremos»: *je veux, nous voulons*.",
+        "*Aller* (ir) lleva *à* delante del lugar. Igual que «a + el» da «al», *à + le* da *au*: *je vais au stade, je vais à la piscine*.",
+        "*Faire* (hacer) sirve para muchos deportes: *je fais du vélo, je fais de la danse*. *Prendre* se usa con los transportes y con lo que tomas: *je prends le bus, je prends un café*. *Venir* se parece al español: *je viens, nous venons, ils viennent*."
+      ],
+      "table": {"head": ["Persona", "aller", "faire", "vouloir", "pouvoir", "prendre"], "rows": [["je", "vais", "fais", "veux", "peux", "prends"], ["tu", "vas", "fais", "veux", "peux", "prends"], ["il / elle / on", "va", "fait", "veut", "peut", "prend"], ["nous", "allons", "faisons", "voulons", "pouvons", "prenons"], ["vous", "allez", "faites", "voulez", "pouvez", "prenez"], ["ils / elles", "vont", "font", "veulent", "peuvent", "prennent"]]},
+      "examples": [
+        {"text": "Le samedi, nous allons à la piscine.", "translation": "Los sábados vamos a la piscina."},
+        {"text": "Elles font du vélo dans le parc.", "translation": "Montan en bici en el parque."},
+        {"text": "Tu peux fermer la porte ?", "translation": "¿Puedes cerrar la puerta?"},
+        {"text": "Ils prennent le métro et ils viennent ici.", "translation": "Cogen el metro y vienen aquí."}
+      ],
+      "tip": "Con *vous*, casi todos los verbos acaban en *-ez*. Aprende de memoria las tres excepciones: *vous êtes*, *vous faites* y *vous dites* (decís).",
+      "exercises": [
+        {"type": "gap", "text": "Nous ___ au stade.", "answers": ["allons"], "hint": "aller, en presente", "why": "Con *nous*, el verbo *aller* es *allons*. *Au* es la unión de *à* y *le*."},
+        {"type": "choice", "question": "Les filles ___ du vélo dans le parc.", "options": ["font", "fait", "faisons", "faites"], "correct": 0, "why": "*Les filles* equivale a *elles*. Con *elles*, el verbo *faire* es *font*."},
+        {"type": "gap", "text": "Je ___ nager, mais l'eau est froide.", "answers": ["veux"], "hint": "vouloir, en presente", "why": "Con *je*, el verbo *vouloir* es *veux*. Después va el infinitivo, como en «quiero nadar»."},
+        {"type": "transform", "prompt": "Cambia *tu* por *vous*.", "source": "Tu fais du sport ?", "answers": ["Vous faites du sport ?"], "why": "Con *vous* se dice *faites*. Es una de las pocas formas que no acaban en *-ez*."},
+        {"type": "choice", "question": "Paul va ___ gymnase.", "options": ["à la", "à le", "au"], "correct": 2, "why": "*Gymnase* es masculino (*le gymnase*), y *à + le* siempre se une en *au*."},
+        {"type": "fix", "text": "Ils prendent le métro.", "answers": ["Ils prennent le métro.", "Il prend le métro."], "why": "Con *ils*, *prendre* pierde la *d* y lleva dos *n*: *prennent*. Con *il*, en singular, *prend*."},
+        {"type": "order", "answer": "Tu peux prendre mon ballon.", "translation": "Puedes coger mi balón.", "why": "Después de *peux* va el infinitivo *prendre*, sin ninguna palabra en medio."},
+        {"type": "transform", "prompt": "Cambia *je* por *ils*.", "source": "Je viens à midi.", "answers": ["Ils viennent à midi."], "why": "*Venir* cambia con *ils*: *viennent*, con dos *n*."}
+      ]
+    },
+    {
+      "id": "fr-g14",
+      "level": "A1",
+      "title": "Mi, tu, su y este: mon, ma, mes; ce, cette, ces",
+      "can": "Puedo decir de quién es algo y señalar cosas.",
+      "explanation": [
+        "En español, «mi» sirve para los dos géneros. En francés hay que elegir: *mon téléphone* (masculino), *ma photo* (femenino), *mes photos* (plural). Cuenta el género de la cosa, no el de la persona: *son sac* es el bolso de él o de ella.",
+        "Delante de vocal o de *h* muda, *ma, ta, sa* se convierten en *mon, ton, son*, aunque la palabra sea femenina: *mon adresse, ton idée*.",
+        "«Su» tiene tres traducciones: *son chien* (de una persona), *leur chien* (de varias) y *votre chien* (de usted). *Notre, votre* y *leur* no cambian con el género; en plural son *nos, vos, leurs*.",
+        "*Ce, cette, ces* valen para «este», «ese» y «aquel». Delante de vocal o de *h* muda, *ce* pasa a *cet*: *ce sac*, pero *cet ordinateur*."
+      ],
+      "table": {"head": ["", "Masculino", "Femenino", "Plural"], "rows": [["mi", "mon", "ma", "mes"], ["tu", "ton", "ta", "tes"], ["su (de él, de ella)", "son", "sa", "ses"], ["nuestro, nuestra", "notre", "notre", "nos"], ["vuestro, vuestra; su (de usted)", "votre", "votre", "vos"], ["su (de varias personas)", "leur", "leur", "leurs"], ["este, esta", "ce, cet", "cette", "ces"]]},
+      "examples": [
+        {"text": "Mon ordinateur est sur ta chaise.", "translation": "Mi ordenador está en tu silla."},
+        {"text": "Cet écran est trop petit.", "translation": "Esta pantalla es demasiado pequeña."},
+        {"text": "Ils cherchent leur chat et leurs clés.", "translation": "Buscan a su gato y sus llaves."},
+        {"text": "Où sont mes lunettes ?", "translation": "¿Dónde están mis gafas?"}
+      ],
+      "tip": "*Cet* y *cette* suenan igual. *Ses* y *ces* también: *ses photos* son «sus fotos» y *ces photos*, «estas fotos».",
+      "exercises": [
+        {"type": "gap", "text": "Je ne trouve pas ___ clés.", "answers": ["mes"], "hint": "mis", "why": "*Clés* está en plural: *mes* sirve para el masculino y el femenino."},
+        {"type": "choice", "question": "Léa donne ___ adresse à Paul.", "options": ["sa", "son", "ses"], "correct": 1, "why": "*Adresse* es femenino, pero empieza por vocal: se dice *son adresse*, no *sa adresse*."},
+        {"type": "choice", "question": "___ ordinateur est très vieux.", "options": ["Ce", "Cette", "Ces", "Cet"], "correct": 3, "why": "*Ordinateur* es masculino y empieza por vocal, por eso *ce* pasa a *cet*."},
+        {"type": "transform", "prompt": "Pon *photo* en plural y cambia lo necesario.", "source": "Je regarde ta photo.", "answers": ["Je regarde tes photos."], "why": "En plural, *ta* pasa a *tes*, y el nombre lleva *-s*."},
+        {"type": "gap", "text": "Mes voisins regardent ___ télévision.", "answers": ["leur"], "hint": "su (de ellos)", "why": "La televisión es de varias personas, así que «su» es *leur*. Va sin *-s* porque hay una sola televisión."},
+        {"type": "fix", "text": "Ma amie habite à Nantes.", "answers": ["Mon amie habite à Nantes.", "Mon ami habite à Nantes."], "why": "Delante de vocal, *ma* pasa a *mon*: *mon amie*. *Mon ami*, en masculino, también es correcto."},
+        {"type": "order", "answer": "Ces écouteurs sont dans votre sac.", "translation": "Estos auriculares están en su bolso (de usted).", "why": "*Ces* va con el plural *écouteurs*. «Su», de usted, es *votre*."},
+        {"type": "transform", "prompt": "Cambia el artículo por la palabra que significa «este».", "source": "Le téléphone ne marche pas.", "answers": ["Ce téléphone ne marche pas."], "why": "*Téléphone* es masculino y empieza por consonante: *ce téléphone*. *Marcher* también significa «funcionar»."}
+      ]
+    },
+    {
+      "id": "fr-g15",
+      "level": "A2",
+      "title": "Me levanto, me acuesto: los reflexivos",
+      "can": "Puedo contar mi día, desde que me levanto hasta que me acuesto.",
+      "explanation": [
+        "La idea es la misma que en español: *je me lève* es «me levanto». Los pronombres son *me, te, se, nous, vous, se*, y delante de vocal o de *h* muda *me, te, se* pasan a *m', t', s'*: *je m'habille* (me visto). Como en francés también se dice el sujeto, a veces parece que algo se repite: *nous nous levons*.",
+        "En la negación, *ne* va delante del pronombre y *pas* detrás del verbo: *je ne me couche pas tard*.",
+        "En *passé composé* siempre se usa *être*, y el participio suele concordar con el sujeto: *elle s'est levée, ils se sont levés*. En la negación, *pas* va antes del participio: *je ne me suis pas levé*.",
+        "Con un infinitivo, el pronombre va justo delante de él y cambia con la persona: *je vais me reposer, nous allons nous reposer*. En español puedes decir «voy a ducharme»; en francés el pronombre nunca va detrás del infinitivo."
+      ],
+      "table": {"head": ["Persona", "Presente", "Passé composé"], "rows": [["je", "me lève", "me suis levé(e)"], ["tu", "te lèves", "t'es levé(e)"], ["il / elle / on", "se lève", "s'est levé(e)"], ["nous", "nous levons", "nous sommes levé(e)s"], ["vous", "vous levez", "vous êtes levé(e)(s)"], ["ils / elles", "se lèvent", "se sont levé(e)s"]]},
+      "examples": [
+        {"text": "Je me réveille toujours avant le réveil.", "translation": "Siempre me despierto antes de que suene el despertador."},
+        {"text": "Le samedi, nous ne nous levons pas tôt.", "translation": "Los sábados no nos levantamos temprano."},
+        {"text": "Léa s'est endormie dans le bus.", "translation": "Léa se ha dormido en el autobús."},
+        {"text": "Tu vas te reposer un peu ?", "translation": "¿Vas a descansar un poco?"}
+      ],
+      "tip": "No siempre coincide con el español: «descansar» es *se reposer* y «pasear», *se promener*, pero «quedarse» es *rester*, sin *se*.",
+      "exercises": [
+        {"type": "gap", "text": "Le dimanche, nous ___ couchons tard.", "answers": ["nous"], "hint": "se coucher", "why": "El primer *nous* es el sujeto y el segundo es el reflexivo: «nos acostamos»."},
+        {"type": "choice", "question": "Tu ___ à quelle heure, le matin ?", "options": ["réveilles", "te réveilles", "se réveilles"], "correct": 1, "why": "«Te despiertas» es *tu te réveilles*. *Se* es para *il, elle, on, ils* y *elles*."},
+        {"type": "transform", "prompt": "Pon la frase en negativo con *ne… pas*.", "source": "Je m'ennuie en vacances.", "answers": ["Je ne m'ennuie pas en vacances."], "why": "*Ne* va delante del pronombre, y *pas*, detrás del verbo."},
+        {"type": "choice", "question": "Ce soir, je vais ___ à dix heures.", "options": ["coucher me", "se coucher", "me coucher"], "correct": 2, "why": "El pronombre va delante del infinitivo y corresponde a *je*: *me coucher*."},
+        {"type": "fix", "text": "Hier, ma mère s'a reposée.", "answers": ["Hier, ma mère s'est reposée."], "why": "Los reflexivos forman el *passé composé* con *être*, no con *avoir*."},
+        {"type": "order", "answer": "Nous ne nous sommes pas perdus.", "translation": "No nos hemos perdido.", "why": "*Ne* va delante del pronombre, y *pas*, entre *sommes* y el participio."},
+        {"type": "gap", "text": "Julie et Sarah se sont ___ dans le parc.", "answers": ["promenées"], "hint": "se promener", "why": "Con *être* hay concordancia: son dos mujeres, así que se añade *-es*."},
+        {"type": "transform", "prompt": "Di que es un plan: usa *aller* + infinitivo.", "source": "Nous nous reposons samedi.", "answers": ["Nous allons nous reposer samedi.", "Samedi, nous allons nous reposer."], "why": "*Aller* se conjuga y el pronombre se queda delante del infinitivo: *nous reposer*."}
+      ]
+    },
+    {
+      "id": "fr-g16",
+      "level": "A2",
+      "title": "El futuro: je parlerai, je serai",
+      "can": "Puedo hablar del futuro y decir qué pasará si se cumple una condición.",
+      "explanation": [
+        "Se forma casi como en español: infinitivo + terminación. *Parler → je parlerai* (hablaré), *finir → je finirai*. Las terminaciones son iguales para todos los verbos: *-ai, -as, -a, -ons, -ez, -ont*. Si el infinitivo acaba en *-re*, pierde la *-e*: *prendre → je prendrai*.",
+        "Algunos verbos muy usados cambian de raíz, pero no de terminaciones: *être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai, pouvoir → je pourrai, venir → je viendrai, voir → je verrai*.",
+        "La diferencia con *je vais parler* se parece a la que hay entre «voy a hablar» y «hablaré». *Aller* + infinitivo es muy frecuente para planes cercanos; el futuro simple va bien para predicciones, promesas y cosas más lejanas. Muchas veces valen los dos.",
+        "Para una condición, como en español, *si* va con presente y la otra parte puede ir en futuro: *si tu viens, nous mangerons dehors* (si vienes, comeremos fuera). *Si* pasa a *s'* solo delante de *il* e *ils*: *s'il pleut*, pero *si elle vient*."
+      ],
+      "table": {"head": ["Persona", "parler", "être"], "rows": [["je", "parlerai", "serai"], ["tu", "parleras", "seras"], ["il / elle / on", "parlera", "sera"], ["nous", "parlerons", "serons"], ["vous", "parlerez", "serez"], ["ils / elles", "parleront", "seront"]]},
+      "examples": [
+        {"text": "Un jour, j'irai au Japon.", "translation": "Un día iré a Japón."},
+        {"text": "Demain, il ne fera pas froid.", "translation": "Mañana no hará frío."},
+        {"text": "Si tu as faim, je ferai une omelette.", "translation": "Si tienes hambre, haré una tortilla."},
+        {"text": "Vous viendrez avec les enfants ?", "translation": "¿Vendréis con los niños? / ¿Vendrá usted con los niños?"}
+      ],
+      "tip": "Con *quand* sí se usa el futuro, donde el español dice «cuando llegue»: *Quand j'arriverai, je t'appellerai* (cuando llegue, te llamaré).",
+      "exercises": [
+        {"type": "gap", "text": "L'année prochaine, nous ___ dans un quartier calme.", "answers": ["habiterons"], "hint": "habiter, en futuro simple", "why": "Infinitivo + *-ons*: *nous habiterons*."},
+        {"type": "choice", "question": "S'il ___ demain, nous resterons à la maison.", "options": ["pleuvra", "pleut", "pleuvait"], "correct": 1, "why": "Después de *si* va el presente, como en «si llueve». El futuro va en la otra parte."},
+        {"type": "gap", "text": "Dans dix ans, il y ___ des arbres dans cette rue.", "answers": ["aura"], "hint": "avoir, en futuro simple", "why": "«Habrá» se dice *il y aura*. La raíz de *avoir* es *aur-*."},
+        {"type": "transform", "prompt": "Di lo mismo con el futuro simple.", "source": "Ils vont faire une fête.", "answers": ["Ils feront une fête."], "why": "La raíz de *faire* es *fer-*, y con *ils* se añade *-ont*."},
+        {"type": "fix", "text": "Si tu viendras samedi, tu verras mon balcon.", "answers": ["Si tu viens samedi, tu verras mon balcon."], "why": "Después de esta *si* de condición no va el futuro, sino el presente: *si tu viens*."},
+        {"type": "order", "answer": "Je ne serai pas là dimanche.", "also": ["Dimanche, je ne serai pas là."], "translation": "El domingo no estaré.", "why": "*Ne* y *pas* rodean el verbo, que aquí es una sola palabra: *serai*."},
+        {"type": "choice", "question": "Mes voisins ___ au marché à pied.", "options": ["iront", "irons", "allont"], "correct": 0, "why": "La raíz de *aller* es *ir-*, y con *ils* se añade *-ont*. *Irons* suena igual, pero es de *nous*."},
+        {"type": "transform", "prompt": "Pon la frase en futuro simple. Empieza por *Demain*.", "source": "Tu peux voir la mer.", "answers": ["Demain, tu pourras voir la mer."], "why": "*Pouvoir* se conjuga con la raíz *pourr-*; *voir* sigue en infinitivo."}
+      ]
     }
   ]
 }

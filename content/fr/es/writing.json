@@ -353,6 +353,114 @@
         "¿Has usado *y* para no repetir el lugar (*j'y vais*)?",
         "¿Has usado *en* con las cantidades (*il y en a vingt*, *j'en achète trop*)?"
       ]
+    },
+    {
+      "id": "fr-w14",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Un equipo poco normal",
+      "can": "Puedo presentar un equipo y animar a la gente a participar.",
+      "task": "Tienes un equipo deportivo un poco raro, real o inventado, y buscáis más gente. Escribe un anuncio de 30 a 50 palabras para la web del barrio.",
+      "points": [
+        "Di cómo se llama el equipo y qué deporte hacéis.",
+        "Cuenta cuándo quedáis y adónde vais.",
+        "Añade algo gracioso de alguien del equipo.",
+        "Anima a la gente a venir."
+      ],
+      "useful": [
+        {"text": "Nous faisons du vélo.", "translation": "Montamos en bici."},
+        {"text": "Le dimanche, nous allons au parc.", "translation": "Los domingos vamos al parque."},
+        {"text": "Vous voulez jouer ?", "translation": "¿Queréis jugar?"},
+        {"text": "Vous pouvez venir samedi.", "translation": "Podéis venir el sábado."}
+      ],
+      "model": "Bonjour ! Nous sommes les Tortues rapides et nous faisons du vélo. Le dimanche, nous allons au lac et nous prenons un chocolat chaud. Paul veut toujours gagner, alors il prend le bus ! Vous voulez faire du sport avec nous ? Vous pouvez venir dimanche !",
+      "checklist": [
+        "¿Has dicho qué deporte hacéis y cuándo?",
+        "¿Has escrito bien las formas con *nous* (*nous faisons*, *nous allons*, *nous prenons*)?",
+        "¿Después de *vouloir* y *pouvoir* va un infinitivo (*vous pouvez venir*)?",
+        "¿Has unido *à* y *le* en *au* (*au parc*)?"
+      ]
+    },
+    {
+      "id": "fr-w15",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Un anuncio demasiado sincero",
+      "can": "Puedo describir un aparato mío en un anuncio.",
+      "task": "Quieres vender por internet un aparato con mucha personalidad, real o inventado. Escribe un anuncio sincero de 30 a 50 palabras.",
+      "points": [
+        "Di qué aparato vendes.",
+        "Describe cómo es.",
+        "Cuenta qué hace bien y qué hace mal en tu casa.",
+        "Di el precio y anima a comprarlo."
+      ],
+      "useful": [
+        {"text": "Je vends mon vieux robot.", "translation": "Vendo mi viejo robot."},
+        {"text": "Cet appareil marche bien.", "translation": "Este aparato funciona bien."},
+        {"text": "Il n'aime pas notre chat.", "translation": "No le gusta nuestro gato."},
+        {"text": "C'est parfait pour votre maison.", "translation": "Es perfecto para su casa."}
+      ],
+      "model": "Bonjour ! Je vends mon robot aspirateur. Cet appareil est vert et il a trois ans. Il marche bien, mais il mange mes chaussettes et il n'aime pas notre chat. Son prix ? Vingt euros. Vous cherchez un ami pour votre maison ? Ce robot est pour vous !",
+      "checklist": [
+        "¿Has dicho cómo es el aparato y cuánto cuesta?",
+        "¿Has elegido *mon*, *ma* o *mes* según el género y el número de la cosa?",
+        "¿Has usado al menos una vez *ce*, *cet*, *cette* o *ces*?",
+        "¿Has escrito *cet* o *mon* delante de vocal (*cet appareil*, *mon imprimante*)?"
+      ]
+    },
+    {
+      "id": "fr-w16",
+      "level": "A2",
+      "topic": "health",
+      "title": "Una semana con otra costumbre",
+      "can": "Puedo contar mi rutina y explicar qué he cambiado.",
+      "task": "Tu amiga Élodie y tú habéis hecho una apuesta: cambiar una pequeña costumbre durante una semana. Escríbele un mensaje de 50 a 80 palabras para contarle cómo te ha ido.",
+      "points": [
+        "Di qué haces normalmente.",
+        "Cuenta qué has cambiado esta semana.",
+        "Explica qué ha sido difícil o divertido.",
+        "Di qué vas a hacer la semana que viene."
+      ],
+      "useful": [
+        {"text": "D'habitude, je me couche à…", "translation": "Normalmente me acuesto a las…"},
+        {"text": "Je me suis levé(e) à…", "translation": "Me he levantado a las…"},
+        {"text": "Je ne me suis pas ennuyé(e).", "translation": "No me he aburrido."},
+        {"text": "Je vais me promener…", "translation": "Voy a pasear…"}
+      ],
+      "model": "Salut Élodie !\n\nD'habitude, je me couche à une heure et je me réveille avec trois cafés. Cette semaine, j'ai laissé mon téléphone dans la cuisine tous les soirs, à onze heures.\n\nLe premier soir, j'ai compté les fleurs du rideau et mon chat s'est endormi avant moi. Mais hier, j'ai dormi tout de suite et le chat s'est ennuyé ! La semaine prochaine, je vais me promener après le dîner. Et toi, tu te reposes bien ?\n\nBises,\nSacha",
+      "checklist": [
+        "¿Has contado qué haces normalmente y qué has cambiado?",
+        "¿El pronombre corresponde a la persona (*je me*, *tu te*, *nous nous*)?",
+        "¿Has usado *être* en el pasado y has escrito el participio que te corresponde (*je me suis couché* o *je me suis couchée*)?",
+        "¿Has puesto el pronombre delante del infinitivo (*je vais me promener*)?"
+      ]
+    },
+    {
+      "id": "fr-w17",
+      "level": "A2",
+      "topic": "society",
+      "title": "Una carta para dentro de diez años",
+      "can": "Puedo imaginar cómo será mi barrio en el futuro.",
+      "task": "En tu barrio van a cerrar una caja con cartas y no se abrirá hasta dentro de diez años. Escribe la tuya, de 50 a 80 palabras, para quienes la lean entonces.",
+      "points": [
+        "Di cómo será el barrio.",
+        "Imagina algo que seguirá igual.",
+        "Cuenta cómo será tu vida.",
+        "Di qué harás si todavía vives allí."
+      ],
+      "useful": [
+        {"text": "Dans dix ans, …", "translation": "Dentro de diez años…"},
+        {"text": "Il y aura moins de…", "translation": "Habrá menos…"},
+        {"text": "Moi, j'aurai … ans.", "translation": "Yo tendré … años."},
+        {"text": "Si j'habite encore ici, …", "translation": "Si todavía vivo aquí…"}
+      ],
+      "model": "Chers voisins du futur,\n\nDans dix ans, notre quartier sera plus vert. Il y aura moins de voitures et les enfants joueront dans la rue. Mais le bus 12 sera toujours en retard !\n\nMoi, j'aurai soixante ans et je ferai du vélo tous les jours. Si j'habite encore ici, je viendrai lire cette lettre avec vous et j'apporterai une tarte aux pommes. Si je ne suis pas là, vous trouverez la recette dans la boîte.\n\nAlix",
+      "checklist": [
+        "¿Has hablado del barrio y también de tu vida?",
+        "¿Has usado el futuro simple con las terminaciones correctas (*je ferai*, *il y aura*)?",
+        "¿Has revisado las raíces irregulares (*ser-*, *aur-*, *ir-*, *fer-*, *viendr-*)?",
+        "¿Has usado el presente después de *si* (*si j'habite*)?"
+      ]
     }
   ]
 }

@@ -1122,6 +1122,126 @@
           "why": "*Prietenului meu* es «de mi amigo» y va justo detrás de *sora*."
         }
       ]
+    },
+    {
+      "id": "ro-g13",
+      "level": "A1",
+      "title": "Verbos irregulares: a veni, a face, a lua",
+      "can": "Puedo decir qué hago, qué como y con quién vengo.",
+      "explanation": [
+        "Como en español, varios de los verbos más usados son irregulares: *vin* (vengo), *fac* (hago), *iau* (cojo). En cambio, *a merge* (ir), que ya conoces, da menos sorpresas que «ir»: *merg, mergi, merge*.",
+        "Una ayuda: en casi todos, la forma de *ei* es igual que la de *eu*: *eu vin, ei vin*; *eu iau, ei iau*. La excepción es *a mânca*: acaba en *-a* y *ei* coincide con *el* (*el mănâncă, ei mănâncă*).",
+        "*A bea* (beber) y *a sta* (estar, quedarse) son muy cortos: *beau, bei, bea, bem, beți, beau* y *stau, stai, stă, stăm, stați, stau*.",
+        "Algunos usos coinciden con el español: *iau trenul* (cojo el tren), *fac sport* (hago deporte). Otros no: *fac baie* es «me baño»."
+      ],
+      "table": {"head": ["Persona", "a veni", "a face", "a lua", "a mânca"], "rows": [["eu", "vin", "fac", "iau", "mănânc"], ["tu", "vii", "faci", "iei", "mănânci"], ["el / ea", "vine", "face", "ia", "mănâncă"], ["noi", "venim", "facem", "luăm", "mâncăm"], ["voi", "veniți", "faceți", "luați", "mâncați"], ["ei / ele", "vin", "fac", "iau", "mănâncă"]]},
+      "examples": [
+        {"text": "Luni fac sport cu Elena.", "translation": "El lunes hago deporte con Elena."},
+        {"text": "Vii cu mine la piscină?", "translation": "¿Vienes conmigo a la piscina?"},
+        {"text": "Beau un suc și mănânc o banană.", "translation": "Bebo un zumo y me como un plátano."},
+        {"text": "Duminica, ei stau acasă.", "translation": "Los domingos, ellos se quedan en casa."}
+      ],
+      "tip": "Si alguien te llama, contesta *Vin!* Literalmente es «¡vengo!», aunque en español decimos «¡voy!».",
+      "exercises": [
+        {"type": "gap", "text": "Azi eu ___ acasă și citesc o carte.", "answers": ["stau"], "hint": "a sta", "why": "Con *eu*, el verbo *a sta* es *stau*: «hoy me quedo en casa y leo un libro»."},
+        {"type": "choice", "question": "Tu … cu mine la munte?", "options": ["vin", "vine", "vii"], "correct": 2, "why": "Con *tu*, el verbo *a veni* es *vii*, con dos íes."},
+        {"type": "gap", "text": "Voi ___ apă după meci?", "answers": ["beți"], "hint": "a bea", "why": "Con *voi*, el verbo *a bea* es *beți*: «¿bebéis agua después del partido?»."},
+        {"type": "choice", "question": "¿Cómo se dice «Ellos comen una manzana»?", "options": ["Ei mănâncă un măr.", "Ei mănânc un măr.", "Ei mâncăm un măr."], "correct": 0, "why": "En *a mânca*, la forma de *ei* es igual que la de *el*: *mănâncă*."},
+        {"type": "transform", "prompt": "Cambia *el* por *ei*.", "source": "El ia o minge.", "answers": ["Ei iau o minge.", "Iau o minge."], "why": "En *a lua*, la forma de *ei* es igual que la de *eu*: *iau*. *Minge* es «pelota»."},
+        {"type": "fix", "text": "Andrei fac baie în lac.", "answers": ["Andrei face baie în lac."], "why": "*Andrei* es *el*, así que la forma correcta es *face*. *Fac* es para *eu* y *ei*."},
+        {"type": "order", "answer": "Vecina mea vine cu o minge mare.", "also": ["Vine vecina mea cu o minge mare.", "Vecina mea cu o minge mare vine.", "Cu o minge mare vine vecina mea.", "Vine cu o minge mare vecina mea.", "Cu o minge mare vecina mea vine."], "translation": "Mi vecina viene con una pelota grande.", "why": "*Vecina mea* es *ea*, por eso el verbo es *vine*."},
+        {"type": "gap", "text": "Fratele meu ___ autobuzul la ora opt.", "answers": ["ia"], "hint": "a lua", "why": "*Fratele meu* es *el*: *ia autobuzul* significa «coge el autobús»."}
+      ]
+    },
+    {
+      "id": "ro-g14",
+      "level": "A1",
+      "title": "Mi, tu, su y este: telefonul meu, acest telefon",
+      "can": "Puedo decir de quién es algo y señalar cosas.",
+      "explanation": [
+        "«Mi» y «tu» van detrás, y el nombre lleva su artículo al final: *telefonul meu* es, palabra por palabra, «el teléfono mío». En plural, el artículo es *-i* con los masculinos (*prietenii mei*) y *-le* con los demás (*cheile mele*).",
+        "*Meu* y *tău* cambian según la cosa, no según quien la tiene: *telefonul meu*, *parola mea*. Los neutros hacen como siempre: masculinos en singular y femeninos en plural (*telefonul meu, telefoanele mele*).",
+        "«Su» se dice de tres maneras que nunca cambian: *lui* (de él), *ei* (de ella) y *lor* (de ellos o de ellas). Son más claras que en español: *telefonul ei* solo puede ser de ella.",
+        "«Este» va delante, como en español, y entonces el nombre no lleva artículo: *acest telefon*, *această parolă*, *acești prieteni*, *aceste chei*."
+      ],
+      "table": {"head": ["Género", "mi, mis", "tu, tus", "este, esta…"], "rows": [["masculino", "prietenul meu", "prietenul tău", "acest prieten"], ["femenino", "parola mea", "parola ta", "această parolă"], ["neutro", "telefonul meu", "telefonul tău", "acest telefon"], ["masculino plural", "prietenii mei", "prietenii tăi", "acești prieteni"], ["femenino plural", "parolele mele", "parolele tale", "aceste parole"], ["neutro plural", "telefoanele mele", "telefoanele tale", "aceste telefoane"]]},
+      "examples": [
+        {"text": "Telefonul meu este vechi, dar bun.", "translation": "Mi teléfono es viejo, pero bueno."},
+        {"text": "Unde sunt cheile tale?", "translation": "¿Dónde están tus llaves?"},
+        {"text": "Maria și tableta ei sunt mereu în pat.", "translation": "Maria y su tableta siempre están en la cama."},
+        {"text": "Această fotografie este frumoasă.", "translation": "Esta foto es bonita."}
+      ],
+      "tip": "Al hablar oirás mucho *telefonul ăsta*, con el artículo y el demostrativo detrás. Significa lo mismo que *acest telefon*, pero es más informal.",
+      "exercises": [
+        {"type": "gap", "text": "Parola ___ are zece litere.", "answers": ["mea"], "hint": "mi", "why": "*Parola* es femenino singular, así que «mi» es *mea*: «mi contraseña tiene diez letras»."},
+        {"type": "choice", "question": "Pe masă sunt … tale.", "options": ["chei", "cheile", "cheie"], "correct": 1, "why": "Delante de *tale*, el nombre lleva artículo: *cheile tale*, «tus llaves»."},
+        {"type": "gap", "text": "Ana are un laptop. Laptopul ___ este roșu.", "answers": ["ei"], "hint": "su (de Ana)", "why": "El portátil es de Ana, una mujer: *laptopul ei*. *Lui* sería «de él»."},
+        {"type": "transform", "prompt": "Cambia *prietenul* por *prietenii*.", "source": "Prietenul tău este aici.", "answers": ["Prietenii tăi sunt aici.", "Aici sunt prietenii tăi.", "Sunt aici prietenii tăi."], "why": "*Prietenii* es masculino plural: *tău* cambia a *tăi* y *este*, a *sunt*."},
+        {"type": "choice", "question": "¿Cómo se dice «este ordenador»?", "options": ["acest calculatorul", "această calculator", "acest calculator"], "correct": 2, "why": "*Calculator* es neutro y en singular lleva *acest*. Detrás de *acest*, el nombre va sin artículo."},
+        {"type": "fix", "text": "Acest parolă este lungă.", "answers": ["Această parolă este lungă.", "Această parolă e lungă.", "Parola aceasta este lungă.", "Parola asta este lungă.", "Parola aceasta e lungă.", "Parola asta e lungă."], "why": "*Parolă* es femenino: «esta» es *această*."},
+        {"type": "order", "answer": "Căștile lor sunt în această cutie.", "also": ["În această cutie sunt căștile lor.", "Sunt căștile lor în această cutie.", "Sunt în această cutie căștile lor.", "Căștile lor în această cutie sunt.", "În această cutie căștile lor sunt."], "translation": "Sus auriculares (de ellos o de ellas) están en esta caja.", "why": "*Lor* va detrás de *căștile* y no cambia nunca. *Această* va delante de *cutie*."},
+        {"type": "gap", "text": "___ jocuri sunt foarte amuzante.", "answers": ["Aceste"], "hint": "estos", "why": "*Joc* es neutro y en plural se comporta como femenino: *aceste jocuri*, «estos juegos»."}
+      ]
+    },
+    {
+      "id": "ro-g15",
+      "level": "A2",
+      "title": "De la mañana a la noche: mă trezesc, m-am culcat",
+      "can": "Puedo contar mi rutina, desde que me despierto hasta que me acuesto.",
+      "explanation": [
+        "Muchos verbos de cada día llevan «me, te, se…», igual que en español, y el pronombre va delante: *mă trezesc* (me despierto), *te speli* (te lavas). Para negar, *nu* va antes de todo: *Nu mă odihnesc.*",
+        "En pasado, el pronombre se une al auxiliar con un guion. *Mă, se* y *vă* pierden además la vocal: *m-am trezit* (me desperté), *s-a culcat* (se acostó).",
+        "No siempre coincide con el español: *mă odihnesc* es «descanso» y *mă joc*, «juego». Al revés, «me voy» es *plec* y «me quedo», *rămân*, sin pronombre.",
+        "«Quiero acostarme» se dice *Vreau să mă culc*, algo así como «quiero que me acuesto»: tras *să*, el verbo se conjuga y el pronombre va en medio. Lo verás con calma en la próxima unidad. Y si nombras lo que te lavas, *mă* cambia a *îmi*: *Îmi spăl părul* (me lavo el pelo)."
+      ],
+      "table": {"head": ["Persona", "Presente", "Pasado"], "rows": [["eu", "mă trezesc", "m-am trezit"], ["tu", "te trezești", "te-ai trezit"], ["el / ea", "se trezește", "s-a trezit"], ["noi", "ne trezim", "ne-am trezit"], ["voi", "vă treziți", "v-ați trezit"], ["ei / ele", "se trezesc", "s-au trezit"]]},
+      "examples": [
+        {"text": "Duminica mă trezesc târziu.", "translation": "Los domingos me despierto tarde."},
+        {"text": "Aseară ne-am culcat devreme.", "translation": "Anoche nos acostamos temprano."},
+        {"text": "Vreau să mă odihnesc puțin.", "translation": "Quiero descansar un poco."},
+        {"text": "Îmi spăl părul seara.", "translation": "Me lavo el pelo por la noche."}
+      ],
+      "tip": "Con las manos, la cara o los dientes oirás mucho *mă spăl pe*: *Mă spăl pe mâini* (me lavo las manos), *Mă spăl pe dinți* (me lavo los dientes).",
+      "exercises": [
+        {"type": "gap", "text": "Eu ___ trezesc la ora șapte.", "answers": ["mă"], "hint": "me", "why": "«Me despierto» es *mă trezesc*, con el pronombre delante del verbo."},
+        {"type": "choice", "question": "Aseară, Ioana … culcat la ora zece.", "options": ["s-au", "s-a", "m-am"], "correct": 1, "why": "Con *ea*, *se* y *a* se unen: *s-a culcat*. *S-au* es para *ei* y *m-am*, para *eu*."},
+        {"type": "gap", "text": "Voi ___ odihniți după prânz?", "answers": ["vă"], "hint": "os", "why": "Con *voi*, el pronombre es *vă*. En español «descansar» no lo lleva, pero *a se odihni* sí."},
+        {"type": "transform", "prompt": "Pon la frase en pasado.", "source": "Mă trezesc devreme.", "answers": ["M-am trezit devreme.", "Eu m-am trezit devreme.", "Devreme m-am trezit."], "why": "*Mă* pierde la vocal delante de *am* y se une con un guion: *m-am trezit*."},
+        {"type": "choice", "question": "¿Cómo se dice «Me fui a las ocho»?", "options": ["Am plecat la opt.", "M-am plecat la opt.", "Mă plec la opt."], "correct": 0, "why": "*A pleca* no lleva pronombre en rumano, aunque en español digamos «irse»."},
+        {"type": "fix", "text": "Nu mă am odihnit bine.", "answers": ["Nu m-am odihnit bine.", "Eu nu m-am odihnit bine.", "Nu mă odihnesc bine.", "Eu nu mă odihnesc bine."], "why": "En pasado, *mă* y *am* se unen: *m-am odihnit*. *Nu* va delante de todo. También es correcto el presente, *nu mă odihnesc*."},
+        {"type": "order", "answer": "Nu vreau să mă trezesc devreme.", "also": ["Devreme nu vreau să mă trezesc.", "Nu vreau devreme să mă trezesc."], "translation": "No quiero despertarme temprano.", "why": "El pronombre va entre *să* y el verbo: *să mă trezesc*."},
+        {"type": "gap", "text": "Eu ___ spăl părul în fiecare seară.", "answers": ["îmi"], "hint": "me lavo el pelo", "why": "Se nombra lo que se lava, *părul*, así que «me» es *îmi* y no *mă*."}
+      ]
+    },
+    {
+      "id": "ro-g16",
+      "level": "A2",
+      "title": "Si pudiera elegir: aș merge, mi-ar plăcea",
+      "can": "Puedo hablar de deseos y pedir algo con amabilidad.",
+      "explanation": [
+        "«Iría» o «querrías» se forman con *aș, ai, ar, am, ați, ar* y el infinitivo sin *a*: *aș merge* (iría), *ai vrea* (querrías). Para negar: *nu aș merge* o *n-aș merge*.",
+        "*Ai, am* y *ați* también sirven para el pasado. Fíjate en lo que sigue: *am mers* es «hemos ido» y *am merge*, «iríamos».",
+        "En español decimos «si tuviera tiempo, iría», con dos formas distintas. En rumano se repite la misma en las dos partes: *Dacă aș avea timp, aș merge.*",
+        "Los pronombres se unen con un guion, como en pasado: *mi-ar plăcea* (me gustaría), *m-aș odihni* (descansaría). Y *o* va al final: *aș vedea-o* (la vería)."
+      ],
+      "table": {"head": ["Persona", "Condicional", "Pasado"], "rows": [["eu", "aș merge", "am mers"], ["tu", "ai merge", "ai mers"], ["el / ea", "ar merge", "a mers"], ["noi", "am merge", "am mers"], ["voi", "ați merge", "ați mers"], ["ei / ele", "ar merge", "au mers"]]},
+      "examples": [
+        {"text": "Aș vrea două bilete, vă rog.", "translation": "Querría dos entradas, por favor."},
+        {"text": "Ce ai face cu o zi liberă?", "translation": "¿Qué harías con un día libre?"},
+        {"text": "Dacă aș avea o chitară, aș cânta.", "translation": "Si tuviera una guitarra, tocaría."},
+        {"text": "Ne-ar plăcea să vedem expoziția.", "translation": "Nos gustaría ver la exposición."}
+      ],
+      "tip": "Para pedir algo con amabilidad, di *aș vrea* en lugar de *vreau* y *ați putea să…?* en lugar de *puteți să…?*",
+      "exercises": [
+        {"type": "gap", "text": "Eu ___ merge la teatru, dar nu am bilet.", "answers": ["aș"], "hint": "auxiliar del condicional", "why": "Con *eu*, «iría» es *aș merge*."},
+        {"type": "choice", "question": "Ei … veni la concert, dar lucrează.", "options": ["ar", "au", "ați"], "correct": 0, "why": "Con *ei*, el auxiliar es *ar*: *ar veni*. *Au* es del pasado (*au venit*) y *ați*, de *voi*."},
+        {"type": "gap", "text": "Dacă tu ___ avea timp, ai citi mai mult.", "answers": ["ai"], "hint": "si tuvieras tiempo", "why": "Detrás de *dacă* se repite el condicional: *dacă ai avea…, ai citi*."},
+        {"type": "transform", "prompt": "Haz la petición más amable, con el condicional de *a vrea*.", "source": "Vreau un bilet.", "answers": ["Aș vrea un bilet.", "Eu aș vrea un bilet.", "Aș vrea un bilet, vă rog.", "Aș vrea un bilet, te rog.", "Un bilet aș vrea."], "why": "«Querría» es *aș vrea*: el auxiliar *aș* y el infinitivo *vrea*."},
+        {"type": "choice", "question": "¿Cómo se dice «Si lloviera, iríamos al museo»?", "options": ["Dacă plouă, mergem la muzeu.", "Dacă ar ploua, am merge la muzeu.", "Dacă ar ploua, am mers la muzeu."], "correct": 1, "why": "Las dos partes llevan condicional: *ar ploua* y *am merge*. La primera opción es «si llueve, vamos»."},
+        {"type": "fix", "text": "Îmi ar plăcea să văd expoziția.", "answers": ["Mi-ar plăcea să văd expoziția.", "Mie mi-ar plăcea să văd expoziția.", "Mi-a plăcut să văd expoziția.", "Îmi place să văd expoziția.", "Îmi va plăcea să văd expoziția."], "why": "*Îmi* se acorta a *mi-* delante del auxiliar: *mi-ar plăcea*, «me gustaría»."},
+        {"type": "order", "answer": "Ați putea să vorbiți mai rar, vă rog?", "also": ["Vă rog, ați putea să vorbiți mai rar?", "Ați putea, vă rog, să vorbiți mai rar?", "Ați putea să vorbiți, vă rog, mai rar?"], "translation": "¿Podría hablar más despacio, por favor?", "why": "*Ați putea să…?* es una forma amable de pedir algo a quien tratas de usted."},
+        {"type": "choice", "question": "¿Qué frase habla del pasado?", "options": ["Am vedea filmul diseară.", "Am vrea trei bilete.", "Am văzut filmul."], "correct": 2, "why": "*Văzut* es un participio, así que *am văzut* es pasado. *Vedea* y *vrea* son infinitivos: «veríamos», «querríamos»."}
+      ]
     }
   ]
 }

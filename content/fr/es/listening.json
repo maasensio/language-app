@@ -688,6 +688,175 @@
         "Non, on riait tout le temps.",
         "Nous sommes sortis en bateau."
       ]
+    },
+    {
+      "id": "fr-l13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Un sport très calme",
+      "situation": "Una persona pide información en la recepción de un centro deportivo.",
+      "can": "Puedo entender qué actividades y horarios me proponen.",
+      "lines": [
+        {"speaker": "A", "text": "Bonjour ! Je veux faire du sport."},
+        {"speaker": "B", "text": "Très bien ! Vous pouvez nager : la piscine est ouverte."},
+        {"speaker": "A", "text": "L'eau est chaude ?"},
+        {"speaker": "B", "text": "Elle est un peu froide. Vous voulez faire de la danse ? Le cours commence à dix heures."},
+        {"speaker": "A", "text": "Ah non, à dix heures, je dors !"},
+        {"speaker": "B", "text": "Alors, le yoga. Mon père et ma mère vont au cours de midi."},
+        {"speaker": "A", "text": "Le yoga, c'est calme ?"},
+        {"speaker": "B", "text": "Très calme. À la fin, ils prennent une couverture et ils ferment les yeux."},
+        {"speaker": "A", "text": "Une couverture ? C'est parfait !"},
+        {"speaker": "B", "text": "Super ! Vous pouvez commencer aujourd'hui."},
+        {"speaker": "A", "text": "Merci ! Et je peux faire seulement la fin ?"},
+        {"speaker": "B", "text": "Ah, tout le monde veut faire seulement la fin !"}
+      ],
+      "glossary": [
+        {"word": "nager", "translation": "nadar"},
+        {"word": "un peu", "translation": "un poco"},
+        {"word": "le cours", "translation": "la clase"},
+        {"word": "je dors", "translation": "duermo"},
+        {"word": "la fin", "translation": "el final"},
+        {"word": "la couverture", "translation": "la manta"},
+        {"word": "seulement", "translation": "solo, solamente"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo está el agua de la piscina?", "options": ["Caliente", "Muy sucia", "Un poco fría"], "correct": 2, "why": "A pregunta si está caliente y B contesta: *elle est un peu froide*."},
+        {"type": "choice", "question": "¿Qué problema tiene A con la clase de danza?", "options": ["A esa hora duerme", "A esa hora trabaja", "La clase es muy cara"], "correct": 0, "why": "La clase empieza a las diez y A dice: *à dix heures, je dors*."},
+        {"type": "choice", "question": "¿Quién va a yoga a mediodía?", "options": ["Un grupo de estudiantes", "El padre y la madre de B", "Una amiga de A"], "correct": 1, "why": "B dice: *Mon père et ma mère vont au cours de midi.*"},
+        {"type": "choice", "question": "¿Qué parte de la clase de yoga quiere hacer A?", "options": ["El principio", "La clase entera", "El final"], "correct": 2, "why": "Le interesa el momento de la manta: *je peux faire seulement la fin ?*"}
+      ],
+      "dictation": [
+        "Je veux faire du sport.",
+        "Le cours commence à dix heures.",
+        "Vous pouvez commencer aujourd'hui."
+      ]
+    },
+    {
+      "id": "fr-l14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Le bouton rouge",
+      "situation": "Dos personas que comparten piso ordenan un cajón lleno de aparatos.",
+      "can": "Puedo entender de quién son varios objetos.",
+      "lines": [
+        {"speaker": "A", "text": "Ce tiroir est plein ! C'est ton câble ?"},
+        {"speaker": "B", "text": "Oui, c'est le câble de mon vieux téléphone."},
+        {"speaker": "A", "text": "Et où est ton vieux téléphone ?"},
+        {"speaker": "B", "text": "Chez mes parents. Maintenant, c'est leur réveil !"},
+        {"speaker": "A", "text": "Et cet appareil, c'est quoi ?"},
+        {"speaker": "B", "text": "C'est ma première radio. Elle ne marche pas, mais elle est très belle."},
+        {"speaker": "A", "text": "Et cette télécommande ? Ce n'est pas notre télécommande."},
+        {"speaker": "B", "text": "Je ne sais pas. Elle a un gros bouton rouge."},
+        {"speaker": "A", "text": "Attention, j'appuie ! Oh, tu entends cette musique ?"},
+        {"speaker": "B", "text": "Oui, elle vient de chez nos voisins. C'est leur télévision !"},
+        {"speaker": "A", "text": "Alors, nous avons leur télécommande ?"},
+        {"speaker": "B", "text": "Oui ! Appuie encore, s'il te plaît : je déteste cette chanson !"}
+      ],
+      "glossary": [
+        {"word": "le tiroir", "translation": "el cajón"},
+        {"word": "le réveil", "translation": "el despertador"},
+        {"word": "elle ne marche pas", "translation": "no funciona"},
+        {"word": "la télécommande", "translation": "el mando a distancia"},
+        {"word": "appuyer", "translation": "pulsar"},
+        {"word": "encore", "translation": "otra vez"},
+        {"word": "la chanson", "translation": "la canción"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde está el teléfono viejo de B?", "options": ["En el cajón", "En casa de su padre y su madre", "En una tienda"], "correct": 1, "why": "Está *chez mes parents*. Ahora lo usan como despertador."},
+        {"type": "choice", "question": "¿Qué dice B de su radio?", "options": ["Que es bonita, pero no funciona", "Que suena muy fuerte", "Que es de sus vecinos"], "correct": 0, "why": "*Elle ne marche pas, mais elle est très belle.*"},
+        {"type": "choice", "question": "¿Qué pasa cuando A pulsa el botón rojo?", "options": ["Se apaga la luz", "Funciona la radio de B", "Se oye música en el piso de al lado"], "correct": 2, "why": "La música *vient de chez nos voisins*: es su televisión."},
+        {"type": "choice", "question": "¿Por qué quiere B que A pulse otra vez?", "options": ["Porque quiere ver una película", "Porque no le gusta la canción", "Porque el mando no funciona"], "correct": 1, "why": "Lo dice al final: *je déteste cette chanson*."}
+      ],
+      "dictation": [
+        "Et où est ton vieux téléphone ?",
+        "C'est ma première radio.",
+        "Alors, nous avons leur télécommande ?"
+      ]
+    },
+    {
+      "id": "fr-l15",
+      "level": "A2",
+      "topic": "health",
+      "title": "La montre ne dort pas",
+      "situation": "Por la mañana, en casa, dos personas miran en una tableta los datos de un reloj nuevo.",
+      "can": "Puedo entender a alguien que cuenta cómo pasó la noche.",
+      "lines": [
+        {"speaker": "A", "text": "Bonjour, Malik ! Tu t'es bien reposé ?"},
+        {"speaker": "B", "text": "Oui, je me suis couché à dix heures et je me suis endormi tout de suite."},
+        {"speaker": "A", "text": "C'est bizarre. Ta nouvelle montre dit autre chose."},
+        {"speaker": "B", "text": "Ah bon ? Qu'est-ce qu'elle dit ?"},
+        {"speaker": "A", "text": "Tu t'es levé à trois heures et tu t'es promené pendant une heure."},
+        {"speaker": "B", "text": "Mais non ! Je ne me suis pas levé cette nuit."},
+        {"speaker": "A", "text": "À quatre heures, tu as couru dans le couloir."},
+        {"speaker": "B", "text": "Moi ? Je ne cours jamais !"},
+        {"speaker": "A", "text": "Et où est ta montre, maintenant ?"},
+        {"speaker": "B", "text": "Je ne sais pas. Hier soir, ma fille a joué avec la montre et avec le chat."},
+        {"speaker": "A", "text": "Regarde le chat. Il a un très joli collier !"},
+        {"speaker": "B", "text": "Ce soir, il va se coucher sans montre !"}
+      ],
+      "glossary": [
+        {"word": "la montre", "translation": "el reloj (de pulsera)"},
+        {"word": "s'endormir", "translation": "dormirse"},
+        {"word": "tout de suite", "translation": "enseguida"},
+        {"word": "bizarre", "translation": "raro"},
+        {"word": "autre chose", "translation": "otra cosa"},
+        {"word": "le couloir", "translation": "el pasillo"},
+        {"word": "le collier", "translation": "el collar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A qué hora se acostó Malik?", "options": ["A las tres", "A las diez", "A las cuatro"], "correct": 1, "why": "*Je me suis couché à dix heures.* Las otras horas son las del reloj."},
+        {"type": "choice", "question": "Según el reloj, ¿qué pasó a las cuatro?", "options": ["Malik corrió por el pasillo", "Malik se durmió", "Malik salió a la calle"], "correct": 0, "why": "*À quatre heures, tu as couru dans le couloir.*"},
+        {"type": "choice", "question": "¿Qué dice Malik de esa noche?", "options": ["Que durmió mal", "Que se levantó una vez", "Que no se levantó"], "correct": 2, "why": "*Je ne me suis pas levé cette nuit.*"},
+        {"type": "choice", "question": "¿Quién llevaba el reloj por la noche?", "options": ["La hija de Malik", "El gato", "Malik"], "correct": 1, "why": "El «collar» del gato es el reloj. La hija jugó con los dos la noche anterior."}
+      ],
+      "dictation": [
+        "Ta nouvelle montre dit autre chose.",
+        "Je ne me suis pas levé cette nuit.",
+        "Je ne cours jamais !"
+      ]
+    },
+    {
+      "id": "fr-l16",
+      "level": "A2",
+      "topic": "society",
+      "title": "L'atelier du quartier",
+      "situation": "Dos personas del mismo barrio hablan delante de un local vacío.",
+      "can": "Puedo entender una conversación sobre un proyecto del barrio.",
+      "lines": [
+        {"speaker": "A", "text": "Tu as vu ? Il y a de la lumière dans l'ancien magasin de chaussures !"},
+        {"speaker": "B", "text": "Oui, en mars, ce sera un atelier de réparation."},
+        {"speaker": "A", "text": "Un atelier ? Et qu'est-ce qu'on y fera ?"},
+        {"speaker": "B", "text": "Les gens viendront avec leurs objets cassés et des voisins les répareront."},
+        {"speaker": "A", "text": "Ce sera cher ?"},
+        {"speaker": "B", "text": "Non, ce sera gratuit. Mais il y aura seulement dix places par jour."},
+        {"speaker": "A", "text": "Si vous cherchez quelqu'un, je pourrai venir le mardi."},
+        {"speaker": "B", "text": "Toi ? Tu sais réparer quelque chose ?"},
+        {"speaker": "A", "text": "Non, mais je ferai du café pour tout le monde."},
+        {"speaker": "B", "text": "Ah non ! La dernière fois, tu as cassé ma cafetière !"},
+        {"speaker": "A", "text": "Justement ! Si l'atelier ouvre, ils la répareront !"},
+        {"speaker": "B", "text": "D'accord, tu pourras venir. Mais tu feras du thé !"}
+      ],
+      "glossary": [
+        {"word": "la lumière", "translation": "la luz"},
+        {"word": "ancien, ancienne", "translation": "antiguo, antigua"},
+        {"word": "l'atelier (m.)", "translation": "el taller"},
+        {"word": "la réparation", "translation": "la reparación"},
+        {"word": "cassé", "translation": "roto"},
+        {"word": "gratuit", "translation": "gratis"},
+        {"word": "la cafetière", "translation": "la cafetera"},
+        {"word": "justement", "translation": "precisamente"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué había antes en el local?", "options": ["Una cafetería", "Una zapatería", "Un taller"], "correct": 1, "why": "Es *l'ancien magasin de chaussures*. El taller abrirá en marzo."},
+        {"type": "choice", "question": "¿Cuánto costará reparar un objeto?", "options": ["Diez euros", "Dependerá del objeto", "Nada"], "correct": 2, "why": "*Ce sera gratuit.* Diez son las plazas que habrá cada día."},
+        {"type": "choice", "question": "¿Qué quiere hacer en el taller la persona que se ofrece a ayudar?", "options": ["Preparar café", "Arreglar zapatos", "Abrir la puerta los martes"], "correct": 0, "why": "No sabe reparar nada, pero dice: *je ferai du café pour tout le monde*."},
+        {"type": "choice", "question": "¿Por qué no le gusta la idea a la otra persona?", "options": ["Porque prefiere el silencio", "Porque recuerda una cafetera rota", "Porque no quedan plazas"], "correct": 1, "why": "*La dernière fois, tu as cassé ma cafetière !*"}
+      ],
+      "dictation": [
+        "Oui, en mars, ce sera un atelier de réparation.",
+        "Tu sais réparer quelque chose ?",
+        "Mais tu feras du thé !"
+      ]
     }
   ]
 }

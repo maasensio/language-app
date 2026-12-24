@@ -1071,6 +1071,123 @@
           "why": "*Ne* es «de eso» y va entre *non* y el verbo. *Mai* suele ir detrás de *ho*."
         }
       ]
+    },
+    {
+      "id": "it-g13",
+      "level": "A1",
+      "title": "Vado, faccio, voglio: ir, hacer, querer",
+      "can": "Puedo decir qué quiero, qué puedo y qué tengo que hacer.",
+      "explanation": [
+        "Como en español, los verbos más usados son irregulares. En la tabla falta *venire* (venir): *vengo, vieni, viene, veniamo, venite, vengono*.",
+        "Detrás de *volere* (querer), *potere* (poder) y *dovere* (deber, tener que) va un infinitivo, como en español, pero sin «que»: *Devo studiare* (tengo que estudiar).",
+        "Con *andare*, el infinitivo lleva *a*: *Vado a nuotare.* Si vas adonde está la otra persona, se usa *venire*: *Vieni? Sì, vengo!* (¿Vienes? ¡Sí, voy!)."
+      ],
+      "table": {"head": ["Persona", "andare", "fare", "volere", "potere", "dovere"], "rows": [["io", "vado", "faccio", "voglio", "posso", "devo"], ["tu", "vai", "fai", "vuoi", "puoi", "devi"], ["lui, lei", "va", "fa", "vuole", "può", "deve"], ["noi", "andiamo", "facciamo", "vogliamo", "possiamo", "dobbiamo"], ["voi", "andate", "fate", "volete", "potete", "dovete"], ["loro", "vanno", "fanno", "vogliono", "possono", "devono"]]},
+      "examples": [
+        {"text": "Il sabato vado in piscina.", "translation": "Los sábados voy a la piscina."},
+        {"text": "Vuoi fare una passeggiata?", "translation": "¿Quieres dar un paseo?"},
+        {"text": "Oggi devo lavorare.", "translation": "Hoy tengo que trabajar."},
+        {"text": "Vengono in bicicletta.", "translation": "Vienen en bicicleta."}
+      ],
+      "tip": "*Vado a nuotare* indica que te mueves hacia un lugar. Para un plan futuro, como «mañana voy a trabajar», basta el presente: *Domani lavoro.*",
+      "exercises": [
+        {"type": "gap", "text": "Noi ___ a nuotare ogni martedì.", "answers": ["andiamo"], "hint": "andare", "why": "*Andare* cambia mucho (*vado*, *vai*, *va*), pero con *noi* es regular: *andiamo*."},
+        {"type": "gap", "text": "Oggi io non ___ correre: ho male a un piede.", "answers": ["posso"], "hint": "potere", "why": "*Potere* es irregular: *io posso*, *tu puoi*."},
+        {"type": "gap", "text": "Voi ___ comprare un pallone nuovo.", "answers": ["dovete"], "hint": "dovere", "why": "Con *voi*, *dovere* es regular: *dovete*. Detrás va el infinitivo, sin «que»."},
+        {"type": "choice", "question": "¿Cómo dices «Tengo que dormir»?", "options": ["Ho che dormire.", "Devo dormire.", "Devo che dormire.", "Devo a dormire."], "correct": 1, "why": "«Tener que» se dice con *dovere* y el infinitivo va justo detrás: *devo dormire*."},
+        {"type": "choice", "question": "Una amiga te llama desde el parque: *Vieni anche tu?* ¿Qué contestas para decir «¡Sí, voy!»?", "options": ["Sì, vado!", "Sì, viene!", "Sì, vengo!"], "correct": 2, "why": "Vas adonde está ella, así que se usa *venire*: *vengo*. *Viene* es la forma de *lui* o *lei*."},
+        {"type": "order", "answer": "Vuoi giocare a tennis con me?", "also": ["Vuoi giocare con me a tennis?", "Con me vuoi giocare a tennis?", "A tennis vuoi giocare con me?"], "translation": "¿Quieres jugar al tenis conmigo?", "why": "Detrás de *vuoi* va el infinitivo, *giocare*. El deporte lleva *a* sin artículo: *a tennis*."},
+        {"type": "transform", "prompt": "Cambia de *io* a *loro*.", "source": "Faccio yoga in terrazza.", "answers": ["Fanno yoga in terrazza.", "Loro fanno yoga in terrazza."], "why": "*Fare* es irregular: *io faccio*, *loro fanno*, con dos *n*."},
+        {"type": "fix", "text": "Marta vole andare in montagna.", "answers": ["Marta vuole andare in montagna."], "why": "Con *lui* y *lei*, *volere* añade una *u*: *vuole*, igual que *tu vuoi*."}
+      ]
+    },
+    {
+      "id": "it-g14",
+      "level": "A1",
+      "title": "Il mio, la tua, quel: mis cosas y las tuyas",
+      "can": "Puedo decir de quién es algo y señalar cosas.",
+      "explanation": [
+        "El posesivo lleva artículo y concuerda con la cosa: *il mio telefono* (mi teléfono), *le mie chiavi* (mis llaves). Detrás de *essere* puede ir sin él: *È mio* (es mío).",
+        "Con un solo familiar no hay artículo: *mia madre*, *tuo fratello*. En plural, sí: *i miei fratelli*. *Loro* (de ellos, de ellas) no cambia y siempre lleva artículo: *la loro madre*.",
+        "*Questo* es «este». *Quello* vale para «ese» y «aquel», y delante de un nombre cambia como el artículo: *quel libro*, *quello zaino*, *quell'amico*, *quella casa*, *quei libri*, *quegli amici*, *quelle case*."
+      ],
+      "table": {"head": ["De quién", "il", "la", "i", "le"], "rows": [["io", "mio", "mia", "miei", "mie"], ["tu", "tuo", "tua", "tuoi", "tue"], ["lui, lei", "suo", "sua", "suoi", "sue"], ["noi", "nostro", "nostra", "nostri", "nostre"], ["voi", "vostro", "vostra", "vostri", "vostre"], ["loro", "loro", "loro", "loro", "loro"]]},
+      "examples": [
+        {"text": "Il mio telefono è nuovo.", "translation": "Mi teléfono es nuevo."},
+        {"text": "Mia sorella lavora in un negozio.", "translation": "Mi hermana trabaja en una tienda."},
+        {"text": "Dove sono le tue chiavi?", "translation": "¿Dónde están tus llaves?"},
+        {"text": "Quel computer è molto lento.", "translation": "Ese ordenador es muy lento."}
+      ],
+      "tip": "*Suo* depende de la cosa, no de la persona: *la sua foto* es «su foto», de él o de ella. Cuando significa «de usted», a veces se escribe con mayúscula, sobre todo en textos formales: *il Suo nome*.",
+      "exercises": [
+        {"type": "gap", "text": "___ occhiali sono sul tavolo.", "answers": ["I miei"], "hint": "mis (dos palabras)", "why": "*Occhiali* es masculino plural: *i miei*. El artículo también hace falta."},
+        {"type": "gap", "text": "Come si chiama ___ fratello?", "answers": ["tuo"], "hint": "tu (de ti)", "why": "Con un solo familiar, el posesivo va sin artículo: *tuo fratello*."},
+        {"type": "gap", "text": "___ schermo è troppo piccolo.", "answers": ["Quello"], "hint": "ese", "why": "*Schermo* empieza por *s* + consonante. Se dice *lo schermo* y, por eso, *quello schermo*."},
+        {"type": "choice", "question": "Hablas de Luca y Sara. ¿Cómo dices «Su madre no tiene ordenador»?", "options": ["Loro madre non ha il computer.", "La loro madre non ha il computer.", "La sua madre non ha il computer.", "Le loro madre non ha il computer."], "correct": 1, "why": "Son dos personas: *loro*. Siempre lleva artículo, también con un familiar: *la loro madre*."},
+        {"type": "choice", "question": "Completa con «esos»: *___ giochi sono noiosi.*", "options": ["Quelli", "Quegli", "Quei", "Quelle"], "correct": 2, "why": "Se dice *i giochi* y, por eso, *quei giochi*. *Quelli* se usa sin nombre detrás."},
+        {"type": "order", "answer": "Questa è la password di mia zia.", "also": ["La password di mia zia è questa.", "È questa la password di mia zia."], "translation": "Esta es la contraseña de mi tía.", "why": "*Password* es femenino: *questa*. Y *mia zia* va sin artículo porque es un solo familiar."},
+        {"type": "transform", "prompt": "Cambia *cavo* (cable) por *cavi* y adapta el resto.", "source": "Il mio cavo è corto.", "answers": ["I miei cavi sono corti."], "why": "Todo pasa al plural: *il mio* cambia a *i miei*, con una *e* en medio."},
+        {"type": "fix", "text": "La mia sorella ha un telefono nuovo.", "answers": ["Mia sorella ha un telefono nuovo."], "why": "Con un solo familiar no se pone artículo: *mia sorella*. En plural, sí: *le mie sorelle*."}
+      ]
+    },
+    {
+      "id": "it-g15",
+      "level": "A2",
+      "title": "Mi alzo, mi sono alzato: los reflexivos",
+      "can": "Puedo contar mi rutina y cómo fue mi día.",
+      "explanation": [
+        "Funcionan casi como en español: *mi alzo* (me levanto), *ti alzi*, *si alza*. El pronombre va delante del verbo y *non*, delante de los dos: *Non mi riposo mai.* Fíjate en «nos» y «os», que son *ci* y *vi*.",
+        "El pasado sí cambia: en español decimos «me **he** levantado», pero en italiano se usa siempre *essere*. Por eso el participio concuerda: *Luca si è alzato*, *Anna si è alzata*, *Luca e Anna si sono alzati*.",
+        "Con *dovere*, *potere* o *volere* y un infinitivo hay dos opciones, como en español: *Mi devo riposare* o *Devo riposarmi*. El infinitivo pierde la *-e*, y el pronombre cambia con la persona: *Vuoi riposarti?*"
+      ],
+      "table": {"head": ["Persona", "Presente", "Pasado"], "rows": [["io", "mi alzo", "mi sono alzato / alzata"], ["tu", "ti alzi", "ti sei alzato / alzata"], ["lui, lei", "si alza", "si è alzato / alzata"], ["noi", "ci alziamo", "ci siamo alzati / alzate"], ["voi", "vi alzate", "vi siete alzati / alzate"], ["loro", "si alzano", "si sono alzati / alzate"]]},
+      "examples": [
+        {"text": "La domenica ci svegliamo tardi.", "translation": "Los domingos nos despertamos tarde."},
+        {"text": "Non mi sento bene.", "translation": "No me encuentro bien."},
+        {"text": "Giulia si è addormentata sul divano.", "translation": "Giulia se ha dormido en el sofá."},
+        {"text": "Prima di uscire devo vestirmi.", "translation": "Antes de salir tengo que vestirme."}
+      ],
+      "tip": "No todos coinciden: «quedarse» es *restare* y «caerse» es *cadere*, sin pronombre. *Resto a casa. Il bicchiere è caduto.*",
+      "exercises": [
+        {"type": "gap", "text": "Io ___ ogni giorno alle sette.", "answers": ["mi sveglio"], "hint": "svegliarsi, en presente (dos palabras)", "why": "Con *io*, el pronombre es *mi* y va delante del verbo: *mi sveglio*."},
+        {"type": "choice", "question": "Completa: *Ieri Paola ___ tardi.*", "options": ["ha alzato", "si ha alzata", "si è alzata", "si è alzato"], "correct": 2, "why": "Los reflexivos forman el pasado con *essere*, y el participio concuerda con *Paola*: *alzata*."},
+        {"type": "gap", "text": "Noi ___ sempre in cinque minuti.", "answers": ["ci vestiamo"], "hint": "vestirsi, en presente (dos palabras)", "why": "«Nos» es *ci*: *ci vestiamo*."},
+        {"type": "fix", "text": "Mi non riposo mai la domenica.", "answers": ["Non mi riposo mai la domenica.", "Io non mi riposo mai la domenica.", "La domenica non mi riposo mai.", "La domenica io non mi riposo mai."], "why": "*Non* va delante del pronombre, como en español: «no me»."},
+        {"type": "transform", "prompt": "Pasa la frase al *passato prossimo*.", "source": "Le ragazze si divertono molto.", "answers": ["Le ragazze si sono divertite molto.", "Le ragazze si sono molto divertite."], "why": "Se usa *essere*, y el participio va en femenino plural: *divertite*."},
+        {"type": "choice", "question": "¿Cómo dices «Esta noche me quedo en casa»?", "options": ["Stasera resto a casa.", "Stasera mi resto a casa.", "Stasera mi rimango a casa."], "correct": 0, "why": "«Quedarse» es *restare*, sin pronombre."},
+        {"type": "gap", "text": "Prima di cena io devo ___ le mani.", "answers": ["lavarmi"], "hint": "lavarsi", "why": "El infinitivo pierde la *-e* y se une al pronombre de *io*: *lavarmi*."},
+        {"type": "order", "answer": "Non ci siamo mai svegliati così presto.", "also": ["Non ci siamo svegliati mai così presto.", "Non ci siamo svegliati così presto mai.", "Così presto non ci siamo mai svegliati.", "Così presto non ci siamo svegliati mai."], "translation": "Nunca nos hemos despertado tan temprano.", "why": "*Non* va delante de *ci siamo*, y *mai* suele ir justo detrás."}
+      ]
+    },
+    {
+      "id": "it-g16",
+      "level": "A2",
+      "title": "Parlerò, sarò, andrò: el futuro",
+      "can": "Puedo hablar de planes y decir cómo será algo.",
+      "explanation": [
+        "Como en español, el futuro es una sola palabra. Quita la *-e* del infinitivo y añade *-ò*, *-ai*, *-à*, *-emo*, *-ete*, *-anno*: *prendere*, *prenderò*. Atención: en los verbos en *-are*, la *a* pasa a *e*: *parlare*, *parlerò*.",
+        "Algunos cambian la raíz, pero no las terminaciones: *essere* (*sarò*), *avere* (*avrò*), *andare* (*andrò*), *fare* (*farò*), *potere* (*potrò*), *vedere* (*vedrò*) y *venire* (*verrò*).",
+        "Detrás de *se* puede ir el presente, como en español, o también el futuro: *Se piove, resto a casa* o *Se pioverà, resterò a casa*. Y con *quando*, donde decimos «cuando llegues», el italiano usa el futuro: *quando arriverai*.",
+        "Para un plan cercano basta el presente: *Domani ceno con Ada* (mañana voy a cenar con Ada). *Vado a cenare* solo indica que vas a algún sitio."
+      ],
+      "table": {"head": ["Persona", "parlare", "essere", "andare"], "rows": [["io", "parlerò", "sarò", "andrò"], ["tu", "parlerai", "sarai", "andrai"], ["lui, lei", "parlerà", "sarà", "andrà"], ["noi", "parleremo", "saremo", "andremo"], ["voi", "parlerete", "sarete", "andrete"], ["loro", "parleranno", "saranno", "andranno"]]},
+      "examples": [
+        {"text": "Tra un anno abiteremo in centro.", "translation": "Dentro de un año viviremos en el centro."},
+        {"text": "Vedrai, sarà una bella festa!", "translation": "Ya verás, ¡será una fiesta bonita!"},
+        {"text": "Se verrai domani, faremo una torta.", "translation": "Si vienes mañana, haremos una tarta."},
+        {"text": "Quando potrò, ti chiamerò.", "translation": "Cuando pueda, te llamaré."}
+      ],
+      "tip": "Para mantener el sonido, *cercare* y *pagare* añaden una *h*: *cercherò*, *pagherò*. En cambio, *mangiare* y *cominciare* pierden la *i*: *mangerò*, *comincerò*.",
+      "exercises": [
+        {"type": "gap", "text": "La nuova piazza ___ molto grande.", "answers": ["sarà"], "hint": "essere, en futuro", "why": "*Essere* es irregular en futuro: *sarò*, *sarai*, *sarà*."},
+        {"type": "transform", "prompt": "Pasa la frase al futuro.", "source": "Parlo con i vicini.", "answers": ["Parlerò con i vicini.", "Io parlerò con i vicini."], "why": "En los verbos en *-are*, la *a* pasa a *e*: *parlerò*."},
+        {"type": "choice", "question": "¿Cómo dices «Si llueve, nos quedaremos en casa»?", "options": ["Se pioveva, resteremo a casa.", "Se pioverà, resteremo a casa.", "Se piovere, resteremo a casa."], "correct": 1, "why": "Detrás de *se* puede ir el futuro. También sería correcto *Se piove*."},
+        {"type": "gap", "text": "Domani i nonni ___ a cena da noi.", "answers": ["verranno"], "hint": "venire, en futuro", "why": "*Venire* cambia a *verr-*, y con *loro* acaba en *-anno*: *verranno*."},
+        {"type": "fix", "text": "Domani mangiarò con Teresa.", "answers": ["Domani mangerò con Teresa.", "Domani io mangerò con Teresa.", "Io domani mangerò con Teresa.", "Mangerò con Teresa domani.", "Domani mangio con Teresa."], "why": "La *a* pasa a *e* y la *i* desaparece: *mangerò*. También vale el presente, *mangio*."},
+        {"type": "choice", "question": "¿De qué verbo viene *vedremo*?", "options": ["venire", "volere", "vedere"], "correct": 2, "why": "*Vedere* pierde una *e*: *vedrò*, *vedremo*. De *venire* sale *verremo*."},
+        {"type": "transform", "prompt": "Cambia de *io* a *noi* en los dos verbos.", "source": "Se potrò, andrò in bicicletta.", "answers": ["Se potremo, andremo in bicicletta.", "Se noi potremo, andremo in bicicletta.", "Se potremo, noi andremo in bicicletta."], "why": "Con *noi*, el futuro acaba en *-emo*: *potremo*, *andremo*."},
+        {"type": "order", "answer": "Pianterò un albero quando avrò tempo.", "also": ["Quando avrò tempo pianterò un albero."], "translation": "Plantaré un árbol cuando tenga tiempo.", "why": "«Cuando tenga» se dice en futuro: *quando avrò*."}
+      ]
     }
   ]
 }

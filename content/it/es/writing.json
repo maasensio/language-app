@@ -352,6 +352,114 @@
         "¿He usado *ci* para no repetir el lugar (*ci vado ogni mattina*)?",
         "¿Sabe la gente adónde ir y a qué hora?"
       ]
+    },
+    {
+      "id": "it-w14",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Squadra cerca giocatori",
+      "can": "Puedo escribir un anuncio para encontrar gente con quien hacer deporte.",
+      "task": "Tienes un equipo en el barrio, de un deporte real o inventado, y falta gente. Escribe un anuncio para encontrar a alguien más (30-50 palabras).",
+      "points": [
+        "Di qué deporte hacéis.",
+        "Di qué día y dónde jugáis.",
+        "Explica quién puede venir.",
+        "Di qué hay que llevar o hacer."
+      ],
+      "useful": [
+        {"text": "Facciamo …", "translation": "Hacemos …"},
+        {"text": "Andiamo al parco il …", "translation": "Vamos al parque los …"},
+        {"text": "Può venire chi vuole.", "translation": "Puede venir quien quiera."},
+        {"text": "Dovete portare …", "translation": "Tenéis que llevar …"}
+      ],
+      "model": "Ciao a tutti! Facciamo pallavolo, ma siamo solo in quattro. Andiamo al parco il sabato alle dieci. Può venire chi vuole, anche chi gioca male. Dovete portare l'acqua e una maglietta verde. Dopo la partita andiamo sempre a mangiare un gelato!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado bien las formas irregulares (*facciamo*, *andiamo*, *può*)?",
+        "¿He puesto el infinitivo justo detrás de *volere*, *potere* y *dovere*, sin «que»?",
+        "¿Sabe la gente cuándo y dónde jugáis?"
+      ]
+    },
+    {
+      "id": "it-w15",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Di chi è questo cavo?",
+      "can": "Puedo escribir una nota para aclarar de quién es cada cosa.",
+      "task": "En casa, todos los cables y aparatos acaban en el mismo cajón. Escribe una nota a tu familia o a la gente con quien vives para aclarar de quién es cada cosa (30-50 palabras).",
+      "points": [
+        "Di dónde están las cosas.",
+        "Nombra algo que es tuyo.",
+        "Di de quién son otras dos cosas.",
+        "Pregunta de quién es un objeto misterioso."
+      ],
+      "useful": [
+        {"text": "Nel cassetto ci sono …", "translation": "En el cajón hay …"},
+        {"text": "Il mio cavo è quello …", "translation": "Mi cable es ese …"},
+        {"text": "Quelle cuffie sono di …", "translation": "Esos auriculares son de …"},
+        {"text": "Di chi è …?", "translation": "¿De quién es …?"}
+      ],
+      "model": "Ciao a tutti! Nel cassetto ci sono tutte le nostre cose. Il mio cavo è quello bianco. Quelle cuffie rosse sono di mia sorella e quel vecchio telefono è di papà. Ma di chi è questo topo di gomma? Il gatto dice: «È mio!»",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He puesto el artículo delante del posesivo (*il mio cavo*), pero no con un solo familiar (*mia sorella*)?",
+        "¿Concuerdan *questo* y *quello* con cada cosa (*quel telefono*, *quelle cuffie*)?",
+        "¿Queda claro de quién es cada cosa?"
+      ]
+    },
+    {
+      "id": "it-w16",
+      "level": "A2",
+      "topic": "health",
+      "title": "Scusa per stanotte!",
+      "can": "Puedo pedir perdón por escrito y explicar qué pasó.",
+      "task": "Anoche hiciste ruido y despertaste a Nadia, tu compañera de piso. Déjale una nota en la cocina (50-80 palabras).",
+      "points": [
+        "Pide perdón.",
+        "Cuenta qué pasó durante la noche.",
+        "Di cómo te encuentras hoy y pregúntale a ella.",
+        "Explica qué vas a hacer hoy o mañana para compensarla."
+      ],
+      "useful": [
+        {"text": "Scusa per stanotte!", "translation": "¡Perdona por lo de anoche!"},
+        {"text": "Non mi sono addormentato / addormentata subito.", "translation": "No me dormí enseguida."},
+        {"text": "Oggi mi sento …", "translation": "Hoy me encuentro …"},
+        {"text": "Stasera voglio …", "translation": "Esta noche quiero …"}
+      ],
+      "model": "Ciao Nadia, scusa per stanotte! Ho letto fino a mezzanotte, ma poi non ho dormito bene. Alle tre ho preso un bicchiere d'acqua in cucina, al buio. Il gatto si è svegliato, si è spaventato e sono caduti tutti i piatti! Oggi mi sento bene, ma ho molto sonno. E tu, ti sei riposata un po'? Stasera voglio addormentarmi presto. Domani mi alzo alle sette e preparo la colazione per te!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *essere* en el pasado de los reflexivos (*mi sono alzato / alzata*)?",
+        "¿Concuerda el participio con la persona (*il gatto si è spaventato*, *Nadia si è riposata*)?",
+        "¿Cambia el pronombre con la persona (*mi alzo*, *ti riposi*)?"
+      ]
+    },
+    {
+      "id": "it-w17",
+      "level": "A2",
+      "topic": "society",
+      "title": "Tra vent'anni",
+      "can": "Puedo escribir cómo imagino el futuro de un lugar.",
+      "task": "La biblioteca de tu barrio guardará cartas en una caja y la abrirá dentro de veinte años. Escribe la tuya para quien la lea (50-80 palabras).",
+      "points": [
+        "Di quién eres y cómo es hoy tu barrio.",
+        "Imagina dos cosas que cambiarán y una que seguirá igual.",
+        "Cuenta cómo será tu vida.",
+        "Termina con una frase con *se*."
+      ],
+      "useful": [
+        {"text": "Tra vent'anni …", "translation": "Dentro de veinte años …"},
+        {"text": "Secondo me ci sarà / ci saranno …", "translation": "Creo que habrá …"},
+        {"text": "Io avrò … anni e …", "translation": "Yo tendré … años y …"},
+        {"text": "Se il bar sarà ancora aperto, …", "translation": "Si el bar sigue abierto, …"}
+      ],
+      "model": "Ciao a chi legge! Mi chiamo Elena e abito in un quartiere rumoroso, ma simpatico. Secondo me tra vent'anni ci saranno più alberi che macchine e gli autobus voleranno. In piazza ci sarà ancora la gelateria di Assunta. Io avrò settant'anni, andrò in monopattino e farò paura ai piccioni. Se la gelateria sarà ancora aperta, prenderò un gelato al limone. Se sarà chiusa, scriverò una protesta!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado el futuro para lo que imagino (*voleranno*, *ci sarà*)?",
+        "¿He escrito bien los irregulares (*sarò*, *avrò*, *andrò*, *farò*)?",
+        "¿He usado *se* con el futuro o con el presente?"
+      ]
     }
   ]
 }

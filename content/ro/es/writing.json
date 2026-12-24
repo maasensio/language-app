@@ -325,6 +325,114 @@
         "¿Has cambiado el final de la palabra para decir de quién es algo (*casa unchiului*, *sora bunicii*)?",
         "¿Has puesto *lui* delante de los nombres de hombre (*nepotul lui Radu*)?"
       ]
+    },
+    {
+      "id": "ro-w13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Un sport nou",
+      "can": "Puedo explicar con frases sencillas qué hace un grupo de personas.",
+      "task": "Un club de barrio busca deportes nuevos y divertidos. Inventa uno y explica cómo se juega (30-50 palabras).",
+      "points": [
+        "Cómo se llama y dónde se juega",
+        "Qué cogéis para jugar",
+        "Qué hace cada persona o cada equipo",
+        "Qué coméis o bebéis al final"
+      ],
+      "useful": [
+        {"text": "Sportul meu se numește...", "translation": "Mi deporte se llama..."},
+        {"text": "Facem două echipe.", "translation": "Hacemos dos equipos."},
+        {"text": "Luăm o pernă.", "translation": "Cogemos una almohada."},
+        {"text": "La final bem un suc.", "translation": "Al final bebemos un zumo."}
+      ],
+      "model": "Sportul meu se numește „fotbal cu perna”. Suntem zece persoane și facem două echipe. Luăm o pernă mare și mergem în parc. Eu alerg mult, iar Vlad stă în poartă și doarme puțin! La final, toată lumea bea lapte și mănâncă biscuiți.",
+      "checklist": [
+        "¿Has dicho cómo se llama tu deporte y dónde se juega?",
+        "¿Has usado al menos tres verbos irregulares, como *a face*, *a lua* o *a sta*?",
+        "¿Has cambiado cada verbo según la persona (*eu iau*, *el ia*, *noi luăm*)?",
+        "¿Has contado qué coméis o bebéis al final?"
+      ]
+    },
+    {
+      "id": "ro-w14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Aparatul meu preferat",
+      "can": "Puedo presentar un objeto mío y decir para qué lo uso.",
+      "task": "En un foro de rumano, cada persona presenta el aparato más querido de su casa. Escribe sobre uno, real o inventado (30-50 palabras).",
+      "points": [
+        "Qué aparato es y cómo se llama",
+        "Cómo es",
+        "Qué hace en casa",
+        "Qué piensan de él tu familia, tus amistades o tus animales"
+      ],
+      "useful": [
+        {"text": "Acest aparat este...", "translation": "Este aparato es..."},
+        {"text": "Numele lui este...", "translation": "Su nombre es..."},
+        {"text": "Este în camera mea.", "translation": "Está en mi habitación."},
+        {"text": "Prietenii mei râd mult.", "translation": "Mis amigos se ríen mucho."}
+      ],
+      "model": "Acest robot este aspiratorul meu. Numele lui este Firimitură. Este mic, rotund și foarte curios. Merge prin casă și mănâncă tot, chiar și șosetele mele! Pisica mea stă mereu pe el: este taxiul ei. Prietenii mei râd mult când văd acest taxi.",
+      "checklist": [
+        "¿Has dicho qué aparato es, cómo es y qué hace?",
+        "¿Has puesto *meu*, *mea*, *mei* o *mele* detrás del nombre con artículo (*pisica mea*)?",
+        "¿Has usado *lui*, *ei* o *lor* para decir «su»?",
+        "¿Has escrito *acest* o *această* delante de un nombre sin artículo (*acest robot*)?"
+      ]
+    },
+    {
+      "id": "ro-w15",
+      "level": "A2",
+      "topic": "health",
+      "title": "Programul meu nou",
+      "can": "Puedo contar cómo me va con una rutina nueva.",
+      "task": "Desde el lunes pruebas una rutina nueva para descansar mejor. Escribe a una amiga rumana y cuéntale cómo te va (50-80 palabras).",
+      "points": [
+        "Di a qué hora te despiertas y te acuestas ahora",
+        "Cuenta cómo fue el primer día",
+        "Explica qué salió mal otro día",
+        "Di qué quieres hacer hoy y pregúntale por su rutina"
+      ],
+      "useful": [
+        {"text": "De luni mă trezesc la...", "translation": "Desde el lunes me despierto a las..."},
+        {"text": "În prima zi m-am trezit...", "translation": "El primer día me desperté..."},
+        {"text": "Nu m-am odihnit, pentru că...", "translation": "No descansé porque..."},
+        {"text": "Astăzi vreau să mă culc...", "translation": "Hoy quiero acostarme..."}
+      ],
+      "model": "Bună, Simona! De luni am un program nou: mă trezesc la șapte, îmi spăl părul și fac o plimbare. Seara mă culc la zece. În prima zi m-am trezit foarte ușor. Marți însă nu m-am odihnit deloc, pentru că vecinul meu a cântat la tobe până la miezul nopții! Astăzi vreau să mă culc la nouă. Tu la ce oră te trezești? Te îmbrățișez, Alex",
+      "checklist": [
+        "¿Has dicho a qué hora te despiertas y te acuestas?",
+        "¿Has puesto el pronombre delante del verbo (*mă trezesc*, *mă culc*)?",
+        "¿Has unido el pronombre y el auxiliar en el pasado (*m-am trezit*)?",
+        "¿Has hecho una pregunta a tu amiga?"
+      ]
+    },
+    {
+      "id": "ro-w16",
+      "level": "A2",
+      "topic": "culture",
+      "title": "O idee pentru festival",
+      "can": "Puedo proponer una idea y hacer una petición amable.",
+      "task": "Un centro cultural rumano busca ideas para su festival de verano. Escribe un correo con la tuya (50-80 palabras).",
+      "points": [
+        "Di por qué escribes",
+        "Explica qué harías y cómo sería",
+        "Di qué pasaría si lloviera",
+        "Haz una pregunta con amabilidad"
+      ],
+      "useful": [
+        {"text": "Aș vrea să vă propun...", "translation": "Querría proponerles..."},
+        {"text": "Ar fi în grădină.", "translation": "Sería en el jardín."},
+        {"text": "Dacă ar ploua, am sta...", "translation": "Si lloviera, nos quedaríamos..."},
+        {"text": "Ați putea să-mi spuneți...?", "translation": "¿Podrían decirme...?"}
+      ],
+      "model": "Bună ziua, am citit anunțul despre festival și aș vrea să vă propun o idee: un cinema în grădină. Am vedea filme românești vechi, sub stele. Fiecare persoană ar aduce un scaun de acasă, iar cel mai ciudat scaun ar primi un premiu. Dacă ar ploua, am sta în bibliotecă. Mi-ar plăcea să fac eu limonada! Ați putea să-mi spuneți dacă aveți un ecran mare? Vă mulțumesc! Alex Vidal",
+      "checklist": [
+        "¿Se entiende cuál es tu idea?",
+        "¿Has usado *aș*, *ar* o *am* con el infinitivo (*aș vrea*, *ar fi*)?",
+        "¿Has puesto el condicional en las dos partes de la frase con *dacă*?",
+        "¿Has hecho una petición con *ați putea să…*?"
+      ]
     }
   ]
 }

@@ -609,6 +609,129 @@
         {"type": "choice", "question": "¿Qué reciben los profesores a cambio?", "options": ["Dinero", "La merienda", "Libros"], "correct": 1, "why": "Después de cada clase, *les élèves vont préparer le goûter*."},
         {"type": "choice", "question": "¿Cuántas plazas quedan libres?", "options": ["Veinte", "Diecisiete", "Tres"], "correct": 2, "why": "Hay veinte plazas y ya se han apuntado diecisiete personas."}
       ]
+    },
+    {
+      "id": "fr-r13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Un match à la laverie",
+      "can": "Puedo entender qué quieren y qué hacen varias personas en un lugar del barrio.",
+      "text": [
+        "Dans la laverie de la rue Haute, il y a six machines et une table de ping-pong. Un lavage dure quarante minutes. Alors, les clients font un match.",
+        "Le mardi soir, Lina vient avec deux grands sacs. Elle veut lire un livre, mais Omar cherche un adversaire. « Tu peux prendre ma raquette rouge », dit-il. Ils font quatre matchs et Lina gagne trois fois.",
+        "Monsieur Faure va à la laverie tous les soirs. Il joue très bien. Aujourd'hui, il lave une seule chaussette. « Une chaussette ? » dit Lina. Il sourit : « Oui. Et demain, je viens avec l'autre ! »"
+      ],
+      "glossary": [
+        {"word": "la laverie", "translation": "la lavandería"},
+        {"word": "le lavage", "translation": "el lavado"},
+        {"word": "un adversaire", "translation": "un rival"},
+        {"word": "gagner", "translation": "ganar"},
+        {"word": "trois fois", "translation": "tres veces"},
+        {"word": "une seule chaussette", "translation": "un solo calcetín"},
+        {"word": "l'autre", "translation": "el otro, la otra"},
+        {"word": "sourire", "translation": "sonreír"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué juegan los clientes al ping-pong?", "options": ["Porque hay un torneo en el barrio", "Porque el lavado tarda un rato", "Porque las máquinas no funcionan"], "correct": 1, "why": "*Un lavage dure quarante minutes. Alors, les clients font un match.*"},
+        {"type": "choice", "question": "¿Qué quiere hacer Lina cuando llega?", "options": ["Leer", "Jugar", "Hablar con Omar"], "correct": 0, "why": "*Elle veut lire un livre*, pero Omar busca con quién jugar."},
+        {"type": "choice", "question": "¿Qué le ofrece Omar?", "options": ["Una bolsa", "Un libro", "Una raqueta"], "correct": 2, "why": "Le dice: *Tu peux prendre ma raquette rouge.*"},
+        {"type": "choice", "question": "¿Cuántos partidos gana Lina?", "options": ["Cuatro", "Tres", "Dos"], "correct": 1, "why": "Juegan cuatro partidos, pero *Lina gagne trois fois*."},
+        {"type": "choice", "question": "¿Por qué lava Monsieur Faure un solo calcetín?", "options": ["Para tener una excusa y volver a jugar", "Porque ha perdido el otro", "Porque su bolsa es muy pequeña"], "correct": 0, "why": "Va todas las noches y ya tiene plan para mañana: *je viens avec l'autre*."}
+      ]
+    },
+    {
+      "id": "fr-r14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Le mot de passe de mamie",
+      "can": "Puedo entender una historia familiar y saber de quién es cada cosa.",
+      "text": [
+        "Le dimanche, je déjeune chez ma grand-mère avec mes cousins. Elle a internet, mais son mot de passe change toutes les semaines. Mes cousins demandent toujours : « Mamie, quel est ton mot de passe ? »",
+        "Elle ouvre une boîte et elle montre un objet. « Cette clé ouvre la porte d'un bateau, dit-elle. Mon mot de passe, c'est le nom de ce bateau. » Alors, nous écoutons son histoire.",
+        "À quatre heures, nous avons enfin le mot de passe : Moustache. Mais mes cousins ne prennent pas leur téléphone. Ils regardent dans la boîte. « Et cette lettre, mamie ? » Elle sourit : « Cette lettre, c'est pour dimanche prochain ! »"
+      ],
+      "glossary": [
+        {"word": "déjeuner", "translation": "comer (a mediodía)"},
+        {"word": "le mot de passe", "translation": "la contraseña"},
+        {"word": "toutes les semaines", "translation": "todas las semanas"},
+        {"word": "la boîte", "translation": "la caja"},
+        {"word": "le bateau", "translation": "el barco"},
+        {"word": "enfin", "translation": "por fin"},
+        {"word": "dimanche prochain", "translation": "el domingo que viene"},
+        {"word": "sourire", "translation": "sonreír"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tiene de especial la contraseña de la abuela?", "options": ["Es muy larga", "Cambia cada semana", "Está escrita en la puerta"], "correct": 1, "why": "*Son mot de passe change toutes les semaines.*"},
+        {"type": "choice", "question": "¿Qué objeto enseña la abuela?", "options": ["Un teléfono", "Un sombrero", "Una llave"], "correct": 2, "why": "Enseña *cette clé*, que abre la puerta de un barco."},
+        {"type": "choice", "question": "¿Qué es «Moustache»?", "options": ["El nombre de un barco", "El nombre de un gato", "El apellido de la abuela"], "correct": 0, "why": "La abuela lo explica: *Mon mot de passe, c'est le nom de ce bateau.*"},
+        {"type": "choice", "question": "¿Qué hacen los primos cuando ya tienen la contraseña?", "options": ["Miran el móvil", "Vuelven a casa", "Miran qué más hay en la caja"], "correct": 2, "why": "*Mes cousins ne prennent pas leur téléphone. Ils regardent dans la boîte.*"},
+        {"type": "choice", "question": "¿Cuándo va a hablar la abuela de la carta?", "options": ["El domingo siguiente", "Esa misma tarde", "Nunca: es un secreto"], "correct": 0, "why": "Sonríe y dice: *c'est pour dimanche prochain*."}
+      ]
+    },
+    {
+      "id": "fr-r15",
+      "level": "A2",
+      "topic": "health",
+      "title": "Le concours de sieste",
+      "can": "Puedo entender una historia sobre costumbres y descanso.",
+      "text": [
+        "Nora se couche tard, se réveille tôt et ne se repose jamais. Un jour, son fils a vu une affiche : « Grand concours de sieste, samedi, à quatorze heures. » Nora s'est inscrite tout de suite.",
+        "Les règles sont simples. Les candidats s'allongent et ont une heure pour s'endormir. Ils ne peuvent pas se lever et ils ne peuvent pas rire. Le docteur Lenoir regarde qui dort vraiment.",
+        "Samedi matin, Nora s'est promenée et elle n'a pas bu de café. Mais pendant le concours, son voisin de lit a parlé dans son sommeil : « Encore du fromage, Madame la Présidente ! » Nora a ri et elle a perdu.",
+        "À quinze heures, tout le monde s'est levé, sauf le docteur Lenoir. Il a gagné le premier prix : un oreiller. Samedi prochain, Nora va se reposer chez elle, sans voisin."
+      ],
+      "glossary": [
+        {"word": "le concours", "translation": "el concurso"},
+        {"word": "la sieste", "translation": "la siesta"},
+        {"word": "l'affiche (f.)", "translation": "el cartel"},
+        {"word": "s'inscrire", "translation": "apuntarse"},
+        {"word": "s'allonger", "translation": "tumbarse"},
+        {"word": "s'endormir", "translation": "dormirse"},
+        {"word": "rire", "translation": "reír"},
+        {"word": "le sommeil", "translation": "el sueño"},
+        {"word": "sauf", "translation": "menos, excepto"},
+        {"word": "gagner", "translation": "ganar"},
+        {"word": "l'oreiller (m.)", "translation": "la almohada"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo es la vida de Nora normalmente?", "options": ["Duerme la siesta cada día", "Duerme poco y no descansa", "Se acuesta pronto"], "correct": 1, "why": "*Nora se couche tard, se réveille tôt et ne se repose jamais.*"},
+        {"type": "choice", "question": "¿Qué está prohibido durante el concurso?", "options": ["Tumbarse", "Hablar con el médico", "Levantarse"], "correct": 2, "why": "*Ils ne peuvent pas se lever.* Tumbarse, en cambio, es parte del concurso."},
+        {"type": "choice", "question": "¿Qué hizo Nora el sábado por la mañana?", "options": ["Dio un paseo", "Se tomó un café", "Se quedó en la cama"], "correct": 0, "why": "*Samedi matin, Nora s'est promenée.* Y no tomó café."},
+        {"type": "choice", "question": "¿Por qué perdió Nora?", "options": ["Porque llegó tarde", "Porque se rio", "Porque habló en sueños"], "correct": 1, "why": "Su vecino habló en sueños y *Nora a ri*. Las reglas no lo permiten."},
+        {"type": "choice", "question": "¿Quién ganó el concurso?", "options": ["El vecino de cama de Nora", "El hijo de Nora", "El médico"], "correct": 2, "why": "Todos se levantaron *sauf le docteur Lenoir*, que seguía dormido: *Il a gagné le premier prix.*"}
+      ]
+    },
+    {
+      "id": "fr-r16",
+      "level": "A2",
+      "topic": "society",
+      "title": "Un toboggan pour Suzanne",
+      "can": "Puedo entender un texto sobre los cambios previstos en un barrio.",
+      "text": [
+        "Dans un an, le vieux parking de la rue des Lilas sera un jardin. La mairie a demandé leur avis aux habitants et elle a reçu trois cents lettres.",
+        "Il y aura quarante arbres et un toboggan assez large pour les adultes : c'est l'idée de Suzanne, soixante-dix-neuf ans. « Je l'essaierai avant les enfants », dit-elle. Les voitures iront au parking de la gare.",
+        "Le premier jour, il y aura une fête. S'il fait beau, les voisins mangeront dans le jardin. S'il pleut, ils danseront sous le toit du marché.",
+        "Monsieur Roche habite en face et il pense qu'il y aura trop de bruit. Alors, la mairie lui a donné la clé : il fermera le jardin tous les soirs. « Mais si Suzanne est encore sur le toboggan, je ferai quoi ? »"
+      ],
+      "glossary": [
+        {"word": "la mairie", "translation": "el ayuntamiento"},
+        {"word": "l'avis (m.)", "translation": "la opinión"},
+        {"word": "l'habitant (m.)", "translation": "el habitante"},
+        {"word": "le toboggan", "translation": "el tobogán"},
+        {"word": "large", "translation": "ancho"},
+        {"word": "essayer", "translation": "probar"},
+        {"word": "le toit", "translation": "el tejado, el techo"},
+        {"word": "en face", "translation": "enfrente"},
+        {"word": "le bruit", "translation": "el ruido"},
+        {"word": "la clé", "translation": "la llave"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hay ahora en el lugar del futuro jardín?", "options": ["Un mercado", "Una estación", "Un aparcamiento"], "correct": 2, "why": "*Le vieux parking de la rue des Lilas sera un jardin.*"},
+        {"type": "choice", "question": "¿Qué tendrá de especial el tobogán?", "options": ["Podrán usarlo las personas adultas", "Será el más alto de la ciudad", "Lo construirán los niños"], "correct": 0, "why": "Será *assez large pour les adultes*. Fue idea de Suzanne."},
+        {"type": "choice", "question": "¿Qué pasará si llueve el día de la fiesta?", "options": ["Será otro día", "Habrá baile en el mercado", "Comerán en el ayuntamiento"], "correct": 1, "why": "*S'il pleut, ils danseront sous le toit du marché.*"},
+        {"type": "choice", "question": "¿Qué le preocupa al señor Roche?", "options": ["Dónde dejar el coche", "El precio del jardín", "El ruido"], "correct": 2, "why": "*Il pense qu'il y aura trop de bruit.*"},
+        {"type": "choice", "question": "¿Qué hará el señor Roche cada noche?", "options": ["Cerrar el jardín", "Regar los árboles", "Limpiar las mesas"], "correct": 0, "why": "El ayuntamiento le ha dado la llave: *il fermera le jardin tous les soirs*."}
+      ]
     }
   ]
 }

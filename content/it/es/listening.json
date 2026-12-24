@@ -670,6 +670,174 @@
         "No, non ne abbiamo più.",
         "Ci vai adesso?"
       ]
+    },
+    {
+      "id": "it-l13",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Tre chilometri",
+      "situation": "Dos personas hacen planes para el día siguiente.",
+      "can": "Puedo entender a dos personas que organizan un plan.",
+      "lines": [
+        {"speaker": "A", "text": "Ciao, Sandra! Domani vado a correre al lago. Vieni anche tu?"},
+        {"speaker": "B", "text": "A che ora vai?"},
+        {"speaker": "A", "text": "Alle sei e mezza."},
+        {"speaker": "B", "text": "Di mattina? Non posso, devo dormire!"},
+        {"speaker": "A", "text": "Allora andiamo alle nove?"},
+        {"speaker": "B", "text": "Va bene. Ma non voglio correre molto."},
+        {"speaker": "A", "text": "Il giro del lago è di tre chilometri."},
+        {"speaker": "B", "text": "Tre? Posso venire in bicicletta?"},
+        {"speaker": "A", "text": "Certo! E Paolo?"},
+        {"speaker": "B", "text": "Viene con il cane. Il cane vuole sempre correre."},
+        {"speaker": "A", "text": "Perfetto! Io corro con il cane."},
+        {"speaker": "B", "text": "E io e Paolo andiamo al bar del lago!"}
+      ],
+      "glossary": [
+        {"word": "domani", "translation": "mañana"},
+        {"word": "il lago", "translation": "el lago"},
+        {"word": "di mattina", "translation": "por la mañana"},
+        {"word": "allora", "translation": "entonces"},
+        {"word": "il giro", "translation": "la vuelta"},
+        {"word": "certo", "translation": "claro"},
+        {"word": "sempre", "translation": "siempre"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A qué hora van a ir al lago?", "options": ["A las seis y media", "A las nueve", "A las tres"], "correct": 1, "why": "A propone *alle nove* y Sandra contesta *va bene*. A las seis y media, ella quiere dormir."},
+        {"type": "choice", "question": "¿Cómo quiere ir Sandra?", "options": ["Corriendo", "En coche", "En bicicleta"], "correct": 2, "why": "Pregunta: *Posso venire in bicicletta?*"},
+        {"type": "choice", "question": "¿Cuántos kilómetros tiene la vuelta al lago?", "options": ["Tres", "Seis", "Nueve"], "correct": 0, "why": "*Il giro del lago è di tre chilometri.* Seis y nueve aparecen al hablar de la hora."},
+        {"type": "choice", "question": "¿Con quién va a correr A?", "options": ["Con Paolo", "Con un perro", "Con Sandra"], "correct": 1, "why": "*Io corro con il cane.* Sandra y Paolo van al bar."}
+      ],
+      "dictation": [
+        "Ma non voglio correre molto.",
+        "Posso venire in bicicletta?",
+        "Il cane vuole sempre correre."
+      ]
+    },
+    {
+      "id": "it-l14",
+      "level": "A1",
+      "topic": "technology",
+      "title": "La password di Ilaria",
+      "situation": "Una persona está de visita en casa de Ilaria y le pide algo.",
+      "can": "Puedo entender de quién es algo en una conversación sencilla.",
+      "lines": [
+        {"speaker": "A", "text": "Ilaria, il mio telefono non ha internet. Qual è la tua password?"},
+        {"speaker": "B", "text": "È il nome del mio cane e il numero della casa."},
+        {"speaker": "A", "text": "Quale cane? Tu hai due cani!"},
+        {"speaker": "B", "text": "Quello piccolo, Pepe."},
+        {"speaker": "A", "text": "Pepe ventidue. Non funziona."},
+        {"speaker": "B", "text": "Quel telefono è vecchio?"},
+        {"speaker": "A", "text": "No, è nuovo. È un regalo di mio fratello."},
+        {"speaker": "B", "text": "Ah! Quella è la password dei miei genitori."},
+        {"speaker": "A", "text": "E la tua?"},
+        {"speaker": "B", "text": "La mia è su quel foglio."},
+        {"speaker": "A", "text": "Questo? Ma questa è la lista della spesa!"},
+        {"speaker": "B", "text": "Sì! La mia password è: latte, pane, uova!"}
+      ],
+      "glossary": [
+        {"word": "la password", "translation": "la contraseña"},
+        {"word": "quale", "translation": "qué, cuál"},
+        {"word": "funzionare", "translation": "funcionar"},
+        {"word": "i genitori", "translation": "los padres"},
+        {"word": "il foglio", "translation": "la hoja (de papel)"},
+        {"word": "la lista della spesa", "translation": "la lista de la compra"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué problema tiene A?", "options": ["Su teléfono no tiene internet", "Su teléfono es muy viejo", "No encuentra su teléfono"], "correct": 0, "why": "*Il mio telefono non ha internet.* Viejo no es: *è nuovo*."},
+        {"type": "choice", "question": "¿De quién es la contraseña con el nombre del perro?", "options": ["De Ilaria", "Del hermano de A", "De los padres de Ilaria"], "correct": 2, "why": "Ilaria se da cuenta: *Quella è la password dei miei genitori.*"},
+        {"type": "choice", "question": "¿Quién le ha regalado el teléfono a A?", "options": ["Ilaria", "Su hermano", "Sus padres"], "correct": 1, "why": "*È un regalo di mio fratello.*"},
+        {"type": "choice", "question": "¿Dónde está escrita la contraseña de Ilaria?", "options": ["En su teléfono", "En la puerta", "En la lista de la compra"], "correct": 2, "why": "Está *su quel foglio*, y el papel es *la lista della spesa*: leche, pan y huevos."}
+      ],
+      "dictation": [
+        "Quello piccolo, Pepe.",
+        "È un regalo di mio fratello.",
+        "Ma questa è la lista della spesa!"
+      ]
+    },
+    {
+      "id": "it-l15",
+      "level": "A2",
+      "topic": "health",
+      "title": "Una lezione molto rilassante",
+      "situation": "Dos personas hablan de una clase de yoga.",
+      "can": "Puedo entender una anécdota sobre algo que pasó ayer.",
+      "lines": [
+        {"speaker": "A", "text": "Com'è andata ieri la lezione di yoga?"},
+        {"speaker": "B", "text": "Bene! Mi sono rilassata tantissimo."},
+        {"speaker": "A", "text": "Davvero? Ma tu non ti rilassi mai!"},
+        {"speaker": "B", "text": "Ieri sì. Alla fine mi sono addormentata."},
+        {"speaker": "A", "text": "Oh no! E poi?"},
+        {"speaker": "B", "text": "Mi sono svegliata alle dieci di sera, al buio."},
+        {"speaker": "A", "text": "Da sola? Ti sei spaventata?"},
+        {"speaker": "B", "text": "Un po'. Poi si è svegliato anche l'insegnante!"},
+        {"speaker": "A", "text": "Che ridere! E che cosa avete fatto?"},
+        {"speaker": "B", "text": "Ci siamo messi le scarpe e siamo usciti in silenzio."},
+        {"speaker": "A", "text": "E quando è la prossima lezione?"},
+        {"speaker": "B", "text": "Sabato mattina. Devo riposarmi bene prima!"}
+      ],
+      "glossary": [
+        {"word": "com'è andata?", "translation": "¿qué tal fue?"},
+        {"word": "rilassarsi", "translation": "relajarse"},
+        {"word": "addormentarsi", "translation": "dormirse"},
+        {"word": "al buio", "translation": "a oscuras"},
+        {"word": "spaventarsi", "translation": "asustarse"},
+        {"word": "l'insegnante", "translation": "el profesor, la profesora"},
+        {"word": "che ridere!", "translation": "¡qué risa!"},
+        {"word": "mettersi le scarpe", "translation": "ponerse los zapatos"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué le pasó a B en la clase?", "options": ["Se aburrió", "Se hizo daño", "Se durmió"], "correct": 2, "why": "*Alla fine mi sono addormentata.*"},
+        {"type": "choice", "question": "¿Cómo estaba la sala cuando B se despertó?", "options": ["A oscuras", "Llena de gente", "Con música"], "correct": 0, "why": "*Mi sono svegliata alle dieci di sera, al buio.*"},
+        {"type": "choice", "question": "¿Quién más se había dormido?", "options": ["Una amiga de B", "El profesor", "Toda la clase"], "correct": 1, "why": "*Poi si è svegliato anche l'insegnante!*"},
+        {"type": "choice", "question": "¿Qué quiere hacer B antes de la próxima clase?", "options": ["Comprarse unos zapatos", "Hablar con el profesor", "Descansar bien"], "correct": 2, "why": "*Devo riposarmi bene prima!*"}
+      ],
+      "dictation": [
+        "Ma tu non ti rilassi mai!",
+        "Alla fine mi sono addormentata.",
+        "Devo riposarmi bene prima!"
+      ]
+    },
+    {
+      "id": "it-l16",
+      "level": "A2",
+      "topic": "society",
+      "title": "Il vecchio cinema",
+      "situation": "Dos personas hablan en la calle delante de un cine cerrado.",
+      "can": "Puedo entender una conversación sobre los planes para un lugar.",
+      "lines": [
+        {"speaker": "A", "text": "Che cosa faranno nel vecchio cinema?"},
+        {"speaker": "B", "text": "Una piscina! Aprirà a marzo."},
+        {"speaker": "A", "text": "Una piscina? E lo schermo?"},
+        {"speaker": "B", "text": "Resterà lì. Nuoteremo e guarderemo i film!"},
+        {"speaker": "A", "text": "Che idea! E quanto costerà?"},
+        {"speaker": "B", "text": "Poco, se saremo almeno duecento soci."},
+        {"speaker": "A", "text": "E quanti siete adesso?"},
+        {"speaker": "B", "text": "Centonovantanove."},
+        {"speaker": "A", "text": "Ho capito. Dove devo firmare?"},
+        {"speaker": "B", "text": "Qui, grazie! Il primo giorno ci sarà una festa."},
+        {"speaker": "A", "text": "Allora verrò di sicuro. Che film vedremo?"},
+        {"speaker": "B", "text": "Un film sugli squali. Ma chi avrà paura potrà aspettare al bar!"}
+      ],
+      "glossary": [
+        {"word": "lo schermo", "translation": "la pantalla"},
+        {"word": "almeno", "translation": "al menos"},
+        {"word": "il socio", "translation": "el socio"},
+        {"word": "firmare", "translation": "firmar"},
+        {"word": "di sicuro", "translation": "seguro, sin falta"},
+        {"word": "lo squalo", "translation": "el tiburón"},
+        {"word": "avere paura", "translation": "tener miedo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué habrá en el viejo cine?", "options": ["Un gimnasio", "Un teatro", "Una piscina"], "correct": 2, "why": "*Una piscina! Aprirà a marzo.*"},
+        {"type": "choice", "question": "¿Qué pasará con la pantalla?", "options": ["Seguirá en su sitio", "La venderán", "La llevarán a otro cine"], "correct": 0, "why": "*Resterà lì*, para ver películas dentro del agua."},
+        {"type": "choice", "question": "¿Qué hace falta para que cueste poco?", "options": ["Ir el primer día", "Llegar a doscientos socios", "Pagar antes de marzo"], "correct": 1, "why": "*Poco, se saremo almeno duecento soci.*"},
+        {"type": "choice", "question": "¿Qué podrá hacer quien tenga miedo?", "options": ["Esperar en el bar", "Elegir otra película", "Volver otro día"], "correct": 0, "why": "*Chi avrà paura potrà aspettare al bar!*"}
+      ],
+      "dictation": [
+        "Nuoteremo e guarderemo i film!",
+        "Dove devo firmare?",
+        "Allora verrò di sicuro."
+      ]
     }
   ]
 }
