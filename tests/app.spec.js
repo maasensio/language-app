@@ -6,6 +6,7 @@ const grammar = require("../content/de/es/grammar.json").topics;
 const reading = require("../content/de/es/reading.json").texts;
 const listening = require("../content/de/es/listening.json").audios;
 const writing = require("../content/de/es/writing.json").tasks;
+const speaking = require("../content/de/es/speaking.json").tasks;
 const exams = require("../content/de/es/exams.json").exams;
 const { TODAY, KEY, answer, fakeVoices, open, saved, setDay } = require("./helpers.js");
 
@@ -391,6 +392,23 @@ test("beginners see each new sentence before being asked", async ({ page }) => {
   expect(Object.keys((await saved(page, "fr")).cards)).toHaveLength(5);
 });
 
+test("talking about a topic: first the learner, then an example and a checklist", async ({ page }) => {
+  await fakeVoices(page, ["local"]);
+  await open(page, "#/voz");
+  await page.getByRole("link", { name: /Hablar de un tema/ }).click();
+  await page.locator(".index a").first().click();
+  const topic = speaking.find(({ id }) => id === page.url().split("/").at(-1));
+  expect(topic.level).toBe("B1"); // The chosen level goes first.
+  await expect(page.locator("h1")).toHaveText(topic.title);
+  await expect(page.getByText("Un ejemplo posible")).toBeHidden();
+  await button(page, "Ya he hablado: ver un ejemplo").click();
+  await expect(page.getByRole("heading", { name: "Un ejemplo posible" })).toBeFocused();
+  await expect(page.locator(".passage")).toHaveText(topic.model);
+  await expect(page.locator(".checklist input")).toHaveCount(topic.checklist.length);
+  await button(page, "Hablar otra vez").click();
+  await expect(page.getByText("Un ejemplo posible")).toBeHidden();
+});
+
 test("a dialogue: the voice plays one part and the learner the other", async ({ page }) => {
   await fakeVoices(page, ["local"]);
   await open(page, "#/voz");
@@ -579,7 +597,7 @@ test("the microphone is switched off when leaving, even if permission comes late
 
 test("the study plan guides the session of the day and remembers where to go on", async ({ page }) => {
   await open(page, "#/plan");
-  await expect(page.locator(".panel")).toContainText("Unidad 1 de 12");
+  await expect(page.locator(".panel")).toContainText(`Unidad 1 de ${require("../content/de/es/plan.json").units.filter(({ level }) => level === "B1").length}`);
   await button(page, "Seguir este plan").click();
   await expect(button(page, "Dejar de seguir el plan")).toBeVisible();
   await page.goto("/#/hoy");

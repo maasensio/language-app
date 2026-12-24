@@ -89,14 +89,17 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
       }
     });
 
-    test("reading, listening and writing", () => {
+    test("reading, listening, writing and speaking", () => {
       const { topics } = read(id, "cards.json");
       const { texts } = lessons("reading");
       const { audios } = lessons("listening");
-      const { tasks } = lessons("writing");
+      const written = lessons("writing").tasks;
+      const spoken = lessons("speaking").tasks;
+      const tasks = [...written, ...spoken];
       common(texts, "r");
       common(audios, "l");
-      common(tasks, "w");
+      common(written, "w");
+      common(spoken, "s");
       for (const lesson of [...texts, ...audios, ...tasks]) {
         expect.soft(lesson.can, lesson.id).toMatch(/^Puedo /);
         expect.soft(topics[lesson.topic]?.es, `${lesson.id}: topic`).toBeTruthy();

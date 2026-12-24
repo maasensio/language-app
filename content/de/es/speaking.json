@@ -1,0 +1,368 @@
+{
+  "tasks": [
+    {
+      "id": "de-s01",
+      "level": "A1",
+      "topic": "family",
+      "title": "Una persona que me gusta",
+      "can": "Puedo presentar a una persona importante para mí.",
+      "task": "Una compañera de clase quiere conocerte mejor. Háblale de una persona que te gusta mucho.",
+      "points": [
+        "Di quién es y cómo se llama.",
+        "Cuenta dónde vive y qué hace.",
+        "Explica qué soléis hacer cuando os veis."
+      ],
+      "useful": [
+        {"text": "Das ist meine Nachbarin.", "translation": "Es mi vecina."},
+        {"text": "Sie wohnt in …", "translation": "Vive en…"},
+        {"text": "Sie kann gut …", "translation": "Sabe… muy bien."},
+        {"text": "Wir … oft zusammen.", "translation": "A menudo… en compañía."}
+      ],
+      "model": "Ich erzähle von meiner Oma. Sie heißt Rosa und ist achtzig Jahre alt. Sie wohnt in einem kleinen Haus am Meer und arbeitet nicht mehr. Sie kann gut tanzen und sehr laut lachen. Am Sonntag kochen wir oft zusammen. Meine Oma macht immer zu viel Suppe. Dann essen wir bis Mittwoch Suppe!",
+      "checklist": [
+        "¿Has dicho quién es y dónde vive?",
+        "¿Has contado algo que hacéis en compañía?",
+        "¿Has hablado sin leer un texto entero?",
+        "¿Has puesto el infinitivo al final con *kann*?"
+      ]
+    },
+    {
+      "id": "de-s02",
+      "level": "A1",
+      "topic": "food",
+      "title": "Mi comida favorita",
+      "can": "Puedo decir qué me gusta comer y cuándo.",
+      "task": "Unas amistades alemanas quieren cocinar para ti. Cuéntales qué comida te gusta.",
+      "points": [
+        "Di cuál es tu comida favorita.",
+        "Cuenta qué lleva y cuándo la comes.",
+        "Di algo que no te gusta."
+      ],
+      "useful": [
+        {"text": "Ich esse gern …", "translation": "Me gusta comer…"},
+        {"text": "Mein Lieblingsessen ist …", "translation": "Mi comida favorita es…"},
+        {"text": "Dazu trinke ich …", "translation": "Lo acompaño con… (para beber)"},
+        {"text": "… mag ich nicht.", "translation": "No me gusta…"}
+      ],
+      "model": "Mein Lieblingsessen ist Kartoffelsalat. Ich esse ihn gern im Sommer, im Park oder auf dem Balkon. Ich brauche Kartoffeln, Eier, Gurken und ein bisschen Senf. Dazu trinke ich Wasser mit Zitrone. Zwiebeln mag ich nicht. Meine Schwester liebt Zwiebeln. Also machen wir immer zwei Salate!",
+      "checklist": [
+        "¿Has dicho qué lleva la comida?",
+        "¿Has dicho cuándo o dónde la comes?",
+        "¿Has hablado de algo que no te gusta?",
+        "¿Has usado *gern* con un verbo?"
+      ]
+    },
+    {
+      "id": "de-s03",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Un viaje que salió al revés",
+      "can": "Puedo contar algo divertido que me pasó en un viaje.",
+      "task": "En una cena, cada persona cuenta una anécdota de viaje. Ahora te toca a ti.",
+      "points": [
+        "Di adónde ibas y con quién.",
+        "Cuenta qué salió mal.",
+        "Explica cómo terminó."
+      ],
+      "useful": [
+        {"text": "Letztes Jahr bin ich nach … gefahren.", "translation": "El año pasado fui a…"},
+        {"text": "Plötzlich …", "translation": "De repente…"},
+        {"text": "Wir haben gemerkt, dass …", "translation": "Nos dimos cuenta de que…"},
+        {"text": "Am Ende …", "translation": "Al final…"}
+      ],
+      "model": "Letztes Jahr wollte ich mit meinem Bruder nach Hamburg fahren. Wir wollten den Hafen sehen. Im Zug haben wir geschlafen, und plötzlich waren wir in Dänemark! Wir haben gemerkt, dass wir im falschen Zug waren. Zuerst war mein Bruder sauer. Dann haben wir am Bahnhof eine sehr gute heiße Schokolade getrunken. Am Ende sind wir einen Tag geblieben und dann nach Hause gefahren. Den Hafen von Hamburg kenne ich bis heute nicht, aber ich kann auf Dänisch Danke sagen.",
+      "checklist": [
+        "¿Se entiende adónde ibas y qué pasó?",
+        "¿Has contado las cosas en orden?",
+        "¿Has dicho cómo terminó?",
+        "¿Has usado *sein* con los verbos de movimiento, como *bin gefahren*?"
+      ]
+    },
+    {
+      "id": "de-s04",
+      "level": "A2",
+      "topic": "home",
+      "title": "Un objeto que nunca tiraría",
+      "can": "Puedo describir un objeto y explicar por qué es importante.",
+      "task": "Haces limpieza en casa con una amiga. Ella quiere tirar un objeto y tú no. Explícale por qué.",
+      "points": [
+        "Describe el objeto.",
+        "Cuenta cómo llegó a tus manos.",
+        "Explica por qué lo guardas."
+      ],
+      "useful": [
+        {"text": "Das ist nur ein alter …, aber …", "translation": "No es más que un viejo…, pero…"},
+        {"text": "Ich habe ihn von … bekommen.", "translation": "Me lo dio…"},
+        {"text": "Er erinnert mich an …", "translation": "Me recuerda a…"},
+        {"text": "Deshalb möchte ich ihn behalten.", "translation": "Por eso quiero quedármelo."}
+      ],
+      "model": "Das ist nur ein alter Regenschirm, aber ich möchte ihn behalten. Er ist gelb und hat ein kleines Loch. Ich habe ihn von einer fremden Frau bekommen. Es hat stark geregnet, und ich habe auf den Bus gewartet. Da hat sie mir ihren Schirm gegeben und ist einfach weitergegangen. Ich benutze ihn nicht mehr, weil er kaputt ist. Aber er erinnert mich an diese nette Frau. Und Platz braucht er auch nicht viel!",
+      "checklist": [
+        "¿Has descrito el objeto?",
+        "¿Has contado su historia?",
+        "¿Has dado una razón para guardarlo?",
+        "¿Has puesto el verbo al final detrás de *weil*?"
+      ]
+    },
+    {
+      "id": "de-s05",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "¿Vacaciones con plan o sin plan?",
+      "can": "Puedo presentar un tema, hablar de mi experiencia y dar mi opinión.",
+      "task": "En clase haces una presentación corta: «¿Hay que planear las vacaciones?».",
+      "points": [
+        "Presenta el tema y tu propia experiencia.",
+        "Nombra una ventaja y un inconveniente de planearlo todo.",
+        "Da tu opinión y termina."
+      ],
+      "useful": [
+        {"text": "Ich möchte über … sprechen.", "translation": "Quiero hablar sobre…"},
+        {"text": "Ein Vorteil ist, dass …", "translation": "Una ventaja es que…"},
+        {"text": "Dagegen spricht, dass …", "translation": "En contra está que…"},
+        {"text": "Meiner Meinung nach …", "translation": "En mi opinión…"}
+      ],
+      "model": "Ich möchte über Ferien mit und ohne Plan sprechen. Früher habe ich alles genau geplant, sogar die Kaffeepausen. Ein Vorteil ist, dass man nichts verpasst und oft weniger bezahlt. Dagegen spricht, dass man ständig auf die Uhr schaut. Letzten Sommer hat es drei Tage geregnet, und mein schöner Plan war nichts mehr wert. Trotzdem war es die beste Reise, weil wir in einem kleinen Kino gelandet sind und dort neue Freunde gefunden haben. Meiner Meinung nach sollte man nur die erste Nacht buchen. Der Rest findet sich. Vielen Dank fürs Zuhören!",
+      "checklist": [
+        "¿Has presentado el tema antes de opinar?",
+        "¿Has dado una ventaja y un inconveniente?",
+        "¿Has contado un ejemplo tuyo?",
+        "¿Has puesto el verbo al final detrás de *dass*?"
+      ]
+    },
+    {
+      "id": "de-s06",
+      "level": "B1",
+      "topic": "technology",
+      "title": "Un día sin móvil",
+      "can": "Puedo contar una experiencia y comentar lo que aprendí.",
+      "task": "Un pódcast pide a sus oyentes que cuenten cómo sería, o cómo fue, un día sin móvil.",
+      "points": [
+        "Cuenta la situación.",
+        "Di qué fue fácil y qué fue difícil.",
+        "Explica si lo repetirías."
+      ],
+      "useful": [
+        {"text": "Am Anfang war es komisch, … zu …", "translation": "Al principio era raro…"},
+        {"text": "Am schwierigsten war …", "translation": "Lo más difícil fue…"},
+        {"text": "Statt … zu …, habe ich …", "translation": "En lugar de…, …"},
+        {"text": "Ich würde es noch einmal machen, weil …", "translation": "Lo volvería a hacer porque…"}
+      ],
+      "model": "Letzten Samstag habe ich mein Handy in den Kühlschrank gelegt. Das war keine Absicht, aber ich habe es erst am Abend gefunden. Am Anfang war es komisch, keine Nachrichten zu lesen. Leicht war dagegen das Frühstück, denn ich hatte endlich Zeit für die Zeitung. Am schwierigsten war der Weg zu einem Café, das ich nicht kannte. Statt auf die Karte zu schauen, habe ich eine Frau gefragt. Sie wollte auch dorthin, und wir haben zusammen Kuchen gegessen. Ich würde es noch einmal machen, weil der Tag viel länger war als sonst. Nur den Kühlschrank würde ich nicht mehr benutzen: Der Akku mochte die Kälte gar nicht.",
+      "checklist": [
+        "¿Se entiende cuál es la situación?",
+        "¿Has dicho qué fue fácil y qué fue difícil?",
+        "¿Has terminado con una conclusión?",
+        "¿Has usado *zu* con el infinitivo donde hacía falta?"
+      ]
+    },
+    {
+      "id": "de-s07",
+      "level": "B1",
+      "topic": "relationships",
+      "title": "Organizar una fiesta entre dos",
+      "can": "Puedo proponer planes y reaccionar a problemas.",
+      "task": "Vas a organizar con otra persona una fiesta de despedida para un profesor. Deja un mensaje de voz con tus propuestas.",
+      "points": [
+        "Propón un día y un lugar.",
+        "Reparte las tareas: qué haces tú y qué hace la otra persona.",
+        "Piensa en un problema y en una solución."
+      ],
+      "useful": [
+        {"text": "Wie wäre es, wenn …?", "translation": "¿Qué tal si…?"},
+        {"text": "Ich kümmere mich um …", "translation": "Yo me encargo de…"},
+        {"text": "Könntest du …?", "translation": "¿Podrías…?"},
+        {"text": "Falls …, können wir …", "translation": "Si…, podemos…"}
+      ],
+      "model": "Hallo, ich habe über das Fest für Herrn Braun nachgedacht. Wie wäre es, wenn wir nächsten Freitag nach dem Unterricht im Hof feiern? Dort ist viel Platz, und es kostet nichts. Ich kümmere mich um die Getränke und frage alle, wer kommt. Könntest du Musik mitbringen und ein Geschenk aussuchen? Er liebt Pflanzen, aber bitte nichts Großes, denn er fährt mit dem Rad nach Hause. Falls es regnet, können wir ins Klassenzimmer gehen. Und noch etwas: Sag ihm bitte nichts! Letztes Mal hat er seine eigene Überraschungsparty organisiert. Ruf mich an, wenn du eine bessere Idee hast.",
+      "checklist": [
+        "¿Has propuesto un día y un lugar?",
+        "¿Está claro quién hace qué?",
+        "¿Has pensado en un plan por si algo falla?",
+        "¿Has pedido las cosas con *könntest*?"
+      ]
+    },
+    {
+      "id": "de-s08",
+      "level": "B1",
+      "topic": "health",
+      "title": "Dormir bien",
+      "can": "Puedo dar consejos y explicar razones.",
+      "task": "Una persona cercana duerme mal. Dale consejos y cuéntale qué te funciona a ti.",
+      "points": [
+        "Muestra comprensión.",
+        "Da dos consejos y explica por qué.",
+        "Cuenta qué haces tú."
+      ],
+      "useful": [
+        {"text": "Das kenne ich gut.", "translation": "Sé muy bien lo que es."},
+        {"text": "An deiner Stelle würde ich …", "translation": "Yo en tu lugar…"},
+        {"text": "Du solltest …", "translation": "Deberías…"},
+        {"text": "Mir hilft es, … zu …", "translation": "A mí me ayuda…"}
+      ],
+      "model": "Das kenne ich gut, letztes Jahr habe ich auch schlecht geschlafen. An deiner Stelle würde ich abends keinen Kaffee mehr trinken, weil er länger wirkt, als man denkt. Außerdem solltest du nicht im Bett arbeiten. Sonst denkt dein Kopf, dass das Bett ein Büro ist. Mir hilft es, vor dem Schlafen etwas Langweiliges zu lesen. Ich lese seit Monaten dasselbe Buch über Brücken und bin erst auf Seite zwölf. Wenn es trotzdem nicht besser wird, sprich bitte mit einer Ärztin. Und ruf mich ruhig an, aber nicht nach zehn!",
+      "checklist": [
+        "¿Has mostrado comprensión antes de aconsejar?",
+        "¿Has dado dos consejos con su motivo?",
+        "¿Has contado algo tuyo?",
+        "¿Has usado *würde* o *solltest*?"
+      ]
+    },
+    {
+      "id": "de-s09",
+      "level": "B1",
+      "topic": "city",
+      "title": "Mi lugar secreto",
+      "can": "Puedo describir un lugar y recomendarlo.",
+      "task": "Una emisora local pide recomendaciones: un lugar de tu ciudad que casi nadie conoce.",
+      "points": [
+        "Di dónde está y cómo se llega.",
+        "Describe cómo es.",
+        "Explica por qué lo recomiendas y a quién."
+      ],
+      "useful": [
+        {"text": "Kaum jemand weiß, dass …", "translation": "Casi nadie sabe que…"},
+        {"text": "Man findet es, wenn man …", "translation": "Se encuentra si…"},
+        {"text": "Das Besondere daran ist …", "translation": "Lo especial es…"},
+        {"text": "Ich empfehle es allen, die …", "translation": "Lo recomiendo a quienes…"}
+      ],
+      "model": "Kaum jemand weiß, dass es hinter unserer Bibliothek einen kleinen Garten gibt. Man findet ihn, wenn man durch die graue Tür neben den Fahrrädern geht. Viele denken, dass sie abgeschlossen ist, aber man muss nur kräftig drücken. Dort stehen drei Bänke, ein Apfelbaum und eine Schildkröte aus Stein. Das Besondere daran ist die Ruhe: Man hört nur die Seiten, die drinnen umgeblättert werden. Ich empfehle den Garten allen, die gern allein frühstücken. Aber kommt bitte nicht alle gleichzeitig, sonst ist es kein Geheimnis mehr!",
+      "checklist": [
+        "¿Se entiende cómo llegar?",
+        "¿Has descrito lo que se ve o se oye?",
+        "¿Has dicho a quién se lo recomiendas?",
+        "¿Has usado alguna frase de relativo, como *die …* o *der …*?"
+      ]
+    },
+    {
+      "id": "de-s10",
+      "level": "B2",
+      "topic": "society",
+      "title": "¿Semana de cuatro días?",
+      "can": "Puedo exponer argumentos a favor y en contra y defender mi postura.",
+      "task": "Participas en un debate: ¿deberían los colegios, las tiendas y las oficinas abrir solo cuatro días?",
+      "points": [
+        "Presenta la pregunta y por qué es actual.",
+        "Compara dos argumentos opuestos.",
+        "Defiende tu postura y responde a una objeción."
+      ],
+      "useful": [
+        {"text": "Auf den ersten Blick …", "translation": "A primera vista…"},
+        {"text": "Befürworter weisen darauf hin, dass …", "translation": "Quienes están a favor señalan que…"},
+        {"text": "Dem steht gegenüber, dass …", "translation": "Frente a eso está el hecho de que…"},
+        {"text": "Zwar …, aber …", "translation": "Es cierto que…, pero…"}
+      ],
+      "model": "Die Frage, ob vier Tage genügen, wird zurzeit überall diskutiert, weil immer mehr Betriebe eine kürzere Woche testen. Auf den ersten Blick klingt die Idee wunderbar. Befürworter weisen darauf hin, dass ausgeruhte Menschen weniger Fehler machen und mehr Zeit für ihre Familie haben. Dem steht gegenüber, dass manche Aufgaben nicht verschwinden, nur weil ein Tag fehlt. Wer berät dann die Kundschaft, und wer passt auf die Kinder auf? Zwar könnte man sich abwechseln, aber dafür bräuchte man mehr Personal. Ich halte die Idee trotzdem für richtig, solange nicht alle am selben Tag frei haben. Natürlich lässt sich einwenden, dass das kompliziert ist. Aber kompliziert war der freie Samstag früher auch, und heute möchte niemand mehr darauf verzichten.",
+      "checklist": [
+        "¿Has presentado la pregunta antes de opinar?",
+        "¿Has tratado las dos posturas con justicia?",
+        "¿Has respondido a una objeción?",
+        "¿Has enlazado las ideas con *zwar … aber*, *trotzdem* o *solange*?"
+      ]
+    },
+    {
+      "id": "de-s11",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Un libro, una película o una canción",
+      "can": "Puedo reseñar una obra y justificar mi valoración.",
+      "task": "Un club de cultura quiere una recomendación. Habla de una obra que te dejó huella, sin contar el final.",
+      "points": [
+        "Di de qué obra hablas y de qué trata.",
+        "Explica qué te gustó y qué no.",
+        "Di a quién se la recomiendas."
+      ],
+      "useful": [
+        {"text": "Es handelt von …", "translation": "Trata de…"},
+        {"text": "Was mich besonders beeindruckt hat, ist …", "translation": "Lo que más me impresionó fue…"},
+        {"text": "Weniger überzeugend fand ich …", "translation": "Menos convincente me pareció…"},
+        {"text": "Ohne zu viel zu verraten: …", "translation": "Sin desvelar demasiado:…"}
+      ],
+      "model": "Ich möchte den Film „Die stillen Uhren“ vorstellen, den ich zufällig in einem halb leeren Kino gesehen habe. Er handelt von einem Uhrmacher, der beschließt, alle Uhren seines Dorfes anzuhalten. Was mich besonders beeindruckt hat, ist die Stille: In der ersten halben Stunde wird kaum gesprochen, und trotzdem langweilt man sich nicht. Weniger überzeugend fand ich die Liebesgeschichte, die wirkt, als wäre sie nachträglich eingefügt worden. Ohne zu viel zu verraten: Mit der Zeit versteht man, warum der Mann sich vor dem nächsten Morgen fürchtet. Empfehlen würde ich den Film allen, die Geduld mitbringen. Wer dagegen Spannung sucht, wird vermutlich einschlafen, was übrigens gut zum Thema passt.",
+      "checklist": [
+        "¿Se entiende de qué trata sin desvelar el final?",
+        "¿Has dado un punto fuerte y uno débil?",
+        "¿Has dicho a quién le puede gustar?",
+        "¿Has usado frases de relativo para describir?"
+      ]
+    },
+    {
+      "id": "de-s12",
+      "level": "B2",
+      "topic": "nature",
+      "title": "Una propuesta para el barrio",
+      "can": "Puedo presentar un proyecto y convencer a otras personas.",
+      "task": "El ayuntamiento reparte dinero para una idea vecinal. Tienes un minuto y medio para presentar la tuya.",
+      "points": [
+        "Describe el problema actual.",
+        "Presenta tu idea y cómo funcionaría.",
+        "Explica por qué merece la pena y pide apoyo."
+      ],
+      "useful": [
+        {"text": "Zurzeit ist es so, dass …", "translation": "Actualmente ocurre que…"},
+        {"text": "Mein Vorschlag wäre, … zu …", "translation": "Mi propuesta sería…"},
+        {"text": "Das hätte den Vorteil, dass …", "translation": "Eso tendría la ventaja de que…"},
+        {"text": "Ich würde mich freuen, wenn …", "translation": "Me alegraría que…"}
+      ],
+      "model": "Zurzeit ist es so, dass der Parkplatz am alten Bahnhof fast immer leer steht. Im Sommer wird der Asphalt so heiß, dass nicht einmal die Tauben dort landen. Mein Vorschlag wäre, die Hälfte der Fläche in einen Garten zu verwandeln, um den sich die Nachbarschaft gemeinsam kümmert. Das hätte den Vorteil, dass es im Viertel kühler wäre und sich Leute kennenlernen würden, die sich sonst nur im Aufzug zunicken. Die Kosten blieben überschaubar, da viele bereits Werkzeug und Pflanzen angeboten haben. Natürlich gingen dadurch einige Parkplätze verloren, doch genutzt werden sie ohnehin kaum. Ich würde mich freuen, wenn Sie das Projekt unterstützen. Die ersten Tomaten gehören selbstverständlich Ihnen!",
+      "checklist": [
+        "¿Has descrito el problema antes que la solución?",
+        "¿Está claro cómo funcionaría la idea?",
+        "¿Has tenido en cuenta un inconveniente?",
+        "¿Has usado el Konjunktiv II para proponer, como *wäre* o *hätte*?"
+      ]
+    },
+    {
+      "id": "de-s13",
+      "level": "B2",
+      "topic": "education",
+      "title": "¿Se aprende mejor de los errores?",
+      "can": "Puedo desarrollar una reflexión personal con ejemplos.",
+      "task": "En una charla te piden una reflexión breve: «¿Aprendemos más de los errores o de los aciertos?».",
+      "points": [
+        "Plantea la pregunta con un ejemplo propio.",
+        "Analiza cuándo ayudan los errores y cuándo no.",
+        "Termina con una conclusión matizada."
+      ],
+      "useful": [
+        {"text": "Man sagt oft, dass …", "translation": "Se dice a menudo que…"},
+        {"text": "Das mag stimmen, allerdings …", "translation": "Puede que sea cierto, aunque…"},
+        {"text": "Entscheidend ist, ob …", "translation": "Lo decisivo es si…"},
+        {"text": "Im Nachhinein …", "translation": "Visto con perspectiva…"}
+      ],
+      "model": "Man sagt oft, dass man aus Fehlern klug wird. Das mag stimmen, allerdings habe ich denselben Kuchen viermal verbrannt, ohne klüger zu werden. Erst als mir eine Freundin zeigte, dass mein Ofen heißer war als angegeben, änderte sich etwas. Entscheidend ist also, ob man versteht, was schiefgelaufen ist. Fehlt diese Erklärung, wiederholt man den Fehler nur und verliert die Lust. Umgekehrt lernt man auch aus Erfolgen, sofern man sich fragt, warum etwas geklappt hat. Im Nachhinein bin ich für die vier Kuchen dankbar: Seitdem frage ich früher um Hilfe. Vielleicht lernen wir also weniger aus dem Fehler selbst als aus dem Gespräch danach.",
+      "checklist": [
+        "¿Has empezado con un ejemplo concreto?",
+        "¿Has mirado la cuestión desde dos lados?",
+        "¿Se distingue tu conclusión?",
+        "¿Has colocado bien el verbo detrás de *ob*, *als* y *sofern*?"
+      ]
+    },
+    {
+      "id": "de-s14",
+      "level": "B2",
+      "topic": "home",
+      "title": "Quejarse de viva voz",
+      "can": "Puedo explicar un problema por teléfono con firmeza y cortesía.",
+      "task": "Compraste un sofá y te han traído otro mueble. Deja un mensaje en el contestador de la tienda.",
+      "points": [
+        "Di quién eres y qué compraste.",
+        "Explica qué ha pasado y qué has intentado ya.",
+        "Pide una solución y un plazo."
+      ],
+      "useful": [
+        {"text": "Es geht um …", "translation": "Se trata de…"},
+        {"text": "Zu meiner Überraschung …", "translation": "Para mi sorpresa…"},
+        {"text": "Ich gehe davon aus, dass …", "translation": "Doy por hecho que…"},
+        {"text": "Ich bitte Sie, … bis … zu …", "translation": "Le ruego que… a más tardar…"}
+      ],
+      "model": "Guten Tag, hier spricht Alex Winter. Es geht um ein Sofa, das ich vor drei Wochen bei Ihnen bestellt habe. Zu meiner Überraschung wurde gestern statt des grauen Dreisitzers ein rosa Sessel geliefert, der offenbar für ein Kinderzimmer gedacht ist. Ich habe bereits zweimal angerufen, bin aber jedes Mal in der Warteschleife gelandet, bis die Verbindung abbrach. Ich gehe davon aus, dass es sich um eine Verwechslung handelt. Vermutlich sitzt gerade ein Kind auf einem viel zu großen Sofa. Ich bitte Sie, den Sessel bis Freitag abzuholen und mir das richtige Möbelstück ohne zusätzliche Kosten zu liefern. Rufen Sie mich bitte unter der Nummer zurück, die auf der Bestellung steht. Vielen Dank im Voraus.",
+      "checklist": [
+        "¿Has dicho quién eres y de qué se trata?",
+        "¿Has contado los hechos en orden?",
+        "¿Has pedido algo concreto con un plazo?",
+        "¿Has mantenido el *Sie* y un tono cortés?"
+      ]
+    }
+  ]
+}

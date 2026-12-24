@@ -14,7 +14,7 @@ export function practice(app) {
     ["escucha", "listening", "Escucha", count(course.listening, "audio", "audios")],
     ["lectura", "reading", "Lectura", count(course.reading, "texto", "textos")],
     ["escritura", "writing", "Escritura", `${plural(course.writing.length, "propuesta", "propuestas")} con modelo`],
-    ["voz", "speaking", "Voz", "Repite frases y participa en diálogos"],
+    ["voz", "speaking", "Voz", "Repite frases, habla de un tema y participa en diálogos"],
     course.videos.length > 0 && ["videos", "videos", "Vídeos", `${plural(course.videos.length, "vídeo", "vídeos")} de canales oficiales`],
     ["examenes", "exams", "Exámenes de prueba", plural(course.exams.length, "examen con tiempo y corrección", "exámenes con tiempo y corrección")],
     ["errores", "mistakes", "Mis errores", mistakes > 0 ? plural(mistakes, "ejercicio para repetir", "ejercicios para repetir") : "Nada pendiente"],

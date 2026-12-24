@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "it-s01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Una persona que me cae bien",
+      "can": "Puedo hablar de una persona que me gusta.",
+      "task": "En clase de italiano, cada cual presenta a alguien especial. Habla durante un minuto de una persona que te cae bien.",
+      "points": [
+        "Di quién es, cómo se llama y cuántos años tiene.",
+        "Cuenta cómo es y qué suele hacer.",
+        "Explica por qué te gusta."
+      ],
+      "useful": [
+        {"text": "Vi parlo di …", "translation": "Os hablo de …"},
+        {"text": "Si chiama … e ha … anni.", "translation": "Se llama … y tiene … años."},
+        {"text": "È simpatico / simpatica e …", "translation": "Es simpático / simpática y …"},
+        {"text": "Mi piace perché …", "translation": "Me gusta porque …"}
+      ],
+      "model": "Vi parlo di un mio vicino. Si chiama Aldo e ha settantasei anni. Abita al terzo piano con un gatto molto grasso. È simpatico e parla con tutti. La mattina canta per le scale, ma canta male! Mi piace perché ride sempre e mi regala i pomodori del suo orto.",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿Se puede imaginar a esa persona con lo que he contado?",
+        "¿He dado al menos un motivo con *perché*?",
+        "¿He usado la forma de *lui* o *lei* en los verbos (*abita*, *parla*, *ride*)?"
+      ]
+    },
+    {
+      "id": "it-s02",
+      "level": "A1",
+      "topic": "food",
+      "title": "Mi plato favorito",
+      "can": "Puedo hablar de mi comida favorita.",
+      "task": "Una persona italiana quiere saber qué te gusta comer. Háblale durante un minuto de tu plato favorito.",
+      "points": [
+        "Di cuál es tu plato favorito y qué lleva.",
+        "Cuenta cuándo lo comes y con quién.",
+        "Di también algo que no te gusta."
+      ],
+      "useful": [
+        {"text": "Il mio piatto preferito è …", "translation": "Mi plato favorito es …"},
+        {"text": "Dentro ci sono …", "translation": "Dentro hay …"},
+        {"text": "Di solito mangio …", "translation": "Normalmente como …"},
+        {"text": "Non mi piace … / Non mi piacciono …", "translation": "No me gusta … / No me gustan …"}
+      ],
+      "model": "Il mio piatto preferito è la zuppa di lenticchie. Dentro ci sono anche patate, carote e un po' d'aglio. In inverno mangio la zuppa ogni domenica con mia sorella. Mi piacciono molto le patate, ma non mi piace il sedano. Per fortuna mia sorella ama il sedano e mangia anche il mio!",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿He nombrado al menos tres ingredientes?",
+        "¿He hablado despacio y con frases cortas?",
+        "¿He usado *mi piace* con singular y *mi piacciono* con plural?"
+      ]
+    },
+    {
+      "id": "it-s03",
+      "level": "A1",
+      "topic": "city",
+      "title": "Mi calle",
+      "can": "Puedo describir mi calle o mi barrio.",
+      "task": "Alguien que no conoce tu ciudad te pregunta cómo es el lugar donde vives. Describe tu calle o tu barrio durante un minuto.",
+      "points": [
+        "Di cómo es tu calle o tu barrio.",
+        "Cuenta qué hay cerca de tu casa.",
+        "Di qué te gusta y qué no."
+      ],
+      "useful": [
+        {"text": "Abito in una strada …", "translation": "Vivo en una calle …"},
+        {"text": "Vicino a casa mia c'è …", "translation": "Cerca de mi casa hay …"},
+        {"text": "Mi piace la mia strada perché …", "translation": "Me gusta mi calle porque …"},
+        {"text": "C'è solo un problema: …", "translation": "Solo hay un problema: …"}
+      ],
+      "model": "Abito in una strada piccola e tranquilla. Ci sono molti alberi, una farmacia e un bar. Vicino a casa mia c'è un panificio. La mattina sento il profumo del pane. Mi piace la mia strada perché tutti dicono buongiorno. C'è solo un problema: compro sempre troppi dolci!",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿He nombrado al menos tres cosas que hay cerca?",
+        "¿He dicho algo bueno y algo menos bueno?",
+        "¿He usado *c'è* con singular y *ci sono* con plural?"
+      ]
+    },
+    {
+      "id": "it-s04",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "¡Qué vergüenza!",
+      "can": "Puedo contar una anécdota divertida.",
+      "task": "Estás cenando con más gente y todo el mundo cuenta anécdotas. Cuenta durante un minuto algo divertido que te pasó.",
+      "points": [
+        "Di dónde estabas y qué hacías.",
+        "Cuenta qué pasó.",
+        "Explica cómo terminó todo."
+      ],
+      "useful": [
+        {"text": "L'altro giorno mi è successa una cosa buffa.", "translation": "El otro día me pasó una cosa graciosa."},
+        {"text": "Ero a … e cercavo …", "translation": "Estaba en … y buscaba …"},
+        {"text": "Che vergogna!", "translation": "¡Qué vergüenza!"},
+        {"text": "Alla fine …", "translation": "Al final …"}
+      ],
+      "model": "L'altro giorno mi è successa una cosa buffa. Ero al supermercato e cercavo il caffè. A un certo punto ho visto mia zia, con il suo cappotto rosso. Ho guardato nel suo carrello e le ho detto che comprava troppi biscotti. Lei si è girata: non era mia zia, era una signora che non conoscevo! Che vergogna! La signora però ha riso e ha rimesso a posto due pacchi. Alla fine mi ha perfino detto grazie.",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿Se entiende el orden de lo que pasó?",
+        "¿He contado un final?",
+        "¿He usado el *imperfetto* para la situación (*ero*, *cercavo*) y el *passato prossimo* para lo que pasó (*ho visto*, *ho detto*)?"
+      ]
+    },
+    {
+      "id": "it-s05",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Mis próximas vacaciones",
+      "can": "Puedo hablar de mis planes para unos días libres.",
+      "task": "Hablas con alguien de las próximas vacaciones o de un día libre. Cuenta tu plan durante un minuto; si no tienes, invéntalo.",
+      "points": [
+        "Di cuándo es y adónde quieres ir.",
+        "Cuenta con quién vas y qué queréis hacer.",
+        "Di qué harás si algo sale mal."
+      ],
+      "useful": [
+        {"text": "A giugno vorrei andare …", "translation": "En junio me gustaría ir …"},
+        {"text": "Penso di …", "translation": "Pienso … / Tengo pensado …"},
+        {"text": "Vogliamo …", "translation": "Queremos …"},
+        {"text": "Se piove, …", "translation": "Si llueve, …"}
+      ],
+      "model": "A giugno ho una settimana libera e vorrei andare in Sardegna con mio fratello. Penso di prendere la nave di notte, perché mi piace vedere l'alba sul mare. Vogliamo noleggiare due biciclette e mangiare pesce tutti i giorni. Se piove, restiamo in casa e giochiamo a carte. Io ho un solo desiderio: non guardare mai l'orologio. Mio fratello, invece, ha già preparato un programma con tutti gli orari. Sarà una vacanza interessante!",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿Queda claro cuándo y adónde quiero ir?",
+        "¿He explicado al menos un motivo?",
+        "¿He usado el infinitivo después de *vorrei*, *vogliamo* y *penso di* (*vorrei andare*, *penso di prendere*)?"
+      ]
+    },
+    {
+      "id": "it-s06",
+      "level": "A2",
+      "topic": "home",
+      "title": "Esto no se tira",
+      "can": "Puedo hablar de un objeto importante para mí.",
+      "task": "Estás haciendo limpieza en casa, pero hay algo que no piensas tirar. Habla durante un minuto de ese objeto.",
+      "points": [
+        "Di qué es y cómo es.",
+        "Cuenta cómo llegó a tus manos.",
+        "Explica por qué no lo tirarías nunca."
+      ],
+      "useful": [
+        {"text": "Non butterei mai …", "translation": "No tiraría nunca …"},
+        {"text": "L'ho trovato / trovata …", "translation": "Lo / La encontré …"},
+        {"text": "Funziona ancora, ma …", "translation": "Todavía funciona, pero …"},
+        {"text": "Mi ricorda …", "translation": "Me recuerda …"}
+      ],
+      "model": "Non butterei mai la mia vecchia radio verde. L'ho trovata dieci anni fa in un mercatino e l'ho pagata pochissimo. All'inizio non funzionava. Poi è caduta dal tavolo e ha cominciato a suonare! Funziona ancora, ma prende una sola stazione, che trasmette musica da ballo. Per questo in cucina ballo sempre, anche quando lavo i piatti. Ho un telefono con milioni di canzoni, ma la radio è speciale: mi ricorda la mia prima casa.",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿Se puede imaginar el objeto con lo que he contado?",
+        "¿He explicado por qué es importante para mí?",
+        "¿Concuerda el participio con *lo* o *la* (*la radio: l'ho trovata*, *il libro: l'ho trovato*)?"
+      ]
+    }
+  ]
+}

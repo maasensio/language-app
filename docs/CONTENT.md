@@ -86,6 +86,11 @@ numbers that a voice could read in several ways. `dictation` has 3 short sentenc
 `{ "tasks": [ { "id": "de-w01", "level", "topic", "title", "can", "task" (Spanish), "points": [...],
 "useful": [{ "text", "translation" }], "model" (sample answer), "checklist": ["Spanish question", ...] } ] }`
 
+## `speaking.json`
+
+The same fields as `writing.json`, with ids like `de-s01`: topics to talk about for one or two minutes.
+`model` is a sample talk in a spoken style, and it is also read aloud, so the rules of the audios apply.
+
 ## `exams.json`
 
 `{ "exams": [ { "id": "de-e01", "level", "title", "minutes", "sections": [ ... ] } ] }`, each section:

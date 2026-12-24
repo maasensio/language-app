@@ -1,32 +1,42 @@
-// Speaking: repeating aloud and taking part in a dialogue.
+// Speaking: repeating aloud, talking about a topic and taking part in a dialogue.
 import { SOURCE, topicName } from "../content.js";
 import { player } from "../exercises.js";
 import { canRecord, forget, startRecording, stopRecording } from "../recorder.js";
 import { levelRank } from "../schedule.js";
 import { stop } from "../speech.js";
-import { button, fill, h, heading, link, plural, shuffle, target } from "../ui.js";
+import { button, fill, h, heading, link, plural, rich, shuffle, target } from "../ui.js";
+import { checklist } from "./writing.js";
 
 const PRIVACY = "Si te grabas, el audio no se guarda ni sale de tu dispositivo.";
 
 const dialogues = ({ listening }) => listening.filter(({ lines }) => new Set(lines.map(({ speaker }) => speaker)).size === 2);
 
+// The chosen level first, then the nearest ones.
+const byLevel = ({ course, level: chosen }, list) => [...course.levels]
+  .sort((a, b) => levelRank(a, chosen) - levelRank(b, chosen))
+  .flatMap((level) => list.filter((each) => each.level === level));
+const row = (href, title, text) => h("li", {}, h("a", { href }, h("span", {}, h("strong", {}, title), h("small", {}, text))));
+const detail = (course, { topic, level }) => [topicName(course, topic), course.levels.length > 1 && `nivel ${level}`].filter(Boolean).join(", ");
+
 export function speaking(app) {
   const { course } = app;
-  const levels = [...course.levels].sort((a, b) => levelRank(a, app.level) - levelRank(b, app.level));
-  const list = levels.flatMap((level) => dialogues(course).filter((dialogue) => dialogue.level === level));
-  const row = (href, title, detail) => h("li", {}, h("a", { href }, h("span", {}, h("strong", {}, title), h("small", {}, detail))));
+  const list = byLevel(app, dialogues(course));
   return h("div", {},
     heading("Voz", { back: "#/practicar", backText: "Practicar", lead: `Habla en voz alta desde el primer día. ${PRIVACY}` }),
-    h("ul", { class: "index" }, row("#/voz/repetir", "Repetir frases", "Escucha, repite a la vez que la voz y luego sin ella")),
+    h("ul", { class: "index" },
+      row("#/voz/repetir", "Repetir frases", "Escucha, repite a la vez que la voz y luego sin ella"),
+      row("#/voz/temas", "Hablar de un tema", "Prepárate un minuto, habla y compara con un ejemplo")),
     list.length > 0 && h("section", {}, h("h2", {}, "Participar en un diálogo"),
       h("p", {}, "La voz hace un papel y tú el otro. Di tu parte y compárala con la original."),
       h("ul", { class: "index" }, list.map((dialogue) => row(`#/voz/${dialogue.id}`,
-        target(course.id, dialogue.title),
-        [topicName(course, dialogue.topic), course.levels.length > 1 && `nivel ${dialogue.level}`].filter(Boolean).join(", "))))));
+        target(course.id, dialogue.title), detail(course, dialogue))))));
 }
 
 export function speakingTask(app, id) {
   if (id === "repetir") return repeating(app);
+  if (id === "temas") return topics(app);
+  const topic = app.course.speaking.find((each) => each.id === id);
+  if (topic) return talk(app, topic);
   const dialogue = dialogues(app.course).find((each) => each.id === id);
   return dialogue ? rolePlay(app, dialogue) : null;
 }
@@ -95,6 +105,34 @@ function repeating(app) {
   };
   show(0);
   return h("div", {}, heading("Repetir frases", { back: "#/voz", backText: "Voz", lead: PRIVACY }), box);
+}
+
+function topics(app) {
+  return h("div", {},
+    heading("Hablar de un tema", { back: "#/voz", backText: "Voz", lead: "Como en la parte oral de un examen: habla tú, sin leer, durante uno o dos minutos." }),
+    h("ul", { class: "index" }, byLevel(app, app.course.speaking).map((topic) => row(`#/voz/${topic.id}`, topic.title, detail(app.course, topic)))));
+}
+
+// Nobody else listens: the learner compares with an example and a checklist.
+function talk(app, { title, task, points, useful, model, checklist: questions }) {
+  const { course } = app;
+  const example = h("section", { hidden: true }, h("h2", { tabindex: "-1" }, "Un ejemplo posible"),
+    target(course.id, model, "p", "passage"), player(model, course, { compact: true }),
+    checklist(questions, course.id, "Piensa en lo que has dicho y marca lo que cumple").element,
+    h("div", { class: "row actions" }, button("Hablar otra vez", () => app.show(), { kind: "light" }), link("Otros temas", "#/voz/temas", { kind: "ghost" })));
+  const compare = button("Ya he hablado: ver un ejemplo", () => {
+    compare.remove();
+    example.hidden = false;
+    example.querySelector("h2").focus();
+  }, { kind: "primary" });
+  return h("div", {}, heading(title, { back: "#/voz/temas", backText: "Temas" }),
+    h("div", { class: "lesson" },
+      h("p", {}, rich(task, course.id)),
+      h("ul", {}, points.map((point) => h("li", {}, rich(point, course.id)))),
+      h("details", { class: "glossary" }, h("summary", {}, "Expresiones útiles"),
+        h("dl", {}, useful.map(({ text, translation }) => h("div", {}, h("dt", {}, target(course.id, text)), h("dd", {}, translation))))),
+      h("p", { class: "hint" }, `Prepárate un minuto: apunta solo palabras sueltas. Después habla en voz alta. ${canRecord() ? PRIVACY : ""}`),
+      recording(), h("div", { class: "row actions" }, compare), example));
 }
 
 // The learner is the second person. Their line stays hidden until they have tried.

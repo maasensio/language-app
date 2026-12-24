@@ -10,10 +10,10 @@ export const writing = (app) => lessonList(app, {
   title: "Escritura", address: "escritura", lessons: app.course.writing, detail: (lesson) => topicName(app.course, lesson.topic),
   lead: "Escribe, compara con un modelo y revisa tu texto. Nadie más lo lee." });
 
-export const checklist = (questions, language) => {
+export const checklist = (questions, language, title = "Revisa tu texto y marca lo que cumple") => {
   const inputs = questions.map(() => h("input", { type: "checkbox" }));
   return {
-    element: h("fieldset", { class: "checklist" }, h("legend", {}, "Revisa tu texto y marca lo que cumple"),
+    element: h("fieldset", { class: "checklist" }, h("legend", {}, title),
       questions.map((question, index) => h("label", {}, inputs[index], h("span", {}, rich(question, language))))),
     score: () => inputs.filter(({ checked }) => checked).length / inputs.length,
   };

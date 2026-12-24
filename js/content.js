@@ -3,7 +3,7 @@
 // Language the learner already speaks. It can become a setting later.
 export const SOURCE = "es";
 
-const LESSONS = { grammar: "topics", reading: "texts", listening: "audios", writing: "tasks", exams: "exams", videos: "videos" };
+const LESSONS = { grammar: "topics", reading: "texts", listening: "audios", writing: "tasks", speaking: "tasks", exams: "exams", videos: "videos" };
 
 async function readJson(path) {
   const response = await fetch(path);

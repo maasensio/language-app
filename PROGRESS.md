@@ -5,12 +5,12 @@
 The flashcards have become a complete app: guided daily session, vocabulary, grammar, listening,
 reading, writing, speaking, videos, practice exams, a study plan by units, progress by skill, backups and offline use.
 
-| Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
-|---|---|---|---|---|---|---|---|
-| German A1-B2 | 896 | 41 | 43 | 42 | 22 | 8 | 16 |
-| French A1-A2 | 260 | 12 | 12 | 12 | 6 | 4 | 8 |
-| Italian A1-A2 | 260 | 12 | 12 | 12 | 6 | 4 | 8 |
-| Romanian A1-A2 | 260 | 12 | 12 | 12 | 6 | 4 | 7 |
+| Course | Cards | Grammar | Texts | Audios | Writing | Speaking topics | Exams | Videos |
+|---|---|---|---|---|---|---|---|---|
+| German A1-B2 | 896 | 41 | 43 | 42 | 22 | 14 | 8 | 16 |
+| French A1-A2 | 260 | 12 | 12 | 12 | 6 | 6 | 4 | 8 |
+| Italian A1-A2 | 260 | 12 | 12 | 12 | 6 | 6 | 4 | 8 |
+| Romanian A1-A2 | 260 | 12 | 12 | 12 | 6 | 6 | 4 | 7 |
 
 ## Next step
 
@@ -57,6 +57,8 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | A near miss in a typed word counts as unsure, not as right | It repeats the interval without starting again |
 | Cards can list other valid words (`also`) | A right synonym never counts as a mistake |
 | Writing is assessed by the learner with a checklist | Correcting free text would need paid AI |
+| Talks about a topic end with an example and a checklist, and are not saved | Nobody can correct them without paid AI, and speaking freely matters more than a mark |
+| The four units of B1 about time, linking ideas, future and *lassen* close the level | Programmes of B1 include them and the course did not |
 | Recordings stay in memory and disappear when leaving | Privacy |
 | Progress has version 2; version 1 is converted and kept in `:v1` | Nobody loses anything |
 | Importing a backup replaces progress, asks first and can be undone | Simple, predictable and reversible |

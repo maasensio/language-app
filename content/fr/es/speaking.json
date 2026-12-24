@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "fr-s01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Una persona que me gusta",
+      "can": "Puedo hablar de una persona que me gusta.",
+      "task": "Una persona francesa quiere saber más de la gente que te rodea. Háblale de alguien que te cae bien: un familiar, alguien de tu edificio o quien quieras.",
+      "points": [
+        "Di quién es, su edad y dónde vive.",
+        "Describe su carácter.",
+        "Cuenta qué soléis hacer cuando os veis."
+      ],
+      "useful": [
+        {"text": "J'aime beaucoup…", "translation": "Me gusta mucho…"},
+        {"text": "Il a … ans.", "translation": "(Él) tiene … años."},
+        {"text": "Elle est très drôle.", "translation": "(Ella) es muy divertida."},
+        {"text": "Le mercredi, nous…", "translation": "Los miércoles…"}
+      ],
+      "model": "J'aime beaucoup mon voisin Karim. Il a soixante ans et il habite au troisième étage. Il est calme et très gentil. Il a aussi un perroquet qui parle trop ! Le mercredi, nous jouons aux cartes dans sa cuisine. Karim ne gagne jamais, mais il rit toujours. Le perroquet aussi !",
+      "checklist": [
+        "¿Has dicho quién es y dónde vive?",
+        "¿Has explicado cómo es su carácter?",
+        "¿Has contado algo que hacéis en compañía?",
+        "¿Has usado *il a* o *elle a* para la edad e *il est* o *elle est* para describir?"
+      ]
+    },
+    {
+      "id": "fr-s02",
+      "level": "A1",
+      "topic": "food",
+      "title": "Mi comida favorita",
+      "can": "Puedo hablar de mi comida favorita.",
+      "task": "En una cena alguien te pregunta cuál es tu comida favorita. Explica qué es, qué lleva y cuándo la comes.",
+      "points": [
+        "Di cuál es tu plato favorito y cuándo lo comes.",
+        "Nombra los ingredientes principales.",
+        "Di qué bebes con ese plato y algo que no te gusta."
+      ],
+      "useful": [
+        {"text": "Mon plat préféré, c'est…", "translation": "Mi plato favorito es…"},
+        {"text": "Dedans, il y a…", "translation": "Dentro hay… / Lleva…"},
+        {"text": "Avec ça, je bois…", "translation": "Con eso bebo…"},
+        {"text": "Je n'aime pas…", "translation": "No me gusta…"}
+      ],
+      "model": "Mon plat préféré, c'est la quiche au fromage. Le vendredi soir, je mange une quiche avec ma famille. Dedans, il y a des œufs, du lait et beaucoup de fromage. Avec ça, je bois du jus de pomme. Je n'aime pas partager la dernière part. Mon frère non plus !",
+      "checklist": [
+        "¿Has dicho cuándo comes ese plato?",
+        "¿Has nombrado al menos dos ingredientes?",
+        "¿Has dicho qué bebes y qué no te gusta?",
+        "¿Has usado *du*, *de la* o *des* con los ingredientes y *le*, *la* o *les* después de *aimer*?"
+      ]
+    },
+    {
+      "id": "fr-s03",
+      "level": "A1",
+      "topic": "city",
+      "title": "Mi calle",
+      "can": "Puedo describir mi calle o mi barrio.",
+      "task": "Alguien que no conoce tu ciudad te pregunta cómo es el lugar donde vives. Describe tu calle o tu barrio.",
+      "points": [
+        "Di dónde está tu calle o tu barrio.",
+        "Cuenta qué hay allí.",
+        "Di qué te gusta y qué no te gusta tanto."
+      ],
+      "useful": [
+        {"text": "J'habite dans une rue…", "translation": "Vivo en una calle…"},
+        {"text": "Dans ma rue, il y a…", "translation": "En mi calle hay…"},
+        {"text": "C'est calme.", "translation": "Es tranquilo."},
+        {"text": "J'aime surtout…", "translation": "Me gusta sobre todo…"}
+      ],
+      "model": "J'habite dans une rue près de la gare. Dans ma rue, il y a une pharmacie, un vieux café et une boulangerie. Le matin, il y a du bruit, mais le soir, c'est calme. J'aime surtout la boulangerie, parce que ça sent bon. Je passe devant quatre fois par jour !",
+      "checklist": [
+        "¿Has dicho dónde está tu calle o tu barrio?",
+        "¿Has nombrado al menos tres cosas que hay allí?",
+        "¿Has dicho algo bueno y algo no tan bueno?",
+        "¿Has usado *il y a* para decir qué hay y *c'est* para describir el lugar?"
+      ]
+    },
+    {
+      "id": "fr-s04",
+      "level": "A2",
+      "topic": "family",
+      "title": "Algo gracioso que me pasó",
+      "can": "Puedo contar algo gracioso que me pasó.",
+      "task": "En una comida, cada persona cuenta una anécdota y ahora te toca a ti. Cuenta algo gracioso que te pasó.",
+      "points": [
+        "Di cuándo y dónde pasó.",
+        "Cuenta qué hiciste y qué salió mal.",
+        "Explica cómo reaccionó la gente y cómo terminó todo."
+      ],
+      "useful": [
+        {"text": "L'année dernière, …", "translation": "El año pasado…"},
+        {"text": "Il y avait beaucoup de monde.", "translation": "Había mucha gente."},
+        {"text": "Mais ce n'était pas…", "translation": "Pero no era…"},
+        {"text": "À la fin, …", "translation": "Al final…"}
+      ],
+      "model": "L'année dernière, j'ai attendu ma tante à la gare. Il y avait beaucoup de monde, mais elle portait toujours un manteau rouge. J'ai vu le manteau, j'ai couru et j'ai embrassé la dame. Mais ce n'était pas ma tante ! La dame était très surprise, puis elle a ri. Ma tante était juste derrière moi et elle a tout filmé. À la fin, nous avons pris un café avec la dame. Maintenant, elle m'envoie souvent des cartes postales.",
+      "checklist": [
+        "¿Has dicho cuándo y dónde pasó?",
+        "¿Se entiende qué fue lo gracioso?",
+        "¿Has contado cómo terminó?",
+        "¿Has usado el *passé composé* para las acciones (*j'ai vu*) y el *imparfait* para la situación (*il y avait*)?"
+      ]
+    },
+    {
+      "id": "fr-s05",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "Un plan para un día libre",
+      "can": "Puedo hablar de mis planes para un día libre o unas vacaciones.",
+      "task": "Se acerca un día libre o unas vacaciones y te preguntan qué vas a hacer. Cuenta tu plan, real o inventado.",
+      "points": [
+        "Di cuándo es y qué vas a hacer.",
+        "Explica con quién vas y por qué.",
+        "Cuenta qué harás si algo cambia, por ejemplo si llueve."
+      ],
+      "useful": [
+        {"text": "Samedi prochain, je vais…", "translation": "El próximo sábado voy a…"},
+        {"text": "… va venir avec moi.", "translation": "… va a venir conmigo."},
+        {"text": "S'il pleut, …", "translation": "Si llueve…"},
+        {"text": "J'ai envie de…", "translation": "Me apetece…"}
+      ],
+      "model": "Samedi prochain, je vais faire un voyage dans ma propre ville. Je vais prendre le premier bus qui passe et descendre au dernier arrêt. Mon frère va venir avec moi, parce qu'il ne se perd jamais. Nous allons visiter le quartier et manger dans un petit restaurant. S'il pleut, nous allons chercher un musée ou un cinéma. J'ai envie de laisser mon téléphone dans mon sac. Mais je vais peut-être le regarder une fois, pour rentrer à la maison !",
+      "checklist": [
+        "¿Has dicho cuándo es y qué vas a hacer?",
+        "¿Has explicado con quién vas y por qué?",
+        "¿Has pensado en otro plan por si algo cambia?",
+        "¿Has usado *aller* + infinitivo para los planes (*je vais prendre*, *nous allons visiter*)?"
+      ]
+    },
+    {
+      "id": "fr-s06",
+      "level": "A2",
+      "topic": "home",
+      "title": "Un objeto que nunca tiraría",
+      "can": "Puedo hablar de un objeto importante para mí y de su historia.",
+      "task": "Estás ordenando la casa y encuentras un objeto que nunca tirarías. Habla de él y cuenta su historia.",
+      "points": [
+        "Di qué objeto es y cómo es.",
+        "Cuenta de dónde viene o quién te lo dio.",
+        "Explica por qué lo guardas."
+      ],
+      "useful": [
+        {"text": "Je garde… parce que…", "translation": "Guardo… porque…"},
+        {"text": "Quand j'étais enfant, …", "translation": "En mi infancia…"},
+        {"text": "Un jour, il m'a donné…", "translation": "Un día me dio…"},
+        {"text": "Je ne vais jamais jeter…", "translation": "Nunca voy a tirar…"}
+      ],
+      "model": "Chez moi, je garde une vieille radio. Elle est petite, verte et très lourde. Quand j'étais enfant, mon grand-père écoutait le football dans son jardin et il discutait avec le commentateur. Un jour, il m'a donné cette radio avec un grand sourire. Aujourd'hui, elle marche mal et elle trouve une seule station, qui passe de l'opéra. Je n'aime pas beaucoup l'opéra, mais je pense à mon grand-père et je chante. Je ne vais jamais jeter cette radio !",
+      "checklist": [
+        "¿Has descrito el objeto?",
+        "¿Has contado de dónde viene?",
+        "¿Has explicado por qué lo guardas?",
+        "¿Has usado el *imparfait* para las costumbres de antes (*il écoutait*) y el *passé composé* para un momento concreto (*il m'a donné*)?"
+      ]
+    }
+  ]
+}

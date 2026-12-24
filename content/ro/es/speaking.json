@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "ro-s01",
+      "level": "A1",
+      "topic": "family",
+      "title": "Una persona que me gusta",
+      "can": "Puedo hablar de una persona importante para mí.",
+      "task": "En una charla de intercambio te preguntan por tu gente. Habla de una persona que te gusta mucho.",
+      "points": [
+        "Di quién es y qué edad tiene.",
+        "Cuenta dónde vive y cómo es.",
+        "Explica qué soléis hacer cuando os veis."
+      ],
+      "useful": [
+        {"text": "Vorbesc despre…", "translation": "Hablo de…"},
+        {"text": "Locuiește la țară.", "translation": "Vive en el campo."},
+        {"text": "Îmi place de el pentru că…", "translation": "Me gusta (él) porque…"},
+        {"text": "Duminica jucăm…", "translation": "Los domingos jugamos a…"}
+      ],
+      "model": "Vorbesc despre unchiul meu, Sandu. Are șaizeci de ani și locuiește la țară, lângă Sibiu. Are o grădină mare și un câine leneș. Îmi place de el pentru că este foarte vesel. Duminica jucăm șah împreună. El pierde mereu, dar spune că eu am noroc!",
+      "checklist": [
+        "¿Has dicho quién es y dónde vive?",
+        "¿Has explicado cómo es?",
+        "¿Has contado algo que hacéis en compañía?",
+        "¿Has cambiado el verbo según la persona (*eu am*, *el are*)?"
+      ]
+    },
+    {
+      "id": "ro-s02",
+      "level": "A1",
+      "topic": "food",
+      "title": "Mi comida favorita",
+      "can": "Puedo decir qué me gusta comer y cuándo.",
+      "task": "Te invitan a cenar en una casa rumana y quieren acertar con el menú. Habla de tu comida favorita.",
+      "points": [
+        "Di cuál es tu comida favorita y qué lleva.",
+        "Cuenta cuándo la comes y qué bebes con ella.",
+        "Di algo que no te gusta."
+      ],
+      "useful": [
+        {"text": "Mâncarea mea preferată este…", "translation": "Mi comida favorita es…"},
+        {"text": "De obicei beau…", "translation": "Normalmente bebo…"},
+        {"text": "Este simplă și foarte bună.", "translation": "Es sencilla y está muy buena."},
+        {"text": "Nu-mi place…", "translation": "No me gusta…"}
+      ],
+      "model": "Mâncarea mea preferată este mămăliga cu brânză și smântână. O mănânc iarna, seara, când este frig afară. Este simplă și foarte bună. În farfuria mea este multă brânză și puțină mămăligă! De obicei beau apă sau un pahar de lapte. Nu-mi place ceapa, dar îmi plac toate supele.",
+      "checklist": [
+        "¿Has dicho qué lleva tu comida favorita?",
+        "¿Has contado cuándo la comes?",
+        "¿Has nombrado algo que no te gusta?",
+        "¿Has usado *îmi place* con una cosa y *îmi plac* con varias?"
+      ]
+    },
+    {
+      "id": "ro-s03",
+      "level": "A1",
+      "topic": "city",
+      "title": "Mi calle",
+      "can": "Puedo describir mi calle o mi barrio con frases sencillas.",
+      "task": "Alguien de Rumanía quiere imaginar el lugar donde vives. Habla de tu calle o de tu barrio.",
+      "points": [
+        "Di cómo es y dónde está.",
+        "Cuenta qué hay allí.",
+        "Di qué te gusta y qué falta."
+      ],
+      "useful": [
+        {"text": "Strada mea este…", "translation": "Mi calle es…"},
+        {"text": "aproape de centru", "translation": "cerca del centro"},
+        {"text": "Pe stradă sunt…", "translation": "En la calle hay…"},
+        {"text": "Din păcate, nu avem…", "translation": "Por desgracia, no tenemos…"}
+      ],
+      "model": "Strada mea este mică și liniștită, aproape de centru. Pe stradă sunt o brutărie, o farmacie și trei copaci bătrâni. Îmi place mult dimineața, pentru că miroase a pâine caldă. Din păcate, nu avem cinema. Dar vecinul meu are un papagal. Papagalul stă la fereastră și salută pe toată lumea!",
+      "checklist": [
+        "¿Has dicho cómo es tu calle o tu barrio?",
+        "¿Has nombrado al menos dos cosas que hay allí?",
+        "¿Has dicho qué te gusta y qué falta?",
+        "¿Has usado *este* con una cosa y *sunt* con varias?"
+      ]
+    },
+    {
+      "id": "ro-s04",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Algo gracioso que me pasó",
+      "can": "Puedo contar una anécdota divertida.",
+      "task": "Durante una cena, cada persona cuenta una anécdota. Cuenta algo gracioso que te pasó.",
+      "points": [
+        "Di cuándo y dónde pasó.",
+        "Cuenta qué ocurrió, paso a paso.",
+        "Explica cómo terminó."
+      ],
+      "useful": [
+        {"text": "Săptămâna trecută am fost la…", "translation": "La semana pasada estuve en…"},
+        {"text": "Mă grăbeam.", "translation": "Tenía prisa."},
+        {"text": "Mai întâi… apoi…", "translation": "Primero… después…"},
+        {"text": "Până la urmă…", "translation": "Al final…"}
+      ],
+      "model": "Săptămâna trecută am fost la supermarket. Aveam o listă lungă și mă grăbeam. La casă am găsit în cărucior mâncare pentru pisici și o pălărie verde. Dar eu nu am pisică! Era căruciorul altcuiva. Apoi a venit un domn foarte serios, cu lista mea în mână. Mai întâi m-a privit fără să spună nimic, apoi a început să râdă. Până la urmă am băut o cafea împreună. Pălăria verde îi stătea foarte bine!",
+      "checklist": [
+        "¿Has dicho cuándo y dónde pasó?",
+        "¿Se entiende qué tuvo de gracioso?",
+        "¿Has contado cómo terminó?",
+        "¿Has formado el pasado con el auxiliar y el participio (*am fost*, *a venit*)?"
+      ]
+    },
+    {
+      "id": "ro-s05",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Mis próximas vacaciones",
+      "can": "Puedo hablar de mis planes para las vacaciones o un día libre.",
+      "task": "Una persona que conoces busca ideas para sus vacaciones. Cuéntale tu plan para las próximas vacaciones o para un día libre.",
+      "points": [
+        "Di adónde vas a ir y con quién.",
+        "Cuenta qué quieres hacer allí.",
+        "Explica qué harás si llueve o qué tienes que preparar."
+      ],
+      "useful": [
+        {"text": "În vacanță o să merg în…", "translation": "En vacaciones voy a ir a…"},
+        {"text": "Vreau să văd…", "translation": "Quiero ver…"},
+        {"text": "Dacă plouă, o să…", "translation": "Si llueve, voy a…"},
+        {"text": "Trebuie să cumpăr…", "translation": "Tengo que comprar…"}
+      ],
+      "model": "În vacanță o să merg în Delta Dunării cu sora mea. O să luăm trenul până la Tulcea și apoi o barcă. Vreau să văd păsări și să mănânc pește proaspăt. Sora mea vrea să doarmă în cort, dar eu prefer o pensiune cu un pat bun. Dacă plouă, o să jucăm cărți și o să bem ceai. Trebuie să cumpăr și o cremă contra țânțarilor. Sigur o să vedem mai mulți țânțari decât păsări!",
+      "checklist": [
+        "¿Has dicho adónde vas y con quién?",
+        "¿Has contado al menos dos cosas que quieres hacer?",
+        "¿Has explicado qué harás si llueve o qué tienes que preparar?",
+        "¿Has hablado del futuro con *o să* y el verbo conjugado (*o să merg*)?"
+      ]
+    },
+    {
+      "id": "ro-s06",
+      "level": "A2",
+      "topic": "home",
+      "title": "Un objeto que nunca tiraría",
+      "can": "Puedo describir un objeto y explicar por qué es importante para mí.",
+      "task": "Estás haciendo limpieza en casa y hay algo que seguro que se queda. Habla de un objeto que nunca tirarías.",
+      "points": [
+        "Di qué es y cómo es.",
+        "Cuenta de dónde viene o quién te lo dio.",
+        "Explica por qué lo guardas."
+      ],
+      "useful": [
+        {"text": "Nu o să arunc niciodată…", "translation": "Nunca voy a tirar…"},
+        {"text": "Mi l-a dat bunicul.", "translation": "Me lo dio mi abuelo."},
+        {"text": "când aveam zece ani", "translation": "cuando tenía diez años"},
+        {"text": "Mă gândesc la…", "translation": "Pienso en…"}
+      ],
+      "model": "Nu o să arunc niciodată radioul vechi din bucătărie. Este mic, galben și are un buton rupt. Mi l-a dat bunicul, când aveam zece ani. El îl asculta în fiecare dimineață și cânta mai tare decât radioul. Astăzi radioul merge doar când vrea. Uneori pornește singur noaptea și mă trezește! Prietenii îmi spun să cumpăr unul nou, dar eu nu vreau. Când îl aud, zâmbesc și mă gândesc la bunicul.",
+      "checklist": [
+        "¿Has descrito el objeto con dos o tres detalles?",
+        "¿Has contado de dónde viene?",
+        "¿Has explicado por qué lo guardas?",
+        "¿Has usado *îl* o *o* para no repetir el nombre del objeto?"
+      ]
+    }
+  ]
+}
