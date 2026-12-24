@@ -1,6 +1,6 @@
-# Language Cards
+# Language App
 
-A free web app to learn languages with flashcards, on desktop and mobile.
+A free web app to learn languages on desktop and mobile. Flashcards are the first feature.
 No accounts, no paid services, no gamification.
 
 The first course is German for Spanish speakers (level B1-B2). More languages will follow.
