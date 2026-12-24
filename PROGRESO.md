@@ -2,16 +2,16 @@
 
 ## Estado
 
-Etapa 0 (base) terminada.
+Etapa 1 (tarjetas) terminada y revisada en el PC. Falta probarla en el móvil.
 
 ## Siguiente paso
 
-Con el visto bueno, empezar la etapa 1: 20 tarjetas que se giran, en el navegador del PC.
+Etapa 2: publicar en GitHub Pages y probar en el iPhone.
 
 ## Etapas
 
 - [x] 0. Base: Git y registro de progreso
-- [ ] 1. Tarjetas: 20 frases que se giran
+- [x] 1. Tarjetas: 20 frases que se giran
 - [ ] 2. Publicación en GitHub Pages
 - [ ] 3. Audio con la voz del navegador
 - [ ] 4. Repaso espaciado y progreso guardado
@@ -37,3 +37,12 @@ El segundo idioma vendrá después de la etapa 7.
 | Progreso en cada dispositivo, con copia manual | Evita cuentas y servidores |
 | Importar una copia sustituye el progreso, no lo mezcla | Comportamiento sencillo y previsible |
 | Publicar antes de añadir el audio | El audio y la instalación deben probarse en un iPhone real |
+| Contenido en JSON (`contenido/de.json`) | Solo guarda datos y es fácil de leer y ampliar |
+| Cada tarjeta tiene un identificador fijo (`de-001`) que no se cambia ni se reutiliza | El progreso guardado dependerá de él |
+| Artículos y plurales contrastados con el Wikcionario alemán | Evitar enseñar un género equivocado |
+
+## Abrir la app en el PC
+
+Desde la carpeta del proyecto, ejecutar `python -m http.server 8000 --bind 127.0.0.1`
+y abrir <http://localhost:8000>. No funciona con doble clic en `index.html`: el navegador
+no permite leer así el archivo de contenido.

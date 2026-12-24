@@ -1,0 +1,150 @@
+{
+  "idioma": "de",
+  "nombre": "Alemán",
+  "tarjetas": [
+    {
+      "id": "de-001",
+      "tema": "Vida diaria",
+      "es": "Quisiera pedir cita para la semana que viene.",
+      "frase": "Ich möchte gern einen Termin für nächste Woche vereinbaren.",
+      "palabra": { "articulo": "der", "texto": "Termin", "plural": "die Termine", "es": "la cita" }
+    },
+    {
+      "id": "de-002",
+      "tema": "Vida diaria",
+      "es": "La calefacción no funciona desde ayer.",
+      "frase": "Die Heizung funktioniert seit gestern nicht.",
+      "palabra": { "articulo": "die", "texto": "Heizung", "plural": "die Heizungen", "es": "la calefacción" }
+    },
+    {
+      "id": "de-003",
+      "tema": "Vida diaria",
+      "es": "¿Hasta cuándo puedo entregar el formulario?",
+      "frase": "Bis wann kann ich das Formular abgeben?",
+      "palabra": { "articulo": "das", "texto": "Formular", "plural": "die Formulare", "es": "el formulario" }
+    },
+    {
+      "id": "de-004",
+      "tema": "Vida diaria",
+      "es": "Los gastos adicionales están incluidos en el alquiler.",
+      "frase": "Die Nebenkosten sind in der Miete enthalten.",
+      "palabra": { "articulo": "die", "texto": "Miete", "plural": "die Mieten", "es": "el alquiler" }
+    },
+    {
+      "id": "de-005",
+      "tema": "Vida diaria",
+      "es": "Me gustaría cambiar esta chaqueta, pero he perdido el tique.",
+      "frase": "Ich würde diese Jacke gern umtauschen, aber ich habe den Kassenbon verloren.",
+      "palabra": { "articulo": "der", "texto": "Kassenbon", "plural": "die Kassenbons", "es": "el tique de compra" },
+      "nota": "En Suiza es habitual «die Quittung»."
+    },
+    {
+      "id": "de-006",
+      "tema": "Vida diaria",
+      "es": "Debido a una avería, el tren lleva media hora de retraso.",
+      "frase": "Wegen einer Störung hat der Zug eine halbe Stunde Verspätung.",
+      "palabra": { "articulo": "die", "texto": "Verspätung", "plural": "die Verspätungen", "es": "el retraso" }
+    },
+    {
+      "id": "de-007",
+      "tema": "Vida diaria",
+      "es": "¿Necesito receta para este medicamento?",
+      "frase": "Brauche ich für dieses Medikament ein Rezept?",
+      "palabra": { "articulo": "das", "texto": "Rezept", "plural": "die Rezepte", "es": "la receta" },
+      "nota": "Como en español, sirve para la receta médica y la de cocina."
+    },
+    {
+      "id": "de-008",
+      "tema": "Vida diaria",
+      "es": "Si hace buen tiempo, el fin de semana iremos a la montaña.",
+      "frase": "Wenn das Wetter schön ist, fahren wir am Wochenende in die Berge.",
+      "palabra": { "articulo": "das", "texto": "Wochenende", "plural": "die Wochenenden", "es": "el fin de semana" }
+    },
+    {
+      "id": "de-009",
+      "tema": "Vida diaria",
+      "es": "La calle está cortada por obras.",
+      "frase": "Die Straße ist wegen Bauarbeiten gesperrt.",
+      "palabra": { "articulo": "die", "texto": "Straße", "plural": "die Straßen", "es": "la calle" },
+      "nota": "En Suiza se escribe «Strasse», porque allí no se usa la ß."
+    },
+    {
+      "id": "de-010",
+      "tema": "Oficina",
+      "es": "¿Podríamos aplazar la reunión al jueves?",
+      "frase": "Könnten wir die Besprechung auf Donnerstag verschieben?",
+      "palabra": { "articulo": "die", "texto": "Besprechung", "plural": "die Besprechungen", "es": "la reunión" }
+    },
+    {
+      "id": "de-011",
+      "tema": "Oficina",
+      "es": "En el archivo adjunto encontrará el informe actual.",
+      "frase": "Im Anhang finden Sie den aktuellen Bericht.",
+      "palabra": { "articulo": "der", "texto": "Bericht", "plural": "die Berichte", "es": "el informe" }
+    },
+    {
+      "id": "de-012",
+      "tema": "Oficina",
+      "es": "El plazo vence a finales de mes.",
+      "frase": "Die Frist läuft Ende des Monats ab.",
+      "palabra": { "articulo": "die", "texto": "Frist", "plural": "die Fristen", "es": "el plazo" }
+    },
+    {
+      "id": "de-013",
+      "tema": "Oficina",
+      "es": "Le devolveré la llamada en cuanto tenga una respuesta.",
+      "frase": "Ich rufe Sie zurück, sobald ich eine Antwort habe.",
+      "palabra": { "articulo": "die", "texto": "Antwort", "plural": "die Antworten", "es": "la respuesta" }
+    },
+    {
+      "id": "de-014",
+      "tema": "Oficina",
+      "es": "La semana que viene estoy de vacaciones; me sustituye mi compañera.",
+      "frase": "Nächste Woche bin ich im Urlaub; meine Kollegin vertritt mich.",
+      "palabra": { "articulo": "der", "texto": "Urlaub", "plural": "die Urlaube", "es": "las vacaciones" },
+      "nota": "En Suiza se dice «die Ferien», siempre en plural."
+    },
+    {
+      "id": "de-015",
+      "tema": "Oficina",
+      "es": "Antes de tomar una decisión, deberíamos comparar las ofertas.",
+      "frase": "Bevor wir eine Entscheidung treffen, sollten wir die Angebote vergleichen.",
+      "palabra": { "articulo": "die", "texto": "Entscheidung", "plural": "die Entscheidungen", "es": "la decisión" }
+    },
+    {
+      "id": "de-016",
+      "tema": "Ingeniería e informática",
+      "es": "El error solo aparece cuando muchas personas acceden al mismo tiempo.",
+      "frase": "Der Fehler tritt nur auf, wenn viele Personen gleichzeitig zugreifen.",
+      "palabra": { "articulo": "der", "texto": "Fehler", "plural": "die Fehler", "es": "el error" }
+    },
+    {
+      "id": "de-017",
+      "tema": "Ingeniería e informática",
+      "es": "Tenemos que probar la nueva versión antes de publicarla.",
+      "frase": "Wir müssen die neue Version testen, bevor wir sie veröffentlichen.",
+      "palabra": { "articulo": "die", "texto": "Version", "plural": "die Versionen", "es": "la versión" }
+    },
+    {
+      "id": "de-018",
+      "tema": "Ingeniería e informática",
+      "es": "El archivo no se puede abrir.",
+      "frase": "Die Datei lässt sich nicht öffnen.",
+      "palabra": { "articulo": "die", "texto": "Datei", "plural": "die Dateien", "es": "el archivo" }
+    },
+    {
+      "id": "de-019",
+      "tema": "Ingeniería e informática",
+      "es": "El sensor mide la temperatura cada diez segundos.",
+      "frase": "Der Sensor misst die Temperatur alle zehn Sekunden.",
+      "palabra": { "articulo": "der", "texto": "Sensor", "plural": "die Sensoren", "es": "el sensor" }
+    },
+    {
+      "id": "de-020",
+      "tema": "Ingeniería e informática",
+      "es": "El componente debe cumplir todos los requisitos.",
+      "frase": "Das Bauteil muss alle Anforderungen erfüllen.",
+      "palabra": { "articulo": "das", "texto": "Bauteil", "plural": "die Bauteile", "es": "el componente" }
+    }
+  ]
+}
