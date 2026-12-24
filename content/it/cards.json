@@ -126,6 +126,7 @@
       "verb": { "infinitive": "mangiare", "present": "mangia", "used": "mangiamo" },
       "translations": { "es": { "sentence": "Los viernes comemos siempre pizza.", "verb": "comer" } }
     },
+    {"id": "it-262", "level": "A1", "topic": "food", "sentence": "Questa torta è molto buona, ne voglio ancora.", "word": {"base": "buono", "comparative": "migliore", "opposite": "cattivo", "used": "buona"}, "translations": {"es": {"sentence": "Esta tarta está muy buena, quiero más.", "word": "buena, rica", "note": "Delante de muchos nombres masculinos se acorta: «un buon caffè»."}}},
     {
       "id": "it-012",
       "level": "A1",
@@ -142,6 +143,7 @@
       "verb": { "infinitive": "vivere", "present": "vive", "used": "vivono" },
       "translations": { "es": { "sentence": "Mis abuelos viven en el campo.", "verb": "vivir" } }
     },
+    {"id": "it-261", "level": "A1", "topic": "family", "sentence": "Mia sorella è ancora piccola: ha solo tre anni.", "word": {"base": "piccolo", "opposite": "grande", "used": "piccola"}, "translations": {"es": {"sentence": "Mi hermana todavía es pequeña: solo tiene tres años.", "word": "pequeña"}}},
     {
       "id": "it-013",
       "level": "A1",
@@ -174,6 +176,7 @@
       "verb": { "infinitive": "andare", "with": "a / in", "present": "va", "used": "andiamo" },
       "translations": { "es": { "sentence": "Mañana vamos al centro a pie.", "verb": "ir" } }
     },
+    {"id": "it-265", "level": "A1", "topic": "city", "sentence": "La farmacia è vicino alla stazione, a due minuti.", "word": {"base": "vicino", "opposite": "lontano", "used": "vicino", "also": ["vicina"]}, "translations": {"es": {"sentence": "La farmacia está cerca de la estación, a dos minutos.", "word": "cerca", "note": "Con un lugar se usa «vicino a»: «vicino alla stazione»."}}},
     {
       "id": "it-015",
       "level": "A1",
@@ -198,6 +201,7 @@
       "verb": { "infinitive": "dormire", "present": "dorme", "used": "dorme" },
       "translations": { "es": { "sentence": "El gato duerme en el sofá todo el día.", "verb": "dormir" } }
     },
+    {"id": "it-263", "level": "A1", "topic": "home", "sentence": "La cucina è grande: la domenica mangiamo qui in dodici.", "word": {"base": "grande", "opposite": "piccolo", "used": "grande"}, "translations": {"es": {"sentence": "La cocina es grande: los domingos comemos aquí doce personas.", "word": "grande", "note": "Igual en masculino y femenino; en plural, «grandi»."}}},
     {
       "id": "it-017",
       "level": "A1",
@@ -284,6 +288,7 @@
       "verb": { "infinitive": "avere", "present": "ha", "used": "ha" },
       "translations": { "es": { "sentence": "El niño tiene miedo a la oscuridad.", "verb": "tener" } }
     },
+    {"id": "it-274", "level": "A1", "topic": "feelings", "sentence": "Il cane è felice quando torniamo a casa.", "word": {"base": "felice", "opposite": "triste", "used": "felice"}, "translations": {"es": {"sentence": "El perro está feliz cuando volvemos a casa.", "word": "feliz"}}},
     {
       "id": "it-023",
       "level": "A1",
@@ -332,6 +337,7 @@
       "noun": { "article": "la", "singular": "parola", "plural": "le parole", "gender": "f" },
       "translations": { "es": { "sentence": "¿Cómo se dice esta palabra en italiano?", "noun": "la palabra" } }
     },
+    {"id": "it-269", "level": "A1", "topic": "conversation", "sentence": "Forse Anna viene domani, ma non è sicura.", "word": {"base": "forse", "used": "Forse"}, "translations": {"es": {"sentence": "Quizás Anna venga mañana, pero no está segura.", "word": "quizás", "note": "Va con indicativo: «forse viene»."}}},
     {
       "id": "it-202",
       "level": "A1",
@@ -348,6 +354,7 @@
       "noun": { "article": "il", "singular": "medico", "plural": "i medici", "gender": "m" },
       "translations": { "es": { "sentence": "Tengo que ir al médico.", "noun": "el médico" } }
     },
+    {"id": "it-266", "level": "A1", "topic": "health", "sentence": "Marco è stanco perché lavora anche di notte.", "word": {"base": "stanco", "opposite": "riposato", "used": "stanco"}, "translations": {"es": {"sentence": "Marco está cansado porque también trabaja de noche.", "word": "cansado", "note": "En plural lleva h: «stanchi», «stanche»."}}},
     {
       "id": "it-228",
       "level": "A1",
@@ -386,6 +393,7 @@
         }
       }
     },
+    {"id": "it-264", "level": "A1", "topic": "shopping", "sentence": "Duecento euro per una maglietta? È troppo cara!", "word": {"base": "caro", "opposite": "economico", "used": "cara", "also": ["costosa"]}, "translations": {"es": {"sentence": "¿Doscientos euros por una camiseta? ¡Es demasiado cara!", "word": "cara"}}},
     {
       "id": "it-227",
       "level": "A1",
@@ -426,6 +434,7 @@
       "noun": { "article": "il", "singular": "gelato", "plural": "i gelati", "gender": "m" },
       "translations": { "es": { "sentence": "¿Qué helado pides?", "noun": "el helado" } }
     },
+    {"id": "it-281", "level": "A1", "topic": "food", "sentence": "Attenzione, la minestra è ancora calda: aspetta un momento!", "word": {"base": "caldo", "opposite": "freddo", "used": "calda"}, "translations": {"es": {"sentence": "Cuidado, la sopa todavía está caliente: ¡espera un momento!", "word": "caliente", "note": "Falso amigo: el caldo que se bebe es «brodo»."}}},
     {
       "id": "it-034",
       "level": "A1",
@@ -434,6 +443,7 @@
       "noun": { "article": "lo", "singular": "studente", "plural": "gli studenti", "gender": "m" },
       "translations": { "es": { "sentence": "El estudiante hace los deberes.", "noun": "el estudiante" } }
     },
+    {"id": "it-268", "level": "A1", "topic": "education", "sentence": "Questo esercizio è difficile: nessuno trova la risposta.", "word": {"base": "difficile", "opposite": "facile", "used": "difficile"}, "translations": {"es": {"sentence": "Este ejercicio es difícil: nadie encuentra la respuesta.", "word": "difícil"}}},
     {
       "id": "it-212",
       "level": "A1",
@@ -458,6 +468,7 @@
       "verb": { "infinitive": "conoscere", "present": "conosce", "used": "conosci" },
       "translations": { "es": { "sentence": "¿Tú ya conoces a mi amiga Lucia?", "verb": "conocer" } }
     },
+    {"id": "it-267", "level": "A1", "topic": "relationships", "sentence": "La nuova vicina è simpatica e ci porta sempre biscotti.", "word": {"base": "simpatico", "opposite": "antipatico", "used": "simpatica"}, "translations": {"es": {"sentence": "La nueva vecina es simpática y siempre nos trae galletas.", "word": "simpática", "note": "Plural: «simpatici», «simpatiche»."}}},
     {
       "id": "it-036",
       "level": "A1",
@@ -466,6 +477,7 @@
       "noun": { "article": "la", "singular": "cucina", "plural": "le cucine", "gender": "f" },
       "translations": { "es": { "sentence": "La cocina es pequeña pero luminosa.", "noun": "la cocina" } }
     },
+    {"id": "it-280", "level": "A1", "topic": "home", "sentence": "Il bagno è pulito, ma la cucina è un disastro.", "word": {"base": "pulito", "opposite": "sporco", "used": "pulito"}, "translations": {"es": {"sentence": "El baño está limpio, pero la cocina es un desastre.", "word": "limpio"}}},
     {
       "id": "it-223",
       "level": "A1",
@@ -482,6 +494,7 @@
       "noun": { "article": "la", "singular": "valigia", "plural": "le valigie", "gender": "f" },
       "translations": { "es": { "sentence": "La maleta pesa demasiado.", "noun": "la maleta" } }
     },
+    {"id": "it-270", "level": "A1", "topic": "travel", "sentence": "La valigia è pesante: dentro ci sono dieci libri.", "word": {"base": "pesante", "opposite": "leggero", "used": "pesante"}, "translations": {"es": {"sentence": "La maleta es pesada: dentro hay diez libros.", "word": "pesada"}}},
     {
       "id": "it-230",
       "level": "A1",
@@ -498,6 +511,7 @@
       "noun": { "article": "la", "singular": "passeggiata", "plural": "le passeggiate", "gender": "f" },
       "translations": { "es": { "sentence": "Doy un paseo después de cenar.", "noun": "el paseo" } }
     },
+    {"id": "it-279", "level": "A1", "topic": "leisure", "sentence": "A carte vince sempre mio nonno, io mai.", "word": {"base": "sempre", "opposite": "mai", "used": "sempre"}, "translations": {"es": {"sentence": "A las cartas siempre gana mi abuelo, yo nunca.", "word": "siempre", "note": "Suele ir justo detrás del verbo."}}},
     {
       "id": "it-211",
       "level": "A1",
@@ -522,6 +536,7 @@
       "verb": { "infinitive": "funzionare", "present": "funziona", "used": "funziona" },
       "translations": { "es": { "sentence": "Esta impresora no funciona nunca.", "verb": "funcionar" } }
     },
+    {"id": "it-276", "level": "A1", "topic": "technology", "sentence": "Il telefono è nuovo, ma la batteria dura due ore.", "word": {"base": "nuovo", "opposite": "vecchio", "used": "nuovo"}, "translations": {"es": {"sentence": "El teléfono es nuevo, pero la batería dura dos horas.", "word": "nuevo"}}},
     {
       "id": "it-040",
       "level": "A1",
@@ -530,6 +545,7 @@
       "noun": { "article": "il", "singular": "gatto", "plural": "i gatti", "gender": "m" },
       "translations": { "es": { "sentence": "El gato duerme en la silla.", "noun": "el gato" } }
     },
+    {"id": "it-272", "level": "A1", "topic": "nature", "sentence": "Questo albero è alto come una casa di tre piani.", "word": {"base": "alto", "opposite": "basso", "used": "alto"}, "translations": {"es": {"sentence": "Este árbol es tan alto como una casa de tres pisos.", "word": "alto"}}},
     {
       "id": "it-225",
       "level": "A1",
@@ -570,6 +586,7 @@
       "noun": { "article": "la", "singular": "farmacia", "plural": "le farmacie", "gender": "f" },
       "translations": { "es": { "sentence": "La farmacia está cerca de la iglesia.", "noun": "la farmacia" } }
     },
+    {"id": "it-282", "level": "A1", "topic": "city", "sentence": "Siamo qui in piazza, vicino alla fontana: ci vedi?", "word": {"base": "qui", "opposite": "lì", "used": "qui", "also": ["qua"]}, "translations": {"es": {"sentence": "Estamos aquí en la plaza, cerca de la fuente: ¿nos ves?", "word": "aquí", "note": "Se escribe sin tilde."}}},
     {
       "id": "it-045",
       "level": "A1",
@@ -586,6 +603,7 @@
       "verb": { "infinitive": "guardare", "present": "guarda", "used": "guardiamo" },
       "translations": { "es": { "sentence": "Esta noche vemos una película italiana antigua.", "verb": "ver, mirar" } }
     },
+    {"id": "it-273", "level": "A1", "topic": "culture", "sentence": "Il museo è interessante: ci torno domenica con mio fratello.", "word": {"base": "interessante", "opposite": "noioso", "used": "interessante"}, "translations": {"es": {"sentence": "El museo es interesante: vuelvo el domingo con mi hermano.", "word": "interesante", "note": "Se escribe con doble s."}}},
     {
       "id": "it-046",
       "level": "A1",
@@ -626,6 +644,7 @@
       "verb": { "infinitive": "giocare", "with": "a", "present": "gioca", "used": "giochiamo" },
       "translations": { "es": { "sentence": "Los sábados jugamos al fútbol en el parque.", "verb": "jugar" } }
     },
+    {"id": "it-271", "level": "A1", "topic": "sport", "sentence": "Giulia è molto veloce e vince quasi ogni gara.", "word": {"base": "veloce", "opposite": "lento", "used": "veloce"}, "translations": {"es": {"sentence": "Giulia es muy rápida y gana casi todas las carreras.", "word": "rápida", "note": "Igual en masculino y femenino; en plural, «veloci»."}}},
     {
       "id": "it-049",
       "level": "A1",
@@ -666,6 +685,7 @@
       "noun": { "article": "la", "singular": "lezione", "plural": "le lezioni", "gender": "f" },
       "translations": { "es": { "sentence": "La clase empieza dentro de cinco minutos.", "noun": "la clase" } }
     },
+    {"id": "it-285", "level": "A1", "topic": "education", "sentence": "Paolo e Sara studiano insieme: lui legge, lei scrive.", "word": {"base": "insieme", "used": "insieme"}, "translations": {"es": {"sentence": "Paolo y Sara estudian juntos: él lee, ella escribe.", "word": "juntos", "note": "No cambia nunca: ni femenino ni plural."}}},
     {
       "id": "it-053",
       "level": "A1",
@@ -698,6 +718,7 @@
       "noun": { "article": "il", "singular": "modulo", "plural": "i moduli", "gender": "m" },
       "translations": { "es": { "sentence": "Tengo que rellenar este formulario.", "noun": "el formulario" } }
     },
+    {"id": "it-277", "level": "A1", "topic": "paperwork", "sentence": "Questa lettera è importante: la metto subito nel cassetto.", "word": {"base": "importante", "used": "importante"}, "translations": {"es": {"sentence": "Esta carta es importante: la meto enseguida en el cajón.", "word": "importante"}}},
     {
       "id": "it-056",
       "level": "A1",
@@ -728,6 +749,7 @@
       "noun": { "article": "la", "singular": "chitarra", "plural": "le chitarre", "gender": "f" },
       "translations": { "es": { "sentence": "Los sábados toco la guitarra.", "noun": "la guitarra" } }
     },
+    {"id": "it-283", "level": "A1", "topic": "leisure", "sentence": "Che bella canzone! La ascolto dieci volte al giorno.", "word": {"base": "bello", "opposite": "brutto", "used": "bella"}, "translations": {"es": {"sentence": "¡Qué canción tan bonita! La escucho diez veces al día.", "word": "bonita", "note": "Delante del nombre cambia: «un bel film», «un bell'albero»."}}},
     {
       "id": "it-059",
       "level": "A1",
@@ -744,6 +766,7 @@
       "noun": { "article": "il", "singular": "dente", "plural": "i denti", "gender": "m" },
       "translations": { "es": { "sentence": "Me duele un diente.", "noun": "el diente" } }
     },
+    {"id": "it-284", "level": "A1", "topic": "health", "sentence": "Mio nonno dorme male perché il letto è troppo corto.", "word": {"base": "male", "comparative": "peggio", "opposite": "bene", "used": "male"}, "translations": {"es": {"sentence": "Mi abuelo duerme mal porque la cama es demasiado corta.", "word": "mal"}}},
     {
       "id": "it-061",
       "level": "A1",
@@ -784,6 +807,7 @@
       "noun": { "article": "la", "singular": "riunione", "plural": "le riunioni", "gender": "f" },
       "translations": { "es": { "sentence": "La reunión termina a las once.", "noun": "la reunión" } }
     },
+    {"id": "it-278", "level": "A1", "topic": "work", "sentence": "Luca comincia a lavorare presto, alle sei di mattina.", "word": {"base": "presto", "opposite": "tardi", "used": "presto"}, "translations": {"es": {"sentence": "Luca empieza a trabajar temprano, a las seis de la mañana.", "word": "temprano", "note": "«Presto» también significa «pronto»: «a presto!»."}}},
     {
       "id": "it-210",
       "level": "A1",
@@ -1100,6 +1124,7 @@
       "noun": { "article": "il", "singular": "sindaco", "plural": "i sindaci", "gender": "m" },
       "translations": { "es": { "sentence": "El alcalde también va en bicicleta.", "noun": "el alcalde" } }
     },
+    {"id": "it-275", "level": "A1", "topic": "society", "sentence": "Il nuovo sindaco è giovane: ha solo ventisei anni.", "word": {"base": "giovane", "opposite": "anziano", "used": "giovane"}, "translations": {"es": {"sentence": "El nuevo alcalde es joven: solo tiene veintiséis años.", "word": "joven"}}},
     {
       "id": "it-218",
       "level": "A1",
@@ -1302,6 +1327,7 @@
       "verb": { "infinitive": "bruciare", "present": "brucia", "perfect": "ha bruciato", "used": "bruciato" },
       "translations": { "es": { "sentence": "El abuelo ha quemado otra vez la tarta.", "verb": "quemar" } }
     },
+    {"id": "it-287", "level": "A2", "topic": "food", "sentence": "La pasta era troppo salata e abbiamo bevuto molta acqua.", "word": {"base": "salato", "opposite": "insipido", "used": "salata"}, "translations": {"es": {"sentence": "La pasta estaba demasiado salada y bebimos mucha agua.", "word": "salada"}}},
     {
       "id": "it-121",
       "level": "A2",
@@ -1320,6 +1346,7 @@
       "verb": { "infinitive": "perdersi", "present": "si perde", "perfect": "si è perso", "used": "perso", "also": ["perduto"] },
       "translations": { "es": { "sentence": "El turista se perdió cerca del museo.", "verb": "perderse" } }
     },
+    {"id": "it-291", "level": "A2", "topic": "city", "sentence": "L'autobus era così affollato che siamo scesi subito.", "word": {"base": "affollato", "opposite": "vuoto", "used": "affollato"}, "translations": {"es": {"sentence": "El autobús estaba tan abarrotado que nos bajamos enseguida.", "word": "abarrotado"}}},
     {
       "id": "it-122",
       "level": "A2",
@@ -1330,6 +1357,7 @@
         "es": { "sentence": "Me gustaría reservar una habitación con vistas al jardín.", "noun": "la habitación" }
       }
     },
+    {"id": "it-296", "level": "A2", "topic": "travel", "sentence": "Il treno era comodo: ho dormito fino a Napoli.", "word": {"base": "comodo", "opposite": "scomodo", "used": "comodo", "also": ["confortevole"]}, "translations": {"es": {"sentence": "El tren era cómodo: dormí hasta Nápoles.", "word": "cómodo"}}},
     {
       "id": "it-259",
       "level": "A2",
@@ -1360,6 +1388,7 @@
       "verb": { "infinitive": "rompersi", "present": "si rompe", "perfect": "si è rotto", "used": "rotto" },
       "translations": { "es": { "sentence": "Mi primo se ha roto el brazo derecho.", "verb": "romperse" } }
     },
+    {"id": "it-292", "level": "A2", "topic": "health", "sentence": "La frutta è sana, ma il nonno preferisce il gelato.", "word": {"base": "sano", "used": "sana", "also": ["salutare"]}, "translations": {"es": {"sentence": "La fruta es sana, pero el abuelo prefiere el helado.", "word": "sana"}}},
     {
       "id": "it-124",
       "level": "A2",
@@ -1370,6 +1399,7 @@
         "es": { "sentence": "¿Puedes bajar el volumen? El niño se ha dormido.", "noun": "el volumen" }
       }
     },
+    {"id": "it-302", "level": "A2", "topic": "technology", "sentence": "Internet era così lento che ho letto un libro intero.", "word": {"base": "lento", "opposite": "veloce", "used": "lento"}, "translations": {"es": {"sentence": "Internet iba tan lento que leí un libro entero.", "word": "lento"}}},
     {
       "id": "it-249",
       "level": "A2",
@@ -1394,6 +1424,7 @@
       "verb": { "infinitive": "rimanere", "present": "rimane", "perfect": "è rimasto", "used": "rimasto", "also": ["restato"] },
       "translations": { "es": { "sentence": "El sábado pasado Giulio se quedó en casa.", "verb": "quedarse" } }
     },
+    {"id": "it-288", "level": "A2", "topic": "home", "sentence": "I vicini sono rumorosi: ieri hanno cantato fino alle tre.", "word": {"base": "rumoroso", "opposite": "silenzioso", "used": "rumorosi"}, "translations": {"es": {"sentence": "Los vecinos son ruidosos: ayer cantaron hasta las tres.", "word": "ruidosos"}}},
     {
       "id": "it-126",
       "level": "A2",
@@ -1408,6 +1439,7 @@
         }
       }
     },
+    {"id": "it-286", "level": "A2", "topic": "family", "sentence": "Mia madre era orgogliosa di me dopo l'esame.", "word": {"base": "orgoglioso", "with": "di", "used": "orgogliosa"}, "translations": {"es": {"sentence": "Mi madre estaba orgullosa de mí después del examen.", "word": "orgullosa"}}},
     {
       "id": "it-251",
       "level": "A2",
@@ -1424,6 +1456,7 @@
       "noun": { "article": "il", "singular": "bosco", "plural": "i boschi", "gender": "m" },
       "translations": { "es": { "sentence": "En el bosque vimos una zorra con sus crías.", "noun": "el bosque" } }
     },
+    {"id": "it-298", "level": "A2", "topic": "nature", "sentence": "Il sentiero è pericoloso quando c'è molta neve.", "word": {"base": "pericoloso", "opposite": "sicuro", "used": "pericoloso"}, "translations": {"es": {"sentence": "El sendero es peligroso cuando hay mucha nieve.", "word": "peligroso"}}},
     {
       "id": "it-255",
       "level": "A2",
@@ -1450,6 +1483,7 @@
       "verb": { "infinitive": "spendere", "present": "spende", "perfect": "ha speso", "used": "speso" },
       "translations": { "es": { "sentence": "Luca ha gastado demasiado en el supermercado.", "verb": "gastar (dinero)" } }
     },
+    {"id": "it-290", "level": "A2", "topic": "shopping", "sentence": "Questi pantaloni sono troppo stretti: non riesco a sedermi.", "word": {"base": "stretto", "opposite": "largo", "used": "stretti"}, "translations": {"es": {"sentence": "Estos pantalones son demasiado estrechos: no consigo sentarme.", "word": "estrechos"}}},
     {
       "id": "it-129",
       "level": "A2",
@@ -1466,6 +1500,7 @@
       "verb": { "infinitive": "cercare", "with": "di + infinito", "present": "cerca", "perfect": "ha cercato", "used": "cerca" },
       "translations": { "es": { "sentence": "Enrico intenta llegar puntual al trabajo.", "verb": "intentar" } }
     },
+    {"id": "it-304", "level": "A2", "topic": "work", "sentence": "Ho quasi finito: manca solo l'ultima pagina.", "word": {"base": "quasi", "used": "quasi"}, "translations": {"es": {"sentence": "Casi he terminado: solo falta la última página.", "word": "casi", "note": "Va entre el auxiliar y el participio."}}},
     {
       "id": "it-130",
       "level": "A2",
@@ -1482,6 +1517,7 @@
       "verb": { "infinitive": "chiedere", "present": "chiede", "perfect": "ha chiesto", "used": "chiesto" },
       "translations": { "es": { "sentence": "El empleado ha pedido dos fotografías.", "verb": "pedir" } }
     },
+    {"id": "it-303", "level": "A2", "topic": "paperwork", "sentence": "Il certificato è gratuito: non dovete pagare niente.", "word": {"base": "gratuito", "opposite": "a pagamento", "used": "gratuito", "also": ["gratis"]}, "translations": {"es": {"sentence": "El certificado es gratuito: no tenéis que pagar nada.", "word": "gratuito"}}},
     {
       "id": "it-131",
       "level": "A2",
@@ -1490,6 +1526,7 @@
       "noun": { "article": "il", "singular": "romanzo", "plural": "i romanzi", "gender": "m" },
       "translations": { "es": { "sentence": "La novela me ha gustado más que la película.", "noun": "la novela" } }
     },
+    {"id": "it-299", "level": "A2", "topic": "culture", "sentence": "Quell'attore è famoso: tutti gli chiedono una foto.", "word": {"base": "famoso", "opposite": "sconosciuto", "used": "famoso"}, "translations": {"es": {"sentence": "Ese actor es famoso: todos le piden una foto.", "word": "famoso"}}},
     {
       "id": "it-260",
       "level": "A2",
@@ -1506,6 +1543,7 @@
       "noun": { "article": "la", "singular": "palestra", "plural": "le palestre", "gender": "f" },
       "translations": { "es": { "sentence": "Entreno en el gimnasio tres veces por semana.", "noun": "el gimnasio" } }
     },
+    {"id": "it-297", "level": "A2", "topic": "sport", "sentence": "L'altra squadra era più forte e ha vinto cinque a zero.", "word": {"base": "forte", "opposite": "debole", "used": "forte"}, "translations": {"es": {"sentence": "El otro equipo era más fuerte y ganó cinco a cero.", "word": "fuerte"}}},
     {
       "id": "it-243",
       "level": "A2",
@@ -1532,6 +1570,7 @@
       "verb": { "infinitive": "rispondere", "with": "a", "present": "risponde", "perfect": "ha risposto", "used": "risposto" },
       "translations": { "es": { "sentence": "He escrito a Marco, pero no ha respondido.", "verb": "responder" } }
     },
+    {"id": "it-295", "level": "A2", "topic": "conversation", "sentence": "Purtroppo non posso venire: devo portare il gatto dal veterinario.", "word": {"base": "purtroppo", "opposite": "per fortuna", "used": "Purtroppo"}, "translations": {"es": {"sentence": "Por desgracia no puedo ir: tengo que llevar al gato al veterinario.", "word": "por desgracia"}}},
     {
       "id": "it-134",
       "level": "A2",
@@ -1548,6 +1587,7 @@
       "verb": { "infinitive": "piangere", "present": "piange", "perfect": "ha pianto", "used": "pianto" },
       "translations": { "es": { "sentence": "Al final de la película Paolo lloró.", "verb": "llorar" } }
     },
+    {"id": "it-300", "level": "A2", "topic": "feelings", "sentence": "Mia sorella è arrabbiata con me: ho mangiato il suo gelato.", "word": {"base": "arrabbiato", "with": "con", "opposite": "calmo", "used": "arrabbiata"}, "translations": {"es": {"sentence": "Mi hermana está enfadada conmigo: me he comido su helado.", "word": "enfadada"}}},
     {
       "id": "it-135",
       "level": "A2",
@@ -1564,6 +1604,7 @@
       "verb": { "infinitive": "imparare", "with": "a + infinito", "present": "impara", "perfect": "ha imparato", "used": "imparato" },
       "translations": { "es": { "sentence": "Mi abuelo ha aprendido a usar internet.", "verb": "aprender" } }
     },
+    {"id": "it-294", "level": "A2", "topic": "education", "sentence": "A scuola mio fratello era bravo in matematica, io no.", "word": {"base": "bravo", "with": "in", "used": "bravo"}, "translations": {"es": {"sentence": "En el colegio mi hermano era bueno en matemáticas, yo no.", "word": "bueno (en algo)", "note": "Falso amigo: no es «valiente» («coraggioso»). Para quien hace algo bien, «bravo», no «buono»."}}},
     {
       "id": "it-136",
       "level": "A2",
@@ -1582,6 +1623,7 @@
       "verb": { "infinitive": "divertirsi", "present": "si diverte", "perfect": "si è divertito", "used": "diverte" },
       "translations": { "es": { "sentence": "Mi hija se divierte con una caja vacía.", "verb": "divertirse" } }
     },
+    {"id": "it-289", "level": "A2", "topic": "leisure", "sentence": "Il gioco era così divertente che abbiamo perso il treno.", "word": {"base": "divertente", "opposite": "noioso", "used": "divertente"}, "translations": {"es": {"sentence": "El juego era tan divertido que perdimos el tren.", "word": "divertido", "note": "«Divertente» es lo que divierte; «divertito», quien se divierte."}}},
     {
       "id": "it-137",
       "level": "A2",
@@ -1600,6 +1642,7 @@
       "verb": { "infinitive": "scegliere", "present": "sceglie", "perfect": "ha scelto", "used": "scelto" },
       "translations": { "es": { "sentence": "El pueblo ha elegido una nueva alcaldesa.", "verb": "elegir" } }
     },
+    {"id": "it-301", "level": "A2", "topic": "society", "sentence": "Pioveva e una signora gentile mi ha dato il suo ombrello.", "word": {"base": "gentile", "with": "con", "opposite": "scortese", "used": "gentile"}, "translations": {"es": {"sentence": "Llovía y una señora amable me dio su paraguas.", "word": "amable"}}},
     {
       "id": "it-138",
       "level": "A2",
@@ -1622,6 +1665,7 @@
       "verb": { "infinitive": "incontrare", "present": "incontra", "perfect": "ha incontrato", "used": "incontrato" },
       "translations": { "es": { "sentence": "Ayer Sara se encontró con un viejo amigo.", "verb": "encontrarse con" } }
     },
+    {"id": "it-293", "level": "A2", "topic": "relationships", "sentence": "Il gatto è geloso del bambino e lo guarda male.", "word": {"base": "geloso", "with": "di", "used": "geloso"}, "translations": {"es": {"sentence": "El gato está celoso del niño y lo mira mal.", "word": "celoso"}}},
     {
       "id": "it-139",
       "level": "A2",
@@ -1662,6 +1706,7 @@
         "es": { "sentence": "Llegamos al aeropuerto con tres horas de antelación.", "noun": "el aeropuerto" }
       }
     },
+    {"id": "it-307", "level": "A2", "topic": "travel", "sentence": "Siamo partiti senza valigie: erano ancora a casa!", "word": {"base": "senza", "opposite": "con", "used": "senza"}, "translations": {"es": {"sentence": "Nos fuimos sin maletas: ¡todavía estaban en casa!", "word": "sin"}}},
     {
       "id": "it-142",
       "level": "A2",
@@ -1670,6 +1715,7 @@
       "noun": { "article": "il", "singular": "lago", "plural": "i laghi", "gender": "m" },
       "translations": { "es": { "sentence": "En invierno el lago está casi siempre helado.", "noun": "el lago" } }
     },
+    {"id": "it-308", "level": "A2", "topic": "nature", "sentence": "Fuori fa freddo, ma i bambini giocano nella neve.", "word": {"base": "fuori", "opposite": "dentro", "used": "Fuori"}, "translations": {"es": {"sentence": "Fuera hace frío, pero los niños juegan en la nieve.", "word": "fuera"}}},
     {
       "id": "it-143",
       "level": "A2",
@@ -1694,6 +1740,7 @@
       "noun": { "article": "il", "singular": "computer", "plural": "i computer", "gender": "m" },
       "translations": { "es": { "sentence": "Mi ordenador es más viejo que el tuyo.", "noun": "el ordenador" } }
     },
+    {"id": "it-309", "level": "A2", "topic": "technology", "sentence": "Ho appena comprato questo computer e già non funziona.", "word": {"base": "appena", "used": "appena"}, "translations": {"es": {"sentence": "Acabo de comprar este ordenador y ya no funciona.", "word": "acabar de", "note": "«Avere» o «essere» + «appena» + participio = acabar de hacer algo."}}},
     {
       "id": "it-250",
       "level": "A2",
@@ -1722,6 +1769,7 @@
         "es": { "sentence": "Mi mujer aprendió a nadar a los cincuenta años.", "noun": "la mujer, la esposa" }
       }
     },
+    {"id": "it-305", "level": "A2", "topic": "family", "sentence": "Vado spesso dai nonni, almeno tre volte alla settimana.", "word": {"base": "spesso", "opposite": "raramente", "used": "spesso"}, "translations": {"es": {"sentence": "Voy a menudo a casa de mis abuelos, al menos tres veces por semana.", "word": "a menudo"}}},
     {
       "id": "it-252",
       "level": "A2",
@@ -1764,6 +1812,7 @@
         "es": { "sentence": "El concierto empieza dentro de poco: ¡tenemos que correr!", "noun": "el concierto" }
       }
     },
+    {"id": "it-310", "level": "A2", "topic": "culture", "sentence": "Il film era abbastanza triste, ma nessuno ha pianto.", "word": {"base": "abbastanza", "used": "abbastanza"}, "translations": {"es": {"sentence": "La película era bastante triste, pero nadie lloró.", "word": "bastante", "note": "No cambia nunca: «abbastanza libri», «abbastanza acqua»."}}},
     {
       "id": "it-150",
       "level": "A2",
@@ -1790,6 +1839,7 @@
         "es": { "sentence": "Después del entrenamiento tenía un hambre de lobo.", "noun": "el entrenamiento" }
       }
     },
+    {"id": "it-306", "level": "A2", "topic": "sport", "sentence": "Io corro ogni mattina, mio marito invece dorme.", "word": {"base": "invece", "used": "invece"}, "translations": {"es": {"sentence": "Yo corro todas las mañanas; mi marido, en cambio, duerme.", "word": "en cambio", "note": "«Invece di» significa «en vez de»."}}},
     {
       "id": "it-244",
       "level": "A2",

@@ -512,6 +512,21 @@ test("the past is practised with the name it has in each language", async ({ pag
   await expect(page.locator(".feedback.ok")).toBeVisible();
 });
 
+test("a card can teach an adjective, with its preposition and its opposite", async ({ page }) => {
+  const card = cards.find(({ word }) => word?.with) ?? cards.find(({ word }) => word?.opposite);
+  const opposite = cards.find(({ word }) => word?.opposite);
+  const due = { step: 0, due: TODAY, started: "2027-01-01" };
+  await open(page, "#/repaso", { progress: { cards: { [card.id]: due } } });
+  await button(page, "Ver la respuesta").click();
+  await expect(page.locator(".headword")).toContainText(card.word.base);
+  if (card.word.with) await expect(page.locator(".headword")).toContainText(card.word.with);
+  await expect(page.locator(".details")).toContainText(card.translations.es.word);
+  await expect(page.locator(".details")).not.toContainText("plural");
+  await open(page, "#/repaso", { progress: { cards: { [opposite.id]: due } } });
+  await button(page, "Ver la respuesta").click();
+  await expect(page.locator(".details")).toContainText(`Contrario: ${opposite.word.opposite}`);
+});
+
 test("beginners learn verbs in the present, without practice of the past", async ({ page }) => {
   const card = cards.find(({ verb, level }) => verb && level === "A1");
   await open(page, "#/repaso", { level: "A1", progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } } } });

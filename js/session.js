@@ -18,8 +18,8 @@ export function cardMode(card, record) {
   return record?.step >= 1 && record.step % 2 === 1 && clozeOf(card) ? "write" : "flip";
 }
 
-// What a card teaches: a noun, or a verb with the form it has in the sentence.
-export const wordOf = ({ noun, verb }) => (verb ? verb.used : noun.singular);
+// What a card teaches: a noun, or a verb or another word with the form it has in the sentence.
+export const wordOf = ({ noun, verb, word }) => (noun ? noun.singular : (verb ?? word).used);
 
 // The sentence with a gap instead of the word, or null if a noun appears in another form.
 export function clozeOf(card) {

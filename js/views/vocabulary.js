@@ -12,11 +12,16 @@ const SET = 10;
 
 const daysText = (days) => (days === 0 ? "hoy" : plural(days, "día", "días"));
 
-const meaning = ({ noun, translations }) => translations[SOURCE][noun ? "noun" : "verb"];
+// A card teaches a noun, a verb or another word, such as an adjective.
+const kindOf = (card) => ["noun", "verb", "word"].find((kind) => card[kind]);
+const meaning = (card) => card.translations[SOURCE][kindOf(card)];
 
 // The word with what has to be learned with it: the article, or the preposition and its case.
-const wordTag = (course, { noun, verb }) => (noun ? nounTag(course.id, noun)
-  : h("span", {}, target(course.id, verb.infinitive), verb.with && h("small", { class: "verb-with" }, ` ${verb.with}`)));
+const wordTag = (course, { noun, verb, word }) => {
+  if (noun) return nounTag(course.id, noun);
+  const { with: preposition } = verb ?? word;
+  return h("span", {}, target(course.id, verb?.infinitive ?? word.base), preposition && h("small", { class: "word-with" }, ` ${preposition}`));
+};
 
 const wordDetails = (course, card) => h("div", { class: "details" },
   h("p", { class: "headword" }, wordTag(course, card)),
@@ -26,6 +31,8 @@ const wordDetails = (course, card) => h("div", { class: "details" },
   card.noun && (card.noun.plural
     ? h("p", {}, "Plural: ", target(course.id, card.noun.plural))
     : h("p", {}, "Sin plural habitual")),
+  card.word?.comparative && h("p", {}, "Comparativo: ", target(course.id, card.word.comparative)),
+  card.word?.opposite && h("p", {}, "Contrario: ", target(course.id, card.word.opposite)),
   card.translations[SOURCE].note && h("p", { class: "note" }, rich(card.translations[SOURCE].note, course.id)));
 
 // Goes through the cards and saves when each one comes back. Wrong ones return at the end.
@@ -120,7 +127,7 @@ export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
 }
 
 export const writeExercise = (card) => ({
-  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [wordOf(card), ...((card.noun ?? card.verb).also ?? [])],
+  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [wordOf(card), ...(card[kindOf(card)].also ?? [])],
   translation: card.translations[SOURCE].sentence,
   // The first letter rules out synonyms that would also fit.
   hint: `${meaning(card)}, empieza por *${wordOf(card)[0]}*`,
@@ -215,7 +222,7 @@ function list(app) {
   const topics = Object.keys(course.topics).map((topic) => {
     const rows = course.cards.filter((card) => card.topic === topic).map((card) => {
       const [name, label] = status(progress.cards[card.id]);
-      const word = card.noun ? `${card.noun.article} ${card.noun.singular}` : card.verb.infinitive;
+      const word = card.noun ? `${card.noun.article} ${card.noun.singular}` : card.verb?.infinitive ?? card.word.base;
       return {
         text: plain(`${word} ${course.id === "de" ? withoutUmlauts(word) : ""} ${meaning(card)}`),
         element: h("li", {},

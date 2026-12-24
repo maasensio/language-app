@@ -32,11 +32,14 @@ saved progress depends on them.
   "translations": { "es": { "sentence": "Quisiera pedir cita para la semana que viene.", "noun": "la cita", "note": "optional" } } }
 ```
 
-A card teaches a noun or a verb. For a verb, `noun` changes to:
+A card teaches a noun, a verb or another word. For a verb, `noun` changes to:
 `"verb": { "infinitive": "sich verlassen", "with": "auf + Akkusativ", "past": "verließ sich", "perfect": "hat sich verlassen", "used": "verlassen" }`,
 and its translation is `translations.es.verb`. `with` is optional and `used` is the form in the sentence.
 Cards of level A1 have `"present": "schläft"` (third person) instead of the past, and A2 has the three forms.
 Only German uses `past`; `perfect` is the everyday past of each language, and `content/index.json` gives its `name` and `subjects`.
+
+For an adjective, an adverb or a connector: `"word": { "base": "stolz", "with": "auf + Akkusativ", "comparative", "opposite", "used": "stolz" }`
+and `translations.es.word`. Only `base` and `used` are required; `comparative` is given when it is irregular.
 
 The sentence contains the noun. `gender` is `m`, `f` or `n`. A noun without a usual plural has `"plural": null`.
 The optional `"also": ["Synonym"]` lists other words accepted when typing the missing word.

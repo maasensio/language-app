@@ -51,10 +51,10 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
       expect(names.es && nativeName).toBeTruthy();
       const { topics, cards } = read(id, "cards.json");
       for (const field of ["id"]) expect(new Set(cards.map((card) => card[field])).size).toBe(cards.length);
-      expect(new Set(cards.map(({ noun, verb }) => noun?.singular ?? `verb ${verb.infinitive}`)).size, "repeated words").toBe(cards.length);
+      expect(new Set(cards.map(({ noun, verb, word }) => noun?.singular ?? (verb ? `verb ${verb.infinitive}` : `word ${word.base}`))).size, "repeated words").toBe(cards.length);
       for (const card of cards) {
-        const { noun, verb, translations: { es } } = card;
-        expect.soft(card.id).toMatch(new RegExp(`^${id}-\\d{3}$`));
+        const { noun, verb, word, translations: { es } } = card;
+        expect.soft(card.id).toMatch(new RegExp(`^${id}-\\d{3,4}$`));
         expect.soft(levels, card.id).toContain(card.level);
         expect.soft(topics[card.topic]?.es, `${card.id}: topic`).toBeTruthy();
         expect.soft(card.sentence, card.id).toMatch(/[.!?…]$/);
@@ -63,6 +63,11 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
           expect.soft(allFilled([verb.infinitive, verb.used, es.verb, ...(card.level === "A1" ? [verb.present] : [verb.perfect]), ...(id === "de" && card.level !== "A1" ? [verb.past] : [])]), `${card.id}: verb`).toBe(true);
           expect.soft(card.sentence.match(new RegExp(`(?<!\\p{L})${verb.used}(?!\\p{L})`, "gu")), `${card.id}: used once`).toHaveLength(1);
           if (id === "de") expect.soft(verb.infinitive.startsWith("sich "), `${card.id}: reflexive`).toBe(/ sich( |$)/.test(verb.perfect ?? verb.present));
+          continue;
+        }
+        if (word) {
+          expect.soft(allFilled([word.base, word.used, es.word, ...(word.also ?? [])]), `${card.id}: word`).toBe(true);
+          expect.soft(card.sentence.match(new RegExp(`(?<!\\p{L})${word.used}(?!\\p{L})`, "giu")), `${card.id}: used once`).toHaveLength(1);
           continue;
         }
         expect.soft(filled(noun.singular) && filled(es.noun), `${card.id}: noun`).toBe(true);

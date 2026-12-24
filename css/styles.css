@@ -250,7 +250,7 @@ body:has(#update:not([hidden])) main { padding-bottom: calc(11rem + env(safe-are
 
 /* Gender: colour plus the shape of the label (square, round, slanted). */
 .noun .article { display: inline-block; padding: 0 0.4375rem; border: 1.5px solid currentColor; font-family: var(--spanish); font-weight: 700; }
-.headword .verb-with { font-size: 1rem; font-weight: 400; }
+.headword .word-with { font-size: 1rem; font-weight: 400; }
 .gender-m .article { color: var(--masculine); border-radius: 0; }
 .gender-f .article { color: var(--feminine); border-radius: 1rem; }
 .gender-n .article { color: var(--neuter); border-radius: 0.75rem 0; }

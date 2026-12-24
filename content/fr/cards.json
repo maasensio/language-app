@@ -120,6 +120,7 @@
       "noun": { "article": "un", "singular": "thé", "plural": "des thés", "gender": "m" },
       "translations": { "es": { "sentence": "Un té, por favor.", "noun": "el té" } }
     },
+    {"id": "fr-263", "level": "A1", "topic": "food", "sentence": "Attention, la soupe est très chaude !", "word": {"base": "chaud", "opposite": "froid", "used": "chaude"}, "translations": {"es": {"sentence": "¡Cuidado, la sopa está muy caliente!", "word": "caliente"}}},
     {
       "id": "fr-208",
       "level": "A1",
@@ -160,6 +161,7 @@
       "verb": { "infinitive": "parler", "present": "parle", "used": "parle" },
       "translations": { "es": { "sentence": "Mi vecina habla muy rápido por la mañana.", "verb": "hablar" } }
     },
+    {"id": "fr-278", "level": "A1", "topic": "conversation", "sentence": "Moi aussi, j'aime le fromage !", "word": {"base": "aussi", "used": "aussi"}, "translations": {"es": {"sentence": "¡A mí también me gusta el queso!", "word": "también", "note": "En frases negativas: «non plus»"}}},
     {
       "id": "fr-016",
       "level": "A1",
@@ -176,6 +178,7 @@
       "verb": { "infinitive": "habiter", "with": "à + ville", "present": "habite", "used": "habitent", "also": ["vivent"] },
       "translations": { "es": { "sentence": "Mis primos viven en Lyon con cinco gatos.", "verb": "vivir, residir" } }
     },
+    {"id": "fr-262", "level": "A1", "topic": "home", "sentence": "Le lit est trop grand pour ma chambre.", "word": {"base": "grand", "opposite": "petit", "used": "grand"}, "translations": {"es": {"sentence": "La cama es demasiado grande para mi habitación.", "word": "grande"}}},
     {
       "id": "fr-017",
       "level": "A1",
@@ -200,6 +203,7 @@
       "noun": { "article": "une", "singular": "rue", "plural": "des rues", "gender": "f" },
       "translations": { "es": { "sentence": "Vivo en esta calle.", "noun": "la calle" } }
     },
+    {"id": "fr-267", "level": "A1", "topic": "city", "sentence": "Il y a un vieux pont dans notre village.", "word": {"base": "vieux", "opposite": "neuf", "used": "vieux"}, "translations": {"es": {"sentence": "Hay un puente viejo en nuestro pueblo.", "word": "viejo", "note": "Femenino: «vieille»; ante vocal: «vieil»"}}},
     {
       "id": "fr-206",
       "level": "A1",
@@ -216,6 +220,7 @@
       "noun": { "article": "une", "singular": "pomme", "plural": "des pommes", "gender": "f" },
       "translations": { "es": { "sentence": "Ella come una manzana.", "noun": "la manzana" } }
     },
+    {"id": "fr-264", "level": "A1", "topic": "food", "sentence": "Ce gâteau est très bon, merci mamie !", "word": {"base": "bon", "comparative": "meilleur", "opposite": "mauvais", "used": "bon"}, "translations": {"es": {"sentence": "Esta tarta está muy buena, ¡gracias, abuela!", "word": "bueno, rico", "note": "Femenino: «bonne»"}}},
     {
       "id": "fr-209",
       "level": "A1",
@@ -248,6 +253,7 @@
       "verb": { "infinitive": "prendre", "present": "prend", "used": "prenons" },
       "translations": { "es": { "sentence": "Tomamos el tren de las ocho.", "verb": "tomar, coger" } }
     },
+    {"id": "fr-273", "level": "A1", "topic": "travel", "sentence": "Excusez-moi, cette place est libre ?", "word": {"base": "libre", "opposite": "occupé", "used": "libre"}, "translations": {"es": {"sentence": "Perdone, ¿este asiento está libre?", "word": "libre"}}},
     {
       "id": "fr-022",
       "level": "A1",
@@ -312,6 +318,7 @@
       "verb": { "infinitive": "devoir", "present": "doit", "used": "dois" },
       "translations": { "es": { "sentence": "Tienes que beber mucha agua.", "verb": "deber, tener que" } }
     },
+    {"id": "fr-265", "level": "A1", "topic": "health", "sentence": "Paul est malade, il reste au lit aujourd'hui.", "word": {"base": "malade", "opposite": "en bonne santé", "used": "malade"}, "translations": {"es": {"sentence": "Paul está enfermo, hoy se queda en la cama.", "word": "enfermo"}}},
     {
       "id": "fr-026",
       "level": "A1",
@@ -336,6 +343,7 @@
       "noun": { "article": "une", "singular": "fille", "plural": "des filles", "gender": "f" },
       "translations": { "es": { "sentence": "Mi hija se llama Emma.", "noun": "la hija, la chica" } }
     },
+    {"id": "fr-270", "level": "A1", "topic": "family", "sentence": "Ma grand-mère est encore jeune : elle danse tous les soirs !", "word": {"base": "jeune", "opposite": "vieux", "used": "jeune"}, "translations": {"es": {"sentence": "Mi abuela todavía es joven: ¡baila todas las noches!", "word": "joven"}}},
     {
       "id": "fr-204",
       "level": "A1",
@@ -376,6 +384,7 @@
       "noun": { "article": "un", "singular": "pain", "plural": "des pains", "gender": "m" },
       "translations": { "es": { "sentence": "El pan todavía está caliente.", "noun": "el pan" } }
     },
+    {"id": "fr-282", "level": "A1", "topic": "food", "sentence": "Un café sans sucre, s'il vous plaît.", "word": {"base": "sans", "opposite": "avec", "used": "sans"}, "translations": {"es": {"sentence": "Un café sin azúcar, por favor.", "word": "sin"}}},
     {
       "id": "fr-031",
       "level": "A1",
@@ -392,6 +401,7 @@
       "verb": { "infinitive": "chercher", "present": "cherche", "used": "cherche" },
       "translations": { "es": { "sentence": "Mi padre busca su teléfono en la nevera.", "verb": "buscar" } }
     },
+    {"id": "fr-277", "level": "A1", "topic": "technology", "sentence": "Mon ordinateur est vieux, mais il est rapide.", "word": {"base": "rapide", "opposite": "lent", "used": "rapide"}, "translations": {"es": {"sentence": "Mi ordenador es viejo, pero es rápido.", "word": "rápido"}}},
     {
       "id": "fr-032",
       "level": "A1",
@@ -416,6 +426,7 @@
       "verb": { "infinitive": "aimer", "present": "aime", "used": "aime", "also": ["adore"] },
       "translations": { "es": { "sentence": "Julie quiere a un hombre muy tímido.", "verb": "querer, amar" } }
     },
+    {"id": "fr-271", "level": "A1", "topic": "relationships", "sentence": "Mon voisin est gentil, il garde mon chat.", "word": {"base": "gentil", "opposite": "méchant", "used": "gentil"}, "translations": {"es": {"sentence": "Mi vecino es amable: me cuida el gato.", "word": "amable", "note": "Femenino: «gentille»"}}},
     {
       "id": "fr-034",
       "level": "A1",
@@ -440,6 +451,7 @@
       "noun": { "article": "un", "singular": "chien", "plural": "des chiens", "gender": "m" },
       "translations": { "es": { "sentence": "El perro duerme al sol.", "noun": "el perro" } }
     },
+    {"id": "fr-261", "level": "A1", "topic": "nature", "sentence": "Un petit oiseau chante devant ma fenêtre.", "word": {"base": "petit", "used": "petit"}, "translations": {"es": {"sentence": "Un pájaro pequeño canta delante de mi ventana.", "word": "pequeño", "note": "«petit» va delante del nombre"}}},
     {
       "id": "fr-036",
       "level": "A1",
@@ -464,6 +476,7 @@
       "noun": { "article": "un", "singular": "sac", "plural": "des sacs", "gender": "m" },
       "translations": { "es": { "sentence": "¿Tiene una bolsa?", "noun": "la bolsa, el bolso" } }
     },
+    {"id": "fr-266", "level": "A1", "topic": "shopping", "sentence": "Ce sac est joli, mais il est trop cher.", "word": {"base": "cher", "opposite": "bon marché", "used": "cher"}, "translations": {"es": {"sentence": "Este bolso es bonito, pero es demasiado caro.", "word": "caro", "note": "Femenino: «chère»"}}},
     {
       "id": "fr-228",
       "level": "A1",
@@ -488,6 +501,7 @@
       "noun": { "article": "une", "singular": "voiture", "plural": "des voitures", "gender": "f" },
       "translations": { "es": { "sentence": "El coche está delante de la casa.", "noun": "el coche" } }
     },
+    {"id": "fr-274", "level": "A1", "topic": "city", "sentence": "La pharmacie est ouverte le dimanche matin ?", "word": {"base": "ouvert", "opposite": "fermé", "used": "ouverte"}, "translations": {"es": {"sentence": "¿La farmacia está abierta los domingos por la mañana?", "word": "abierto"}}},
     {
       "id": "fr-040",
       "level": "A1",
@@ -496,6 +510,7 @@
       "noun": { "article": "une", "singular": "guitare", "plural": "des guitares", "gender": "f" },
       "translations": { "es": { "sentence": "Toca la guitarra.", "noun": "la guitarra", "note": "Instrumentos: *jouer de*. Deportes y juegos: *jouer à*." } }
     },
+    {"id": "fr-268", "level": "A1", "topic": "leisure", "sentence": "Elle lit le nouveau livre de son auteur préféré.", "word": {"base": "nouveau", "opposite": "ancien", "used": "nouveau"}, "translations": {"es": {"sentence": "Ella está leyendo el nuevo libro de su autor favorito.", "word": "nuevo", "note": "Femenino: «nouvelle»; ante vocal: «nouvel»"}}},
     {
       "id": "fr-219",
       "level": "A1",
@@ -520,6 +535,7 @@
       "noun": { "article": "une", "singular": "clé", "plural": "des clés", "gender": "f" },
       "translations": { "es": { "sentence": "La llave está encima de la mesa.", "noun": "la llave" } }
     },
+    {"id": "fr-283", "level": "A1", "topic": "home", "sentence": "Tes clés sont sous le journal.", "word": {"base": "sous", "opposite": "sur", "used": "sous"}, "translations": {"es": {"sentence": "Tus llaves están debajo del periódico.", "word": "debajo de", "note": "Sin «de»: «sous le lit»"}}},
     {
       "id": "fr-226",
       "level": "A1",
@@ -536,6 +552,7 @@
       "noun": { "article": "un", "singular": "professeur", "plural": "des professeurs", "gender": "m" },
       "translations": { "es": { "sentence": "El profesor habla despacio.", "noun": "el profesor" } }
     },
+    {"id": "fr-272", "level": "A1", "topic": "education", "sentence": "Cet exercice est facile, même pour mon chien.", "word": {"base": "facile", "opposite": "difficile", "used": "facile"}, "translations": {"es": {"sentence": "Este ejercicio es fácil, hasta para mi perro.", "word": "fácil"}}},
     {
       "id": "fr-221",
       "level": "A1",
@@ -552,6 +569,7 @@
       "noun": { "article": "un", "singular": "tableau", "plural": "des tableaux", "gender": "m" },
       "translations": { "es": { "sentence": "Este cuadro es magnífico.", "noun": "el cuadro" } }
     },
+    {"id": "fr-269", "level": "A1", "topic": "culture", "sentence": "Quelle belle photo de Paris !", "word": {"base": "beau", "opposite": "laid", "used": "belle"}, "translations": {"es": {"sentence": "¡Qué foto tan bonita de París!", "word": "bonito", "note": "Femenino: «belle»; ante vocal: «bel»"}}},
     {
       "id": "fr-218",
       "level": "A1",
@@ -576,6 +594,7 @@
       "noun": { "article": "un", "singular": "billet", "plural": "des billets", "gender": "m" },
       "translations": { "es": { "sentence": "Quisiera un billete para París.", "noun": "el billete" } }
     },
+    {"id": "fr-284", "level": "A1", "topic": "travel", "sentence": "L'hôtel est loin de la gare ?", "word": {"base": "loin", "opposite": "près", "used": "loin"}, "translations": {"es": {"sentence": "¿El hotel está lejos de la estación?", "word": "lejos", "note": "Con lugar: «loin de»"}}},
     {
       "id": "fr-047",
       "level": "A1",
@@ -592,6 +611,7 @@
       "noun": { "article": "une", "singular": "piscine", "plural": "des piscines", "gender": "f" },
       "translations": { "es": { "sentence": "Nada en la piscina.", "noun": "la piscina" } }
     },
+    {"id": "fr-276", "level": "A1", "topic": "sport", "sentence": "Après le match, Léa est très fatiguée.", "word": {"base": "fatigué", "opposite": "en forme", "used": "fatiguée"}, "translations": {"es": {"sentence": "Después del partido, Léa está muy cansada.", "word": "cansado"}}},
     {
       "id": "fr-207",
       "level": "A1",
@@ -608,6 +628,7 @@
       "noun": { "article": "une", "singular": "adresse", "plural": "des adresses", "gender": "f" },
       "translations": { "es": { "sentence": "Escriba su dirección aquí.", "noun": "la dirección", "note": "Con una sola *d* y dos *s*, a diferencia del inglés «address»." } }
     },
+    {"id": "fr-279", "level": "A1", "topic": "paperwork", "sentence": "Écrivez votre nom ici, s'il vous plaît.", "word": {"base": "ici", "opposite": "là-bas", "used": "ici"}, "translations": {"es": {"sentence": "Escriba su nombre aquí, por favor.", "word": "aquí"}}},
     {
       "id": "fr-050",
       "level": "A1",
@@ -784,6 +805,7 @@
       "noun": { "article": "un", "singular": "voisin", "plural": "des voisins", "gender": "m" },
       "translations": { "es": { "sentence": "Mi vecino es muy amable.", "noun": "el vecino" } }
     },
+    {"id": "fr-281", "level": "A1", "topic": "society", "sentence": "Le samedi, les voisins mangent ensemble dans la rue.", "word": {"base": "ensemble", "used": "ensemble"}, "translations": {"es": {"sentence": "Los sábados, los vecinos comen juntos en la calle.", "word": "juntos", "note": "No cambia nunca: ni femenino ni plural"}}},
     {
       "id": "fr-231",
       "level": "A1",
@@ -800,6 +822,7 @@
       "noun": { "article": "un", "singular": "vélo", "plural": "des vélos", "gender": "m" },
       "translations": { "es": { "sentence": "Tiene una bicicleta nueva.", "noun": "la bicicleta" } }
     },
+    {"id": "fr-285", "level": "A1", "topic": "sport", "sentence": "Elle va souvent à la piscine après le travail.", "word": {"base": "souvent", "opposite": "rarement", "used": "souvent"}, "translations": {"es": {"sentence": "Ella va a menudo a la piscina después del trabajo.", "word": "a menudo", "note": "Va detrás del verbo"}}},
     {
       "id": "fr-222",
       "level": "A1",
@@ -832,6 +855,7 @@
       "noun": { "article": "un", "singular": "rêve", "plural": "des rêves", "gender": "m" },
       "translations": { "es": { "sentence": "Esta noche he tenido un sueño.", "noun": "el sueño" } }
     },
+    {"id": "fr-275", "level": "A1", "topic": "feelings", "sentence": "Mon chien est content quand je rentre à la maison.", "word": {"base": "content", "with": "de", "used": "content"}, "translations": {"es": {"sentence": "Mi perro está contento cuando vuelvo a casa.", "word": "contento"}}},
     {
       "id": "fr-232",
       "level": "A1",
@@ -920,6 +944,7 @@
       "noun": { "article": "une", "singular": "réunion", "plural": "des réunions", "gender": "f" },
       "translations": { "es": { "sentence": "La reunión empieza a las nueve.", "noun": "la reunión" } }
     },
+    {"id": "fr-280", "level": "A1", "topic": "work", "sentence": "Ma collègue arrive toujours à l'heure, même sous la neige.", "word": {"base": "toujours", "opposite": "jamais", "used": "toujours"}, "translations": {"es": {"sentence": "Mi compañera siempre llega puntual, incluso con nieve.", "word": "siempre", "note": "Va detrás del verbo"}}},
     {
       "id": "fr-215",
       "level": "A1",
@@ -1200,6 +1225,7 @@
       "verb": { "infinitive": "brûler", "present": "brûle", "perfect": "a brûlé", "used": "brûlé" },
       "translations": { "es": { "sentence": "Papá ha vuelto a quemar la tarta.", "verb": "quemar" } }
     },
+    {"id": "fr-298", "level": "A2", "topic": "food", "sentence": "Le poisson est très frais, il est arrivé ce matin.", "word": {"base": "frais", "used": "frais"}, "translations": {"es": {"sentence": "El pescado está muy fresco, ha llegado esta mañana.", "word": "fresco", "note": "Femenino: «fraîche»"}}},
     {
       "id": "fr-115",
       "level": "A2",
@@ -1280,6 +1306,7 @@
       "noun": { "article": "un", "singular": "emploi", "plural": "des emplois", "gender": "m" },
       "translations": { "es": { "sentence": "Ha encontrado un empleo cerca de su casa.", "noun": "el empleo" } }
     },
+    {"id": "fr-308", "level": "A2", "topic": "work", "sentence": "Demain, je commence tôt, alors je me couche maintenant.", "word": {"base": "tôt", "opposite": "tard", "used": "tôt"}, "translations": {"es": {"sentence": "Mañana empiezo temprano, así que me acuesto ahora.", "word": "temprano"}}},
     {
       "id": "fr-122",
       "level": "A2",
@@ -1296,6 +1323,7 @@
       "verb": { "infinitive": "pleuvoir", "present": "pleut", "perfect": "a plu", "used": "plu" },
       "translations": { "es": { "sentence": "Llovió durante toda la excursión.", "verb": "llover" } }
     },
+    {"id": "fr-292", "level": "A2", "topic": "nature", "sentence": "C'est dangereux de nager ici, les vagues sont énormes.", "word": {"base": "dangereux", "used": "dangereux"}, "translations": {"es": {"sentence": "Es peligroso nadar aquí, las olas son enormes.", "word": "peligroso", "note": "Femenino: «dangereuse»"}}},
     {
       "id": "fr-123",
       "level": "A2",
@@ -1328,6 +1356,7 @@
       "verb": { "infinitive": "payer", "present": "paie", "perfect": "a payé", "used": "payer", "also": ["régler"] },
       "translations": { "es": { "sentence": "Se puede pagar con tarjeta en el mercado.", "verb": "pagar" } }
     },
+    {"id": "fr-294", "level": "A2", "topic": "shopping", "sentence": "Je voudrais une valise légère, parce que j'ai mal au dos.", "word": {"base": "léger", "opposite": "lourd", "used": "légère"}, "translations": {"es": {"sentence": "Quisiera una maleta ligera, porque me duele la espalda.", "word": "ligero", "note": "Femenino: «légère»"}}},
     {
       "id": "fr-125",
       "level": "A2",
@@ -1344,6 +1373,7 @@
       "verb": { "infinitive": "essayer", "with": "de + infinitif", "present": "essaie", "perfect": "a essayé", "used": "essaie", "also": ["essaye", "tente"] },
       "translations": { "es": { "sentence": "Ella lleva intentando terminar este puzle desde el lunes.", "verb": "intentar" } }
     },
+    {"id": "fr-291", "level": "A2", "topic": "leisure", "sentence": "Ce film est si drôle que papa a pleuré de rire.", "word": {"base": "drôle", "opposite": "triste", "used": "drôle"}, "translations": {"es": {"sentence": "Esta película es tan graciosa que papá lloró de risa.", "word": "gracioso"}}},
     {
       "id": "fr-126",
       "level": "A2",
@@ -1352,6 +1382,7 @@
       "noun": { "article": "un", "singular": "copain", "plural": "des copains", "gender": "m" },
       "translations": { "es": { "sentence": "Se va a mudar a Lyon con su novio.", "noun": "el novio, el amigo", "note": "*Son copain* suele ser su pareja; *un copain*, un amigo." } }
     },
+    {"id": "fr-296", "level": "A2", "topic": "relationships", "sentence": "Mon chien est jaloux quand je caresse le chat de la voisine.", "word": {"base": "jaloux", "with": "de", "used": "jaloux"}, "translations": {"es": {"sentence": "Mi perro está celoso cuando acaricio al gato de la vecina.", "word": "celoso", "note": "Femenino: «jalouse»"}}},
     {
       "id": "fr-242",
       "level": "A2",
@@ -1400,6 +1431,7 @@
       "verb": { "infinitive": "oublier", "present": "oublie", "perfect": "a oublié", "used": "oublié" },
       "translations": { "es": { "sentence": "Ella ha olvidado su contraseña.", "verb": "olvidar" } }
     },
+    {"id": "fr-293", "level": "A2", "topic": "technology", "sentence": "Cette application est très utile pour trouver un parking.", "word": {"base": "utile", "opposite": "inutile", "used": "utile"}, "translations": {"es": {"sentence": "Esta aplicación es muy útil para encontrar aparcamiento.", "word": "útil"}}},
     {
       "id": "fr-130",
       "level": "A2",
@@ -1416,6 +1448,7 @@
       "verb": { "infinitive": "naître", "present": "naît", "perfect": "est né", "used": "né" },
       "translations": { "es": { "sentence": "Mi abuelo nació en un tren.", "verb": "nacer" } }
     },
+    {"id": "fr-289", "level": "A2", "topic": "family", "sentence": "Mon père était très fier de sa première tarte.", "word": {"base": "fier", "with": "de", "used": "fier"}, "translations": {"es": {"sentence": "Mi padre estaba muy orgulloso de su primera tarta.", "word": "orgulloso", "note": "Femenino: «fière»"}}},
     {
       "id": "fr-131",
       "level": "A2",
@@ -1424,6 +1457,7 @@
       "noun": { "article": "une", "singular": "note", "plural": "des notes", "gender": "f" },
       "translations": { "es": { "sentence": "Ha sacado la mejor nota de la clase.", "noun": "la nota" } }
     },
+    {"id": "fr-300", "level": "A2", "topic": "education", "sentence": "En classe, Hugo est timide, mais avec nous il parle beaucoup.", "word": {"base": "timide", "used": "timide"}, "translations": {"es": {"sentence": "En clase, Hugo es tímido, pero con nosotros habla mucho.", "word": "tímido"}}},
     {
       "id": "fr-258",
       "level": "A2",
@@ -1440,6 +1474,7 @@
       "noun": { "article": "un", "singular": "genou", "plural": "des genoux", "gender": "m" },
       "translations": { "es": { "sentence": "No puedo correr, me duele la rodilla.", "noun": "la rodilla" } }
     },
+    {"id": "fr-299", "level": "A2", "topic": "health", "sentence": "Notre médecin est pressée, elle a encore dix patients.", "word": {"base": "pressé", "used": "pressée"}, "translations": {"es": {"sentence": "Nuestra médica tiene prisa: todavía le quedan diez pacientes.", "word": "con prisa", "note": "«être pressé» = tener prisa"}}},
     {
       "id": "fr-253",
       "level": "A2",
@@ -1456,6 +1491,7 @@
       "noun": { "article": "un", "singular": "séjour", "plural": "des séjours", "gender": "m" },
       "translations": { "es": { "sentence": "Nos encantó nuestra estancia en Marsella.", "noun": "la estancia" } }
     },
+    {"id": "fr-286", "level": "A2", "topic": "travel", "sentence": "Ma valise est prête, mais le taxi n'arrive pas.", "word": {"base": "prêt", "with": "à", "used": "prête"}, "translations": {"es": {"sentence": "Mi maleta está lista, pero el taxi no llega.", "word": "listo, preparado", "note": "Femenino: «prête»"}}},
     {
       "id": "fr-134",
       "level": "A2",
@@ -1464,6 +1500,7 @@
       "noun": { "article": "une", "singular": "pièce", "plural": "des pièces", "gender": "f" },
       "translations": { "es": { "sentence": "La obra era tan divertida que todo el mundo se reía.", "noun": "la obra de teatro", "note": "*Pièce* también significa «habitación» y «moneda»." } }
     },
+    {"id": "fr-288", "level": "A2", "topic": "culture", "sentence": "Le musée est gratuit le premier dimanche du mois.", "word": {"base": "gratuit", "opposite": "payant", "used": "gratuit"}, "translations": {"es": {"sentence": "El museo es gratis el primer domingo del mes.", "word": "gratis"}}},
     {
       "id": "fr-240",
       "level": "A2",
@@ -1480,6 +1517,7 @@
       "noun": { "article": "un", "singular": "canapé", "plural": "des canapés", "gender": "m" },
       "translations": { "es": { "sentence": "El sofá es más barato que los dos sillones.", "noun": "el sofá" } }
     },
+    {"id": "fr-287", "level": "A2", "topic": "home", "sentence": "Enfin, la cuisine est propre ! Qui veut un café ?", "word": {"base": "propre", "opposite": "sale", "used": "propre"}, "translations": {"es": {"sentence": "¡Por fin la cocina está limpia! ¿Quién quiere un café?", "word": "limpio", "note": "Delante del nombre significa «propio»"}}},
     {
       "id": "fr-136",
       "level": "A2",
@@ -1496,6 +1534,7 @@
       "verb": { "infinitive": "tomber", "present": "tombe", "perfect": "est tombé", "used": "tombé" },
       "translations": { "es": { "sentence": "Lucas se cayó de su bici ayer.", "verb": "caerse" } }
     },
+    {"id": "fr-304", "level": "A2", "topic": "sport", "sentence": "On a presque gagné, mais l'autre équipe était plus rapide.", "word": {"base": "presque", "used": "presque"}, "translations": {"es": {"sentence": "Casi ganamos, pero el otro equipo era más rápido.", "word": "casi"}}},
     {
       "id": "fr-137",
       "level": "A2",
@@ -1504,6 +1543,7 @@
       "noun": { "article": "un", "singular": "trottoir", "plural": "des trottoirs", "gender": "m" },
       "translations": { "es": { "sentence": "¡No dejes la moto en la acera!", "noun": "la acera" } }
     },
+    {"id": "fr-295", "level": "A2", "topic": "city", "sentence": "Notre rue est bruyante, je dors avec les fenêtres fermées.", "word": {"base": "bruyant", "opposite": "calme", "used": "bruyante"}, "translations": {"es": {"sentence": "Nuestra calle es ruidosa, duermo con las ventanas cerradas.", "word": "ruidoso"}}},
     {
       "id": "fr-138",
       "level": "A2",
@@ -1536,6 +1576,7 @@
       "verb": { "infinitive": "demander", "present": "demande", "perfect": "a demandé", "used": "demandé" },
       "translations": { "es": { "sentence": "Un turista le preguntó el camino a una paloma.", "verb": "preguntar, pedir" } }
     },
+    {"id": "fr-303", "level": "A2", "topic": "conversation", "sentence": "Tu as vraiment mangé tout le chocolat ?", "word": {"base": "vraiment", "used": "vraiment"}, "translations": {"es": {"sentence": "¿De verdad te has comido todo el chocolate?", "word": "de verdad", "note": "En pasado va entre «avoir» y el participio"}}},
     {
       "id": "fr-140",
       "level": "A2",
@@ -1552,6 +1593,7 @@
       "noun": { "article": "une", "singular": "tasse", "plural": "des tasses", "gender": "f" },
       "translations": { "es": { "sentence": "¿Quién ha dejado esta taza en el fregadero?", "noun": "la taza" } }
     },
+    {"id": "fr-301", "level": "A2", "topic": "food", "sentence": "Le frigo est vide, on commande une pizza ?", "word": {"base": "vide", "opposite": "plein", "used": "vide"}, "translations": {"es": {"sentence": "La nevera está vacía, ¿pedimos una pizza?", "word": "vacío"}}},
     {
       "id": "fr-142",
       "level": "A2",
@@ -1568,6 +1610,7 @@
       "noun": { "article": "une", "singular": "lettre", "plural": "des lettres", "gender": "f" },
       "translations": { "es": { "sentence": "Le escribió una larga carta de amor.", "noun": "la carta" } }
     },
+    {"id": "fr-310", "level": "A2", "topic": "relationships", "sentence": "Il m'écrit surtout quand il a besoin d'argent.", "word": {"base": "surtout", "used": "surtout"}, "translations": {"es": {"sentence": "Él me escribe sobre todo cuando necesita dinero.", "word": "sobre todo", "note": "Se escribe en una sola palabra"}}},
     {
       "id": "fr-144",
       "level": "A2",
@@ -1608,6 +1651,7 @@
       "noun": { "article": "une", "singular": "matière", "plural": "des matières", "gender": "f" },
       "translations": { "es": { "sentence": "En el instituto, la historia era mi asignatura favorita.", "noun": "la asignatura" } }
     },
+    {"id": "fr-306", "level": "A2", "topic": "education", "sentence": "J'apprends le japonais depuis un an, et j'adore ça.", "word": {"base": "depuis", "used": "depuis"}, "translations": {"es": {"sentence": "Aprendo japonés desde hace un año y me encanta.", "word": "desde hace", "note": "Con presente si la acción continúa"}}},
     {
       "id": "fr-149",
       "level": "A2",
@@ -1616,6 +1660,7 @@
       "noun": { "article": "une", "singular": "colère", "plural": "des colères", "gender": "f" },
       "translations": { "es": { "sentence": "Está enfadada porque le has mentido.", "noun": "el enfado, la ira", "note": "«Estar enfadado» es *être en colère*." } }
     },
+    {"id": "fr-290", "level": "A2", "topic": "feelings", "sentence": "Ma mère est inquiète quand je ne réponds pas.", "word": {"base": "inquiet", "opposite": "tranquille", "used": "inquiète"}, "translations": {"es": {"sentence": "Mi madre está preocupada cuando no contesto.", "word": "preocupado", "note": "Femenino: «inquiète»"}}},
     {
       "id": "fr-250",
       "level": "A2",
@@ -1648,6 +1693,7 @@
       "noun": { "article": "un", "singular": "ciel", "plural": "des cieux", "gender": "m" },
       "translations": { "es": { "sentence": "El cielo se ha puesto negro en cinco minutos.", "noun": "el cielo" } }
     },
+    {"id": "fr-307", "level": "A2", "topic": "nature", "sentence": "Heureusement, j'avais mon parapluie : il a plu toute la journée.", "word": {"base": "heureusement", "opposite": "malheureusement", "used": "Heureusement"}, "translations": {"es": {"sentence": "Por suerte, llevaba el paraguas: ha llovido todo el día.", "word": "por suerte"}}},
     {
       "id": "fr-153",
       "level": "A2",
@@ -1704,6 +1750,7 @@
       "noun": { "article": "un", "singular": "spectacle", "plural": "des spectacles", "gender": "m" },
       "translations": { "es": { "sentence": "El espectáculo va a empezar, ¡apaguen sus teléfonos!", "noun": "el espectáculo" } }
     },
+    {"id": "fr-305", "level": "A2", "topic": "culture", "sentence": "Mon oncle a dormi pendant tout le concert de rock.", "word": {"base": "pendant", "used": "pendant"}, "translations": {"es": {"sentence": "Mi tío durmió durante todo el concierto de rock.", "word": "durante"}}},
     {
       "id": "fr-241",
       "level": "A2",
@@ -1808,6 +1855,7 @@
       "noun": { "article": "un", "singular": "dossier", "plural": "des dossiers", "gender": "m" },
       "translations": { "es": { "sentence": "Su expediente está completo, recibirá una respuesta pronto.", "noun": "el expediente" } }
     },
+    {"id": "fr-302", "level": "A2", "topic": "paperwork", "sentence": "Mon passeport n'est plus valable, je dois en demander un autre.", "word": {"base": "valable", "opposite": "périmé", "used": "valable", "also": ["valide"]}, "translations": {"es": {"sentence": "Mi pasaporte ya no es válido, tengo que pedir otro.", "word": "válido"}}},
     {
       "id": "fr-234",
       "level": "A2",
@@ -1840,6 +1888,7 @@
       "noun": { "article": "une", "singular": "joie", "plural": "des joies", "gender": "f" },
       "translations": { "es": { "sentence": "¡Qué alegría volver a veros después de tantos años!", "noun": "la alegría" } }
     },
+    {"id": "fr-309", "level": "A2", "topic": "feelings", "sentence": "Elle est parfois triste le dimanche soir, comme tout le monde.", "word": {"base": "parfois", "used": "parfois"}, "translations": {"es": {"sentence": "Ella a veces está triste los domingos por la noche, como todo el mundo.", "word": "a veces"}}},
     {
       "id": "fr-252",
       "level": "A2",
@@ -1976,6 +2025,7 @@
       "noun": { "article": "une", "singular": "loi", "plural": "des lois", "gender": "f" },
       "translations": { "es": { "sentence": "Esta ley va a cambiar la vida de mucha gente.", "noun": "la ley" } }
     },
+    {"id": "fr-297", "level": "A2", "topic": "society", "sentence": "Cette actrice est célèbre, mais elle prend toujours le bus.", "word": {"base": "célèbre", "opposite": "inconnu", "used": "célèbre", "also": ["connue"]}, "translations": {"es": {"sentence": "Esta actriz es famosa, pero siempre coge el autobús.", "word": "famoso"}}},
     {
       "id": "fr-255",
       "level": "A2",

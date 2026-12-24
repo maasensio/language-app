@@ -86,6 +86,7 @@
       "noun": { "article": "o", "singular": "întrebare", "plural": "două întrebări", "gender": "f" },
       "translations": { "es": { "sentence": "Tengo una pregunta.", "noun": "la pregunta" } }
     },
+    {"id": "ro-274", "level": "A1", "topic": "conversation", "sentence": "Înțeleg puțin, dar vorbesc în fiecare zi.", "word": {"base": "puțin", "opposite": "mult", "used": "puțin"}, "translations": {"es": {"sentence": "Entiendo poco, pero hablo todos los días.", "word": "poco"}}},
     {
       "id": "ro-201",
       "level": "A1",
@@ -164,6 +165,7 @@
       "verb": { "infinitive": "a merge", "with": "la", "present": "merge", "used": "merge" },
       "translations": { "es": { "sentence": "¿Este autobús va a la estación?", "verb": "ir" } }
     },
+    {"id": "ro-269", "level": "A1", "topic": "city", "sentence": "București este un oraș foarte mare.", "word": {"base": "mare", "opposite": "mic", "used": "mare"}, "translations": {"es": {"sentence": "Bucarest es una ciudad muy grande.", "word": "grande", "note": "«Marea» también significa «el mar»."}}},
     {
       "id": "ro-012",
       "level": "A1",
@@ -188,6 +190,7 @@
       "noun": { "article": "un", "singular": "ceai", "plural": "două ceaiuri", "gender": "n" },
       "translations": { "es": { "sentence": "¿Te tomas un té conmigo?", "noun": "el té" } }
     },
+    {"id": "ro-262", "level": "A1", "topic": "food", "sentence": "Supa bunicii este foarte bună.", "word": {"base": "bun", "opposite": "rău", "used": "bună"}, "translations": {"es": {"sentence": "La sopa de la abuela está muy buena.", "word": "buena"}}},
     {
       "id": "ro-208",
       "level": "A1",
@@ -212,6 +215,7 @@
       "noun": { "article": "o", "singular": "cameră", "plural": "două camere", "gender": "f" },
       "translations": { "es": { "sentence": "Tengo una habitación con balcón.", "noun": "la habitación" } }
     },
+    {"id": "ro-264", "level": "A1", "topic": "home", "sentence": "Bucătăria este curată, dar baia nu.", "word": {"base": "curat", "opposite": "murdar", "used": "curată"}, "translations": {"es": {"sentence": "La cocina está limpia, pero el baño no.", "word": "limpia"}}},
     {
       "id": "ro-226",
       "level": "A1",
@@ -304,6 +308,7 @@
       "noun": { "article": "un", "singular": "copil", "plural": "doi copii", "gender": "m" },
       "translations": { "es": { "sentence": "Tienen un niño pequeño.", "noun": "el niño, el hijo" } }
     },
+    {"id": "ro-261", "level": "A1", "topic": "family", "sentence": "Fratele meu mai mic are trei ani.", "word": {"base": "mic", "opposite": "mare", "used": "mic"}, "translations": {"es": {"sentence": "Mi hermano pequeño tiene tres años.", "word": "pequeño", "note": "En plural: «mici», igual para los dos géneros."}}},
     {
       "id": "ro-224",
       "level": "A1",
@@ -320,6 +325,7 @@
       "noun": { "article": "un", "singular": "bilet", "plural": "două bilete", "gender": "n" },
       "translations": { "es": { "sentence": "Un billete hasta Brașov, por favor.", "noun": "el billete" } }
     },
+    {"id": "ro-276", "level": "A1", "topic": "travel", "sentence": "Gara este aproape de hotel.", "word": {"base": "aproape", "opposite": "departe", "used": "aproape"}, "translations": {"es": {"sentence": "La estación está cerca del hotel.", "word": "cerca", "note": "También significa «casi»."}}},
     {
       "id": "ro-231",
       "level": "A1",
@@ -360,6 +366,7 @@
       "verb": { "infinitive": "a durea", "present": "doare", "used": "doare" },
       "translations": { "es": { "sentence": "Me duele un poco la cabeza.", "verb": "doler" } }
     },
+    {"id": "ro-271", "level": "A1", "topic": "health", "sentence": "Copilul este bolnav și stă în pat.", "word": {"base": "bolnav", "opposite": "sănătos", "used": "bolnav"}, "translations": {"es": {"sentence": "El niño está enfermo y se queda en la cama.", "word": "enfermo"}}},
     {
       "id": "ro-027",
       "level": "A1",
@@ -368,6 +375,7 @@
       "noun": { "article": "un", "singular": "cuvânt", "plural": "două cuvinte", "gender": "n" },
       "translations": { "es": { "sentence": "No entiendo esta palabra.", "noun": "la palabra" } }
     },
+    {"id": "ro-275", "level": "A1", "topic": "conversation", "sentence": "Nu pot vorbi acum, sunt la medic.", "word": {"base": "acum", "used": "acum"}, "translations": {"es": {"sentence": "Ahora no puedo hablar, estoy en el médico.", "word": "ahora"}}},
     {
       "id": "ro-202",
       "level": "A1",
@@ -390,6 +398,7 @@
         }
       }
     },
+    {"id": "ro-263", "level": "A1", "topic": "food", "sentence": "Ceaiul este prea dulce pentru mine.", "word": {"base": "dulce", "opposite": "amar", "used": "dulce"}, "translations": {"es": {"sentence": "El té está demasiado dulce para mí.", "word": "dulce"}}},
     {
       "id": "ro-029",
       "level": "A1",
@@ -398,6 +407,7 @@
       "noun": { "article": "un", "singular": "parc", "plural": "două parcuri", "gender": "n" },
       "translations": { "es": { "sentence": "Paseamos por el parque.", "noun": "el parque" } }
     },
+    {"id": "ro-270", "level": "A1", "topic": "city", "sentence": "Centrul vechi are multe cafenele.", "word": {"base": "vechi", "opposite": "nou", "used": "vechi"}, "translations": {"es": {"sentence": "El centro antiguo tiene muchas cafeterías.", "word": "antiguo", "note": "Femenino: «veche». Para cosas; para personas se usa «bătrân»."}}},
     {
       "id": "ro-030",
       "level": "A1",
@@ -438,6 +448,7 @@
       "noun": { "article": "un", "singular": "copac", "plural": "doi copaci", "gender": "m" },
       "translations": { "es": { "sentence": "Estamos bajo un árbol grande.", "noun": "el árbol" } }
     },
+    {"id": "ro-279", "level": "A1", "topic": "nature", "sentence": "Ce frumoasă este marea dimineața!", "word": {"base": "frumos", "opposite": "urât", "used": "frumoasă"}, "translations": {"es": {"sentence": "¡Qué bonito está el mar por la mañana!", "word": "bonito", "note": "Femenino: «frumoasă». «Marea» es femenino en rumano."}}},
     {
       "id": "ro-034",
       "level": "A1",
@@ -446,6 +457,7 @@
       "noun": { "article": "o", "singular": "gară", "plural": "două gări", "gender": "f" },
       "translations": { "es": { "sentence": "El autobús va a la estación.", "noun": "la estación de tren" } }
     },
+    {"id": "ro-277", "level": "A1", "topic": "travel", "sentence": "Trenul pleacă devreme, la ora șase.", "word": {"base": "devreme", "opposite": "târziu", "used": "devreme"}, "translations": {"es": {"sentence": "El tren sale temprano, a las seis.", "word": "temprano"}}},
     {
       "id": "ro-035",
       "level": "A1",
@@ -454,6 +466,7 @@
       "noun": { "article": "un", "singular": "film", "plural": "două filme", "gender": "n" },
       "translations": { "es": { "sentence": "¿Vemos una película esta noche?", "noun": "la película" } }
     },
+    {"id": "ro-266", "level": "A1", "topic": "leisure", "sentence": "Bem ceai cald și ne uităm la un film.", "word": {"base": "cald", "opposite": "rece", "used": "cald"}, "translations": {"es": {"sentence": "Bebemos té caliente y vemos una película.", "word": "caliente"}}},
     {
       "id": "ro-211",
       "level": "A1",
@@ -507,6 +520,7 @@
         }
       }
     },
+    {"id": "ro-284", "level": "A1", "topic": "paperwork", "sentence": "Scrieți numele aici, vă rog.", "word": {"base": "aici", "opposite": "acolo", "used": "aici"}, "translations": {"es": {"sentence": "Escriba el nombre aquí, por favor.", "word": "aquí"}}},
     {
       "id": "ro-041",
       "level": "A1",
@@ -533,6 +547,7 @@
       "noun": { "article": "o", "singular": "pungă", "plural": "două pungi", "gender": "f" },
       "translations": { "es": { "sentence": "¿Quiere una bolsa?", "noun": "la bolsa" } }
     },
+    {"id": "ro-268", "level": "A1", "topic": "shopping", "sentence": "Pantofii aceștia sunt prea scumpi.", "word": {"base": "scump", "opposite": "ieftin", "used": "scumpi"}, "translations": {"es": {"sentence": "Estos zapatos son demasiado caros.", "word": "caros"}}},
     {
       "id": "ro-229",
       "level": "A1",
@@ -557,6 +572,7 @@
       "noun": { "article": "o", "singular": "cheie", "plural": "două chei", "gender": "f" },
       "translations": { "es": { "sentence": "No encuentro ninguna llave.", "noun": "la llave" } }
     },
+    {"id": "ro-265", "level": "A1", "topic": "home", "sentence": "Pisica noastră doarme sub masă.", "word": {"base": "sub", "opposite": "pe", "used": "sub"}, "translations": {"es": {"sentence": "Nuestro gato duerme debajo de la mesa.", "word": "debajo de", "note": "Va sin «de»: «sub masă»."}}},
     {
       "id": "ro-046",
       "level": "A1",
@@ -597,6 +613,7 @@
       "verb": { "infinitive": "a cunoaște", "with": "pe", "present": "cunoaște", "used": "cunoaște", "also": ["știe"] },
       "translations": { "es": { "sentence": "Ella conoce a todos los vecinos.", "verb": "conocer" } }
     },
+    {"id": "ro-272", "level": "A1", "topic": "relationships", "sentence": "Ana și Radu iau cina împreună în fiecare seară.", "word": {"base": "împreună", "used": "împreună"}, "translations": {"es": {"sentence": "Ana y Radu cenan juntos todas las noches.", "word": "juntos", "note": "No cambia con el género ni el número."}}},
     {
       "id": "ro-050",
       "level": "A1",
@@ -615,6 +632,7 @@
       "verb": { "infinitive": "a suna", "present": "sună", "used": "sună" },
       "translations": { "es": { "sentence": "El teléfono siempre suena cuando duermo.", "verb": "sonar" } }
     },
+    {"id": "ro-283", "level": "A1", "topic": "technology", "sentence": "Telefonul meu nou face poze bune.", "word": {"base": "nou", "opposite": "vechi", "used": "nou"}, "translations": {"es": {"sentence": "Mi teléfono nuevo hace buenas fotos.", "word": "nuevo", "note": "Femenino: «nouă», igual que el número nueve."}}},
     {
       "id": "ro-051",
       "level": "A1",
@@ -623,6 +641,7 @@
       "noun": { "article": "un", "singular": "cântec", "plural": "două cântece", "gender": "n" },
       "translations": { "es": { "sentence": "Me gusta esta canción.", "noun": "la canción" } }
     },
+    {"id": "ro-280", "level": "A1", "topic": "culture", "sentence": "Cartea aceasta este foarte interesantă.", "word": {"base": "interesant", "opposite": "plictisitor", "used": "interesantă"}, "translations": {"es": {"sentence": "Este libro es muy interesante.", "word": "interesante"}}},
     {
       "id": "ro-232",
       "level": "A1",
@@ -679,6 +698,7 @@
       "verb": { "infinitive": "a învăța", "present": "învață", "used": "înveți" },
       "translations": { "es": { "sentence": "¿Por qué aprendes rumano?", "verb": "aprender" } }
     },
+    {"id": "ro-273", "level": "A1", "topic": "education", "sentence": "Limba română nu este grea!", "word": {"base": "greu", "opposite": "ușor", "used": "grea"}, "translations": {"es": {"sentence": "¡La lengua rumana no es difícil!", "word": "difícil", "note": "Femenino irregular: «grea». También significa «pesado»."}}},
     {
       "id": "ro-057",
       "level": "A1",
@@ -721,6 +741,7 @@
       "verb": { "infinitive": "a alerga", "present": "aleargă", "used": "aleargă" },
       "translations": { "es": { "sentence": "Mis vecinos corren por la mañana en el parque.", "verb": "correr" } }
     },
+    {"id": "ro-278", "level": "A1", "topic": "sport", "sentence": "Maria aleargă foarte repede în parc.", "word": {"base": "repede", "opposite": "încet", "used": "repede", "also": ["rapid"]}, "translations": {"es": {"sentence": "María corre muy rápido en el parque.", "word": "rápido"}}},
     {
       "id": "ro-061",
       "level": "A1",
@@ -751,6 +772,7 @@
       "noun": { "article": "o", "singular": "surpriză", "plural": "două surprize", "gender": "f" },
       "translations": { "es": { "sentence": "Tengo una sorpresa para ti.", "noun": "la sorpresa" } }
     },
+    {"id": "ro-281", "level": "A1", "topic": "feelings", "sentence": "Câinele este trist când plec.", "word": {"base": "trist", "opposite": "vesel", "used": "trist"}, "translations": {"es": {"sentence": "El perro está triste cuando me voy.", "word": "triste"}}},
     {
       "id": "ro-205",
       "level": "A1",
@@ -793,6 +815,7 @@
       "noun": { "article": "un", "singular": "joc", "plural": "două jocuri", "gender": "n" },
       "translations": { "es": { "sentence": "Es un juego para toda la familia.", "noun": "el juego" } }
     },
+    {"id": "ro-267", "level": "A1", "topic": "leisure", "sentence": "Sâmbăta jucăm mereu cărți cu vecinii.", "word": {"base": "mereu", "opposite": "niciodată", "used": "mereu"}, "translations": {"es": {"sentence": "Los sábados jugamos siempre a las cartas con los vecinos.", "word": "siempre"}}},
     {
       "id": "ro-212",
       "level": "A1",
@@ -1021,6 +1044,7 @@
       "noun": { "article": "un", "singular": "coleg", "plural": "doi colegi", "gender": "m" },
       "translations": { "es": { "sentence": "Al mediodía como con un compañero.", "noun": "el compañero" } }
     },
+    {"id": "ro-285", "level": "A1", "topic": "work", "sentence": "După muncă, tata este foarte obosit.", "word": {"base": "obosit", "opposite": "odihnit", "used": "obosit"}, "translations": {"es": {"sentence": "Después del trabajo, papá está muy cansado.", "word": "cansado"}}},
     {
       "id": "ro-210",
       "level": "A1",
@@ -1135,6 +1159,7 @@
       "verb": { "infinitive": "a ajuta", "present": "ajută", "used": "ajută" },
       "translations": { "es": { "sentence": "Ella ayuda a una vecina mayor.", "verb": "ayudar" } }
     },
+    {"id": "ro-282", "level": "A1", "topic": "society", "sentence": "Vecinii noștri sunt foarte amabili.", "word": {"base": "amabil", "opposite": "nepoliticos", "used": "amabili"}, "translations": {"es": {"sentence": "Nuestros vecinos son muy amables.", "word": "amables"}}},
     {
       "id": "ro-101",
       "level": "A2",
@@ -1319,6 +1344,7 @@
         }
       }
     },
+    {"id": "ro-300", "level": "A2", "topic": "sport", "sentence": "Înotătorii buni au brațe puternice.", "word": {"base": "puternic", "opposite": "slab", "used": "puternice"}, "translations": {"es": {"sentence": "Los buenos nadadores tienen brazos fuertes.", "word": "fuertes"}}},
     {
       "id": "ro-116",
       "level": "A2",
@@ -1335,6 +1361,7 @@
       "noun": { "article": "un", "singular": "frigider", "plural": "două frigidere", "gender": "n" },
       "translations": { "es": { "sentence": "Ya no queda nada en la nevera.", "noun": "la nevera" } }
     },
+    {"id": "ro-288", "level": "A2", "topic": "home", "sentence": "Strada noastră este foarte liniștită noaptea.", "word": {"base": "liniștit", "opposite": "zgomotos", "used": "liniștită"}, "translations": {"es": {"sentence": "Nuestra calle es muy tranquila por la noche.", "word": "tranquila"}}},
     {
       "id": "ro-251",
       "level": "A2",
@@ -1398,6 +1425,7 @@
       "verb": { "infinitive": "a se rătăci", "present": "se rătăcește", "perfect": "s-a rătăcit", "used": "rătăcit", "also": ["pierdut"] },
       "translations": { "es": { "sentence": "El turista se perdió en el casco antiguo.", "verb": "perderse (no encontrar el camino)" } }
     },
+    {"id": "ro-293", "level": "A2", "topic": "city", "sentence": "Autobuzul era aglomerat și am mers pe jos.", "word": {"base": "aglomerat", "opposite": "gol", "used": "aglomerat"}, "translations": {"es": {"sentence": "El autobús iba abarrotado y fui a pie.", "word": "abarrotado"}}},
     {
       "id": "ro-122",
       "level": "A2",
@@ -1408,6 +1436,7 @@
         "es": { "sentence": "Tuve un resfriado y me quedé en la cama.", "noun": "el resfriado" }
       }
     },
+    {"id": "ro-294", "level": "A2", "topic": "health", "sentence": "Fructele sunt mai sănătoase decât prăjiturile.", "word": {"base": "sănătos", "opposite": "nesănătos", "used": "sănătoase"}, "translations": {"es": {"sentence": "La fruta es más sana que los pasteles.", "word": "sana", "note": "Femenino: «sănătoasă», plural «sănătoase». En personas, lo contrario es «bolnav»."}}},
     {
       "id": "ro-256",
       "level": "A2",
@@ -1448,6 +1477,7 @@
       "verb": { "infinitive": "a comanda", "present": "comandă", "perfect": "a comandat", "used": "comandat", "also": ["cerut"] },
       "translations": { "es": { "sentence": "Hemos pedido dos sopas y una ensalada.", "verb": "pedir (en un restaurante)" } }
     },
+    {"id": "ro-287", "level": "A2", "topic": "food", "sentence": "Am cumpărat pește proaspăt de la piață.", "word": {"base": "proaspăt", "used": "proaspăt"}, "translations": {"es": {"sentence": "He comprado pescado fresco en el mercado.", "word": "fresco", "note": "Femenino: «proaspătă». El tiempo fresco es «răcoros»."}}},
     {
       "id": "ro-125",
       "level": "A2",
@@ -1466,6 +1496,7 @@
       "verb": { "infinitive": "a se certa", "present": "se ceartă", "perfect": "s-a certat", "used": "certat" },
       "translations": { "es": { "sentence": "Los hermanos se pelearon por el mando.", "verb": "pelearse, discutir" } }
     },
+    {"id": "ro-296", "level": "A2", "topic": "relationships", "sentence": "Motanul e gelos pe noul nostru câine.", "word": {"base": "gelos", "with": "pe", "used": "gelos"}, "translations": {"es": {"sentence": "El gato está celoso de nuestro nuevo perro.", "word": "celoso", "note": "Femenino: «geloasă»."}}},
     {
       "id": "ro-126",
       "level": "A2",
@@ -1476,6 +1507,7 @@
         "es": { "sentence": "¿Puede hacernos una foto, por favor?", "noun": "la fotografía" }
       }
     },
+    {"id": "ro-307", "level": "A2", "topic": "technology", "sentence": "Aplicația este gratuită și nu are reclame.", "word": {"base": "gratuit", "used": "gratuită", "also": ["gratis"]}, "translations": {"es": {"sentence": "La aplicación es gratuita y no tiene anuncios.", "word": "gratuita"}}},
     {
       "id": "ro-248",
       "level": "A2",
@@ -1500,6 +1532,7 @@
       "verb": { "infinitive": "a se naște", "present": "se naște", "perfect": "s-a născut", "used": "născut" },
       "translations": { "es": { "sentence": "Mi hermana nació en marzo.", "verb": "nacer" } }
     },
+    {"id": "ro-286", "level": "A2", "topic": "family", "sentence": "Bunicul meu e harnic: lucrează toată ziua în grădină.", "word": {"base": "harnic", "opposite": "leneș", "used": "harnic"}, "translations": {"es": {"sentence": "Mi abuelo es trabajador: trabaja todo el día en el jardín.", "word": "trabajador"}}},
     {
       "id": "ro-128",
       "level": "A2",
@@ -1508,6 +1541,7 @@
       "noun": { "article": "o", "singular": "canapea", "plural": "două canapele", "gender": "f" },
       "translations": { "es": { "sentence": "Dormí en el sofá porque tenía invitados.", "noun": "el sofá" } }
     },
+    {"id": "ro-289", "level": "A2", "topic": "home", "sentence": "Canapeaua veche era mai comodă.", "word": {"base": "comod", "opposite": "incomod", "used": "comodă", "also": ["confortabilă"]}, "translations": {"es": {"sentence": "El sofá viejo era más cómodo.", "word": "cómodo", "note": "«Canapea» es femenino."}}},
     {
       "id": "ro-252",
       "level": "A2",
@@ -1534,6 +1568,7 @@
       "verb": { "infinitive": "a se plimba", "present": "se plimbă", "perfect": "s-a plimbat", "used": "plimbat" },
       "translations": { "es": { "sentence": "Ayer paseamos por la orilla del lago.", "verb": "pasear" } }
     },
+    {"id": "ro-291", "level": "A2", "topic": "leisure", "sentence": "Am văzut deja filmul acesta de două ori.", "word": {"base": "deja", "used": "deja"}, "translations": {"es": {"sentence": "Ya he visto esta película dos veces.", "word": "ya", "note": "Suele ir detrás del verbo."}}},
     {
       "id": "ro-130",
       "level": "A2",
@@ -1550,6 +1585,7 @@
       "verb": { "infinitive": "a plăti", "present": "plătește", "perfect": "a plătit", "used": "plătim", "also": ["achităm"] },
       "translations": { "es": { "sentence": "¿Podemos pagar con tarjeta?", "verb": "pagar" } }
     },
+    {"id": "ro-292", "level": "A2", "topic": "shopping", "sentence": "Pantalonii îmi sunt prea strâmți după sărbători.", "word": {"base": "strâmt", "opposite": "larg", "used": "strâmți"}, "translations": {"es": {"sentence": "Los pantalones me quedan demasiado estrechos después de las fiestas.", "word": "estrechos"}}},
     {
       "id": "ro-131",
       "level": "A2",
@@ -1560,6 +1596,7 @@
         "es": { "sentence": "Después de tanta lluvia, por fin ha salido el sol.", "noun": "la lluvia" }
       }
     },
+    {"id": "ro-302", "level": "A2", "topic": "nature", "sentence": "Lacul e foarte adânc, așa că înotăm aproape de barcă.", "word": {"base": "adânc", "used": "adânc"}, "translations": {"es": {"sentence": "El lago es muy profundo, así que nadamos cerca de la barca.", "word": "profundo"}}},
     {
       "id": "ro-132",
       "level": "A2",
@@ -1570,6 +1607,7 @@
         "es": { "sentence": "Sin pasaporte no puede subir al avión.", "noun": "el pasaporte" }
       }
     },
+    {"id": "ro-299", "level": "A2", "topic": "travel", "sentence": "Am ajuns târziu la hotel, după miezul nopții.", "word": {"base": "târziu", "opposite": "devreme", "used": "târziu"}, "translations": {"es": {"sentence": "Llegué tarde al hotel, después de medianoche.", "word": "tarde"}}},
     {
       "id": "ro-258",
       "level": "A2",
@@ -1596,6 +1634,7 @@
       "verb": { "infinitive": "a povesti", "with": "despre", "present": "povestește", "perfect": "a povestit", "used": "povestit", "also": ["vorbit"] },
       "translations": { "es": { "sentence": "El abuelo nos ha contado cosas de su pueblo.", "verb": "contar, relatar" } }
     },
+    {"id": "ro-298", "level": "A2", "topic": "conversation", "sentence": "Poate mergem mâine la munte, dacă nu plouă.", "word": {"base": "poate", "used": "Poate"}, "translations": {"es": {"sentence": "Quizá vayamos mañana a la montaña, si no llueve.", "word": "quizá", "note": "También es una forma de «a putea»: «el poate» (él puede)."}}},
     {
       "id": "ro-134",
       "level": "A2",
@@ -1604,6 +1643,7 @@
       "noun": { "article": "o", "singular": "febră", "plural": null, "gender": "f" },
       "translations": { "es": { "sentence": "El niño tuvo fiebre toda la noche.", "noun": "la fiebre" } }
     },
+    {"id": "ro-295", "level": "A2", "topic": "health", "sentence": "Farmacia este între bancă și brutărie.", "word": {"base": "între", "used": "între"}, "translations": {"es": {"sentence": "La farmacia está entre el banco y la panadería.", "word": "entre"}}},
     {
       "id": "ro-135",
       "level": "A2",
@@ -1636,6 +1676,7 @@
         }
       }
     },
+    {"id": "ro-304", "level": "A2", "topic": "feelings", "sentence": "Mama e mândră de prăjitura ei cu mere.", "word": {"base": "mândru", "with": "de", "used": "mândră"}, "translations": {"es": {"sentence": "Mamá está orgullosa de su pastel de manzana.", "word": "orgullosa"}}},
     {
       "id": "ro-236",
       "level": "A2",
@@ -1654,6 +1695,7 @@
         "es": { "sentence": "He puesto un espejo junto a la puerta de entrada.", "noun": "el espejo" }
       }
     },
+    {"id": "ro-290", "level": "A2", "topic": "home", "sentence": "Copiii încă dorm, nu face zgomot!", "word": {"base": "încă", "used": "încă"}, "translations": {"es": {"sentence": "Los niños todavía duermen, ¡no hagas ruido!", "word": "todavía"}}},
     {
       "id": "ro-139",
       "level": "A2",
@@ -1664,6 +1706,7 @@
         "es": { "sentence": "Después del entrenamiento siempre tengo hambre.", "noun": "el entrenamiento" }
       }
     },
+    {"id": "ro-301", "level": "A2", "topic": "sport", "sentence": "Ploua tare, totuși am jucat fotbal.", "word": {"base": "totuși", "used": "totuși"}, "translations": {"es": {"sentence": "Llovía mucho; aun así, jugamos al fútbol.", "word": "aun así"}}},
     {
       "id": "ro-243",
       "level": "A2",
@@ -1690,6 +1733,7 @@
       "verb": { "infinitive": "a dansa", "present": "dansează", "perfect": "a dansat", "used": "dansat" },
       "translations": { "es": { "sentence": "En la boda bailaron todos los invitados.", "verb": "bailar" } }
     },
+    {"id": "ro-303", "level": "A2", "topic": "culture", "sentence": "În muzeu am văzut un tablou foarte celebru.", "word": {"base": "celebru", "opposite": "necunoscut", "used": "celebru", "also": ["cunoscut"]}, "translations": {"es": {"sentence": "En el museo vi un cuadro muy famoso.", "word": "famoso"}}},
     {
       "id": "ro-141",
       "level": "A2",
@@ -1698,6 +1742,7 @@
       "noun": { "article": "un", "singular": "salariu", "plural": "două salarii", "gender": "n" },
       "translations": { "es": { "sentence": "Busca un trabajo con un sueldo mejor.", "noun": "el sueldo" } }
     },
+    {"id": "ro-310", "level": "A2", "topic": "work", "sentence": "Colega mea nu întârzie niciodată la pauza de cafea.", "word": {"base": "niciodată", "opposite": "întotdeauna", "used": "niciodată"}, "translations": {"es": {"sentence": "Mi compañera nunca llega tarde a la pausa del café.", "word": "nunca", "note": "El verbo lleva también «nu»."}}},
     {
       "id": "ro-142",
       "level": "A2",
@@ -1724,6 +1769,7 @@
         "es": { "sentence": "No te llamé porque ya no tenía batería.", "noun": "la batería, la pila" }
       }
     },
+    {"id": "ro-308", "level": "A2", "topic": "technology", "sentence": "Nu pot trăi o zi fără telefon.", "word": {"base": "fără", "opposite": "cu", "used": "fără"}, "translations": {"es": {"sentence": "No puedo vivir un día sin el móvil.", "word": "sin"}}},
     {
       "id": "ro-249",
       "level": "A2",
@@ -1770,6 +1816,7 @@
         "es": { "sentence": "No puedo salir, todavía me queda una tarea.", "noun": "la tarea, los deberes" }
       }
     },
+    {"id": "ro-297", "level": "A2", "topic": "education", "sentence": "Elevii sunt atenți când profesorul spune glume.", "word": {"base": "atent", "with": "la", "opposite": "neatent", "used": "atenți"}, "translations": {"es": {"sentence": "Los alumnos están atentos cuando el profesor cuenta chistes.", "word": "atentos"}}},
     {
       "id": "ro-242",
       "level": "A2",
@@ -1918,6 +1965,7 @@
         }
       }
     },
+    {"id": "ro-305", "level": "A2", "topic": "feelings", "sentence": "Radu era emoționat înainte de examen.", "word": {"base": "emoționat", "opposite": "calm", "used": "emoționat"}, "translations": {"es": {"sentence": "Radu estaba nervioso antes del examen.", "word": "nervioso", "note": "«Nervos» suele significar «irritado» o «enfadado»."}}},
     {
       "id": "ro-237",
       "level": "A2",
@@ -1936,6 +1984,7 @@
         "es": { "sentence": "Para inscribirse tiene que escribir una solicitud.", "noun": "la solicitud" }
       }
     },
+    {"id": "ro-309", "level": "A2", "topic": "paperwork", "sentence": "Pașaportul meu nu mai este valabil.", "word": {"base": "valabil", "opposite": "expirat", "used": "valabil", "also": ["valid"]}, "translations": {"es": {"sentence": "Mi pasaporte ya no es válido.", "word": "válido"}}},
     {
       "id": "ro-245",
       "level": "A2",
@@ -2150,6 +2199,7 @@
         "es": { "sentence": "He leído una noticia que me ha hecho sonreír.", "noun": "la noticia" }
       }
     },
+    {"id": "ro-306", "level": "A2", "topic": "society", "sentence": "Un om bogat nu este mereu fericit.", "word": {"base": "bogat", "opposite": "sărac", "used": "bogat"}, "translations": {"es": {"sentence": "Un hombre rico no siempre es feliz.", "word": "rico", "note": "Solo de dinero o abundancia; una comida rica es «gustoasă»."}}},
     {
       "id": "ro-180",
       "level": "A2",

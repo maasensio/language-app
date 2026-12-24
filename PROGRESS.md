@@ -7,10 +7,10 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 
 | Course | Cards | Grammar | Texts | Audios | Writing | Speaking topics | Exams | Videos |
 |---|---|---|---|---|---|---|---|---|
-| German A1-B2 | 896 | 41 | 43 | 42 | 22 | 14 | 8 | 16 |
-| French A1-A2 | 260 | 12 | 12 | 12 | 6 | 6 | 4 | 8 |
-| Italian A1-A2 | 260 | 12 | 12 | 12 | 6 | 6 | 4 | 8 |
-| Romanian A1-A2 | 260 | 12 | 12 | 12 | 6 | 6 | 4 | 7 |
+| German A1-B2 | 1067 | 41 | 43 | 42 | 22 | 14 | 8 | 16 |
+| French A1-A2 | 310 | 12 | 12 | 12 | 6 | 6 | 4 | 8 |
+| Italian A1-A2 | 310 | 12 | 12 | 12 | 6 | 6 | 4 | 8 |
+| Romanian A1-A2 | 310 | 12 | 12 | 12 | 6 | 6 | 4 | 7 |
 
 ## Next step
 
@@ -35,7 +35,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Repository in English, interface in Spanish for now | Open to more people, while the first learners speak Spanish |
 | A folder per language, with lessons by source language (`content/de/es/`) | Adding a language needs no code, and explanations depend on what one already speaks |
 | Cards go from Spanish to the new language | Producing a language is harder than recognising it |
-| Each card highlights a noun with its article, or a verb with its preposition and its past | Learn what cannot be guessed inside a real sentence |
+| Each card highlights a noun with its article, a verb with its preposition and its past, or another word (adjective, adverb, connector) with its opposite | Learn what cannot be guessed inside a real sentence |
 | About one verb after every two or three nouns; level A1 shows only the present | Sentences need verbs, and beginners have not seen the past yet |
 | An activity left halfway changes if the level changes | The session of the day follows the chosen level |
 | An update waits while an exam is open | Reloading would lose the answers |
