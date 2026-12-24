@@ -543,5 +543,5 @@ test("the check of a unit mixes ten questions and saves its result", async ({ pa
   const data = await saved(page);
   expect(data.results["de-u01"].times).toBe(1);
   // Words of the check are not mistakes of a lesson.
-  expect(Object.keys(data.mistakes).every((key) => /^de-[gl]\d+:/.test(key))).toBe(true);
+  expect(Object.keys(data.mistakes).every((key) => /^de-[glr]\d+:/.test(key))).toBe(true);
 });
