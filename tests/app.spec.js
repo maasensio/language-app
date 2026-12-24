@@ -456,6 +456,22 @@ test("verbs: the card shows preposition and past, and the past can be practised"
   await expect(page.locator(".feedback.ok")).toBeVisible();
 });
 
+test("the list of words can be searched in both languages, without accents", async ({ page }) => {
+  await open(page, "#/vocabulario/lista");
+  const found = page.locator(".word-list li:visible");
+  await page.getByRole("searchbox").fill("tur");
+  await expect(found.filter({ hasText: "Tür" })).toHaveCount(1);
+  await page.getByRole("searchbox").fill("árbol");
+  await expect(found).toHaveCount(1);
+  await expect(found).toContainText("Baum");
+  await page.getByRole("searchbox").fill("xyz");
+  await expect(found).toHaveCount(0);
+  await expect(page.getByRole("status").filter({ hasText: "ninguna palabra" })).toBeVisible();
+  await page.getByRole("searchbox").fill("");
+  await expect(page.locator(".word-list").first()).toBeVisible();
+  await expect(found).toHaveCount(0);
+});
+
 test("beginners learn verbs in the present, without practice of the past", async ({ page }) => {
   const card = cards.find(({ verb, level }) => verb && level === "A1");
   await open(page, "#/repaso", { level: "A1", progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } } } });

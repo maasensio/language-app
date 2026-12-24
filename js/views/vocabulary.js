@@ -204,22 +204,50 @@ function status(record) {
   return record.step >= KNOWN_STEP ? ["known", "Aprendida"] : ["learning", "En repaso"];
 }
 
+// Without accents or capitals, so that "tur" finds "Tür" and "arbol" finds "árbol".
+const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+
 function list(app) {
   const { course, progress } = app;
+  const topics = Object.keys(course.topics).map((topic) => {
+    const rows = course.cards.filter((card) => card.topic === topic).map((card) => {
+      const [name, label] = status(progress.cards[card.id]);
+      return {
+        text: plain(`${card.noun ? `${card.noun.article} ${card.noun.singular}` : card.verb.infinitive} ${meaning(card)}`),
+        element: h("li", {},
+          h("span", {}, wordTag(course, card), h("small", {}, meaning(card))),
+          h("small", { class: `status ${name}` }, label)),
+      };
+    });
+    const count = h("small", {});
+    const element = h("details", { class: "word-list" },
+      h("summary", {}, h("strong", {}, topicName(course, topic)), count),
+      h("ul", {}, rows.map((row) => row.element)));
+    return { rows, count, element };
+  }).filter(({ rows }) => rows.length > 0);
+
+  const message = h("p", { class: "message", role: "status" });
+  const filter = (text) => {
+    let total = 0;
+    for (const { rows, count, element } of topics) {
+      const found = rows.filter((row) => {
+        row.element.hidden = !row.text.includes(text);
+        return !row.element.hidden;
+      }).length;
+      count.textContent = plural(found, "palabra", "palabras");
+      element.hidden = found === 0;
+      element.open = text !== "";
+      total += found;
+    }
+    message.textContent = text === "" ? "" : total === 0 ? "No hay ninguna palabra así en el curso." : `${plural(total, "palabra encontrada", "palabras encontradas")}.`;
+  };
+  filter("");
   return h("div", {},
     heading("Lista de palabras", { back: "#/vocabulario", backText: "Vocabulario" }),
-    Object.keys(course.topics).map((topic) => {
-      const cards = course.cards.filter((card) => card.topic === topic);
-      if (cards.length === 0) return null;
-      return h("details", { class: "word-list" },
-        h("summary", {}, h("strong", {}, topicName(course, topic)), h("small", {}, plural(cards.length, "palabra", "palabras"))),
-        h("ul", {}, cards.map((card) => {
-          const [name, label] = status(progress.cards[card.id]);
-          return h("li", {},
-            h("span", {}, wordTag(course, card), h("small", {}, meaning(card))),
-            h("small", { class: `status ${name}` }, label));
-        })));
-    }));
+    h("label", { class: "question", for: "search" }, `Buscar en ${course.names[SOURCE].toLowerCase()} o en español`),
+    h("input", { id: "search", type: "search", autocomplete: "off", autocapitalize: "off", spellcheck: "false",
+      oninput: ({ target: field }) => filter(plain(field.value.trim())) }),
+    message, topics.map(({ element }) => element));
 }
 
 // Cards of today outside the guided session.
