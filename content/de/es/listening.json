@@ -2491,6 +2491,167 @@
         {"type": "choice", "question": "Was empfiehlt der Verkäufer am Ende?", "options": ["Das alte Telefon zu reparieren", "Das größere Modell zu kaufen", "Noch eine Woche zu warten"], "correct": 0, "why": "*Eine neue Taste kostet vier Euro.*"}
       ],
       "dictation": ["Mein altes Telefon hält eine Woche.", "Das ist die günstigste Lösung.", "Bei dem größeren sind es zwei."]
+    },
+    {
+      "id": "de-l39",
+      "level": "B1",
+      "topic": "society",
+      "title": "Als hier noch Kühe standen",
+      "situation": "Una vecina mayor cuenta en la radio local cómo era el barrio.",
+      "can": "Puedo entender recuerdos y cambios de un lugar.",
+      "lines": [
+        {"speaker": "A", "text": "Frau Petersen, Sie wohnen seit siebzig Jahren in dieser Straße. Wie war es hier, als Sie ein Kind waren?"},
+        {"speaker": "B", "text": "Ruhig. Wo jetzt der Supermarkt ist, standen Kühe. Immer wenn ich zur Schule ging, lief eine hinter mir her."},
+        {"speaker": "A", "text": "Hatten Sie Angst?"},
+        {"speaker": "B", "text": "Am Anfang schon. Später habe ich ihr mein Pausenbrot gegeben."},
+        {"speaker": "A", "text": "Und wann hat sich die Straße verändert?"},
+        {"speaker": "B", "text": "Als die U-Bahn kam. Während sie gebaut wurde, konnten wir monatelang kaum schlafen."},
+        {"speaker": "A", "text": "Vermissen Sie die alte Zeit?"},
+        {"speaker": "B", "text": "Die Kühe, ja. Aber seit es die U-Bahn gibt, besuchen mich meine Enkel viel öfter."},
+        {"speaker": "A", "text": "Möchten Sie einmal wegziehen?"},
+        {"speaker": "B", "text": "Nein. Ich bleibe hier, bis die Kühe zurückkommen!"}
+      ],
+      "glossary": [
+        {"word": "das Pausenbrot", "translation": "el bocadillo del recreo"},
+        {"word": "hinter jemandem herlaufen", "translation": "ir detrás de alguien"},
+        {"word": "bauen", "translation": "construir"},
+        {"word": "monatelang", "translation": "durante meses"},
+        {"word": "kaum", "translation": "apenas"},
+        {"word": "vermissen", "translation": "echar de menos"},
+        {"word": "der Enkel", "translation": "el nieto"},
+        {"word": "wegziehen", "translation": "mudarse a otro sitio"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was war früher dort, wo heute der Supermarkt ist?", "options": ["Eine Schule", "Eine Wiese mit Tieren", "Eine Haltestelle"], "correct": 1, "why": "*Wo jetzt der Supermarkt ist, standen Kühe.*"},
+        {"type": "choice", "question": "Was tat Frau Petersen später für die Kuh?", "options": ["Sie gab ihr etwas zu essen.", "Sie suchte ihr einen Stall.", "Sie brachte sie nach Hause."], "correct": 0, "why": "La niña le daba su bocadillo: *mein Pausenbrot*."},
+        {"type": "choice", "question": "Was war beim Bau der U-Bahn ein Problem?", "options": ["Der Weg zur Schule", "Die Preise", "Der Lärm in der Nacht"], "correct": 2, "why": "*… konnten wir monatelang kaum schlafen.*"},
+        {"type": "choice", "question": "Was findet Frau Petersen an der U-Bahn gut?", "options": ["Sie kann öfter verreisen.", "Ihre Familie kommt häufiger.", "Der Supermarkt ist näher."], "correct": 1, "why": "*… besuchen mich meine Enkel viel öfter.*"},
+        {"type": "choice", "question": "Was meint sie mit ihrem letzten Satz?", "options": ["Die Kühe kommen bald zurück.", "Sie sucht eine neue Wohnung.", "Sie will nie wegziehen."], "correct": 2, "why": "Es una broma: las vacas no volverán, así que se queda para siempre."}
+      ],
+      "dictation": ["Hatten Sie Angst?", "Vermissen Sie die alte Zeit?", "Wo jetzt der Supermarkt ist, standen Kühe."]
+    },
+    {
+      "id": "de-l40",
+      "level": "B1",
+      "topic": "conversation",
+      "title": "Das stille Wochenende",
+      "situation": "Una persona propone a su compañera de piso un fin de semana sin hablar.",
+      "can": "Puedo seguir una conversación con razones y objeciones.",
+      "lines": [
+        {"speaker": "A", "text": "Tonia, ich habe eine Idee: Am Wochenende sprechen wir kein Wort."},
+        {"speaker": "B", "text": "Wie bitte? Und wenn das Haus brennt?"},
+        {"speaker": "A", "text": "Dann darfst du natürlich schreien. Aber sonst schweigen wir."},
+        {"speaker": "B", "text": "Warum denn? Haben wir uns gestritten?"},
+        {"speaker": "A", "text": "Nein. Aber wir reden den ganzen Tag, deshalb höre ich gar nicht mehr richtig zu."},
+        {"speaker": "B", "text": "Das habe ich gemerkt. Am Montag habe ich dir gesagt, dass meine Schwester kommt."},
+        {"speaker": "A", "text": "Deine Schwester? Wann?"},
+        {"speaker": "B", "text": "Am Wochenende. Außerdem bringt sie ihre drei Kinder mit."},
+        {"speaker": "A", "text": "Dann wird es wohl nichts mit der Stille."},
+        {"speaker": "B", "text": "Wir können es trotzdem versuchen. Wir sagen den Kindern, es ist ein Spiel."},
+        {"speaker": "A", "text": "Und wer zuerst spricht?"},
+        {"speaker": "B", "text": "Der muss abwaschen. Ich gewinne bestimmt!"}
+      ],
+      "glossary": [
+        {"word": "brennen", "translation": "arder"},
+        {"word": "schreien", "translation": "gritar"},
+        {"word": "schweigen", "translation": "callar"},
+        {"word": "sich streiten", "translation": "discutir"},
+        {"word": "merken", "translation": "notar"},
+        {"word": "mitbringen", "translation": "traer consigo"},
+        {"word": "die Stille", "translation": "el silencio"},
+        {"word": "versuchen", "translation": "intentar"},
+        {"word": "sonst", "translation": "aquí, por lo demás"},
+        {"word": "es wird nichts mit …", "translation": "no va a salir lo de …"},
+        {"word": "abwaschen", "translation": "fregar los platos"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Wann darf man am Wochenende trotzdem sprechen?", "options": ["Beim Essen", "Im Notfall", "Am Telefon"], "correct": 1, "why": "Solo si pasa algo grave: *wenn das Haus brennt*."},
+        {"type": "choice", "question": "Warum möchte die Person schweigen?", "options": ["Sie hatte Streit mit Tonia.", "Sie hat Halsschmerzen.", "Sie möchte wieder besser zuhören."], "correct": 2, "why": "*… deshalb höre ich gar nicht mehr richtig zu.*"},
+        {"type": "choice", "question": "Was hat die Person vergessen?", "options": ["Den Besuch von Tonias Schwester", "Den Geburtstag der Kinder", "Den Abwasch vom Montag"], "correct": 0, "why": "Tonia se lo dijo el lunes, pero no la escuchó."},
+        {"type": "choice", "question": "Was schlägt Tonia vor?", "options": ["Die Schwester soll später kommen.", "Alle sollen beim Schweigen mitspielen.", "Die Kinder sollen im Garten bleiben."], "correct": 1, "why": "*Wir sagen den Kindern, es ist ein Spiel.*"},
+        {"type": "choice", "question": "Was passiert, wenn jemand spricht?", "options": ["Die Person muss nach Hause gehen.", "Die Person muss kochen.", "Die Person muss das Geschirr waschen."], "correct": 2, "why": "*Der muss abwaschen.*"}
+      ],
+      "dictation": ["Haben wir uns gestritten?", "Aber sonst schweigen wir.", "Wir können es trotzdem versuchen."]
+    },
+    {
+      "id": "de-l41",
+      "level": "B1",
+      "topic": "work",
+      "title": "In zehn Jahren",
+      "situation": "Dos personas amigas imaginan su vida dentro de diez años.",
+      "can": "Puedo entender planes, promesas y pronósticos.",
+      "lines": [
+        {"speaker": "A", "text": "Stell dir vor, wir treffen uns in zehn Jahren genau hier. Was wirst du dann machen?"},
+        {"speaker": "B", "text": "Ich werde eine kleine Bäckerei haben. Mit nur drei Sorten Brot."},
+        {"speaker": "A", "text": "Nur drei? Du wirst nach einer Woche pleite sein!"},
+        {"speaker": "B", "text": "Nein, die Leute werden Schlange stehen. Und du?"},
+        {"speaker": "A", "text": "Ich werde wahrscheinlich immer noch meine Doktorarbeit schreiben."},
+        {"speaker": "B", "text": "Das glaube ich nicht. Du wirst sie nächstes Jahr fertig haben."},
+        {"speaker": "A", "text": "Versprichst du mir das?"},
+        {"speaker": "B", "text": "Ich verspreche dir etwas anderes: Wenn du fertig wirst, bekommst du ein Jahr lang Brot umsonst."},
+        {"speaker": "A", "text": "Dann fange ich sofort an! Und wo bekomme ich das Brot, wenn du noch keine Bäckerei hast?"},
+        {"speaker": "B", "text": "Aus meiner Küche. Zurzeit gibt es allerdings nur eine Sorte, und die ist meistens schwarz."},
+        {"speaker": "A", "text": "Schwarzbrot?"},
+        {"speaker": "B", "text": "Nein, verbrannt."}
+      ],
+      "glossary": [
+        {"word": "die Sorte", "translation": "la clase, el tipo"},
+        {"word": "pleite sein", "translation": "estar en la ruina"},
+        {"word": "Schlange stehen", "translation": "hacer cola"},
+        {"word": "wahrscheinlich", "translation": "probablemente"},
+        {"word": "die Doktorarbeit", "translation": "la tesis doctoral"},
+        {"word": "umsonst", "translation": "gratis"},
+        {"word": "allerdings", "translation": "eso sí, sin embargo"},
+        {"word": "verbrannt", "translation": "quemado"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was denkt die erste Person über die Bäckerei?", "options": ["Sie wird nicht lange funktionieren.", "Sie wird sehr berühmt.", "Sie wird zu groß sein."], "correct": 0, "why": "*Du wirst nach einer Woche pleite sein!*"},
+        {"type": "choice", "question": "Was sagt die erste Person über ihre eigene Zukunft?", "options": ["Sie wird umziehen.", "Sie wird wohl immer noch schreiben.", "Sie wird Brot verkaufen."], "correct": 1, "why": "Cree que seguirá con la tesis: *immer noch meine Doktorarbeit*."},
+        {"type": "choice", "question": "Wann gibt es das Brot umsonst?", "options": ["Ab sofort", "In zehn Jahren", "Nach dem Ende der Doktorarbeit"], "correct": 2, "why": "*Wenn du fertig wirst, bekommst du ein Jahr lang Brot umsonst.*"},
+        {"type": "choice", "question": "Woher kommt das Brot zurzeit?", "options": ["Aus einer Bäckerei", "Aus der Küche zu Hause", "Aus dem Supermarkt"], "correct": 1, "why": "*Aus meiner Küche.*"},
+        {"type": "choice", "question": "Warum ist das Brot schwarz?", "options": ["Es ist Schwarzbrot.", "Es ist schon alt.", "Es war zu lange im Ofen."], "correct": 2, "why": "No es pan negro, está *verbrannt*: quemado."}
+      ],
+      "dictation": ["Du wirst sie nächstes Jahr fertig haben.", "Versprichst du mir das?", "Und du?"]
+    },
+    {
+      "id": "de-l42",
+      "level": "B1",
+      "topic": "culture",
+      "title": "Die Statue braucht einen Hut",
+      "situation": "Un concejal y una artista hablan de una estatua de la plaza.",
+      "can": "Puedo entender quién encarga algo y con qué fin.",
+      "lines": [
+        {"speaker": "A", "text": "Frau Brandt, warum trägt die Statue auf dem Marktplatz seit gestern einen Hut?"},
+        {"speaker": "B", "text": "Ich habe ihn stricken lassen. Von den Leuten im Altersheim."},
+        {"speaker": "A", "text": "Aber wozu?"},
+        {"speaker": "B", "text": "Damit jemand hinschaut! Die Statue steht seit hundert Jahren dort, und keiner weiß, wer das ist."},
+        {"speaker": "A", "text": "Doch, natürlich. Das ist, äh, ein General?"},
+        {"speaker": "B", "text": "Eine Lehrerin! Sie hat die erste Schule für Mädchen gegründet."},
+        {"speaker": "A", "text": "Oh. Muss ich den Hut trotzdem entfernen lassen? Es gibt Regeln."},
+        {"speaker": "B", "text": "Das brauchen Sie nicht zu tun. Im Mai nehmen wir ihn selbst ab, dann ist es zu warm."},
+        {"speaker": "A", "text": "Gut. Und könnten Sie auch einen Schal machen lassen? Für mich. Mein Büro ist so kalt!"},
+        {"speaker": "B", "text": "Einverstanden. Aber nur, wenn Sie ein Schild mit dem Namen der Lehrerin aufstellen lassen."}
+      ],
+      "glossary": [
+        {"word": "stricken", "translation": "tejer, hacer punto"},
+        {"word": "das Altersheim", "translation": "la residencia de mayores"},
+        {"word": "wozu", "translation": "para qué"},
+        {"word": "hinschauen", "translation": "mirar, fijarse"},
+        {"word": "gründen", "translation": "fundar"},
+        {"word": "entfernen", "translation": "quitar"},
+        {"word": "abnehmen", "translation": "quitar (algo puesto)"},
+        {"word": "der Schal", "translation": "la bufanda"},
+        {"word": "einverstanden", "translation": "de acuerdo"},
+        {"word": "das Schild", "translation": "el cartel, la placa"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Wer hat den Hut gemacht?", "options": ["Frau Brandt", "Alte Menschen aus der Stadt", "Schülerinnen"], "correct": 1, "why": "Lo tejieron en la residencia: *Von den Leuten im Altersheim.*"},
+        {"type": "choice", "question": "Warum trägt die Statue einen Hut?", "options": ["Weil es im Winter kalt ist", "Weil sie kaputt ist", "Weil sie mehr beachtet werden soll"], "correct": 2, "why": "*Damit jemand hinschaut!*"},
+        {"type": "choice", "question": "Wer war die Frau?", "options": ["Die Gründerin einer Schule", "Eine Künstlerin", "Die Frau eines Generals"], "correct": 0, "why": "*Sie hat die erste Schule für Mädchen gegründet.*"},
+        {"type": "choice", "question": "Was passiert im Mai mit dem Hut?", "options": ["Die Stadt verkauft ihn.", "Frau Brandt und die anderen nehmen ihn ab.", "Er bekommt eine andere Farbe."], "correct": 1, "why": "*Im Mai nehmen wir ihn selbst ab.*"},
+        {"type": "choice", "question": "Was verlangt Frau Brandt für den Schal?", "options": ["Geld für das Altersheim", "Ein warmes Büro", "Ein Schild für die Statue"], "correct": 2, "why": "A cambio pide *ein Schild mit dem Namen der Lehrerin*."}
+      ],
+      "dictation": ["Ich habe ihn stricken lassen.", "Es gibt Regeln.", "Das brauchen Sie nicht zu tun."]
     }
   ]
 }

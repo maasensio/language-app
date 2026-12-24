@@ -2259,6 +2259,102 @@
         {"type": "choice", "question": "„Das kommt nicht in Frage!“ Was bedeutet das?", "options": ["Das ist keine Frage.", "Das ist ausgeschlossen.", "Das weiß ich nicht."], "correct": 1, "why": "*Nicht in Frage kommen* es no ser una opción."},
         {"type": "order", "answer": "Dafür müssen wir einen Umweg in Kauf nehmen.", "also": ["Wir müssen dafür einen Umweg in Kauf nehmen.", "Einen Umweg müssen wir dafür in Kauf nehmen.", "Wir müssen einen Umweg dafür in Kauf nehmen."], "translation": "Para eso tenemos que aceptar dar un rodeo.", "why": "*In Kauf nehmen* va junto, al final."}
       ]
+    },
+    {
+      "id": "de-g38",
+      "level": "B1",
+      "title": "¿Cuándo?: als, wenn, während, seit, bis",
+      "can": "Puedo situar en el tiempo lo que cuento.",
+      "explanation": ["Para el pasado hay dos «cuando». *Als* se usa con algo que pasó una sola vez o en una etapa de la vida: *Als ich klein war, hatten wir ein Boot*. *Wenn* se usa con lo que se repetía: *Immer wenn es regnete, spielten wir Karten*.", "En presente y futuro se usa *wenn*: *Wenn du kommst, essen wir*. En las preguntas, también en las indirectas, «cuándo» es *wann*: *Wann kommst du?*", "*Während* une dos acciones simultáneas, *bis* marca el final y *seit* (o *seitdem*) el comienzo de algo que sigue hoy. Por eso, si la situación continúa, *seit* lleva presente, igual que «desde que» en español: *Seit ich hier wohne, schlafe ich besser* («Desde que vivo aquí, duermo mejor»)."],
+      "table": {"head": ["Palabra", "Uso", "Ejemplo"], "rows": [["als", "una vez, en el pasado", "Als ich ankam, war niemand da."], ["wenn", "repetido, presente o futuro", "Wenn ich Zeit habe, lese ich."], ["während", "al mismo tiempo", "Während er kocht, singt er."], ["seit", "desde que", "Seit sie hier arbeitet, lacht sie mehr."], ["bis", "hasta que", "Warte, bis ich zurück bin."]]},
+      "examples": [
+        {"text": "Als wir uns kennenlernten, schneite es.", "translation": "Cuando nos conocimos, nevaba."},
+        {"text": "Bis der Zug kommt, trinken wir noch einen Tee.", "translation": "Hasta que llegue el tren, nos tomamos otro té."},
+        {"text": "Während du schläfst, arbeitet der Bäcker.", "translation": "Mientras duermes, el panadero trabaja."}
+      ],
+      "tip": "Pregúntate: ¿una vez o muchas? Una vez en el pasado: *als*. Muchas: *wenn*.",
+      "exercises": [
+        {"type": "choice", "question": "___ ich fünf Jahre alt war, zogen wir ans Meer.", "options": ["Wenn", "Als", "Wann", "Bis"], "correct": 1, "why": "Una etapa única del pasado: *als*."},
+        {"type": "gap", "text": "Immer ___ Oma kam, gab es Kuchen.", "answers": ["wenn"], "hint": "cuando", "why": "*Immer* indica que se repetía: *wenn*."},
+        {"type": "gap", "text": "Bleib hier, ___ der Regen aufhört.", "answers": ["bis"], "hint": "hasta que", "why": "*Bis* marca el momento final: hasta que pare."},
+        {"type": "choice", "question": "Seit ich Rad fahre, ___ ich mich besser.", "options": ["fühle", "fühlte", "habe gefühlt", "werde fühlen"], "correct": 0, "why": "La situación continúa hoy, así que el alemán usa el presente."},
+        {"type": "transform", "prompt": "Une las frases con *während*. Empieza por *Während*.", "source": "Ich koche. Gleichzeitig deckst du den Tisch.", "answers": ["Während ich koche, deckst du den Tisch."], "why": "La subordinada lleva el verbo al final; después viene el verbo principal."},
+        {"type": "fix", "text": "Wenn ich gestern nach Hause kam, war die Tür offen.", "answers": ["Als ich gestern nach Hause kam, war die Tür offen.", "Die Tür war offen, als ich gestern nach Hause kam.", "Gestern, als ich nach Hause kam, war die Tür offen."], "why": "*Gestern* indica una sola vez en el pasado: *als*."},
+        {"type": "order", "answer": "Seit er pensioniert ist, malt er jeden Tag.", "also": ["Er malt jeden Tag, seit er pensioniert ist.", "Jeden Tag malt er, seit er pensioniert ist."], "translation": "Desde que está jubilado, pinta todos los días.", "why": "Primero la subordinada con *seit*, luego el verbo principal."},
+        {"type": "choice", "question": "„Wann rufst du an?“ „___ ich angekommen bin.“", "options": ["Als", "Wenn", "Während", "Seit"], "correct": 1, "why": "Se habla del futuro, así que se usa *wenn*."}
+      ]
+    },
+    {
+      "id": "de-g39",
+      "level": "B1",
+      "title": "Enlazar ideas: deshalb, trotzdem, sonst, außerdem",
+      "can": "Puedo unir frases para explicar causas, contrastes y consecuencias.",
+      "explanation": ["*Deshalb* (por eso), *trotzdem* (aun así), *sonst* (si no) y *außerdem* (además) unen dos frases principales. Ocupan una posición, así que el verbo va justo detrás: *Es regnet. Deshalb bleibe ich hier*.", "También pueden ir detrás del verbo: *Ich bleibe deshalb hier*.", "No los confundas con *denn*, *aber* y *oder*, que no ocupan posición (*…, denn ich bin krank*), ni con *weil* y *obwohl*, que envían el verbo al final. *Obwohl* y *trotzdem* cuentan lo mismo desde lados distintos: *Obwohl es regnet, gehe ich raus* = *Es regnet. Trotzdem gehe ich raus*."],
+      "table": {"head": ["Tipo", "Palabras", "Orden"], "rows": [["ocupa posición", "deshalb, trotzdem, sonst, außerdem", "Deshalb gehe ich."], ["no ocupa posición", "denn, aber, oder, und", "…, denn ich gehe."], ["verbo al final", "weil, obwohl", "…, weil ich gehe."]]},
+      "examples": [
+        {"text": "Der Film war lang. Trotzdem ist niemand eingeschlafen.", "translation": "La película era larga. Aun así, nadie se durmió."},
+        {"text": "Beeil dich, sonst verpassen wir den Bus!", "translation": "¡Date prisa, que si no perdemos el autobús!"},
+        {"text": "Das Zimmer ist hell. Außerdem kostet es wenig.", "translation": "La habitación es luminosa. Además, cuesta poco."}
+      ],
+      "tip": "Después de *deshalb*, el verbo; después de *denn*, el sujeto.",
+      "exercises": [
+        {"type": "gap", "text": "Ich hatte keinen Schlüssel. ___ musste ich warten.", "answers": ["Deshalb", "Deswegen", "Darum", "Daher", "Also"], "hint": "por eso", "why": "Lo segundo es consecuencia de lo primero."},
+        {"type": "choice", "question": "Das Wasser war eiskalt. ___ sind wir geschwommen.", "options": ["Deshalb", "Sonst", "Trotzdem", "Denn"], "correct": 2, "why": "El agua fría era un motivo para no nadar, pero nadaron: *trotzdem*."},
+        {"type": "gap", "text": "Schreib es auf, ___ vergisst du es.", "answers": ["sonst", "ansonsten", "andernfalls"], "hint": "si no", "why": "*Sonst* anuncia qué pasará si no se hace."},
+        {"type": "choice", "question": "Sie bleibt zu Hause, denn ___.", "options": ["ist sie müde", "sie ist müde", "sie müde ist"], "correct": 1, "why": "*Denn* no ocupa posición: sujeto y verbo en su orden normal."},
+        {"type": "transform", "prompt": "Usa *trotzdem* en lugar de *obwohl*. Empieza por *Er ist*.", "source": "Obwohl er satt ist, isst er weiter.", "answers": ["Er ist satt. Trotzdem isst er weiter.", "Er ist satt, trotzdem isst er weiter.", "Er ist satt. Er isst trotzdem weiter.", "Er ist satt und isst trotzdem weiter.", "Er ist satt, er isst trotzdem weiter.", "Er ist satt, aber er isst trotzdem weiter.", "Er ist satt, isst aber trotzdem weiter."], "why": "*Trotzdem* va en la segunda frase; si la empieza, el verbo va justo detrás."},
+        {"type": "fix", "text": "Der Aufzug ist kaputt. Deshalb wir nehmen die Treppe.", "answers": ["Der Aufzug ist kaputt. Deshalb nehmen wir die Treppe.", "Der Aufzug ist kaputt. Wir nehmen deshalb die Treppe.", "Der Aufzug ist kaputt, deshalb nehmen wir die Treppe."], "why": "*Deshalb* ocupa la primera posición, así que sigue el verbo."},
+        {"type": "order", "answer": "Außerdem brauchen wir noch Kerzen.", "also": ["Wir brauchen außerdem noch Kerzen.", "Kerzen brauchen wir außerdem noch."], "translation": "Además, nos faltan velas.", "why": "*Außerdem* en primera posición y el verbo en segunda."},
+        {"type": "choice", "question": "¿Qué frase dice lo mismo que „Es war spät, trotzdem haben wir getanzt“?", "options": ["Obwohl es spät war, haben wir getanzt.", "Weil es spät war, haben wir getanzt.", "Wenn es spät war, haben wir getanzt."], "correct": 0, "why": "*Obwohl* y *trotzdem* expresan el mismo contraste."}
+      ]
+    },
+    {
+      "id": "de-g40",
+      "level": "B1",
+      "title": "El futuro: planes, promesas y pronósticos con werden",
+      "can": "Puedo hablar de planes, hacer promesas y dar pronósticos.",
+      "explanation": ["Para el futuro, el alemán usa casi siempre el presente con una palabra de tiempo: *Morgen fahre ich nach Bonn*.", "*Werden* + infinitivo al final sirve sobre todo para promesas (*Ich werde dich anrufen*), pronósticos (*Es wird schneien*) y suposiciones sobre el presente: *Er wird wohl noch schlafen* («estará durmiendo»).", "*Werden* también es un verbo por sí solo y significa «convertirse en» o «ponerse»: *Sie wird Ärztin*, *Es wird dunkel*."],
+      "table": {"head": ["Persona", "werden"], "rows": [["ich", "werde"], ["du", "wirst"], ["er, sie, es", "wird"], ["wir, sie, Sie", "werden"], ["ihr", "werdet"]]},
+      "examples": [
+        {"text": "Ich werde es niemandem sagen.", "translation": "No se lo diré a nadie."},
+        {"text": "In zehn Jahren wird hier ein Park sein.", "translation": "Dentro de diez años habrá aquí un parque."},
+        {"text": "Nimm eine Jacke mit, es wird kalt.", "translation": "Llévate una chaqueta, que va a hacer frío."}
+      ],
+      "tip": "No lo confundas con *wollen*: *Ich will kommen* expresa una intención o un deseo; *Ich werde kommen*, una promesa o un hecho futuro.",
+      "exercises": [
+        {"type": "gap", "text": "Du ___ sehen, alles geht gut.", "answers": ["wirst"], "hint": "werden", "why": "Pronóstico: *du wirst* + infinitivo."},
+        {"type": "choice", "question": "Was ist ein Versprechen?", "options": ["Ich will dir helfen.", "Ich werde dir helfen.", "Ich würde dir helfen."], "correct": 1, "why": "*Werden* + infinitivo compromete a quien habla; *will* solo expresa una intención."},
+        {"type": "order", "answer": "Morgen wird es in den Bergen schneien.", "also": ["Es wird morgen in den Bergen schneien.", "In den Bergen wird es morgen schneien."], "translation": "Mañana nevará en las montañas.", "why": "*Werden* en segunda posición y el infinitivo al final."},
+        {"type": "transform", "prompt": "Exprésalo como promesa con *werden*.", "source": "Ich komme pünktlich.", "answers": ["Ich werde pünktlich kommen."], "why": "El infinitivo *kommen* va al final."},
+        {"type": "choice", "question": "Er geht nicht ans Telefon. Er ___ wohl im Kino sein.", "options": ["werde", "wird", "wurde", "würden"], "correct": 1, "why": "Suposición sobre el presente: *wird wohl … sein*."},
+        {"type": "fix", "text": "Ich werde dich morgen besuche.", "answers": ["Ich werde dich morgen besuchen.", "Ich werde morgen dich besuchen.", "Morgen werde ich dich besuchen."], "why": "Con *werden*, el otro verbo va en infinitivo y al final."},
+        {"type": "gap", "text": "Im Winter ___ es hier schon um vier Uhr dunkel.", "answers": ["wird", "wurde"], "hint": "werden", "why": "Aquí *werden* significa «hacerse»: *es wird dunkel*."},
+        {"type": "choice", "question": "„Nächstes Jahr heiraten wir.“ Warum steht hier kein „werden“?", "options": ["Der Satz ist falsch.", "„Nächstes Jahr“ zeigt schon die Zukunft.", "„Heiraten“ hat kein Futur."], "correct": 1, "why": "Con una expresión de tiempo basta el presente."}
+      ]
+    },
+    {
+      "id": "de-g41",
+      "level": "B1",
+      "title": "Que lo haga otra persona: lassen, damit y nicht brauchen zu",
+      "can": "Puedo decir quién hace qué por mí y con qué fin.",
+      "explanation": ["*Lassen* + infinitivo indica que otra persona hace algo por ti: *Ich lasse mein Rad reparieren* («me arreglan la bici»). También significa «dejar»: *Lass mich schlafen!*", "*Damit* expresa la finalidad cuando hay dos sujetos: *Ich spreche leise, damit das Baby schläft*. Con un solo sujeto es más corto *um … zu*: *Ich spreche leise, um niemanden zu wecken*.", "*Nicht brauchen zu* equivale a *nicht müssen*: *Du brauchst nicht zu warten* («no hace falta que esperes»)."],
+      "table": {"head": ["Persona", "lassen"], "rows": [["ich", "lasse"], ["du", "lässt"], ["er, sie, es", "lässt"], ["wir, sie, Sie", "lassen"], ["ihr", "lasst"]]},
+      "examples": [
+        {"text": "Sie lässt sich die Haare schneiden.", "translation": "Se corta el pelo (en la peluquería)."},
+        {"text": "Ich schreibe es dir auf, damit du es nicht vergisst.", "translation": "Te lo apunto para que no se te olvide."},
+        {"text": "Ihr braucht nichts mitzubringen.", "translation": "No hace falta que traigáis nada."}
+      ],
+      "tip": "¿Dos personas distintas? *Damit*. ¿La misma? *Um … zu*.",
+      "exercises": [
+        {"type": "gap", "text": "Mein Vater ___ sein Auto immer hier waschen.", "answers": ["lässt", "ließ"], "hint": "lassen", "why": "Otra persona lava el coche: *er lässt … waschen*."},
+        {"type": "choice", "question": "Ich mache das Fenster zu, ___ dir nicht kalt wird.", "options": ["um", "damit", "weil", "ob"], "correct": 1, "why": "Una persona cierra la ventana (*ich*) y otra podría pasar frío (*dir*): *damit*."},
+        {"type": "transform", "prompt": "Usa *nicht brauchen … zu*.", "source": "Du musst nicht klingeln.", "answers": ["Du brauchst nicht zu klingeln."], "why": "*Nicht brauchen* + *zu* + infinitivo."},
+        {"type": "order", "answer": "Wir lassen uns eine Pizza bringen.", "translation": "Pedimos que nos traigan una pizza.", "why": "*Lassen* en segunda posición y el infinitivo al final."},
+        {"type": "choice", "question": "„Ich lasse die Wohnung putzen.“ „Ich putze die Wohnung.“ Wer putzt im ersten Satz?", "options": ["Ich allein", "Eine andere Person", "Niemand"], "correct": 1, "why": "*Lassen* indica aquí que lo hace otra persona."},
+        {"type": "fix", "text": "Ich habe ein Foto gemacht, damit ich mich zu erinnern.", "answers": ["Ich habe ein Foto gemacht, um mich zu erinnern.", "Ich habe ein Foto gemacht, damit ich mich erinnere.", "Ich habe ein Foto gemacht, damit ich mich erinnern kann.", "Ich habe ein Foto gemacht, um mich erinnern zu können."], "why": "*Zu* + infinitivo va con *um*; *damit* necesita un verbo conjugado."},
+        {"type": "gap", "text": "Erkläre es ihm langsam, ___ er es versteht.", "answers": ["damit"], "hint": "para que", "why": "Dos sujetos: tú explicas y él entiende."},
+        {"type": "transform", "prompt": "Une las frases con *um … zu*. Empieza por *Sie*.", "source": "Sie steht früh auf. Sie will den Sonnenaufgang sehen.", "answers": ["Sie steht früh auf, um den Sonnenaufgang zu sehen."], "why": "El mismo sujeto: *um … zu*, sin *will*."}
+      ]
     }
   ]
 }

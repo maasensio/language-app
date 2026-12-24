@@ -84,8 +84,10 @@ function notesFor({ pairs }, language) {
 // Compares a written text with every valid answer and explains the closest one.
 export function checkText(text, answers, language, strict = false) {
   const results = answers.map((answer) => compare(text, answer, language, strict));
-  const best = results.find(({ ok }) => ok) ?? results.sort((a, b) => a.errors - b.errors)[0];
-  return { ...best, close: !best.ok && best.close, notes: best.ok ? notesFor(best, language) : [] };
+  // Two answers may differ only in a capital after a full stop or a comma: the one without notes wins.
+  const right = results.filter(({ ok }) => ok).map((result) => ({ ...result, close: false, notes: notesFor(result, language) }));
+  if (right.length > 0) return right.find(({ notes }) => notes.length === 0) ?? right[0];
+  return { ...results.sort((a, b) => a.errors - b.errors)[0], notes: [] };
 }
 
 // All the valid texts of an exercise.

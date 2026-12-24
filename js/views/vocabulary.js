@@ -205,15 +205,19 @@ function status(record) {
 }
 
 // Without accents or capitals, so that "tur" finds "Tür" and "arbol" finds "árbol".
-const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+const plain = (text) => text.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase()
+  .replace(/ß/g, "ss").replace(/['’‘]\s*/g, "'");
+// How German is written without its keyboard, as the exercises suggest.
+const withoutUmlauts = (text) => text.normalize("NFC").replace(/[äöü]/gi, (letter) => `${letter.normalize("NFD")[0]}e`);
 
 function list(app) {
   const { course, progress } = app;
   const topics = Object.keys(course.topics).map((topic) => {
     const rows = course.cards.filter((card) => card.topic === topic).map((card) => {
       const [name, label] = status(progress.cards[card.id]);
+      const word = card.noun ? `${card.noun.article} ${card.noun.singular}` : card.verb.infinitive;
       return {
-        text: plain(`${card.noun ? `${card.noun.article} ${card.noun.singular}` : card.verb.infinitive} ${meaning(card)}`),
+        text: plain(`${word} ${course.id === "de" ? withoutUmlauts(word) : ""} ${meaning(card)}`),
         element: h("li", {},
           h("span", {}, wordTag(course, card), h("small", {}, meaning(card))),
           h("small", { class: `status ${name}` }, label)),
@@ -245,7 +249,7 @@ function list(app) {
   return h("div", {},
     heading("Lista de palabras", { back: "#/vocabulario", backText: "Vocabulario" }),
     h("label", { class: "question", for: "search" }, `Buscar en ${course.names[SOURCE].toLowerCase()} o en español`),
-    h("input", { id: "search", type: "search", autocomplete: "off", autocapitalize: "off", spellcheck: "false",
+    h("input", { id: "search", type: "search", autocomplete: "off", autocapitalize: "off", autocorrect: "off", spellcheck: "false",
       oninput: ({ target: field }) => filter(plain(field.value.trim())) }),
     message, topics.map(({ element }) => element));
 }

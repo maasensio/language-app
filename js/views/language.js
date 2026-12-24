@@ -19,7 +19,7 @@ function choose(app) {
     const before = app.settings;
     if (language.id === app.course.id && level === app.level) return dialog.close();
     if (app.leaveWarning && !confirm(app.leaveWarning)) return;
-    app.changeSettings({ language: language.id, levels: { ...before.levels, [language.id]: level } });
+    app.changeSettings({ language: language.id, levels: { [language.id]: level } });
     try {
       await app.openCourse();
     } catch (error) {

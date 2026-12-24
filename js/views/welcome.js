@@ -15,7 +15,7 @@ export function welcome(app) {
 
   const start = async (language, level, guided) => {
     app.changeSettings({
-      language: language.id, levels: { ...app.settings.levels, [language.id]: level }, guided: { ...app.settings.guided, [language.id]: guided } });
+      language: language.id, levels: { [language.id]: level }, guided: { [language.id]: guided } });
     try {
       await app.openCourse();
       app.go("#/hoy");

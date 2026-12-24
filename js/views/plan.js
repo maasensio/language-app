@@ -21,7 +21,7 @@ export function plan(app) {
   const guide = nextInPlan(course, progress, level);
   const guided = Boolean(app.settings.guided?.[course.id]);
   const follow = (value) => {
-    app.changeSettings({ guided: { ...app.settings.guided, [course.id]: value } });
+    app.changeSettings({ guided: { [course.id]: value } });
     app.show();
   };
   const units = course.plan.filter((unit) => unit.level === level);

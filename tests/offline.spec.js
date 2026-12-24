@@ -48,3 +48,19 @@ test("offers a new version and only then changes", async ({ page }) => {
   await expect(page.locator("h1")).toHaveText("Hoy");
   await expect.poll(() => page.evaluate(() => caches.keys())).toEqual(["language-app-next"]);
 });
+
+test("an exam is kept when another tab updates, and its button still works", async ({ page, context }) => {
+  await page.goto(`${address}/#/examenes/de-e01`);
+  await page.getByRole("button", { name: "Empezar" }).click();
+  version = "next";
+  await page.evaluate(() => navigator.serviceWorker.getRegistration().then((registration) => registration.update()).then(() => {}));
+  await expect(page.locator("#update")).toContainText("versión nueva");
+  const other = await context.newPage();
+  await other.goto(`${address}/#/hoy`);
+  await Promise.all([other.waitForEvent("load"), other.getByRole("button", { name: "Actualizar" }).click()]);
+  await expect.poll(() => page.evaluate(() => caches.keys())).toEqual(["language-app-next"]);
+  await expect(page.getByRole("button", { name: "Empezar" })).toBeHidden(); // The exam goes on.
+  page.on("dialog", (dialog) => dialog.accept());
+  await Promise.all([page.waitForEvent("load"), page.getByRole("button", { name: "Actualizar" }).click()]);
+  await expect(page.getByRole("button", { name: "Empezar" })).toBeVisible();
+});

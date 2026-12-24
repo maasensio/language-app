@@ -80,7 +80,10 @@ export const app = {
 
   changeSettings(changes) {
     // Another tab may have changed something else in the meantime.
-    this.settings = { ...(this.settingsSaved ? loadSettings() : this.settings), ...changes };
+    const saved = this.settingsSaved ? loadSettings() : this.settings;
+    this.settings = { ...saved, ...changes };
+    // One value for each language: a change in one keeps the others.
+    for (const key of ["levels", "guided"]) if (changes[key]) this.settings[key] = { ...saved[key], ...changes[key] };
     this.settingsSaved = saveSettings(this.settings);
     applyTheme();
   },

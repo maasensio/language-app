@@ -1952,6 +1952,113 @@
         {"type": "choice", "question": "Wie ging es Frau Mbeki am Anfang?", "options": ["Sie war stolz auf sich.", "Sie langweilte sich.", "Es war ihr unangenehm."], "correct": 2, "why": "*Am Anfang habe ich mich geschämt*, porque la esperaban."},
         {"type": "choice", "question": "Was wissen wir über den Mann mit dem Kinderwagen?", "options": ["Er hat sich über die Gruppe geärgert.", "Er gehört jetzt zur Gruppe.", "Er ist Pavels Neffe."], "correct": 1, "why": "Desde aquel día *mitläuft*: corre con el grupo."}
       ]
+    },
+    {
+      "id": "de-r40",
+      "level": "B1",
+      "topic": "society",
+      "title": "Die Bank vor dem Rathaus",
+      "can": "Puedo entender una historia contada en varios momentos.",
+      "text": ["Als Herr Lindner in Rente war, setzte er sich jeden Morgen auf die Bank vor dem Rathaus. Immer wenn jemand vorbeikam, sagte er freundlich „Guten Morgen“. Am Anfang antworteten nur wenige. Manche gingen sogar schneller, wenn sie ihn sahen.", "Nach einem Monat brachte eine Schülerin ihr Matheheft mit. Herr Lindner war früher Lehrer gewesen und half ihr, während sie auf den Bus wartete. Bald kamen auch ihre Freunde. Dann stellte eine Frau eine zweite Bank daneben, damit alle Platz hatten.", "Im Herbst wurde Herr Lindner krank, und seine Bank blieb leer. Am dritten Tag klingelte es bei ihm. Vor der Tür standen elf Leute mit Suppe, Büchern und einem Matheheft. „Wir warten, bis Sie wieder gesund sind“, sagte die Schülerin, „aber die Prüfung wartet nicht.“", "Seit er wieder auf seiner Bank sitzt, grüßen ihn fast alle zuerst. Sogar der Bürgermeister kommt manchmal vorbei. Er hat kein Matheheft, aber viele Fragen."],
+      "glossary": [
+        {"word": "in Rente sein", "translation": "estar jubilado (ya no trabajar)"},
+        {"word": "die Bank", "translation": "el banco (para sentarse)"},
+        {"word": "vorbeikommen", "translation": "pasar por un sitio"},
+        {"word": "sogar", "translation": "incluso"},
+        {"word": "das Heft", "translation": "el cuaderno"},
+        {"word": "daneben", "translation": "al lado"},
+        {"word": "klingeln", "translation": "llamar al timbre"},
+        {"word": "die Prüfung", "translation": "el examen"},
+        {"word": "grüßen", "translation": "saludar"},
+        {"word": "der Bürgermeister", "translation": "el alcalde"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Wie reagierten die meisten Leute am Anfang?", "options": ["Sie setzten sich zu ihm.", "Sie grüßten nicht zurück.", "Sie beschwerten sich im Rathaus."], "correct": 1, "why": "*Am Anfang antworteten nur wenige.*"},
+        {"type": "choice", "question": "Warum konnte Herr Lindner der Schülerin helfen?", "options": ["Er hatte früher unterrichtet.", "Er hatte ihr Buch geschrieben.", "Er kannte ihre Eltern."], "correct": 0, "why": "*Herr Lindner war früher Lehrer gewesen.*"},
+        {"type": "choice", "question": "Wozu diente die zweite Bank?", "options": ["Zum Schutz vor dem Regen", "Als Geschenk zur Rente", "Als Platz für mehr Leute"], "correct": 2, "why": "*… damit alle Platz hatten.*"},
+        {"type": "choice", "question": "Was wollte die Schülerin mit ihrem Satz an der Tür sagen?", "options": ["Sie hat die Prüfung schon bestanden.", "Sie braucht seine Hilfe bald.", "Sie möchte die Prüfung verschieben."], "correct": 1, "why": "Esperan a que se cure, pero el examen se acerca: *die Prüfung wartet nicht*."},
+        {"type": "choice", "question": "Warum kommt der Bürgermeister wahrscheinlich zur Bank?", "options": ["Er möchte die Bank verkaufen.", "Er lernt für eine Prüfung.", "Er sucht einen guten Rat."], "correct": 2, "why": "No trae cuaderno, *aber viele Fragen*."}
+      ]
+    },
+    {
+      "id": "de-r41",
+      "level": "B1",
+      "topic": "conversation",
+      "title": "Die Nachricht an alle",
+      "can": "Puedo entender un malentendido y sus consecuencias.",
+      "text": ["Eigentlich wollte ich nur meiner Schwester schreiben. Ich tippte: „Der Kuchen von Tante Hilde schmeckt wie ein alter Schuh. Trotzdem esse ich zwei Stücke, sonst ist sie traurig.“ Dann drückte ich auf „Senden“. Leider ging die Nachricht nicht an meine Schwester, sondern an die ganze Familie. Achtundzwanzig Personen. Tante Hilde auch.", "Ich wollte die Nachricht löschen, aber es war zu spät, denn neben meinem Satz standen schon neun Augenpaare. Zehn Minuten lang schrieb niemand etwas. Außerdem klingelte mein Telefon nicht, und das war noch schlimmer.", "Dann kam endlich eine Antwort von Tante Hilde: „Ich backe diesen Kuchen seit dreißig Jahren, weil deine Mutter gesagt hat, dass ihr ihn liebt. Ich mag ihn auch nicht!“ Danach schrieben alle gleichzeitig. Mein Onkel gab zu, dass er seine Stücke immer dem Hund gegeben hatte. Deshalb war der Hund also so dick.", "Beim nächsten Fest gab es Pizza. Tante Hilde brachte trotzdem eine Schachtel mit. Darin lag ein alter Schuh aus Schokolade."],
+      "glossary": [
+        {"word": "eigentlich", "translation": "en realidad"},
+        {"word": "tippen", "translation": "teclear"},
+        {"word": "drücken", "translation": "pulsar"},
+        {"word": "löschen", "translation": "borrar"},
+        {"word": "das Augenpaar", "translation": "el par de ojos (aquí, el símbolo de «visto»)"},
+        {"word": "schlimm", "translation": "grave, malo"},
+        {"word": "gleichzeitig", "translation": "a la vez"},
+        {"word": "zugeben", "translation": "reconocer"},
+        {"word": "die Schachtel", "translation": "la caja"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was ging schief?", "options": ["Zu viele Leute lasen die Nachricht.", "Die Nachricht kam nicht an.", "Die Schwester antwortete nicht."], "correct": 0, "why": "El mensaje llegó *an die ganze Familie*."},
+        {"type": "choice", "question": "Warum isst die Person trotzdem zwei Stücke?", "options": ["Der Kuchen schmeckt ihr gut.", "Sie hat immer großen Hunger.", "Sie will die Tante nicht verletzen."], "correct": 2, "why": "*… sonst ist sie traurig.*"},
+        {"type": "choice", "question": "Was erfahren wir von Tante Hilde?", "options": ["Sie ist sehr böse.", "Der Kuchen schmeckt ihr selbst nicht.", "Sie backt erst seit Kurzem."], "correct": 1, "why": "*Ich mag ihn auch nicht!*"},
+        {"type": "choice", "question": "Warum war der Hund dick?", "options": ["Er bekam heimlich Kuchen.", "Er war schon alt.", "Er fraß gern Pizza."], "correct": 0, "why": "El tío le daba siempre sus trozos."},
+        {"type": "choice", "question": "Wie zeigt die Tante am Ende ihren Humor?", "options": ["Sie bestellt für alle Pizza.", "Sie schenkt dem Hund Schokolade.", "Sie macht aus dem Satz ein Geschenk."], "correct": 2, "why": "El mensaje decía que el pastel sabía a zapato viejo, y ella lleva uno de chocolate."}
+      ]
+    },
+    {
+      "id": "de-r42",
+      "level": "B1",
+      "topic": "work",
+      "title": "Der letzte Tag im Laden",
+      "can": "Puedo entender planes, promesas y pronósticos.",
+      "text": ["Am 31. März wird Ayla Demir ihren Schlüsseldienst zum letzten Mal öffnen. Vierzig Jahre lang hat sie Türen aufgemacht, Schuhe repariert und Geheimnisse bewahrt. „Ich weiß genau, wer in diesem Viertel seine Schlüssel verliert“, sagt sie. „Aber ich werde es niemandem erzählen.“", "Ihr Nachfolger heißt Mats und ist dreiundzwanzig. Seit einem Jahr lernt er bei ihr. Anfangs dachte er, dass man für den Beruf nur starke Hände braucht. Inzwischen weiß er, dass man vor allem zuhören muss. Wer nachts vor der eigenen Tür steht, will nämlich zuerst reden.", "Was wird sich ändern? Mats will den Laden heller machen und eine kleine Kaffeemaschine kaufen. Die alte Klingel wird bleiben, das hat er Ayla versprochen. Auch die Preise sollen erst einmal gleich bleiben.", "Und Ayla? Sie wird mit ihrer Freundin nach Portugal fahren, ohne Handy und ohne Werkzeug. „Dort wird mich keiner anrufen“, sagt sie zufrieden. Mats lächelt. Er weiß schon, was in ihrer Tasche liegt: Zur Sicherheit hat sie doch einen Schraubenzieher eingepackt."],
+      "glossary": [
+        {"word": "der Schlüsseldienst", "translation": "la cerrajería"},
+        {"word": "das Geheimnis", "translation": "el secreto"},
+        {"word": "bewahren", "translation": "guardar"},
+        {"word": "der Nachfolger", "translation": "el sucesor"},
+        {"word": "inzwischen", "translation": "ahora ya, a estas alturas"},
+        {"word": "nämlich", "translation": "es que, pues"},
+        {"word": "die Klingel", "translation": "el timbre"},
+        {"word": "versprechen", "translation": "prometer"},
+        {"word": "das Werkzeug", "translation": "las herramientas"},
+        {"word": "der Schraubenzieher", "translation": "el destornillador"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was passiert am 31. März?", "options": ["Mats beginnt seine Ausbildung.", "Ayla arbeitet zum letzten Mal.", "Der Laden schließt für immer."], "correct": 1, "why": "*Zum letzten Mal* abre ella; la tienda sigue con Mats."},
+        {"type": "choice", "question": "Was verspricht Ayla?", "options": ["Sie wird Mats jeden Tag anrufen.", "Sie wird alle Schlüssel zurückgeben.", "Sie wird nichts weitererzählen."], "correct": 2, "why": "*Ich werde es niemandem erzählen.*"},
+        {"type": "choice", "question": "Was ist nach Mats' Meinung am wichtigsten?", "options": ["Den Leuten zuzuhören", "Starke Hände zu haben", "Schnell zu arbeiten"], "correct": 0, "why": "*Inzwischen weiß er, dass man vor allem zuhören muss.*"},
+        {"type": "choice", "question": "Was bleibt im Laden sicher so, wie es ist?", "options": ["Das Licht", "Die Klingel", "Die Kaffeemaschine"], "correct": 1, "why": "*Die alte Klingel wird bleiben.*"},
+        {"type": "choice", "question": "Was zeigt der Schraubenzieher in der Tasche?", "options": ["Ayla will in Portugal arbeiten.", "Ayla traut Mats noch nicht.", "Ayla kann den Beruf nicht ganz loslassen."], "correct": 2, "why": "Dice que viaja *ohne Werkzeug*, pero se lleva una herramienta por si acaso."}
+      ]
+    },
+    {
+      "id": "de-r43",
+      "level": "B1",
+      "topic": "culture",
+      "title": "Das leere Bild",
+      "can": "Puedo entender un relato sobre arte y sus opiniones.",
+      "text": ["Im Museum unserer Stadt hängt seit Januar ein Bild, das am Anfang ganz weiß war. Daneben steht ein kleiner Tisch mit Stiften, und auf einem Schild liest man: „Bitte malen Sie nicht auf das Bild.“ Mehr nicht.", "Die Künstlerin Inga Vael wollte sehen, was passiert. Sie ließ sogar eine Kamera aufhängen, um später alles in Ruhe anschauen zu können. In der ersten Woche malte niemand etwas. Viele Besucher blieben aber lange stehen, nahmen einen Stift in die Hand und legten ihn wieder hin.", "In der zweiten Woche malte ein kleiner Junge einen Punkt. Sein Vater wurde rot und wollte das Bild sofort reinigen lassen. „Das brauchen Sie nicht zu tun“, sagte die Frau an der Kasse. „Die Künstlerin wartet schon seit Tagen darauf.“", "Heute ist das Bild voller Punkte, Fische und Namen. Ganz unten steht in kleiner Schrift: „Ich habe nichts gemalt.“ Inga Vael hat jetzt ein neues weißes Bild geschickt. Auf dem Schild steht diesmal: „Bitte malen Sie!“ Bis heute hat sich keiner getraut."],
+      "glossary": [
+        {"word": "der Stift", "translation": "el lápiz, el bolígrafo"},
+        {"word": "das Schild", "translation": "el cartel"},
+        {"word": "aufhängen", "translation": "colgar"},
+        {"word": "in Ruhe", "translation": "con calma"},
+        {"word": "rot werden", "translation": "ponerse rojo"},
+        {"word": "reinigen", "translation": "limpiar"},
+        {"word": "der Punkt", "translation": "el punto"},
+        {"word": "die Schrift", "translation": "la letra"},
+        {"word": "diesmal", "translation": "esta vez"},
+        {"word": "sich trauen", "translation": "atreverse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum ließ die Künstlerin eine Kamera aufhängen?", "options": ["Sie hatte Angst vor Dieben.", "Sie wollte die Leute beobachten.", "Sie wollte einen Film verkaufen."], "correct": 1, "why": "*… um später alles in Ruhe anschauen zu können.*"},
+        {"type": "choice", "question": "Was machten viele Besucher in der ersten Woche?", "options": ["Sie malten kleine Punkte.", "Sie gingen schnell weiter.", "Sie überlegten, malten aber nicht."], "correct": 2, "why": "Cogían un lápiz *und legten ihn wieder hin*."},
+        {"type": "choice", "question": "Wie fühlte sich der Vater des Jungen?", "options": ["Es war ihm peinlich.", "Er war stolz.", "Er war gelangweilt."], "correct": 0, "why": "*Sein Vater wurde rot* y quería que limpiaran el cuadro."},
+        {"type": "choice", "question": "Was ist an dem Satz „Ich habe nichts gemalt“ lustig?", "options": ["Er steht ganz oben.", "Er steht selbst auf dem Bild.", "Ein Kind hat ihn geschrieben."], "correct": 1, "why": "Quien lo escribió también pintó en el cuadro."},
+        {"type": "choice", "question": "Was zeigt die Geschichte mit dem zweiten Bild?", "options": ["Weiße Bilder sind langweilig.", "Das Museum braucht mehr Stifte.", "Ein Verbot macht manchmal neugierig."], "correct": 2, "why": "Con la prohibición pintaron; con el permiso, *bis heute hat sich keiner getraut*."}
+      ]
     }
   ]
 }

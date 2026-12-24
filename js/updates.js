@@ -8,7 +8,9 @@ function offer(app, worker) {
     button("Actualizar", () => {
       if (app.leaveWarning && !confirm(app.leaveWarning)) return;
       app.leaveWarning = null;
-      worker.postMessage("activate");
+      // Already active when another tab started the update during an exam.
+      if (worker.state === "activated") location.reload();
+      else worker.postMessage("activate");
     }, { kind: "primary" }));
   bar.hidden = false;
 }

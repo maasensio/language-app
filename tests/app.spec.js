@@ -464,12 +464,24 @@ test("the list of words can be searched in both languages, without accents", asy
   await page.getByRole("searchbox").fill("árbol");
   await expect(found).toHaveCount(1);
   await expect(found).toContainText("Baum");
+  for (const typed of ["Tuer", "strasse"]) { // Without a German keyboard.
+    await page.getByRole("searchbox").fill(typed);
+    await expect(found.first()).toBeVisible();
+  }
   await page.getByRole("searchbox").fill("xyz");
   await expect(found).toHaveCount(0);
   await expect(page.getByRole("status").filter({ hasText: "ninguna palabra" })).toBeVisible();
   await page.getByRole("searchbox").fill("");
   await expect(page.locator(".word-list").first()).toBeVisible();
   await expect(found).toHaveCount(0);
+});
+
+test("a word with an apostrophe is found as it is shown or typed on a phone", async ({ page }) => {
+  await open(page, "#/vocabulario/lista", { language: "it", level: "A1" });
+  for (const typed of ["l'acqua", "l’acqua", "acqua"]) {
+    await page.getByRole("searchbox").fill(typed);
+    await expect(page.locator(".word-list li:visible").filter({ hasText: "acqua" }).first()).toBeVisible();
+  }
 });
 
 test("the past is practised with the name it has in each language", async ({ page }) => {
@@ -512,6 +524,16 @@ test("changing a setting keeps what another tab changed", async ({ page }) => {
   });
   await page.getByRole("radio", { name: "Oscuro" }).check();
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")))).toMatchObject({ theme: "dark", guided: { de: true } });
+});
+
+test("following a plan keeps the plan another tab chose for another language", async ({ page }) => {
+  await open(page, "#/plan");
+  await page.evaluate(() => {
+    const settings = JSON.parse(localStorage.getItem("language-app:settings"));
+    localStorage.setItem("language-app:settings", JSON.stringify({ ...settings, guided: { it: true }, levels: { ...settings.levels, it: "A2" } }));
+  });
+  await button(page, "Seguir este plan").click();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")))).toMatchObject({ guided: { de: true, it: true }, levels: { it: "A2" } });
 });
 
 test("the end of an activity takes the focus to its title", async ({ page }) => {
