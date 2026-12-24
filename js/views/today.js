@@ -1,7 +1,7 @@
 // "Hoy" and the guided session: reviews, earlier mistakes, new sentences and one activity.
 import { findExercise } from "../content.js";
 import { recordAnswer, runExercises } from "../exercises.js";
-import { MAX_REVIEWS, planToday } from "../session.js";
+import { MAX_REVIEWS, PASS, planToday } from "../session.js";
 import { daysBetween, nextSessionDay } from "../schedule.js";
 import { button, h, heading, icon, lessonTitle, link, plural } from "../ui.js";
 import { contextOf, lessonFor } from "./lessons.js";
@@ -130,10 +130,12 @@ export function session(app) {
 
   const closing = (activity) => {
     const count = app.progress.today.count ?? 0;
-    const can = activity && app.progress.results[activity.id]?.last >= 0.8 ? activity.can : null;
+    const score = activity && app.progress.results[activity.id]?.last;
+    const can = score >= PASS ? activity.can : null;
     stage("Sesión terminada", h("section", { class: "panel done" },
       activity && lessonTitle(app.course, activity, "p", "display"),
       h("p", {}, `Has trabajado ${plural(count, "frase", "frases")} y ${activity ? "una actividad" : "tus repasos"}.`),
+      score < PASS && h("p", {}, `En la actividad has acertado un ${Math.round(score * 100)} %. Los fallos volverán en las próximas sesiones.`),
       can && h("p", {}, "Hoy has demostrado esto: ", h("strong", {}, `${can.replace(/\.$/, "")}.`)),
       h("p", {}, nextText(app)),
       h("div", { class: "row" },

@@ -31,12 +31,12 @@ export function progress(app) {
     h("section", {}, h("h2", {}, "Por destreza"),
       h("ul", { class: "bars" },
         bar("Vocabulario", "#/vocabulario", known, records.length - known, course.cards.length,
-          `${known} aprendidas, ${records.length - known} en repaso, de ${course.cards.length}`),
+          `${known} de ${course.cards.length} aprendidas, ${records.length - known} en repaso`),
         SKILLS.filter(([kind]) => course[kind].length > 0).map(([kind, name, address]) => {
           const done = course[kind].filter(isLearned).length;
           const started = course[kind].filter(({ id }) => saved.results[id]).length - done;
           return bar(name, `#/${address}`, done, started, course[kind].length,
-            `${done} con buen resultado${started > 0 ? `, ${started} en marcha` : ""}, de ${course[kind].length}`);
+            `${done} de ${course[kind].length} con buen resultado${started > 0 ? `, ${started} en marcha` : ""}`);
         })),
       h("p", { class: "aside" }, "Una palabra cuenta como aprendida cuando la recuerdas varias veces a lo largo de más de una semana. Una actividad, con un 80 % de aciertos.")),
     h("section", {}, h("h2", {}, "Lo que ya sé hacer"),

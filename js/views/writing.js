@@ -1,10 +1,8 @@
-// Expression: writing with a model and a checklist, and repeating aloud.
-import { SOURCE, topicName } from "../content.js";
+// Writing with a model and a checklist.
+import { topicName } from "../content.js";
 import { player } from "../exercises.js";
 import { addResult } from "../progress.js";
-import { canRecord, forget, startRecording, stopRecording } from "../recorder.js";
-import { stop } from "../speech.js";
-import { button, fill, h, heading, link, rich, shuffle, target } from "../ui.js";
+import { button, h, heading, link, rich, target } from "../ui.js";
 import { lessonList } from "./lessons.js";
 
 export const writing = (app) => lessonList(app, {
@@ -82,62 +80,4 @@ export function task(app, id) {
     },
   }));
   return box;
-}
-
-const ROUND = 5;
-
-// Repeating aloud. Recording is optional and the audio disappears when leaving.
-export function speaking(app) {
-  const { course, progress } = app;
-  const seen = course.cards.filter(({ id }) => progress.cards[id]);
-  const others = course.cards.filter(({ id, level }) => !progress.cards[id] && level === app.level);
-  const cards = [...shuffle(seen), ...others].slice(0, ROUND);
-  const box = h("section", { class: "runner" });
-
-  const show = (index) => {
-    stop();
-    forget();
-    const card = cards[index];
-    const isLast = index === cards.length - 1;
-    const message = h("p", { class: "message", role: "status" });
-    const own = h("audio", { controls: true, hidden: true, "aria-label": "Tu grabación" });
-    let recording = false;
-    const label = (text) => { record.lastChild.textContent = text; };
-    const record = button("Grabar mi voz", async () => {
-      if (recording) return stopRecording();
-      stop();
-      own.pause();
-      try {
-        await startRecording((url) => {
-          recording = false;
-          label("Grabar otra vez");
-          own.src = url;
-          own.hidden = false;
-          message.textContent = "Escúchate y compara con el modelo.";
-        });
-        recording = true;
-        label("Parar la grabación");
-        message.textContent = "Grabando…";
-      } catch {
-        message.textContent = "No hay permiso o micrófono. Puedes repetir en voz alta sin grabar.";
-      }
-    }, { iconName: "speaking" });
-    const next = button(isLast ? "Terminar" : "Siguiente", () => (isLast ? end() : show(index + 1)), { kind: "primary" });
-    fill(box,
-      h("p", { class: "count" }, `${index + 1} de ${cards.length}`),
-      target(course.id, card.sentence, "p", "sentence"),
-      h("p", { class: "translation" }, card.translations[SOURCE].sentence),
-      player(card.sentence, course), canRecord() && h("div", { class: "row" }, record), own, message,
-      h("div", { class: "row actions" }, next));
-    if (index > 0) next.focus({ preventScroll: true });
-  };
-  const end = () => {
-    forget();
-    box.replaceChildren(h("div", { class: "panel done" }, h("p", { class: "display" }, "Ronda terminada"),
-      h("div", { class: "row" }, button("Otra ronda", () => app.show(), { kind: "light" }), link("Terminar", "#/practicar", { kind: "ghost" }))));
-  };
-  show(0);
-  return h("div", {},
-    heading("Voz", { back: "#/practicar", backText: "Practicar",
-      lead: "Escucha, repite a la vez que la voz y luego sin ella. Si te grabas, el audio no se guarda ni sale de tu dispositivo." }), box);
 }

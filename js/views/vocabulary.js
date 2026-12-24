@@ -46,6 +46,20 @@ export function runCards(app, cards, { onEnd, onCard }) {
     const top = h("p", { class: "count" }, h("span", {}, topicName(course, card.topic)),
       h("span", {}, queue.length === 1 ? "Queda 1" : `Quedan ${queue.length}`));
 
+    if (!item.met && cardMode(card, record) === "meet") {
+      const next = button("Siguiente", () => {
+        stop();
+        queue = [...queue.slice(1), { card, met: true }];
+        show();
+      }, { kind: "primary" });
+      box.replaceChildren(top,
+        h("article", { class: "card" }, target(course.id, card.sentence, "p", "sentence"),
+          h("p", {}, card.translations[SOURCE].sentence), nounDetails(course, card), player(card.sentence, course, { compact: true }),
+          h("p", { class: "hint" }, "Escúchala y repítela en voz alta. Luego te la preguntaré.")), next);
+      if (box.isConnected) next.focus({ preventScroll: true });
+      return;
+    }
+
     if (!item.again && cardMode(card, record) === "write") {
       box.replaceChildren(top, writeCard(card, item));
       return;

@@ -192,7 +192,7 @@ test("a listening lesson: dialogue at two speeds, questions and dictation", asyn
 
 test("voices: another country is fine, another language is not, and errors are told", async ({ page }) => {
   await fakeVoices(page, ["spanish", "austrian"]);
-  await open(page, "#/voz");
+  await open(page, "#/voz/repetir");
   await button(page, "Escuchar").click();
   expect((await page.evaluate(() => window.spoken))[0].voice).toBe("Austrian");
   await page.evaluate(() => window.utterance.onerror({ error: "network" }));
@@ -201,7 +201,7 @@ test("voices: another country is fine, another language is not, and errors are t
 
 test("without a voice for the language, it says so", async ({ page }) => {
   await fakeVoices(page, ["spanish"]);
-  await open(page, "#/voz");
+  await open(page, "#/voz/repetir");
   await button(page, "Escuchar").click();
   await expect(page.locator(".player .message")).toContainText("no tiene una voz");
   expect(await page.evaluate(() => window.spoken)).toEqual([]);
@@ -230,9 +230,9 @@ test("recording says what happens if there is no permission", async ({ page }) =
     Object.defineProperty(navigator, "mediaDevices", { value: { getUserMedia: () => Promise.reject(new Error("denied")) } });
     window.MediaRecorder ??= class {};
   });
-  await open(page, "#/voz");
+  await open(page, "#/voz/repetir");
   await button(page, "Grabar mi voz").click();
-  await expect(page.locator(".runner > .message")).toContainText("sin grabar");
+  await expect(page.locator(".recording .message")).toContainText("sin grabar");
 });
 
 test("an exam: warns before leaving, corrects at the end and explains", async ({ page }) => {
@@ -347,4 +347,39 @@ test("each language opens its own course and keeps its own progress", async ({ p
     expect(await saved(page, id)).toBeNull();
   }
   expect(Object.keys((await saved(page)).cards)).toHaveLength(1);
+});
+
+test("beginners see each new sentence before being asked", async ({ page }) => {
+  const { cards: french } = require("../content/fr/cards.json");
+  await open(page, "#/repaso", { language: "fr", level: "A1" });
+  for (let i = 0; i < 5; i++) {
+    await expect(page.locator(".card .sentence")).toHaveText(french[i].sentence);
+    await button(page, "Siguiente").click();
+  }
+  expect(await saved(page, "fr")).toBeNull();
+  for (let i = 0; i < 5; i++) {
+    await expect(page.locator(".prompt")).toHaveText(spanish(french[i]));
+    await answerCard(page, "right");
+  }
+  expect(Object.keys((await saved(page, "fr")).cards)).toHaveLength(5);
+});
+
+test("a dialogue: the voice plays one part and the learner the other", async ({ page }) => {
+  await fakeVoices(page, ["local"]);
+  await open(page, "#/voz");
+  await page.locator("section .index a").first().click();
+  const id = page.url().split("/").at(-1);
+  const { lines } = listening.find((audio) => audio.id === id);
+  const own = lines.find(({ speaker }) => speaker !== lines[0].speaker).speaker;
+  await button(page, "Empezar el diálogo").click();
+  for (const { speaker, text } of lines) {
+    const sentence = page.locator(".card .sentence");
+    if (speaker === own) {
+      await expect(sentence).toBeHidden();
+      await button(page, "Ver una respuesta").click();
+    }
+    await expect(sentence).toHaveText(text);
+    await button(page, "Continuar").click();
+  }
+  await expect(page.locator(".panel")).toContainText("Diálogo terminado");
 });

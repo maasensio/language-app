@@ -179,7 +179,9 @@ body:has(#update:not([hidden])) main { padding-bottom: calc(11rem + env(safe-are
 .card.small { padding: 1.25rem 1.5rem; margin: 1rem 0 0; }
 .card .prompt { font-size: 1.375rem; line-height: 1.35; font-weight: 600; text-wrap: pretty; }
 .card .hint { color: var(--muted); }
+.recording { display: grid; gap: 0.5rem; }
 .back-face { display: grid; gap: 1rem; padding-top: 1rem; border-top: 2px solid var(--sun); animation: reveal 0.25s ease-out; }
+.back-face:first-child { padding-top: 0; border-top: 0; }
 @keyframes reveal { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0); } }
 .sentence { font-size: 1.5rem; line-height: 1.4; font-weight: 550; }
 .details { display: grid; gap: 0.125rem; }

@@ -7,7 +7,7 @@ const { TODAY, open } = require("./helpers.js");
 
 const SCREENS = ["hoy", "sesion", "practicar", "progreso", "ajustes", "vocabulario", "vocabulario/lista", "vocabulario/articulos",
   "repaso", "gramatica", "gramatica/de-g01", "escucha", "escucha/de-l01", "lectura", "lectura/de-r01", "escritura",
-  "escritura/de-w01", "voz", "examenes", "examenes/de-e01", "videos", "videos/de-v01", "errores"];
+  "escritura/de-w01", "voz", "voz/repetir", "voz/de-l02", "examenes", "examenes/de-e01", "videos", "videos/de-v01", "errores"];
 const progress = {
   cards: Object.fromEntries(cards.slice(0, 8).map(({ id }, index) => [id, { step: index % 6, due: TODAY, started: "2027-01-01" }])),
   mistakes: { "de-g01:1": "2027-01-29" },

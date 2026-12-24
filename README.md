@@ -11,7 +11,7 @@ Courses for Spanish speakers: see `content/index.json`. The interface is in Span
 ## What it does
 
 - **Hoy** (today): a guided session of 5 to 10 minutes with reviews, earlier mistakes, new sentences and one activity.
-- **Practicar** (practice): vocabulary, grammar, listening, reading, writing, speaking, videos and practice exams.
+- **Practicar** (practice): vocabulary, grammar, listening, reading, writing, speaking (with role play), videos and practice exams.
 - **Progreso** (progress): what is learned by skill, and what the learner can already do.
 - Works offline once opened (except videos), and can be installed on phones and computers.
 

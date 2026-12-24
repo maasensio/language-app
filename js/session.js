@@ -10,8 +10,10 @@ export const ACTIVITIES = ["grammar", "listening", "reading", "writing"];
 
 const MINUTES = { review: 0.35, fresh: 0.6, mistake: 0.4, grammar: 4, listening: 4, reading: 5, writing: 6 };
 
-// How to ask for a card. Known cards alternate recognising the whole sentence and writing the word.
+// How to show a card: "meet", "flip" or "write". Known cards alternate recognising the whole sentence and writing the word.
 export function cardMode(card, record) {
+  // Beginners see each sentence before being asked about it.
+  if (!record && card.level?.startsWith("A")) return "meet";
   return record?.step >= 1 && record.step % 2 === 1 && clozeOf(card) ? "write" : "flip";
 }
 

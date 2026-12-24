@@ -49,8 +49,8 @@ Swain and Lapkin (1995) studied how, when trying to express something, learners 
 know how to say. Nation (2007) proposes four balanced strands: understanding, producing, studying the
 language, and becoming fluent.
 
-- **In the app:** writing with a model and a checklist, dictation, changing sentences, and repeating
-  aloud with optional recording.
+- **In the app:** writing with a model and a checklist, dictation, changing sentences, repeating
+  aloud with optional recording, and taking one part of a dialogue.
 - **Limits:** without a teacher or paid AI, free texts are assessed by the learner. The app has no
   real conversation. Repeating at the same time as the voice (shadowing) has some evidence for
   listening (Hamada, 2014, a small study), not for everything.

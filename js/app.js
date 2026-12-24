@@ -15,13 +15,14 @@ import { session, today } from "./views/today.js";
 import { video, videos } from "./views/videos.js";
 import { review, vocabulary, words } from "./views/vocabulary.js";
 import { welcome } from "./views/welcome.js";
-import { speaking, task, writing } from "./views/writing.js";
+import { speaking, speakingTask } from "./views/speaking.js";
+import { task, writing } from "./views/writing.js";
 
 // Address of each screen: "#/gramatica/de-g01" opens topic(app, "de-g01").
 const SCREENS = {
   hoy: [today], sesion: [session], practicar: [practice], progreso: [progress], ajustes: [settings],
   vocabulario: [vocabulary, words], repaso: [review], gramatica: [grammar, topic], escucha: [listening, audio],
-  lectura: [reading, text], escritura: [writing, task], voz: [speaking], examenes: [exams, exam],
+  lectura: [reading, text], escritura: [writing, task], voz: [speaking, speakingTask], examenes: [exams, exam],
   videos: [videos, video], errores: [mistakes], bienvenida: [welcome],
 };
 

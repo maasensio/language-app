@@ -71,6 +71,8 @@ test("only asks to write a word that appears in the sentence", async () => {
   expect(clozeOf(card("Die Haustür ist zu.", "Haus"))).toBeNull();
   expect(cardMode(card("Das Haus ist alt.", "Haus"), { step: 1 })).toBe("write");
   expect(cardMode(card("Das Haus ist alt.", "Haus"), { step: 0 })).toBe("flip");
+  expect(cardMode({ ...card("Das Haus ist alt.", "Haus"), level: "A1" }, undefined)).toBe("meet");
+  expect(cardMode({ ...card("Das Haus ist alt.", "Haus"), level: "B1" }, undefined)).toBe("flip");
   expect(cardMode(card("Die Häuser sind alt.", "Haus"), { step: 1 })).toBe("flip");
 });
 

@@ -164,7 +164,7 @@ export function feedback(exercise, value, result, course) {
       result.ok ? "Correcto" : value === null ? "Sin respuesta" : result.close ? "Casi: revisa una letra" : "No es correcto"),
     !result.ok && written && value !== null && h("p", {}, "Tu respuesta: ", marked(result.typed, "del", course.id)),
     !result.ok && h("p", {}, "Respuesta correcta: ",
-      written && exercise.type !== "gap" ? marked(result.expected, "mark", course.id) : target(course.id, full, "strong")),
+      written && value !== null && exercise.type !== "gap" ? marked(result.expected, "mark", course.id) : target(course.id, full, "strong")),
     result.ok && exercise.type === "gap" && target(course.id, full, "p"),
     result.notes.map((note) => h("p", {}, rich(note, course.id))),
     exercise.why && h("p", { class: "why" }, rich(exercise.why, course.id)));
