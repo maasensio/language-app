@@ -127,7 +127,7 @@ test("a synonym listed in the card is a right answer", async ({ page }) => {
 });
 
 test("opposites can be practised in every language", async ({ page }) => {
-  for (const language of ["de", "fr", "it", "ro"]) {
+  for (const language of ["de", "fr", "en", "it", "ro"]) {
     await open(page, "#/vocabulario", { language, level: "A2" });
     await page.getByRole("link", { name: /Contrario/ }).click();
     const word = await page.locator(".exercise .sentence").innerText();
@@ -535,6 +535,27 @@ test("the past is practised with the name it has in each language", async ({ pag
   const { verb } = french.find((each) => each.verb?.infinitive === infinitive);
   await answer(page, { type: "transform", answers: [`Il ${verb.perfect}.`] });
   await expect(page.locator(".feedback.ok")).toBeVisible();
+});
+
+test("English nouns have no gender: a, an or some, with the reason", async ({ page }) => {
+  const { cards: english } = require("../content/en/cards.json");
+  await open(page, "#/vocabulario/articulos", { language: "en", level: "A1" });
+  const word = await page.locator(".exercise legend .target").textContent();
+  const { noun } = english.find((each) => each.noun?.singular === word);
+  await page.getByRole("radio", { name: noun.article, exact: true }).check();
+  await button(page, "Comprobar").click();
+  await expect(page.locator(".feedback.ok .why")).toContainText(noun.article === "some" ? "no se suele contar" : "se puede contar");
+  await expect(page.locator(".feedback")).not.toContainText(/undefined|masculino|neutro/);
+});
+
+test("an English verb shows its past and its participle", async ({ page }) => {
+  const { cards: english } = require("../content/en/cards.json");
+  await open(page, "#/vocabulario/pasado", { language: "en", level: "A2" });
+  await expect(page.locator(".exercise .question")).toContainText("past simple con he o she");
+  const infinitive = await page.locator(".exercise .sentence").textContent();
+  const { verb } = english.find((each) => each.verb?.infinitive === infinitive);
+  await answer(page, { type: "transform", answers: [`She ${verb.perfect}`] });
+  await expect(page.locator(".feedback.ok")).toContainText(verb.participle);
 });
 
 test("a card can teach an adjective, with its preposition and its opposite", async ({ page }) => {

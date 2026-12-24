@@ -1,0 +1,1604 @@
+{
+  "exams": [
+    {
+      "id": "en-e01",
+      "level": "A1",
+      "title": "Examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Una habitación libre",
+          "instructions": "Lee el anuncio y elige la respuesta correcta.",
+          "text": [
+            "Hello! I'm Grace and there's an empty room in my flat. It's small, but it has a big window, a desk and a very comfortable bed. The flat is on the second floor, opposite a bakery.",
+            "I live with my brother Leo and a tortoise. Leo works at night and sleeps in the morning. Please don't play music before twelve. The tortoise likes music.",
+            "The room is four hundred pounds a month. We have one rule: on Fridays, we cook dinner at home. You can't cook? No problem: you can wash the dishes!"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué hay en la habitación?",
+              "options": [
+                "Un sofá cómodo",
+                "Una ventana pequeña",
+                "Una mesa para trabajar"
+              ],
+              "correct": 2,
+              "why": "Tiene *a big window, a desk and a very comfortable bed*. *A desk* es un escritorio."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hay enfrente del piso?",
+              "options": [
+                "Una panadería",
+                "Un parque",
+                "Una escuela"
+              ],
+              "correct": 0,
+              "why": "El piso está *opposite a bakery*: enfrente de una panadería."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no se puede poner música por la mañana?",
+              "options": [
+                "Porque molesta a la tortuga",
+                "Porque Leo está durmiendo",
+                "Porque Grace trabaja en casa"
+              ],
+              "correct": 1,
+              "why": "*Leo works at night and sleeps in the morning.* A la tortuga le gusta la música."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué puede hacer los viernes quien no sabe cocinar?",
+              "options": [
+                "Comprar la cena",
+                "Fregar los platos",
+                "Pagar un poco más"
+              ],
+              "correct": 1,
+              "why": "*You can wash the dishes!* *Wash the dishes* es fregar los platos."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Un club de cocina diferente",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Every Wednesday, twelve people make dinner in an old cinema in our town. They're a cooking club, but there's a small problem: they can't cook.",
+            "Their teacher, Mrs Okoro, is a real cook and she's very patient. When the food is horrible, she never says “That's horrible”. She smiles and says “That's interesting”.",
+            "The club gives one big dinner a year, in December. The food is free and everybody can come. There's a sandwich shop next to the cinema, and on that night it's always full!"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde se reúne el club?",
+              "options": [
+                "En un antiguo cine",
+                "En una escuela de cocina",
+                "En casa de Mrs Okoro"
+              ],
+              "correct": 0,
+              "why": "Hacen la cena *in an old cinema*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué problema tiene el club?",
+              "options": [
+                "No tiene profesora",
+                "No tiene cocina",
+                "Nadie sabe cocinar"
+              ],
+              "correct": 2,
+              "why": "*They can't cook.* *Can't* indica que no saben hacerlo."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué dice Mrs Okoro cuando la comida está muy mala?",
+              "options": [
+                "Que está horrible",
+                "Que es interesante",
+                "Que hay que repetirla"
+              ],
+              "correct": 1,
+              "why": "*She smiles and says “That's interesting”.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa la noche de la gran cena?",
+              "options": [
+                "El club cocina en un restaurante",
+                "La cena cuesta mucho dinero",
+                "Mucha gente va a la tienda de bocadillos"
+              ],
+              "correct": 2,
+              "why": "La tienda de bocadillos está al lado, *and on that night it's always full*. ¡Por algo será!"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En la escuela de música",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Good morning! This is the music school. Can I help you?"
+            },
+            {
+              "speaker": "B",
+              "text": "Hello. I'd like some information about the drum lessons."
+            },
+            {
+              "speaker": "A",
+              "text": "Of course. Are they for you?"
+            },
+            {
+              "speaker": "B",
+              "text": "No, they're for my grandmother. She's seventy-five."
+            },
+            {
+              "speaker": "A",
+              "text": "Wonderful! There's a class on Tuesdays, at half past five."
+            },
+            {
+              "speaker": "B",
+              "text": "Great. Does she need her own drums?"
+            },
+            {
+              "speaker": "A",
+              "text": "No, she doesn't. We have drums here. And she can practise at home with two spoons!"
+            },
+            {
+              "speaker": "B",
+              "text": "Please don't tell her that. I live with her!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para quién son las clases de batería?",
+              "options": [
+                "Para quien llama",
+                "Para su abuela",
+                "Para su hija"
+              ],
+              "correct": 1,
+              "why": "Responde *They're for my grandmother.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo es la clase?",
+              "options": [
+                "Los martes a las cinco y media",
+                "Los jueves a las cinco y media",
+                "Los martes a las seis y media"
+              ],
+              "correct": 0,
+              "why": "*On Tuesdays, at half past five.* *Half past five* son las cinco y media."
+            },
+            {
+              "type": "choice",
+              "question": "¿Hace falta tener una batería?",
+              "options": [
+                "Sí, hay que comprar una",
+                "Sí, pero puede ser pequeña",
+                "No, en la escuela hay"
+              ],
+              "correct": 2,
+              "why": "*No, she doesn't. We have drums here.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no le gusta a quien llama la idea de las cucharas?",
+              "options": [
+                "Porque vive en la misma casa",
+                "Porque no tiene cucharas",
+                "Porque prefiere otro instrumento"
+              ],
+              "correct": 0,
+              "why": "*I live with her!* Oiría el ruido todos los días."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En el supermercado",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Good afternoon! Today, a kilo of bananas is only one pound."
+            },
+            {
+              "speaker": "A",
+              "text": "Are you looking for bread? It's in the oven now. You can buy it in ten minutes."
+            },
+            {
+              "speaker": "A",
+              "text": "There's a little boy next to the door. His name is Max, he's wearing a red jumper and he's waiting for his dad."
+            },
+            {
+              "speaker": "A",
+              "text": "Max isn't crying. He's eating our biscuits. Please come quickly, Dad: there are only three biscuits in the box!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué cuesta hoy una libra?",
+              "options": [
+                "Una caja de galletas",
+                "El pan",
+                "Un kilo de plátanos"
+              ],
+              "correct": 2,
+              "why": "*A kilo of bananas is only one pound.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa con el pan?",
+              "options": [
+                "Está en el horno",
+                "Se ha acabado",
+                "Está al lado de la puerta"
+              ],
+              "correct": 0,
+              "why": "*It's in the oven now.* Se puede comprar dentro de diez minutos."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué ropa lleva Max?",
+              "options": [
+                "Un abrigo rojo",
+                "Un jersey rojo",
+                "Una gorra roja"
+              ],
+              "correct": 1,
+              "why": "*He's wearing a red jumper*. En inglés británico, *a jumper* es un jersey."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué está haciendo Max?",
+              "options": [
+                "Está llorando",
+                "Está jugando con una caja",
+                "Está comiendo galletas"
+              ],
+              "correct": 2,
+              "why": "*Max isn't crying. He's eating our biscuits.*"
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "choice",
+              "question": "My brother ___ twenty years old.",
+              "options": [
+                "has",
+                "is",
+                "are"
+              ],
+              "correct": 1,
+              "why": "La edad se dice con *be*, no con *have*: *he is twenty*."
+            },
+            {
+              "type": "gap",
+              "text": "This is Anna, and that's ___ husband.",
+              "answers": [
+                "her"
+              ],
+              "hint": "su (de ella)",
+              "why": "«Su» de una mujer es *her*. *His* sería de un hombre."
+            },
+            {
+              "type": "choice",
+              "question": "There's ___ milk in the fridge.",
+              "options": [
+                "a",
+                "an",
+                "some"
+              ],
+              "correct": 2,
+              "why": "La leche no se cuenta: en lugar de *a* se usa *some*."
+            },
+            {
+              "type": "gap",
+              "text": "My neighbour ___ English in a school.",
+              "answers": [
+                "teaches"
+              ],
+              "hint": "teach, en presente",
+              "why": "Con *he* o *she* se añade *-s*, y después de *-ch* se escribe *-es*."
+            },
+            {
+              "type": "choice",
+              "question": "Where ___ your sister work?",
+              "options": [
+                "does",
+                "do",
+                "is"
+              ],
+              "correct": 0,
+              "why": "*Your sister* equivale a *she*: la pregunta se hace con *does* + infinitivo."
+            },
+            {
+              "type": "transform",
+              "prompt": "Pon la frase en forma negativa.",
+              "source": "There are some eggs in the fridge.",
+              "answers": [
+                "There aren't any eggs in the fridge.",
+                "There are no eggs in the fridge."
+              ],
+              "why": "*There are* pasa a *there aren't*, y en la negación *some* se cambia por *any*."
+            },
+            {
+              "type": "gap",
+              "text": "Look! Your dog is ___ in our pool!",
+              "answers": [
+                "swimming"
+              ],
+              "hint": "swim",
+              "why": "Está pasando ahora: *is* + *-ing*. *Swim* dobla la *m*: *swimming*."
+            },
+            {
+              "type": "fix",
+              "text": "She can to play the piano.",
+              "answers": [
+                "She can play the piano."
+              ],
+              "why": "Después de *can* va el infinitivo sin *to*."
+            },
+            {
+              "type": "order",
+              "answer": "I never drink coffee at night.",
+              "also": [
+                "At night I never drink coffee."
+              ],
+              "translation": "Nunca tomo café por la noche.",
+              "why": "*Never* va delante del verbo y no necesita *don't*."
+            },
+            {
+              "type": "choice",
+              "question": "— ___ is the party? — On Saturday.",
+              "options": [
+                "Who",
+                "Where",
+                "When"
+              ],
+              "correct": 2,
+              "why": "La respuesta es un día: se pregunta con *when*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Un mensaje desde el parque",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Estás en un parque y tu amiga inglesa Ruby te pregunta qué estás haciendo. Escríbele un mensaje.",
+          "points": [
+            "Di dónde está el parque.",
+            "Cuenta qué hay allí.",
+            "Explica qué estás haciendo tú y qué está haciendo otra persona.",
+            "Hazle una pregunta."
+          ],
+          "model": "Hi Ruby! I'm in the park next to my flat. It's sunny and there are some ducks here. I'm reading a book and my friend Idris is sleeping under a tree. A duck is eating his sandwich! Do you like picnics? See you soon! Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has usado *am*, *is* o *are* + *-ing* para lo que pasa ahora?",
+            "¿Cada verbo tiene su sujeto (*I*, *it*, *he*…)?",
+            "¿Has escrito la pregunta con *do*, *are* o *can* en su sitio?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-e02",
+      "level": "A2",
+      "title": "Examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Un fin de semana con el abuelo",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Hi Daniel, thanks for staying with my grandad this weekend! You don't have to cook, because there's enough soup in the fridge for five days. He'll say that he's never tried it before. Don't believe him: it's his own recipe.",
+            "You should go to the park with him after lunch. He walks slowly, but he isn't as tired as he says. If he sees the ice cream van, he'll start running!",
+            "One more thing: you mustn't play cards with him for money. I did it last month, and now he has my bicycle. I'm coming back on Sunday evening. Good luck! Nadia"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué no hace falta que Daniel cocine?",
+              "options": [
+                "Porque ya hay sopa hecha",
+                "Porque el abuelo cocina muy bien",
+                "Porque van a comer en el parque"
+              ],
+              "correct": 0,
+              "why": "*There's enough soup in the fridge for five days.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué va a decir el abuelo sobre la sopa?",
+              "options": [
+                "Que es su receta",
+                "Que está demasiado fría",
+                "Que no la ha probado nunca"
+              ],
+              "correct": 2,
+              "why": "*He'll say that he's never tried it before.* La receta es suya, pero eso lo cuenta Nadia."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo corre el abuelo?",
+              "options": [
+                "Cuando llega tarde a comer",
+                "Cuando ve los helados",
+                "Cuando empieza a llover"
+              ],
+              "correct": 1,
+              "why": "*If he sees the ice cream van, he'll start running!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué perdió Nadia jugando a las cartas?",
+              "options": [
+                "Su bicicleta",
+                "Mucho dinero",
+                "Una receta"
+              ],
+              "correct": 0,
+              "why": "Jugó el mes pasado, *and now he has my bicycle*."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "La bufanda de la parada",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Last winter, Mrs Bell started to make a red scarf. One day, she left it at the bus stop by mistake. When she went back the next morning, the scarf was still there, but it was longer!",
+            "She decided to leave it at the bus stop. Every morning, students, a nurse and two bus drivers added a few centimetres. In March, the scarf was longer than the bus. The buses often came late, but nobody was angry.",
+            "It was too long for one person, so they cut it and made forty small scarves. They sold them and bought a new bench for the bus stop. This winter, they're going to make a blanket. The drivers have already asked for a hat for the bus!"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué vio Mrs Bell cuando volvió a la parada?",
+              "options": [
+                "Que la bufanda no estaba",
+                "Que la bufanda era más larga",
+                "Que la bufanda estaba mojada"
+              ],
+              "correct": 1,
+              "why": "*The scarf was still there, but it was longer!* Alguien había seguido tejiendo."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasaba cuando los autobuses llegaban tarde?",
+              "options": [
+                "La gente iba a pie",
+                "La gente se quejaba",
+                "A nadie le molestaba"
+              ],
+              "correct": 2,
+              "why": "*The buses often came late, but nobody was angry.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué compraron con el dinero de las bufandas?",
+              "options": [
+                "Un banco",
+                "Más lana",
+                "Una manta"
+              ],
+              "correct": 0,
+              "why": "*They sold them and bought a new bench for the bus stop.* *A bench* es un banco para sentarse."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué van a hacer este invierno?",
+              "options": [
+                "Otra bufanda",
+                "Una manta",
+                "Cuarenta gorros"
+              ],
+              "correct": 1,
+              "why": "*They're going to make a blanket.* El gorro es una petición de los conductores."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En la recepción del hotel",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Good evening! Have you booked a room?"
+            },
+            {
+              "speaker": "B",
+              "text": "Yes, I have. I booked a single room last week, for three nights."
+            },
+            {
+              "speaker": "A",
+              "text": "Ah, yes. I'm sorry, but there's a problem. All the single rooms are full."
+            },
+            {
+              "speaker": "B",
+              "text": "Oh no! What can we do?"
+            },
+            {
+              "speaker": "A",
+              "text": "I'll give you the biggest room in the hotel. You don't have to pay more."
+            },
+            {
+              "speaker": "B",
+              "text": "That's fantastic! Where is it?"
+            },
+            {
+              "speaker": "A",
+              "text": "It's on the fifth floor and the lift isn't working. But don't worry: I'll carry your suitcase."
+            },
+            {
+              "speaker": "B",
+              "text": "Thank you! It's a little heavy. I collect stones."
+            },
+            {
+              "speaker": "A",
+              "text": "Stones? Just a moment. I'm going to look for a room on the ground floor!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para cuántas noches es la reserva?",
+              "options": [
+                "Dos",
+                "Cinco",
+                "Tres"
+              ],
+              "correct": 2,
+              "why": "*I booked a single room last week, for three nights.* El cinco es la planta."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué problema hay con las habitaciones individuales?",
+              "options": [
+                "Están todas ocupadas",
+                "Son más caras",
+                "Están en obras"
+              ],
+              "correct": 0,
+              "why": "*All the single rooms are full.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué desventaja tiene la habitación grande?",
+              "options": [
+                "Cuesta más dinero",
+                "Hay que subir a pie",
+                "No tiene ventanas"
+              ],
+              "correct": 1,
+              "why": "*It's on the fifth floor and the lift isn't working.* No hay que pagar más."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hay en la maleta?",
+              "options": [
+                "Libros",
+                "Regalos",
+                "Piedras"
+              ],
+              "correct": 2,
+              "why": "La maleta pesa porque dentro hay una colección: *I collect stones.*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Antes de la carrera",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Good morning, runners! The race is going to start in fifteen minutes. If you don't have a number yet, go to the blue tent, next to the car park."
+            },
+            {
+              "speaker": "A",
+              "text": "The race is shorter than last year, but there are more hills. You'll find water every two kilometres."
+            },
+            {
+              "speaker": "A",
+              "text": "You must follow the yellow arrows. You shouldn't follow the man in the green hat! Last year, he got lost, and thirty people went with him to the next village."
+            },
+            {
+              "speaker": "A",
+              "text": "After the race, there will be soup and cake for everybody. I've already tried the cake, so there isn't as much as before. Good luck!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Quién tiene que ir a la carpa azul?",
+              "options": [
+                "Quien quiere agua",
+                "Quien no tiene número",
+                "Quien ha venido en coche"
+              ],
+              "correct": 1,
+              "why": "*If you don't have a number yet, go to the blue tent.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo es la carrera este año?",
+              "options": [
+                "Más corta y con más cuestas",
+                "Más larga y con más cuestas",
+                "Más corta y más llana"
+              ],
+              "correct": 0,
+              "why": "*The race is shorter than last year, but there are more hills.* *Hills* son cuestas o colinas."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasó el año pasado?",
+              "options": [
+                "Faltó agua para la gente",
+                "La carrera empezó tarde",
+                "Treinta personas se equivocaron de camino"
+              ],
+              "correct": 2,
+              "why": "El hombre del sombrero verde se perdió, *and thirty people went with him to the next village*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué hay menos pastel que antes?",
+              "options": [
+                "Porque ha venido más gente",
+                "Porque lo ha probado quien habla",
+                "Porque se cayó al suelo"
+              ],
+              "correct": 1,
+              "why": "*I've already tried the cake*, y ahora queda menos."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Tomorrow is a holiday: you ___ get up early, but you can.",
+              "options": [
+                "mustn't",
+                "don't have to",
+                "must"
+              ],
+              "correct": 1,
+              "why": "No es necesario, pero se puede: *don't have to*. *Mustn't* sería una prohibición."
+            },
+            {
+              "type": "gap",
+              "text": "We ___ a strange noise last night.",
+              "answers": [
+                "heard"
+              ],
+              "hint": "hear, en pasado",
+              "why": "*Last night* pide pasado, y *hear* es irregular: *heard*."
+            },
+            {
+              "type": "choice",
+              "question": "How ___ sugar do you put in your tea?",
+              "options": [
+                "much",
+                "many",
+                "few"
+              ],
+              "correct": 0,
+              "why": "El azúcar no se cuenta: se pregunta con *how much*."
+            },
+            {
+              "type": "gap",
+              "text": "This is the ___ street in the city.",
+              "answers": [
+                "busiest"
+              ],
+              "hint": "busy (superlativo)",
+              "why": "La *-y* cambia a *-i* y se añade *-est*: *busiest*."
+            },
+            {
+              "type": "choice",
+              "question": "I ___ this film yesterday.",
+              "options": [
+                "have seen",
+                "see",
+                "saw"
+              ],
+              "correct": 2,
+              "why": "*Yesterday* es un tiempo terminado: va con el pasado simple, no con *have seen*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Pon la frase en forma negativa.",
+              "source": "They bought the tickets.",
+              "answers": [
+                "They didn't buy the tickets."
+              ],
+              "why": "*Didn't* ya indica el pasado, así que el verbo vuelve al infinitivo: *buy*."
+            },
+            {
+              "type": "fix",
+              "text": "When I will arrive, I'll call you.",
+              "answers": [
+                "When I arrive, I'll call you.",
+                "I'll call you when I arrive."
+              ],
+              "why": "Después de *when* se usa el presente, aunque se hable del futuro. En español decimos «cuando llegue»."
+            },
+            {
+              "type": "order",
+              "answer": "What are you going to do tonight?",
+              "also": [
+                "Tonight, what are you going to do?"
+              ],
+              "translation": "¿Qué vas a hacer esta noche?",
+              "why": "En la pregunta, *are* va delante de *you*, y después sigue *going to* + infinitivo."
+            },
+            {
+              "type": "gap",
+              "text": "That's my uncle. Do you know ___?",
+              "answers": [
+                "him"
+              ],
+              "hint": "a él",
+              "why": "Después del verbo se usa *him*, no *he*. En español el pronombre va delante: «lo conoces»."
+            },
+            {
+              "type": "transform",
+              "prompt": "Di que acaba de pasar: usa el *present perfect* con *just*.",
+              "source": "The train is leaving.",
+              "answers": [
+                "The train has just left."
+              ],
+              "why": "«Acaba de salir» es *has just left*: *just* va entre *has* y el participio."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Una visita sin ti",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "Tu amigo Owen va a pasar el próximo fin de semana en tu ciudad, pero tú no vas a estar. Escríbele un mensaje.",
+          "points": [
+            "Explica dónde vas a estar.",
+            "Recomiéndale un sitio.",
+            "Cuenta algo que hiciste allí.",
+            "Dale un consejo para la visita."
+          ],
+          "model": "Hi Owen! I'm sorry, but I won't be here next weekend. I'm going to visit my sister in the mountains. You should go to the old market, because it has the best cheese in the city. I went there last Saturday and I tried nine different kinds. I didn't need any lunch! Wear comfortable shoes, because there are a lot of hills. If you have a problem, call me. Have fun! Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has usado *going to* para tus planes?",
+            "¿Has contado lo que hiciste en pasado simple?",
+            "¿Has dado el consejo con *should* sin *to* o con un imperativo?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-e03",
+      "level": "A1",
+      "title": "Segundo examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Un club de lectura con hambre",
+          "instructions": "Lee la nota y elige la respuesta correcta.",
+          "text": [
+            "Hello, book lovers! Our club meets on the first Monday of the month, at seven o'clock. We meet in the café opposite the station.",
+            "We read a book and we make the food from the story. This month, the book is about a family in Italy, so there are three pizzas and an enormous cake. We always eat first. Then we talk about the book.",
+            "The next book is about a man on a small boat. He eats cold fish every day. Can you bring some sandwiches, please? Thank you! Yasmin"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde se reúne el club?",
+              "options": [
+                "En la estación",
+                "En una biblioteca",
+                "En una cafetería"
+              ],
+              "correct": 2,
+              "why": "*We meet in the café opposite the station.* La estación está enfrente."
+            },
+            {
+              "type": "choice",
+              "question": "¿De qué trata el libro de este mes?",
+              "options": [
+                "De una familia",
+                "De un cocinero",
+                "De un barco"
+              ],
+              "correct": 0,
+              "why": "*The book is about a family in Italy.* El del barco es el siguiente."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hacen antes de hablar del libro?",
+              "options": [
+                "Ver una película",
+                "Comer",
+                "Elegir el libro siguiente"
+              ],
+              "correct": 1,
+              "why": "*We always eat first.* Después hablan del libro."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué pide Yasmin bocadillos?",
+              "options": [
+                "Porque la cafetería cierra pronto",
+                "Porque no le gusta la pizza",
+                "Porque en el próximo libro solo hay pescado frío"
+              ],
+              "correct": 2,
+              "why": "El hombre del barco *eats cold fish every day*, y ese menú no parece muy apetecible."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "La cartera y la oca",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Ingrid is a postwoman in a small village. Every morning at eight o'clock, a white goose waits for her next to the bridge. The goose's name is Hilda.",
+            "Hilda walks behind Ingrid for two hours and stops at every house. The dogs in the village are very quiet, because they're afraid of her. People often give Hilda some bread, but she only likes tomatoes.",
+            "Ingrid doesn't work on Sundays, but Hilda doesn't know that. At eight o'clock, she's in Ingrid's garden. She can't open the door, but she can shout!"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde espera la oca a Ingrid entre semana?",
+              "options": [
+                "Al lado del puente",
+                "Debajo de un árbol",
+                "Delante de Correos"
+              ],
+              "correct": 0,
+              "why": "Espera *next to the bridge*: al lado del puente."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no hacen ruido los perros?",
+              "options": [
+                "Porque están durmiendo",
+                "Porque tienen miedo de Hilda",
+                "Porque Ingrid les da comida"
+              ],
+              "correct": 1,
+              "why": "*They're afraid of her.* «Tener miedo» se dice con *be*: *be afraid*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué le gusta comer a Hilda?",
+              "options": [
+                "Pan",
+                "Pescado",
+                "Tomates"
+              ],
+              "correct": 2,
+              "why": "La gente le da pan, *but she only likes tomatoes*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hace Hilda los domingos?",
+              "options": [
+                "Se queda en el puente",
+                "Va a casa de Ingrid",
+                "Visita a los perros"
+              ],
+              "correct": 1,
+              "why": "A las ocho *she's in Ingrid's garden*: no sabe que es domingo."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En el restaurante",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Good evening. Here's the menu."
+            },
+            {
+              "speaker": "B",
+              "text": "Thank you. Is there any soup today?"
+            },
+            {
+              "speaker": "A",
+              "text": "Yes, there is. We have onion soup and tomato soup."
+            },
+            {
+              "speaker": "B",
+              "text": "I'd like the tomato soup, please. And then the chicken with rice."
+            },
+            {
+              "speaker": "A",
+              "text": "I'm sorry, we don't have any chicken tonight. The fish is very good."
+            },
+            {
+              "speaker": "B",
+              "text": "Then the fish, please. And a glass of water."
+            },
+            {
+              "speaker": "A",
+              "text": "Of course."
+            },
+            {
+              "speaker": "B",
+              "text": "Excuse me, who's that man behind the door? He's looking at me."
+            },
+            {
+              "speaker": "A",
+              "text": "That's our cook. It's his first day and he's very nervous!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué sopa pide la persona que cena?",
+              "options": [
+                "De cebolla",
+                "De tomate",
+                "De pescado"
+              ],
+              "correct": 1,
+              "why": "*I'd like the tomato soup, please.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no hay esta noche?",
+              "options": [
+                "Pollo",
+                "Pescado",
+                "Sopa"
+              ],
+              "correct": 0,
+              "why": "*We don't have any chicken tonight.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué va a beber?",
+              "options": [
+                "Vino",
+                "Zumo",
+                "Agua"
+              ],
+              "correct": 2,
+              "why": "Pide *a glass of water*: un vaso de agua."
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién está detrás de la puerta?",
+              "options": [
+                "Un cliente con prisa",
+                "El dueño del restaurante",
+                "Un cocinero nervioso"
+              ],
+              "correct": 2,
+              "why": "*That's our cook.* Es su primer día y mira si la comida gusta."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En el avión",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Good morning and welcome! My name is Amina and I'm your pilot. Today, we're flying to Edinburgh."
+            },
+            {
+              "speaker": "A",
+              "text": "The flight is one hour and ten minutes. In Edinburgh, it's cold and it's raining, but the people are very nice."
+            },
+            {
+              "speaker": "A",
+              "text": "At the moment, we're waiting, because there's a rabbit under the plane. He's having breakfast and he isn't in a hurry."
+            },
+            {
+              "speaker": "A",
+              "text": "You can have a coffee or an orange juice now. It's free. And please don't call the rabbit: he never listens to me!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuánto dura el vuelo?",
+              "options": [
+                "Una hora y diez minutos",
+                "Una hora y media",
+                "Dos horas y diez minutos"
+              ],
+              "correct": 0,
+              "why": "*The flight is one hour and ten minutes.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiempo hace en Edimburgo?",
+              "options": [
+                "Hace sol",
+                "Está nevando",
+                "Está lloviendo"
+              ],
+              "correct": 2,
+              "why": "*It's cold and it's raining.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no sale todavía el avión?",
+              "options": [
+                "Porque hace mal tiempo",
+                "Porque hay un animal debajo",
+                "Porque falta una persona"
+              ],
+              "correct": 1,
+              "why": "*There's a rabbit under the plane.* *A rabbit* es un conejo."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué se puede tomar gratis?",
+              "options": [
+                "Un café o un zumo",
+                "Un desayuno completo",
+                "Un té o un bocadillo"
+              ],
+              "correct": 0,
+              "why": "*You can have a coffee or an orange juice now. It's free.* Quien desayuna es el conejo."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Don't eat that soup. ___ good.",
+              "options": [
+                "Isn't",
+                "Not is",
+                "It isn't"
+              ],
+              "correct": 2,
+              "why": "En inglés el sujeto no se puede quitar: hace falta *it*."
+            },
+            {
+              "type": "gap",
+              "text": "Our neighbours ___ three cats and a parrot.",
+              "answers": [
+                "have",
+                "have got"
+              ],
+              "hint": "tener",
+              "why": "*Our neighbours* equivale a *they*: *they have*. También se dice *have got*."
+            },
+            {
+              "type": "choice",
+              "question": "There are five ___ in the garden.",
+              "options": [
+                "childs",
+                "children",
+                "childrens"
+              ],
+              "correct": 1,
+              "why": "El plural de *child* es irregular: *children*, sin *-s*."
+            },
+            {
+              "type": "gap",
+              "text": "The film starts ___ nine o'clock.",
+              "answers": [
+                "at"
+              ],
+              "hint": "preposición: a las nueve en punto",
+              "why": "Con las horas se usa *at*. *On* va con los días e *in* con los meses."
+            },
+            {
+              "type": "choice",
+              "question": "Do you like ___ in the sea?",
+              "options": [
+                "swimming",
+                "swim",
+                "to swimming"
+              ],
+              "correct": 0,
+              "why": "Después de *like* ponemos el verbo con *-ing*: *swimming*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Convierte la frase en pregunta.",
+              "source": "Your dad works here.",
+              "answers": [
+                "Does your dad work here?"
+              ],
+              "why": "*Does* va delante y se lleva la *-s*: el verbo queda en *work*."
+            },
+            {
+              "type": "gap",
+              "text": "Look at ___ birds over there!",
+              "answers": [
+                "those"
+              ],
+              "hint": "aquellos",
+              "why": "Son varios y están lejos: *those*. Cerca serían *these birds*."
+            },
+            {
+              "type": "fix",
+              "text": "My parents are cook dinner at the moment.",
+              "answers": [
+                "My parents are cooking dinner at the moment.",
+                "At the moment, my parents are cooking dinner."
+              ],
+              "why": "Para lo que pasa ahora se usa *are* + verbo con *-ing*."
+            },
+            {
+              "type": "order",
+              "answer": "Can you close the door, please?",
+              "also": [
+                "Please, can you close the door?",
+                "Can you please close the door?"
+              ],
+              "translation": "¿Puedes cerrar la puerta, por favor?",
+              "why": "En la pregunta, *can* va delante de *you*, y después va el infinitivo sin *to*."
+            },
+            {
+              "type": "choice",
+              "question": "My uncle usually ___ to work, but today he's driving.",
+              "options": [
+                "is walking",
+                "walks",
+                "walk"
+              ],
+              "correct": 1,
+              "why": "*Usually* indica una costumbre: presente simple, con *-s*. Lo de hoy va con *-ing*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Una clase nueva",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Vas a una clase nueva: dibujo, cocina, yoga o lo que quieras. Escribe un mensaje a tu amiga inglesa Holly para contárselo.",
+          "points": [
+            "Di qué día y a qué hora es la clase.",
+            "Describe a la persona que la da.",
+            "Di algo que no sabes hacer.",
+            "Hazle una pregunta."
+          ],
+          "model": "Hi Holly! I have a drawing class on Wednesdays, at seven o'clock. Our teacher is called Kofi. He's very calm and he always wears funny jumpers. I can draw a cat, but I can't draw a horse. My horses are cats with long legs! Do you like drawing? Love, Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has usado *on* con el día y *at* con la hora?",
+            "¿Los verbos con *he* o *she* llevan *-s*?",
+            "¿Has escrito *can't* + infinitivo, sin *to*?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-e04",
+      "level": "A2",
+      "title": "Segundo examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Una bolsa equivocada",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Hi Zoe! Thank you for lending us your rubber boat for the weekend. On Saturday morning, we arrived at the lake and opened the bag, but there wasn't a boat in it. There was a Christmas tree!",
+            "People laughed a lot, but they were very kind. A Scottish family lent us their second boat for the day. It was older than me, and there wasn't enough space for our feet. We put the tree next to the water, and the children decorated it with socks.",
+            "Have you looked in your living room cupboard yet? I think your boat is there. We're coming home on Sunday, but the tree is now the most famous thing at the lake. If you want it before December, you'll have to come and get it! Love, Ben"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué había en la bolsa?",
+              "options": [
+                "Una barca rota",
+                "Un árbol de Navidad",
+                "Ropa de abrigo"
+              ],
+              "correct": 1,
+              "why": "*There was a Christmas tree!* La barca no estaba."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo era la barca de la familia escocesa?",
+              "options": [
+                "Nueva y cara",
+                "Grande, pero lenta",
+                "Vieja y pequeña"
+              ],
+              "correct": 2,
+              "why": "*It was older than me, and there wasn't enough space for our feet.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hicieron los niños?",
+              "options": [
+                "Adornar el árbol",
+                "Buscar la barca",
+                "Perder los calcetines"
+              ],
+              "correct": 0,
+              "why": "*The children decorated it with socks*: usaron los calcetines como adornos."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde cree Ben que está la barca de Zoe?",
+              "options": [
+                "En otro lago",
+                "En el coche",
+                "En un armario de su casa"
+              ],
+              "correct": 2,
+              "why": "Pregunta por *your living room cupboard* y dice *I think your boat is there*."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "El caballo azul",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Ten years ago, Mr Petrov bought a painting for his restaurant. It only cost five pounds, and it was the ugliest painting in the market: a blue horse with five legs. People laughed, took photos and came back with their friends.",
+            "Last year, a woman offered him two thousand pounds for it, and he sold it the same day. But the next month, there weren't as many customers. Everybody asked the same question: “Where's the horse?”",
+            "The woman didn't want to sell the painting, so Mr Petrov painted a new horse. “It's worse than the first one,” says his daughter, “and it has six legs.” The restaurant is full again, and three people have already tried to buy the new painting."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué hacía la gente al ver el primer cuadro?",
+              "options": [
+                "Se reía y hacía fotos",
+                "Pedía otra mesa",
+                "Preguntaba el precio"
+              ],
+              "correct": 0,
+              "why": "*People laughed, took photos and came back with their friends.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasó después de vender el cuadro?",
+              "options": [
+                "Mr Petrov cambió de restaurante",
+                "Mr Petrov compró otro en el mercado",
+                "Al restaurante iba menos gente"
+              ],
+              "correct": 2,
+              "why": "*There weren't as many customers*: no había tanta clientela como antes."
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién pintó el segundo caballo?",
+              "options": [
+                "La hija de Mr Petrov",
+                "Mr Petrov",
+                "Una clienta"
+              ],
+              "correct": 1,
+              "why": "*Mr Petrov painted a new horse.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué opina la hija del cuadro nuevo?",
+              "options": [
+                "Que es peor que el otro",
+                "Que es más bonito",
+                "Que hay que venderlo"
+              ],
+              "correct": 0,
+              "why": "*It's worse than the first one.* *Worse* es el comparativo de *bad*."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Un teléfono muy silencioso",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Hello! What's the problem with your phone?"
+            },
+            {
+              "speaker": "B",
+              "text": "It's too quiet. Nobody has called me this week."
+            },
+            {
+              "speaker": "A",
+              "text": "Did you drop it?"
+            },
+            {
+              "speaker": "B",
+              "text": "No, I didn't. But my son played with it on Monday."
+            },
+            {
+              "speaker": "A",
+              "text": "How old is he?"
+            },
+            {
+              "speaker": "B",
+              "text": "He's four. He took a hundred photos of his feet."
+            },
+            {
+              "speaker": "A",
+              "text": "I see. The phone is fine, but your son has blocked fifty numbers!"
+            },
+            {
+              "speaker": "B",
+              "text": "Fifty? Oh no! Can you help me?"
+            },
+            {
+              "speaker": "A",
+              "text": "Yes, it'll be ready in ten minutes. But you should call your boss: there are thirty messages from him!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué lleva esta persona el teléfono a la tienda?",
+              "options": [
+                "Porque la pantalla está rota",
+                "Porque hace un ruido raro",
+                "Porque no recibe llamadas"
+              ],
+              "correct": 2,
+              "why": "*Nobody has called me this week.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasó el lunes?",
+              "options": [
+                "El teléfono se cayó al suelo",
+                "Un niño jugó con el teléfono",
+                "El teléfono se perdió"
+              ],
+              "correct": 1,
+              "why": "*My son played with it on Monday.* El teléfono no se cayó."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hizo el niño sin querer?",
+              "options": [
+                "Bloquear muchos números",
+                "Borrar todas las fotos",
+                "Llamar a mucha gente"
+              ],
+              "correct": 0,
+              "why": "*Your son has blocked fifty numbers!* Fotos hizo cien, y de sus pies."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué le aconsejan al final?",
+              "options": [
+                "Comprar otro teléfono",
+                "Llamar a su jefe",
+                "Volver el lunes"
+              ],
+              "correct": 1,
+              "why": "*You should call your boss.* *Boss* es la persona que manda en el trabajo."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Los planes de la tía Jo",
+          "instructions": "Escucha el mensaje de Jo y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Hi Kemal, it's Aunt Jo! I'm calling about Saturday. We're meeting at the station at nine, not at ten. I've found a better train: it's faster and cheaper."
+            },
+            {
+              "speaker": "A",
+              "text": "We're going to walk a lot, so you must bring good boots. You don't have to bring any food. I've made enough sandwiches for ten people."
+            },
+            {
+              "speaker": "A",
+              "text": "Your uncle isn't coming. He says that his foot hurts, but last night he danced in the kitchen for an hour!"
+            },
+            {
+              "speaker": "A",
+              "text": "If it rains, we'll visit the castle. But it won't rain, because I've bought three umbrellas. It never rains when I have an umbrella!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué ha cambiado la hora?",
+              "options": [
+                "Porque hay un tren mejor",
+                "Porque el castillo cierra pronto",
+                "Porque el tío llega antes"
+              ],
+              "correct": 0,
+              "why": "*I've found a better train: it's faster and cheaper.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiene que llevar Kemal?",
+              "options": [
+                "Bocadillos",
+                "Un paraguas",
+                "Unas botas"
+              ],
+              "correct": 2,
+              "why": "*You must bring good boots.* La comida y los paraguas ya los tiene Jo."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hizo el tío anoche?",
+              "options": [
+                "Fue al médico",
+                "Bailó en la cocina",
+                "Preparó la cena"
+              ],
+              "correct": 1,
+              "why": "*Last night he danced in the kitchen for an hour!* Quizá el pie no le duele tanto."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué van a hacer si llueve?",
+              "options": [
+                "Visitar un castillo",
+                "Quedarse en casa",
+                "Ir otro día"
+              ],
+              "correct": 0,
+              "why": "*If it rains, we'll visit the castle.*"
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "choice",
+              "question": "The film was good, but the book is ___.",
+              "options": [
+                "more good",
+                "better",
+                "gooder"
+              ],
+              "correct": 1,
+              "why": "El comparativo de *good* es irregular: *better*."
+            },
+            {
+              "type": "gap",
+              "text": "Have you ever ___ a camel?",
+              "answers": [
+                "ridden"
+              ],
+              "hint": "ride",
+              "why": "Después de *have you ever* va el participio, y el de *ride* es *ridden*."
+            },
+            {
+              "type": "choice",
+              "question": "If it ___ tomorrow, we'll stay at home.",
+              "options": [
+                "will rain",
+                "rain",
+                "rains"
+              ],
+              "correct": 2,
+              "why": "Después de *if* va el presente, y *it* lleva *-s*. *Will* solo aparece en la otra parte."
+            },
+            {
+              "type": "gap",
+              "text": "There are too ___ people in this lift!",
+              "answers": [
+                "many"
+              ],
+              "hint": "demasiadas personas",
+              "why": "Las personas se cuentan: *too many people*. *Too much* va con lo que no se cuenta."
+            },
+            {
+              "type": "choice",
+              "question": "— Who ___ my lamp? — The cat!",
+              "options": [
+                "broke",
+                "did broke",
+                "was broke"
+              ],
+              "correct": 0,
+              "why": "*Who* es el sujeto: el verbo va directamente en pasado, sin *did*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Habla de ayer: cambia *every day* por *yesterday*.",
+              "source": "She takes the bus every day.",
+              "answers": [
+                "She took the bus yesterday.",
+                "Yesterday, she took the bus."
+              ],
+              "why": "El pasado de *take* es irregular, *took*, y no lleva *-s* con *she*."
+            },
+            {
+              "type": "fix",
+              "text": "You should to sleep more.",
+              "answers": [
+                "You should sleep more."
+              ],
+              "why": "Después de *should* va el infinitivo sin *to*, igual que con *can* y *must*."
+            },
+            {
+              "type": "order",
+              "answer": "Would you like to have dinner at our house?",
+              "translation": "¿Te gustaría cenar en nuestra casa?",
+              "why": "Para invitar se usa *would you like* seguido de *to* + infinitivo."
+            },
+            {
+              "type": "gap",
+              "text": "The bank is ___ the café and the school.",
+              "answers": [
+                "between"
+              ],
+              "hint": "entre",
+              "why": "Con dos puntos de referencia, «entre» es *between*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Di que todavía no ha pasado: usa la negación y *yet*.",
+              "source": "They have already arrived.",
+              "answers": [
+                "They haven't arrived yet.",
+                "They haven't yet arrived."
+              ],
+              "why": "En la frase negativa, *already* desaparece y *yet* suele ir al final."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Por primera vez",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "El sábado hiciste algo por primera vez en tu vida. Escribe un mensaje a tu amiga Chloe para contárselo.",
+          "points": [
+            "Di qué hiciste.",
+            "Cuenta cómo te sentiste y algo que salió mal.",
+            "Explica si vas a repetirlo.",
+            "Invítala a hacer algo contigo."
+          ],
+          "model": "Hi Chloe! On Saturday, I sang karaoke for the first time! I was very nervous, so I chose the shortest song. But the screen didn't work, and I didn't know the words. I sang “la la la” for three minutes, and people loved it! I'm going to sing again next Friday. Would you like to come? If you're nervous, I'll sing with you. See you soon! Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has contado lo que hiciste en pasado simple?",
+            "¿Has usado *didn't* + infinitivo para negar en pasado?",
+            "¿Has hecho la invitación con *Would you like to…?*, *Shall we…?* o *Let's…*?"
+          ]
+        }
+      ]
+    }
+  ]
+}

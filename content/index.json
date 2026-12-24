@@ -46,6 +46,33 @@
       ]
     },
     {
+      "id": "en",
+      "past": {"name": "past simple", "subjects": ["he", "she"]},
+      "speechLocale": "en-GB",
+      "names": {
+        "es": "Inglés"
+      },
+      "nativeName": "English",
+      "articles": ["a", "an", "some"],
+      "articleNotes": {
+        "a": { "es": "la palabra empieza por un sonido de consonante, y se puede contar." },
+        "an": { "es": "la palabra empieza por un sonido de vocal, y se puede contar." },
+        "some": { "es": "en inglés no se suele contar, así que no lleva *a* ni *an*." }
+      },
+      "levels": ["A1", "A2"],
+      "reviewedByNatives": false,
+      "pictures": [
+        { "file": "teapot", "name": "the teapot", "es": "la tetera" },
+        { "file": "phonebox", "name": "the phone box", "es": "la cabina de teléfono" },
+        { "file": "stonehenge", "name": "Stonehenge", "es": "Stonehenge" },
+        { "file": "bus", "name": "the double-decker bus", "es": "el autobús de dos pisos" },
+        { "file": "puffin", "name": "the puffin", "es": "el frailecillo" },
+        { "file": "bigben", "name": "Big Ben", "es": "el Big Ben" },
+        { "file": "umbrella", "name": "the umbrella", "es": "el paraguas" },
+        { "file": "scone", "name": "the scone", "es": "el bollito inglés" }
+      ]
+    },
+    {
       "id": "it",
       "past": {"name": "passato prossimo", "subjects": ["lui"]},
       "speechLocale": "it-IT",

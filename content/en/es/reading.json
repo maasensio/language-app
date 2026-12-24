@@ -1,0 +1,492 @@
+{
+  "texts": [
+    {
+      "id": "en-r01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Are you Ben?",
+      "can": "Puedo entender una historia muy corta sobre personas que se conocen.",
+      "text": [
+        "Rosa is in a café. It is four o'clock. She is forty, she is friendly and today she is very nervous. A tall man is at the door.",
+        "“Hello! Are you Ben?” “Yes, I am! Are you Lucy?” “Lucy? No, I'm not Lucy. I'm Rosa.” “Oh, sorry!” At table six, a woman and a man are very quiet. She is Lucy. He is Ben too, but he is the wrong Ben!",
+        "It is five o'clock now. Rosa, Lucy and the two Bens are at one big table. They are hungry, they are happy and the cake is enormous."
+      ],
+      "glossary": [
+        {"word": "four o'clock", "translation": "las cuatro"},
+        {"word": "friendly", "translation": "simpático, simpática"},
+        {"word": "tall", "translation": "alto, alta"},
+        {"word": "the door", "translation": "la puerta"},
+        {"word": "too", "translation": "también"},
+        {"word": "wrong", "translation": "equivocado, equivocada"},
+        {"word": "the cake", "translation": "la tarta"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo está Rosa a las cuatro?", "options": ["Cansada", "Nerviosa", "Enfadada"], "correct": 1, "why": "Lo dice el primer párrafo: *today she is very nervous*."},
+        {"type": "choice", "question": "¿Cuántos años tiene Rosa?", "options": ["Cuarenta", "Cuatro más que Ben", "Catorce"], "correct": 0, "why": "*She is forty*: la edad se dice con *be*."},
+        {"type": "choice", "question": "¿A quién busca el hombre alto?", "options": ["A Rosa", "A otro Ben", "A Lucy"], "correct": 2, "why": "Pregunta: *Are you Lucy?* Pero habla con Rosa."},
+        {"type": "choice", "question": "¿Qué pasa en la mesa seis?", "options": ["No hay nadie", "Hay otra pareja equivocada", "Hay una tarta para Rosa"], "correct": 1, "why": "Allí están Lucy y el otro Ben: *he is the wrong Ben*."},
+        {"type": "choice", "question": "¿Cómo termina la historia?", "options": ["Los cuatro comparten mesa", "Rosa está en casa", "Los dos Ben están enfadados"], "correct": 0, "why": "*Rosa, Lucy and the two Bens are at one big table.*"}
+      ]
+    },
+    {
+      "id": "en-r02",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Our robot Kevin",
+      "can": "Puedo entender un texto corto sobre una familia y sus cosas.",
+      "text": [
+        "I have a small family: my mum, my brother Arun and Kevin. Kevin is our robot. It is round, black and very quiet. The floor is its job, and our floor is very clean.",
+        "But today we have a problem. Mum has one green sock. Arun has one blue sock. I have one yellow sock. The other three socks are a mystery!",
+        "Kevin is under Arun's bed. Its red light is on. “Is Kevin ill?” “No, it isn't ill,” says Mum. “It's full! Our socks are in its stomach!”"
+      ],
+      "glossary": [
+        {"word": "round", "translation": "redondo, redonda"},
+        {"word": "the floor", "translation": "el suelo"},
+        {"word": "clean", "translation": "limpio, limpia"},
+        {"word": "the sock", "translation": "el calcetín"},
+        {"word": "the light is on", "translation": "la luz está encendida"},
+        {"word": "ill", "translation": "enfermo, enferma"},
+        {"word": "says", "translation": "dice"},
+        {"word": "full", "translation": "lleno, llena"},
+        {"word": "under", "translation": "debajo de"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Quién es Kevin?", "options": ["El hermano", "Un robot", "Un gato negro"], "correct": 1, "why": "*Kevin is our robot.* El hermano se llama Arun."},
+        {"type": "choice", "question": "¿Cuál es el trabajo de Kevin?", "options": ["Limpiar el suelo", "Lavar la ropa", "Encender las luces"], "correct": 0, "why": "*The floor is its job*, y el suelo está muy limpio."},
+        {"type": "choice", "question": "¿De qué color es el calcetín de Arun?", "options": ["Verde", "Amarillo", "Azul"], "correct": 2, "why": "*Arun has one blue sock.* El verde es de la madre."},
+        {"type": "choice", "question": "¿Dónde está Kevin?", "options": ["En la cocina", "Bajo la cama de Arun", "En la habitación de la madre"], "correct": 1, "why": "*Kevin is under Arun's bed*: la cama es de Arun."},
+        {"type": "choice", "question": "¿Qué le pasa a Kevin?", "options": ["Tiene los calcetines dentro", "Está sin batería", "Es demasiado viejo"], "correct": 0, "why": "La madre lo descubre: *Our socks are in its stomach!*"}
+      ]
+    },
+    {
+      "id": "en-r03",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "One small potato",
+      "can": "Puedo entender una lista de la compra y una historia corta en una tienda.",
+      "text": [
+        "I'm at the supermarket. I'd like some coffee and some bread, but I have a problem: this isn't my shopping list! On this list are twelve eggs, some candles, a big cake and one small potato.",
+        "A man is at the till. He has some eggs, some candles and a cake, but he hasn't got any potatoes. “Excuse me, is this your list?” “Yes, it is! Thank you!”",
+        "“Is the potato for the cake?” “No, it isn't. My daughter has a pet, and it's a potato. Its name is Gary. Today is Gary's birthday, and he'd like a friend!”"
+      ],
+      "glossary": [
+        {"word": "the shopping list", "translation": "la lista de la compra"},
+        {"word": "the candle", "translation": "la vela"},
+        {"word": "the till", "translation": "la caja (para pagar)"},
+        {"word": "Excuse me", "translation": "Perdone"},
+        {"word": "the daughter", "translation": "la hija"},
+        {"word": "the pet", "translation": "la mascota"},
+        {"word": "the birthday", "translation": "el cumpleaños"},
+        {"word": "he'd like", "translation": "le gustaría tener"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué quiere comprar quien cuenta la historia?", "options": ["Huevos y velas", "Una tarta", "Café y pan"], "correct": 2, "why": "Lo dice al principio: *I'd like some coffee and some bread*."},
+        {"type": "choice", "question": "¿Qué problema tiene?", "options": ["La lista es de otra persona", "La tienda está cerrada", "El pan es muy caro"], "correct": 0, "why": "*This isn't my shopping list!*"},
+        {"type": "choice", "question": "¿Qué le falta al hombre de la caja?", "options": ["Las velas", "La patata", "Los huevos"], "correct": 1, "why": "Tiene todo lo demás, pero *he hasn't got any potatoes*."},
+        {"type": "choice", "question": "¿Quién es Gary?", "options": ["El hijo del hombre", "Un amigo de la hija", "Una patata"], "correct": 2, "why": "La mascota de la hija es una patata: *Its name is Gary.*"},
+        {"type": "choice", "question": "¿Para qué quieren la patata pequeña?", "options": ["Para la tarta", "Para hacerle compañía a Gary", "Para la cena"], "correct": 1, "why": "Es el cumpleaños de Gary, *and he'd like a friend*."}
+      ]
+    },
+    {
+      "id": "en-r04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "The man with the dogs",
+      "can": "Puedo entender qué hace una persona cada día de la semana.",
+      "text": [
+        "Mateo works in a bank and lives in a very small flat. He always gets up at six. On Mondays, he walks in the park with a big black dog. On Thursdays, he comes with three brown dogs.",
+        "“You have a lot of dogs!” says a woman in the park. Mateo smiles. “I haven't got any dogs. They are my neighbours' dogs. My neighbours work in the morning, and I love dogs.”",
+        "On Sundays, the dogs stay at home and Mateo walks without them. But he is never alone. A fat orange cat always walks behind him. It thinks it is a dog."
+      ],
+      "glossary": [
+        {"word": "the bank", "translation": "el banco (de dinero)"},
+        {"word": "a lot of", "translation": "muchos, muchas"},
+        {"word": "to smile", "translation": "sonreír"},
+        {"word": "to stay at home", "translation": "quedarse en casa"},
+        {"word": "without them", "translation": "sin ellos"},
+        {"word": "alone", "translation": "sin compañía"},
+        {"word": "behind him", "translation": "detrás de él"},
+        {"word": "to think", "translation": "creer, pensar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A qué hora se levanta Mateo?", "options": ["A las siete", "A las seis", "A las diez"], "correct": 1, "why": "*He always gets up at six.*"},
+        {"type": "choice", "question": "¿Con qué perros pasea los jueves?", "options": ["Con tres marrones", "Con uno negro", "Con uno pequeño"], "correct": 0, "why": "*On Thursdays, he comes with three brown dogs.* El negro es de los lunes."},
+        {"type": "choice", "question": "¿De quién son los perros?", "options": ["De Mateo", "De la mujer del parque", "De sus vecinos"], "correct": 2, "why": "Mateo lo explica: *They are my neighbours' dogs.*"},
+        {"type": "choice", "question": "¿Qué hacen los perros los domingos?", "options": ["Van al parque con sus dueños", "Se quedan en casa", "Juegan con el gato"], "correct": 1, "why": "*On Sundays, the dogs stay at home.*"},
+        {"type": "choice", "question": "¿Qué tiene de especial el gato?", "options": ["Se cree un perro", "Duerme en el parque", "Tiene miedo de Mateo"], "correct": 0, "why": "Pasea detrás de Mateo y *it thinks it is a dog*."}
+      ]
+    },
+    {
+      "id": "en-r05",
+      "level": "A1",
+      "topic": "education",
+      "title": "The student at the back",
+      "can": "Puedo entender quién es quién en una clase y por qué va cada persona.",
+      "text": [
+        "On Thursday evenings, Grace teaches English at a small school. She has eight students, but nine people sit in her classroom. Who is number nine?",
+        "His name is Mr Bell and he always sits at the back with a cup of tea. He doesn't have a book and he doesn't ask questions. The students like him, because he helps them with difficult words. His English is perfect!",
+        "After the class, Grace talks to him. “Do you like learning English, Mr Bell?” “No, I don't,” he says. “I'm from London.” “So why do you come every week?” Mr Bell shows her a big key. “I close the school. When do you finish?”"
+      ],
+      "glossary": [
+        {"word": "to teach", "translation": "dar clase, enseñar"},
+        {"word": "the classroom", "translation": "el aula"},
+        {"word": "at the back", "translation": "al fondo"},
+        {"word": "difficult", "translation": "difícil"},
+        {"word": "to learn", "translation": "aprender"},
+        {"word": "so", "translation": "entonces"},
+        {"word": "to show", "translation": "enseñar, mostrar"},
+        {"word": "the key", "translation": "la llave"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuántas personas hay en el aula, sin contar a Grace?", "options": ["Ocho", "Nueve", "Diez"], "correct": 1, "why": "Tiene ocho estudiantes, *but nine people sit in her classroom*."},
+        {"type": "choice", "question": "¿Qué tiene Mr Bell en clase?", "options": ["Un libro", "Un cuaderno", "Una taza de té"], "correct": 2, "why": "Se sienta *with a cup of tea*, y *he doesn't have a book*."},
+        {"type": "choice", "question": "¿Por qué cae bien Mr Bell?", "options": ["Porque ayuda con las palabras difíciles", "Porque cuenta chistes", "Porque lleva té para toda la clase"], "correct": 0, "why": "*He helps them with difficult words.*"},
+        {"type": "choice", "question": "¿Por qué habla tan bien inglés?", "options": ["Porque estudia todas las noches", "Porque es de Londres", "Porque Grace es muy buena profesora"], "correct": 1, "why": "Lo dice él: *I'm from London.*"},
+        {"type": "choice", "question": "¿Para qué va Mr Bell a la escuela?", "options": ["Para conocer gente", "Para aprender inglés", "Para cerrarla cuando acaba la clase"], "correct": 2, "why": "Enseña una llave y dice: *I close the school.*"}
+      ]
+    },
+    {
+      "id": "en-r06",
+      "level": "A1",
+      "topic": "city",
+      "title": "The seventh door",
+      "can": "Puedo entender la descripción de una calle y dónde está cada cosa.",
+      "text": [
+        "In Mill Lane there are six houses and seven doors. The seventh door is blue. It's between the bakery and the library, but there isn't a number on it and there isn't a letter box.",
+        "The neighbours have different ideas. “There's a garden behind that door,” says Mrs Khan. “No, there are stairs and a secret room under the street!” says her son.",
+        "Amina is the new postwoman. Today she has a letter for “The Blue Door, Mill Lane”. She knocks, but it doesn't sound like wood. It's a wall! The door is a painting. A man at the window opposite laughs. “Do you like my door?” he asks. “I'm a painter. That letter is for me, and my real door is behind you!”"
+      ],
+      "glossary": [
+        {"word": "the bakery", "translation": "la panadería"},
+        {"word": "the letter box", "translation": "el buzón"},
+        {"word": "the stairs", "translation": "las escaleras"},
+        {"word": "the postwoman", "translation": "la cartera (que reparte cartas)"},
+        {"word": "to knock", "translation": "llamar a la puerta"},
+        {"word": "it doesn't sound like wood", "translation": "no suena a madera"},
+        {"word": "the wall", "translation": "la pared, el muro"},
+        {"word": "real", "translation": "de verdad"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tiene de raro Mill Lane?", "options": ["Hay más puertas que casas", "Todas las puertas son azules", "Las casas no tienen ventanas"], "correct": 0, "why": "*There are six houses and seven doors.*"},
+        {"type": "choice", "question": "¿Dónde está la puerta azul?", "options": ["Enfrente de la biblioteca", "Detrás de la panadería", "Entre la panadería y la biblioteca"], "correct": 2, "why": "*It's between the bakery and the library.*"},
+        {"type": "choice", "question": "¿Qué hay detrás de la puerta, según Mrs Khan?", "options": ["Unas escaleras", "Un jardín", "Una habitación secreta"], "correct": 1, "why": "Ella dice: *There's a garden behind that door.* Lo demás es idea de su hijo."},
+        {"type": "choice", "question": "¿Qué descubre Amina cuando llama?", "options": ["Que la puerta está abierta", "Que no vive nadie allí", "Que la puerta es una pintura"], "correct": 2, "why": "No suena a madera: *It's a wall! The door is a painting.*"},
+        {"type": "choice", "question": "¿Dónde vive el pintor?", "options": ["Al otro lado de la calle", "Debajo de la biblioteca", "Encima de la panadería"], "correct": 0, "why": "Está *at the window opposite*, y su puerta de verdad está detrás de Amina."}
+      ]
+    },
+    {
+      "id": "en-r07",
+      "level": "A1",
+      "topic": "sport",
+      "title": "The new goalkeeper",
+      "can": "Puedo entender qué sabe hacer cada jugador y qué dicen las normas.",
+      "text": [
+        "Every Sunday we play football in the park. We aren't very good, but we can run and we can shout. Today there's a problem: our goalkeeper is ill.",
+        "“Can you help us?” I ask a man under a tree. “Sorry, I can't run,” he says. “But Biscuit can!” Biscuit is his dog. The referee opens her little book of rules. “Don't push. Don't touch the ball with your hands... There isn't a rule about dogs. He can play!”",
+        "Biscuit is fantastic. He stops every ball and the other team can't score. But then he takes the ball and jumps into the lake. “Come back, Biscuit!” we shout. Now nobody can score."
+      ],
+      "glossary": [
+        {"word": "the goalkeeper", "translation": "el portero, la portera (en fútbol)"},
+        {"word": "to shout", "translation": "gritar"},
+        {"word": "ill", "translation": "enfermo, enferma"},
+        {"word": "the referee", "translation": "el árbitro, la árbitra"},
+        {"word": "the rule", "translation": "la norma, la regla"},
+        {"word": "to push", "translation": "empujar"},
+        {"word": "to score", "translation": "marcar (un gol)"},
+        {"word": "nobody", "translation": "nadie"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué problema tiene el equipo hoy?", "options": ["No tiene balón", "Le falta una persona en la portería", "El parque está cerrado"], "correct": 1, "why": "*Our goalkeeper is ill.*"},
+        {"type": "choice", "question": "¿Por qué no juega el hombre?", "options": ["Porque no puede correr", "Porque no le gusta el fútbol", "Porque está en el otro equipo"], "correct": 0, "why": "Él contesta: *Sorry, I can't run.*"},
+        {"type": "choice", "question": "¿Qué dicen las normas sobre los perros?", "options": ["Que no pueden jugar", "Que pueden jugar con correa", "Nada"], "correct": 2, "why": "La árbitra lo mira en su libro: *There isn't a rule about dogs.*"},
+        {"type": "choice", "question": "¿Cómo juega Biscuit?", "options": ["Para todos los balones", "Marca muchos goles", "Tiene miedo del balón"], "correct": 0, "why": "*He stops every ball*, y el otro equipo no puede marcar."},
+        {"type": "choice", "question": "¿Por qué no puede marcar nadie al final?", "options": ["Porque se hace de noche", "Porque la árbitra se va a casa", "Porque el perro está en el lago con el balón"], "correct": 2, "why": "*He takes the ball and jumps into the lake.*"}
+      ]
+    },
+    {
+      "id": "en-r08",
+      "level": "A1",
+      "topic": "nature",
+      "title": "What are they looking at?",
+      "can": "Puedo entender qué está haciendo cada persona en una escena.",
+      "text": [
+        "It's seven o'clock in the morning. Oscar is standing in the forest and he's looking at a very tall tree. He isn't moving.",
+        "A woman stops next to him. She usually runs in the forest, but now she's looking at the tree too. “Is there an owl?” she thinks. Ten minutes later, nine people are standing there. Two men are taking photos, a girl is drawing and a boy is eating his breakfast. Nobody is talking.",
+        "“What's the bird doing now?” the woman asks quietly. “What bird?” says Oscar. “I'm looking at my kite. It's up there and I can't climb.” Everybody laughs and goes home. Nobody sees the small owl. It's sleeping behind the kite."
+      ],
+      "glossary": [
+        {"word": "to stand", "translation": "estar de pie"},
+        {"word": "the forest", "translation": "el bosque"},
+        {"word": "the owl", "translation": "el búho"},
+        {"word": "later", "translation": "más tarde, después"},
+        {"word": "to draw", "translation": "dibujar"},
+        {"word": "quietly", "translation": "en voz baja"},
+        {"word": "the kite", "translation": "la cometa"},
+        {"word": "to climb", "translation": "trepar, subir"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué suele hacer la mujer en el bosque?", "options": ["Correr", "Hacer fotos", "Buscar pájaros"], "correct": 0, "why": "*She usually runs in the forest*, pero hoy se para."},
+        {"type": "choice", "question": "¿Qué está haciendo la niña?", "options": ["Desayunar", "Dibujar", "Hablar con Oscar"], "correct": 1, "why": "*A girl is drawing.* Quien está desayunando es un niño."},
+        {"type": "choice", "question": "¿Por qué se para la gente?", "options": ["Porque Oscar pide ayuda", "Porque el camino está cerrado", "Porque cree que hay algo interesante en el árbol"], "correct": 2, "why": "Ven a Oscar mirando el árbol. La mujer piensa: *Is there an owl?*"},
+        {"type": "choice", "question": "¿Qué está mirando Oscar?", "options": ["Su cometa", "Un búho", "Un nido"], "correct": 0, "why": "Él lo explica: *I'm looking at my kite.*"},
+        {"type": "choice", "question": "¿Qué pasa al final?", "options": ["Oscar sube al árbol", "Hay un búho, pero nadie lo ve", "El búho se va volando"], "correct": 1, "why": "*Nobody sees the small owl. It's sleeping behind the kite.*"}
+      ]
+    },
+    {
+      "id": "en-r09",
+      "level": "A2",
+      "topic": "travel",
+      "title": "The wrong coach",
+      "can": "Puedo entender una historia breve sobre un viaje.",
+      "text": [
+        "Three weeks ago, Priya wanted to go to the beach. She got up at six and went to the coach station. There were two blue coaches. She got on the first one and fell asleep.",
+        "When she woke up, all the passengers were in green. It was a choir, on their way to a competition in Leeds! “Are you the new singer?” asked the man next to her. Priya was confused, so she said yes.",
+        "The man gave her a green scarf. At three o'clock, she stood in the back row and opened and closed her mouth like a fish. The choir won second prize!",
+        "“You have a very quiet voice,” said the man, “but a fantastic smile.” Now Priya sings with them every Thursday. Last Sunday they all went to the beach. This time, she asked the driver first."
+      ],
+      "glossary": [
+        {"word": "the coach", "translation": "el autocar"},
+        {"word": "to fall asleep (fell)", "translation": "quedarse dormido, dormirse"},
+        {"word": "to wake up (woke)", "translation": "despertarse"},
+        {"word": "the choir", "translation": "el coro"},
+        {"word": "on their way to", "translation": "de camino a"},
+        {"word": "the scarf", "translation": "la bufanda, el pañuelo"},
+        {"word": "to stand (stood)", "translation": "estar de pie, ponerse de pie"},
+        {"word": "the back row", "translation": "la última fila"},
+        {"word": "to win (won)", "translation": "ganar"},
+        {"word": "quiet", "translation": "silencioso, bajito"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Adónde quería ir Priya?", "options": ["A un concurso", "A la playa", "A casa de una amiga"], "correct": 1, "why": "*Priya wanted to go to the beach.* Al concurso llegó por error."},
+        {"type": "choice", "question": "¿Por qué no se dio cuenta de su error al principio?", "options": ["Porque se durmió", "Porque el autocar era verde", "Porque hablaba por teléfono"], "correct": 0, "why": "Subió al primero *and fell asleep*. Los dos autocares eran azules."},
+        {"type": "choice", "question": "¿Quiénes viajaban en el autocar?", "options": ["Un equipo de natación", "Un grupo de turistas", "Un grupo que canta"], "correct": 2, "why": "*It was a choir*: iban a un concurso en Leeds."},
+        {"type": "choice", "question": "¿Qué hizo Priya en el concurso?", "options": ["Movió la boca sin cantar", "Cantó una canción sola", "Repartió los pañuelos"], "correct": 0, "why": "Solo *opened and closed her mouth like a fish*. Por eso el hombre dice que tiene una voz muy bajita."},
+        {"type": "choice", "question": "¿Qué hace Priya ahora los jueves?", "options": ["Va a la playa", "Conduce un autocar", "Canta en el coro"], "correct": 2, "why": "*Now Priya sings with them every Thursday.* A la playa fueron el domingo pasado."}
+      ]
+    },
+    {
+      "id": "en-r10",
+      "level": "A2",
+      "topic": "culture",
+      "title": "The woman in the red hat",
+      "can": "Puedo entender la historia de un cuadro y de la persona que aparece en él.",
+      "text": [
+        "On Sunday, Leila visited a small museum with her son. In the last room there was a painting of a woman in a red hat, with a big dog. The label said: “Unknown woman, 1962”. But Leila knew that face. It was her grandmother!",
+        "She sent her a photo. “Grandma, is this you? Why didn't you tell us?”",
+        "“Because I didn't know!” her grandmother answered. “I was in the park, and a young man with paints said, ‘Can you sit here for an hour, please?’ My feet were tired, so I said yes. But he didn't show me the picture. And that wasn't my hat!”",
+        "“Was the dog yours?” Leila asked. “No! He just sat down next to me and didn't move.”",
+        "The next day, the museum changed the label. Now it says: “Rosa Haddad and unknown dog, 1962”."
+      ],
+      "glossary": [
+        {"word": "the painting", "translation": "el cuadro"},
+        {"word": "the label", "translation": "el cartel, la etiqueta"},
+        {"word": "unknown", "translation": "desconocido, desconocida"},
+        {"word": "the face", "translation": "la cara"},
+        {"word": "to send (sent)", "translation": "enviar"},
+        {"word": "the paints", "translation": "las pinturas"},
+        {"word": "to show", "translation": "enseñar, mostrar"},
+        {"word": "yours", "translation": "tuyo, tuya"},
+        {"word": "just", "translation": "simplemente"},
+        {"word": "to move", "translation": "moverse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué descubrió Leila en el museo?", "options": ["Que su abuela sale en un cuadro", "Que su abuela pintaba", "Que el museo era de su abuela"], "correct": 0, "why": "Reconoció la cara de la mujer del cuadro: *It was her grandmother!*"},
+        {"type": "choice", "question": "¿Por qué no había contado nada la abuela?", "options": ["Le daba vergüenza", "No sabía que el cuadro estaba allí", "Era un secreto del pintor"], "correct": 1, "why": "*Because I didn't know!* El pintor no le enseñó el cuadro."},
+        {"type": "choice", "question": "¿Por qué aceptó sentarse la abuela?", "options": ["Le gustaba el pintor", "Quería un retrato", "Le dolían los pies"], "correct": 2, "why": "*My feet were tired, so I said yes.*"},
+        {"type": "choice", "question": "¿De quién era el perro?", "options": ["De la abuela", "No se sabe", "Del pintor"], "correct": 1, "why": "No era de la abuela: *He just sat down next to me*. Por eso el cartel dice *unknown dog*."},
+        {"type": "choice", "question": "¿Qué cambió el museo al día siguiente?", "options": ["El cartel", "El marco del cuadro", "La fecha"], "correct": 0, "why": "*The museum changed the label.* Ahora lleva el nombre de Rosa, y la fecha es la misma."}
+      ]
+    },
+    {
+      "id": "en-r11",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Bring your own chair",
+      "can": "Puedo entender los planes de un grupo de vecinos.",
+      "text": [
+        "On Monday, there was a notice next to the lift: “Hello! I'm Emeka, from the third floor. I'm showing a film on Friday. Would you like to come? I have a very big screen, but only one chair. Please bring your own!”",
+        "On Wednesday, there were nine names on it. The twins from the first floor are going to bring a garden bench. Mrs Novak is going to bring her piano stool. “But I'm not going to play,” she says. Nobody believes her.",
+        "Today there is a new notice: “Thank you! Twenty-two people are coming tonight and my flat is tiny. Let's watch it on the stairs! Flat 2 is bringing the popcorn and Flat 5 is going to make a cake. Please don't use the lift between seven and nine. The projector is going to be in it.”"
+      ],
+      "glossary": [
+        {"word": "the notice", "translation": "el aviso, el cartel"},
+        {"word": "the lift", "translation": "el ascensor"},
+        {"word": "the screen", "translation": "la pantalla"},
+        {"word": "to bring", "translation": "traer, llevar"},
+        {"word": "your own", "translation": "el tuyo, la tuya (propios)"},
+        {"word": "the twins", "translation": "los gemelos, las gemelas"},
+        {"word": "the bench", "translation": "el banco (para sentarse)"},
+        {"word": "the stool", "translation": "el taburete"},
+        {"word": "to believe", "translation": "creer"},
+        {"word": "tiny", "translation": "diminuto, diminuta"},
+        {"word": "the stairs", "translation": "las escaleras"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué le falta a Emeka para el viernes?", "options": ["Una pantalla grande", "Sillas", "Palomitas"], "correct": 1, "why": "*I have a very big screen, but only one chair.*"},
+        {"type": "choice", "question": "¿Qué va a llevar la señora Novak?", "options": ["Un taburete", "Un banco", "Un piano"], "correct": 0, "why": "*Mrs Novak is going to bring her piano stool.* El banco es cosa de los gemelos o gemelas."},
+        {"type": "choice", "question": "¿Qué piensa la gente de la señora Novak?", "options": ["Que no va a ir", "Que toca mal", "Que va a tocar el piano"], "correct": 2, "why": "Dice que no va a tocar, pero *nobody believes her*."},
+        {"type": "choice", "question": "¿Por qué van a ver la película en las escaleras?", "options": ["Porque hace calor en el piso", "Porque el piso es muy pequeño", "Porque no hay luz en el piso"], "correct": 1, "why": "*Twenty-two people are coming tonight and my flat is tiny.*"},
+        {"type": "choice", "question": "¿Para qué van a usar el ascensor entre las siete y las nueve?", "options": ["Para poner el proyector", "Para subir las sillas", "Para nada, porque está roto"], "correct": 0, "why": "*The projector is going to be in it.*"}
+      ]
+    },
+    {
+      "id": "en-r12",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "One sock, please",
+      "can": "Puedo entender cómo funciona una tienda poco corriente.",
+      "text": [
+        "Inés has a tiny shop in Bristol. She only sells socks, but there aren't any pairs. Every sock in the shop is single!",
+        "The idea came to her last winter. “I had eleven socks without a partner,” she says. “How many do you have at home?”",
+        "Inés doesn't make much money. A sock costs fifty pence, or you can bring one and take a different one. On Saturdays there isn't enough space for everybody, so a few customers wait in the street.",
+        "Last week, Mr Kowalski found a green sock with little ducks. He had one just like it at home! He was very happy. Yesterday he came back with a sad face. “Do you have any more ducks?” he asked. “I washed my two socks last night, and now I have one again.”"
+      ],
+      "glossary": [
+        {"word": "the sock", "translation": "el calcetín"},
+        {"word": "the pair", "translation": "el par"},
+        {"word": "single", "translation": "suelto, sin pareja"},
+        {"word": "the partner", "translation": "la pareja"},
+        {"word": "fifty pence", "translation": "cincuenta peniques"},
+        {"word": "the space", "translation": "el espacio, el sitio"},
+        {"word": "the customer", "translation": "el cliente, la clienta"},
+        {"word": "the duck", "translation": "el pato"},
+        {"word": "just like it", "translation": "igual, idéntico"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tiene de especial la tienda de Inés?", "options": ["Vende los calcetines de uno en uno", "Vende calcetines hechos a mano", "Solo vende calcetines verdes"], "correct": 0, "why": "*There aren't any pairs. Every sock in the shop is single!*"},
+        {"type": "choice", "question": "¿Cómo se le ocurrió la idea?", "options": ["Vio una tienda igual en otra ciudad", "Un cliente se lo pidió", "Tenía muchos calcetines sin pareja"], "correct": 2, "why": "*I had eleven socks without a partner.*"},
+        {"type": "choice", "question": "¿Cómo puedes conseguir un calcetín sin pagar?", "options": ["Ir un sábado", "Llevar otro a cambio", "Comprar dos"], "correct": 1, "why": "*You can bring one and take a different one.*"},
+        {"type": "choice", "question": "¿Por qué espera gente en la calle los sábados?", "options": ["Porque la tienda abre tarde", "Porque Inés trabaja despacio", "Porque no hay sitio dentro"], "correct": 2, "why": "*There isn't enough space for everybody.*"},
+        {"type": "choice", "question": "¿Por qué volvió el señor Kowalski?", "options": ["Porque perdió un calcetín otra vez", "Porque el calcetín era pequeño", "Porque quería devolver los patos"], "correct": 0, "why": "Lavó los dos calcetines *and now I have one again*."}
+      ]
+    },
+    {
+      "id": "en-r13",
+      "level": "A2",
+      "topic": "nature",
+      "title": "The most boring walk",
+      "can": "Puedo entender un texto que compara lugares en la naturaleza.",
+      "text": [
+        "Little Marsh is a small village between two famous places. On the left, there's a beautiful waterfall. On the right, there's the highest mountain in the area. Little Marsh only has a hill, and it isn't as high as the church.",
+        "Nobody stopped there, so last spring Hanna, the baker, made a sign: “The most boring walk in the country. Forty minutes. No views.” The next Saturday, there were six cars in front of the bakery. A month later, there were more visitors in Little Marsh than at the waterfall.",
+        "People love it. The walk is easier and quieter than the mountain path. At the end, there's a bench, a sheep called Doris and the best apple cake in the area.",
+        "But last week, the next village made a bigger sign: “Our walk is more boring!” Hanna isn't worried. “Impossible,” she says. “They have two sheep.”"
+      ],
+      "glossary": [
+        {"word": "the waterfall", "translation": "la cascada"},
+        {"word": "the area", "translation": "la zona"},
+        {"word": "the hill", "translation": "la colina"},
+        {"word": "the baker", "translation": "el panadero, la panadera"},
+        {"word": "the sign", "translation": "el cartel"},
+        {"word": "boring", "translation": "aburrido"},
+        {"word": "the view", "translation": "la vista"},
+        {"word": "the path", "translation": "el camino, el sendero"},
+        {"word": "the bench", "translation": "el banco (para sentarse)"},
+        {"word": "the sheep", "translation": "la oveja (igual en plural)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo es la colina de Little Marsh?", "options": ["Más alta que la montaña", "Más baja que la iglesia", "Tan famosa como la cascada"], "correct": 1, "why": "*It isn't as high as the church.*"},
+        {"type": "choice", "question": "¿Qué hizo Hanna para que la gente parara en el pueblo?", "options": ["Puso un cartel que hablaba mal del paseo", "Abrió otra panadería", "Organizó excursiones a la montaña"], "correct": 0, "why": "El cartel decía: *The most boring walk in the country.*"},
+        {"type": "choice", "question": "¿Qué pasó un mes después?", "options": ["Hanna cerró la panadería", "La gente se quejó del paseo", "El pueblo tenía más visitas que la cascada"], "correct": 2, "why": "*There were more visitors in Little Marsh than at the waterfall.*"},
+        {"type": "choice", "question": "¿Qué ventaja tiene el paseo sobre el camino de la montaña?", "options": ["Tiene mejores vistas", "Hay menos ruido", "Es más largo"], "correct": 1, "why": "El paseo es *easier and quieter than the mountain path*."},
+        {"type": "choice", "question": "¿Por qué no le preocupa a Hanna el cartel del otro pueblo?", "options": ["Porque es más pequeño que el suyo", "Porque nadie lo ha visto", "Porque cree que allí hay más diversión: dos ovejas"], "correct": 2, "why": "*They have two sheep*: con dos ovejas, piensa ella, su paseo no puede ser más aburrido."}
+      ]
+    },
+    {
+      "id": "en-r14",
+      "level": "A2",
+      "topic": "health",
+      "title": "Captain knows the way",
+      "can": "Puedo entender una historia con consejos y normas sobre la salud.",
+      "text": [
+        "After his knee operation, Idris had to walk for half an hour every day. He hated it. “Walking is for people without a sofa,” he said. So his daughter brought him her donkey, Captain.",
+        "“You don't have to go far,” she explained, “but you must go every day. And you mustn't give him any food in the street.” On the first morning, Captain chose the way. He stopped at the bakery, at the chemist's and at the school. Everybody knew him.",
+        "After a month, Idris's knee was much better and he had eleven new friends. Then he took Captain to the vet. “You look great, Idris,” she said. “But this donkey is too heavy. Who gives him food?”",
+        "Idris asked his new friends, and they all looked at the floor. Now there's a notice in the bakery: “You mustn't feed the donkey. You should feed Idris. He walks a lot!”"
+      ],
+      "glossary": [
+        {"word": "the knee", "translation": "la rodilla"},
+        {"word": "the daughter", "translation": "la hija"},
+        {"word": "the donkey", "translation": "el burro"},
+        {"word": "choose, chose", "translation": "elegir, eligió"},
+        {"word": "the way", "translation": "el camino"},
+        {"word": "the chemist's", "translation": "la farmacia"},
+        {"word": "the vet", "translation": "el veterinario, la veterinaria"},
+        {"word": "heavy", "translation": "pesado"},
+        {"word": "the notice", "translation": "el aviso, el cartel"},
+        {"word": "feed", "translation": "dar de comer"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué tenía que andar Idris?", "options": ["Porque quería perder peso", "Porque se quedó sin coche", "Porque le operaron de la rodilla"], "correct": 2, "why": "*After his knee operation, Idris had to walk for half an hour every day.*"},
+        {"type": "choice", "question": "¿Qué le prohíbe su hija?", "options": ["Dar comida al burro en la calle", "Ir demasiado lejos", "Entrar en la panadería"], "correct": 0, "why": "*You mustn't give him any food in the street.* Ir lejos no está prohibido: solo no hace falta."},
+        {"type": "choice", "question": "¿Quién decidió por dónde ir la primera mañana?", "options": ["La hija", "El burro", "Idris"], "correct": 1, "why": "*Captain chose the way.*"},
+        {"type": "choice", "question": "¿Qué ve la veterinaria?", "options": ["Que Idris anda mal", "Que el burro tiene una pata rota", "Que el burro pesa demasiado"], "correct": 2, "why": "Idris está muy bien, pero *this donkey is too heavy*."},
+        {"type": "choice", "question": "¿Qué pide el aviso de la panadería?", "options": ["Que den de comer a Idris y no al burro", "Que los animales esperen fuera", "Que la gente ande más"], "correct": 0, "why": "*You mustn't feed the donkey. You should feed Idris.*"}
+      ]
+    },
+    {
+      "id": "en-r15",
+      "level": "A2",
+      "topic": "education",
+      "title": "Olga hates the last class",
+      "can": "Puedo entender una historia sobre lo que alguien ha hecho en su vida.",
+      "text": [
+        "Olga is seventy-eight and she has taken twenty-three courses: Italian, photography, chess… But she has never finished one. She always disappears before the last class.",
+        "This year she has learnt to play the ukulele. In May, her teacher, Kwame, asked her, “Why do you never come to the last class?” Olga looked at her shoes. “Because I hate goodbyes,” she said.",
+        "Kwame had an idea. The next day, he wrote to the group: “We haven't learnt the most difficult song yet. We need one more class.” Olga came. Then they needed another class, and another.",
+        "That was seven months ago. The school has already started a new course in their classroom, but the group still meets every Thursday, now in Olga's kitchen. “Have you learnt the difficult song yet?” I asked her yesterday. “I learnt it in June,” she said. “But please don't tell Kwame!”"
+      ],
+      "glossary": [
+        {"word": "take a course", "translation": "hacer un curso"},
+        {"word": "chess", "translation": "el ajedrez"},
+        {"word": "disappear", "translation": "desaparecer"},
+        {"word": "learn, learnt", "translation": "aprender, aprendido"},
+        {"word": "the goodbye", "translation": "la despedida"},
+        {"word": "the song", "translation": "la canción"},
+        {"word": "one more", "translation": "uno más, una más"},
+        {"word": "the classroom", "translation": "el aula"},
+        {"word": "still", "translation": "todavía"},
+        {"word": "meet", "translation": "reunirse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hace siempre Olga con los cursos?", "options": ["Los repite", "Los deja antes del final", "Los paga tarde"], "correct": 1, "why": "*She always disappears before the last class.*"},
+        {"type": "choice", "question": "¿Por qué lo hace?", "options": ["Porque no le gustan las despedidas", "Porque se aburre", "Porque los exámenes le dan miedo"], "correct": 0, "why": "Ella misma lo explica: *I hate goodbyes.*"},
+        {"type": "choice", "question": "¿Qué escribió Kwame al grupo?", "options": ["Que el curso era más caro", "Que había un concierto", "Que faltaba por aprender una canción"], "correct": 2, "why": "*We haven't learnt the most difficult song yet.*"},
+        {"type": "choice", "question": "¿Dónde se reúne ahora el grupo?", "options": ["En casa de Olga", "En la misma aula", "En casa de Kwame"], "correct": 0, "why": "Se reúne *in Olga's kitchen*. En el aula ya hay otro curso."},
+        {"type": "choice", "question": "¿Qué no sabe Kwame?", "options": ["Que Olga ha empezado otro curso", "Que Olga ya sabe tocar la canción difícil", "Que Olga quiere dejar el grupo"], "correct": 1, "why": "Olga la aprendió en junio, pero pide: *please don't tell Kwame!*"}
+      ]
+    },
+    {
+      "id": "en-r16",
+      "level": "A2",
+      "topic": "technology",
+      "title": "A kettle with opinions",
+      "can": "Puedo entender una historia con predicciones sobre un aparato inteligente.",
+      "text": [
+        "Marta's new kettle talks. It has opinions about everything. “If you drink another coffee, you won't sleep tonight,” it says. Or: “Take your umbrella. It'll rain at four.” And the worst thing is that it's always right.",
+        "Last Sunday, the kettle said, “Somebody will knock on your door at five.” Marta was nervous. She cleaned the flat and made a carrot cake. At five o'clock, she heard three knocks.",
+        "It was Joe, her neighbour. “Your kettle is very loud,” he said. “I can hear it through the wall. On Friday it talked about the rain, so I took my umbrella to work.” “And did it rain?” asked Marta. “Yes, at four,” said Joe.",
+        "They laughed and ate the cake. When Joe left, Marta asked, “Will he come back?” The kettle thought for a moment. “If you make another cake, he'll come back. And if you use less sugar, he'll stay longer.”"
+      ],
+      "glossary": [
+        {"word": "the kettle", "translation": "el hervidor de agua"},
+        {"word": "the umbrella", "translation": "el paraguas"},
+        {"word": "be right", "translation": "tener razón"},
+        {"word": "somebody", "translation": "alguien"},
+        {"word": "knock on the door", "translation": "llamar a la puerta"},
+        {"word": "the carrot", "translation": "la zanahoria"},
+        {"word": "loud", "translation": "ruidoso, que suena muy alto"},
+        {"word": "through the wall", "translation": "a través de la pared"},
+        {"word": "laugh", "translation": "reír"},
+        {"word": "longer", "translation": "más tiempo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué es lo peor del hervidor?", "options": ["Que nunca se equivoca", "Que es muy lento", "Que hace mal el café"], "correct": 0, "why": "*The worst thing is that it's always right.*"},
+        {"type": "choice", "question": "¿Qué hizo Marta antes de las cinco?", "options": ["Llamó a su vecino", "Apagó el hervidor", "Limpió la casa y preparó una tarta"], "correct": 2, "why": "*She cleaned the flat and made a carrot cake.*"},
+        {"type": "choice", "question": "¿Qué cuenta Joe del hervidor?", "options": ["Que quiere comprar uno igual", "Que lo oye desde su casa", "Que se lo vendió a Marta"], "correct": 1, "why": "*I can hear it through the wall.*"},
+        {"type": "choice", "question": "¿Qué hizo Joe el viernes gracias al hervidor?", "options": ["Llevó el paraguas al trabajo", "Se quedó en casa", "Tomó menos café"], "correct": 0, "why": "El hervidor habló de la lluvia: *I took my umbrella to work.*"},
+        {"type": "choice", "question": "Según el hervidor, ¿qué hará que Joe se quede más tiempo?", "options": ["Una casa más limpia", "Un café más fuerte", "Una tarta menos dulce"], "correct": 2, "why": "*If you use less sugar, he'll stay longer.*"}
+      ]
+    }
+  ]
+}

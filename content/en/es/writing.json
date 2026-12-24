@@ -1,0 +1,436 @@
+{
+  "tasks": [
+    {
+      "id": "en-w01",
+      "level": "A1",
+      "topic": "feelings",
+      "title": "Hoy estoy así",
+      "can": "Puedo decir quién soy, dónde estoy y cómo me siento.",
+      "task": "Escribe a una persona de tu clase de inglés. Cuéntale cómo estás hoy en un mensaje de 30 a 50 palabras.",
+      "points": [
+        "Saluda y di quién eres.",
+        "Di dónde estás.",
+        "Cuenta cómo te sientes.",
+        "Termina con una pregunta."
+      ],
+      "useful": [
+        {"text": "I'm at home.", "translation": "Estoy en casa."},
+        {"text": "I'm a bit tired.", "translation": "Siento un poco de cansancio."},
+        {"text": "I'm very hungry.", "translation": "Tengo mucha hambre."},
+        {"text": "Are you OK?", "translation": "¿Estás bien?"}
+      ],
+      "model": "Hi, Sofia! I'm Alex, from the English class. I'm at home today. I'm a bit tired and I'm very hungry, but I'm happy: it's Friday! It isn't cold and the window is open. Are you OK? Is it cold in Leeds?",
+      "checklist": [
+        "¿Todas las frases tienen sujeto (*I*, *it*…)?",
+        "¿Has usado *be* para el hambre, el frío o el sueño (*I'm hungry*)?",
+        "En las preguntas, ¿va el verbo delante (*Are you…?*)?",
+        "¿Has terminado con una pregunta?"
+      ]
+    },
+    {
+      "id": "en-w02",
+      "level": "A1",
+      "topic": "family",
+      "title": "Así es mi familia",
+      "can": "Puedo presentar a mi familia y decir qué tiene cada persona.",
+      "task": "Vas a pasar unos días con una familia inglesa. Escríbele un mensaje de 30 a 50 palabras y presenta a la tuya, real o inventada.",
+      "points": [
+        "Di si tu familia es grande o pequeña.",
+        "Presenta a dos personas o animales.",
+        "Cuenta algo curioso que tienen.",
+        "Pregunta algo sobre su familia."
+      ],
+      "useful": [
+        {"text": "I have a small family.", "translation": "Tengo una familia pequeña."},
+        {"text": "My brother's name is…", "translation": "Mi hermano se llama…"},
+        {"text": "She has a…", "translation": "Ella tiene un / una…"},
+        {"text": "Is your family big?", "translation": "¿Es grande vuestra familia?"}
+      ],
+      "model": "Hello! I have a small family. My mum's name is Carmen and she has a flower shop. My brother is twenty and he has two birds. Their names are Salt and Pepper. Our flat is small and very noisy! Is your family big?",
+      "checklist": [
+        "¿Has escrito *has* con *he* y *she*?",
+        "¿Has elegido bien entre *his* (de él) y *her* (de ella)?",
+        "¿Has usado *'s* para decir de quién es algo (*my mum's name*)?",
+        "¿Has dicho la edad con *be* (*he is twenty*)?"
+      ]
+    },
+    {
+      "id": "en-w03",
+      "level": "A1",
+      "topic": "food",
+      "title": "Desayuno para cuatro",
+      "can": "Puedo pedir comida y bebida por escrito.",
+      "task": "Este fin de semana tienes visita en casa. Escribe a la cafetería de tu calle y encarga el desayuno en un mensaje de 30 a 50 palabras.",
+      "points": [
+        "Saluda y di para cuántas personas es.",
+        "Pide algo de comer y algo de beber.",
+        "Di qué cosa no tienes en casa.",
+        "Pregunta si tienen otro producto."
+      ],
+      "useful": [
+        {"text": "I'd like some…", "translation": "Quisiera un poco de… / unos…"},
+        {"text": "for four people", "translation": "para cuatro personas"},
+        {"text": "We haven't got any…", "translation": "No tenemos nada de… / ningún…"},
+        {"text": "Have you got any…?", "translation": "¿Tienen…?"}
+      ],
+      "model": "Hello! I'd like breakfast for four people, please: four coffees, an orange juice, six eggs and some bread. We haven't got any butter, so I'd like some butter too. My uncle is very hungry in the morning. Have you got any big cakes? Thank you!",
+      "checklist": [
+        "¿Has elegido bien entre *a* y *an* (*an orange juice*)?",
+        "¿Has escrito bien los plurales?",
+        "¿Has usado *some* con lo que no se cuenta (*some bread*)?",
+        "¿Has puesto *any* en la negación y en la pregunta?"
+      ]
+    },
+    {
+      "id": "en-w04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Mi día favorito",
+      "can": "Puedo contar qué hago normalmente en mi día favorito.",
+      "task": "Una revista pregunta a la gente por su día favorito de la semana. Escribe tu respuesta en 30 a 50 palabras.",
+      "points": [
+        "Di cuál es tu día favorito.",
+        "Cuenta qué haces y a qué hora.",
+        "Habla también de otra persona.",
+        "Di algo que haces siempre o que no haces nunca."
+      ],
+      "useful": [
+        {"text": "My favourite day is…", "translation": "Mi día favorito es el…"},
+        {"text": "I usually get up at…", "translation": "Normalmente me levanto a las…"},
+        {"text": "In the afternoon…", "translation": "Por la tarde…"},
+        {"text": "I never…", "translation": "Nunca…"}
+      ],
+      "model": "My favourite day is Saturday. I usually get up at ten and have breakfast in bed. In the afternoon, my cousin Leila comes to my flat and we play cards. She always wins, and I always make the coffee. I never go to bed early!",
+      "checklist": [
+        "¿Has puesto *-s* al verbo con *he* y *she* (*she wins*)?",
+        "¿Has usado *at* con la hora, *on* con los días e *in* con las partes del día?",
+        "¿Van *always*, *usually* y *never* delante del verbo (detrás de *be*)?",
+        "¿Todas las frases tienen sujeto?"
+      ]
+    },
+    {
+      "id": "en-w05",
+      "level": "A1",
+      "topic": "culture",
+      "title": "Carta a un retrato",
+      "can": "Puedo hacer preguntas a alguien y contar lo que me gusta y lo que no.",
+      "task": "Estás en un museo, delante del retrato de una persona misteriosa. Escríbele un mensaje de 30 a 50 palabras.",
+      "points": [
+        "Saluda y di cómo te llamas.",
+        "Hazle dos o tres preguntas sobre su vida.",
+        "Cuenta algo que te gusta y algo que no te gusta.",
+        "Despídete."
+      ],
+      "useful": [
+        {"text": "What do you do at night?", "translation": "¿Qué haces por la noche?"},
+        {"text": "Do you like living here?", "translation": "¿Te gusta vivir aquí?"},
+        {"text": "I love your hat.", "translation": "Me encanta tu sombrero."},
+        {"text": "Why do you always look at me?", "translation": "¿Por qué me miras?"}
+      ],
+      "model": "Dear lady in blue, my name is Alex and I love your hat. What do you do at night, when the museum closes? Do you like talking to the man with the dog? I don't like him! Why do you always look at me? Your friend, Alex",
+      "checklist": [
+        "¿Tus preguntas llevan *do* o *does* (*What do you do?*)?",
+        "¿Has negado con *don't* o *doesn't*, y el verbo va sin *-s*?",
+        "¿Has puesto *-ing* detrás de *like* (*I like reading*)?",
+        "¿Van *me, him, her, them* detrás del verbo o de una preposición (*look at me*)?"
+      ]
+    },
+    {
+      "id": "en-w06",
+      "level": "A1",
+      "topic": "home",
+      "title": "Cambio mi casa por la tuya",
+      "can": "Puedo describir una casa y decir qué hay cerca.",
+      "task": "Quieres cambiar tu casa por otra durante una semana de vacaciones. Escribe un anuncio de 30 a 50 palabras. La casa puede ser real o inventada.",
+      "points": [
+        "Di cómo es la casa y dónde está.",
+        "Cuenta qué hay dentro y qué no hay.",
+        "Di qué hay cerca.",
+        "Añade un detalle gracioso y sincero."
+      ],
+      "useful": [
+        {"text": "There are two bedrooms.", "translation": "Hay dos dormitorios."},
+        {"text": "There isn't a lift.", "translation": "No hay ascensor."},
+        {"text": "It's next to the beach.", "translation": "Está al lado de la playa."},
+        {"text": "Is there a garden?", "translation": "¿Hay jardín?"}
+      ],
+      "model": "Hello! My flat is small, but it's opposite the sea. There are two bedrooms and there's a table on the balcony. There isn't a lift: the stairs are my gym! There's a bakery next to the door. The cat behind the sofa lives here. Do you like cats?",
+      "checklist": [
+        "¿Has usado *there is* con una cosa y *there are* con varias?",
+        "¿Has escrito *there isn't* o *there aren't* para lo que no hay?",
+        "¿Has dicho dónde están las cosas (*next to, opposite, behind*)?",
+        "¿Todas las frases tienen sujeto (*it's small*, no *is small*)?"
+      ]
+    },
+    {
+      "id": "en-w07",
+      "level": "A1",
+      "topic": "health",
+      "title": "Cartel para dormir bien",
+      "can": "Puedo escribir instrucciones sencillas y divertidas.",
+      "task": "Escribe un cartel de 30 a 50 palabras para la pared de tu dormitorio con instrucciones para dormir bien. Puede ser serio o divertido.",
+      "points": [
+        "Empieza con una pregunta para llamar la atención.",
+        "Da dos o tres instrucciones de lo que hay que hacer.",
+        "Di dos cosas que no hay que hacer.",
+        "Termina con una idea para cuando nada funciona."
+      ],
+      "useful": [
+        {"text": "Open the window.", "translation": "Abre la ventana."},
+        {"text": "Don't drink coffee at night.", "translation": "No bebas café por la noche."},
+        {"text": "Close your eyes.", "translation": "Cierra los ojos."},
+        {"text": "You can read a boring book.", "translation": "Puedes leer un libro aburrido."}
+      ],
+      "model": "Is it late and you can't sleep? Drink some warm milk, open the window and close your eyes. Don't look at your phone and don't think about Monday. You can count sheep, but don't give them names! Are you still awake? Read the instructions for your washing machine. Good night!",
+      "checklist": [
+        "¿Tus instrucciones empiezan por el verbo, sin sujeto (*Open the window*)?",
+        "¿Has usado *don't* para lo que no hay que hacer?",
+        "¿Detrás de *can* va el verbo solo, sin *to*?",
+        "¿Has terminado con una idea para cuando nada funciona?"
+      ]
+    },
+    {
+      "id": "en-w08",
+      "level": "A1",
+      "topic": "travel",
+      "title": "En directo desde el tren",
+      "can": "Puedo contar lo que está pasando a mi alrededor durante un viaje.",
+      "task": "Vas en un tren, un autobús o un avión y te aburres. Escribe a una amiga o a un amigo un mensaje de 30 a 50 palabras y cuenta lo que ves.",
+      "points": [
+        "Di dónde estás y adónde vas.",
+        "Cuenta qué estás haciendo.",
+        "Describe qué están haciendo dos personas o animales.",
+        "Di qué haces normalmente en los viajes y pregunta algo."
+      ],
+      "useful": [
+        {"text": "I'm on the train to Porto.", "translation": "Estoy en el tren a Oporto."},
+        {"text": "I'm looking out of the window.", "translation": "Estoy mirando por la ventanilla."},
+        {"text": "The man opposite me is sleeping.", "translation": "El hombre de enfrente está durmiendo."},
+        {"text": "What are you doing?", "translation": "¿Qué estás haciendo?"}
+      ],
+      "model": "Hi! I'm on the train to Porto. It's raining and I'm drinking a terrible coffee. The man opposite me is sleeping and his dog is eating my biscuits! I usually read on trains, but today I'm watching the dog. What are you doing? See you soon!",
+      "checklist": [
+        "¿Has usado *am, is* o *are* delante de cada verbo con *-ing*?",
+        "¿Has escrito bien la forma con *-ing* (*writing, sitting, eating*)?",
+        "¿Has usado el presente simple para lo que haces normalmente (*I usually read*)?",
+        "¿Has terminado con una pregunta y una despedida?"
+      ]
+    },
+    {
+      "id": "en-w09",
+      "level": "A2",
+      "topic": "travel",
+      "title": "El viaje que salió al revés",
+      "can": "Puedo contar un viaje en el que algo no salió como esperaba.",
+      "task": "Una revista de viajes busca historias cortas de viajes con algún error divertido. Cuenta la tuya, real o inventada, en 50-80 palabras.",
+      "points": [
+        "Di cuándo fue y adónde ibas.",
+        "Cuenta qué hiciste primero.",
+        "Explica qué salió al revés.",
+        "Di cómo terminó."
+      ],
+      "useful": [
+        {"text": "Two years ago, I went to…", "translation": "Hace dos años fui a…"},
+        {"text": "First, … Then, …", "translation": "Primero… Después…"},
+        {"text": "When I arrived, …", "translation": "Cuando llegué…"},
+        {"text": "In the end, …", "translation": "Al final…"}
+      ],
+      "model": "Two years ago, I went to Scotland. I wanted to walk in the mountains, so I packed my boots and a warm jumper.\n\nWhen I arrived at the hotel, I opened my suitcase. There were ten bow ties and a white rabbit in it! It was a toy, but I screamed!\n\nI called the airport, and an hour later a magician came with my suitcase. In the end, we had dinner together. The rabbit had a carrot.\n\nRobin",
+      "checklist": [
+        "¿Has contado las cosas en orden?",
+        "¿Has puesto en pasado todos los verbos de la historia?",
+        "¿Has revisado los irregulares (*went, had, came, was, were*)?",
+        "¿Has puesto *ago* detrás del tiempo (*two years ago*)?"
+      ]
+    },
+    {
+      "id": "en-w10",
+      "level": "A2",
+      "topic": "family",
+      "title": "Preguntas para una foto antigua",
+      "can": "Puedo pedir a alguien de mi familia que me cuente algo del pasado.",
+      "task": "Has encontrado una foto antigua de alguien de tu familia y quieres saber más. Escríbele un mensaje de 50 a 80 palabras.",
+      "points": [
+        "Di qué foto encontraste y cuándo.",
+        "Cuenta algo que no sabías.",
+        "Haz al menos tres preguntas sobre el pasado.",
+        "Despídete con cariño."
+      ],
+      "useful": [
+        {"text": "I found an old photo of you.", "translation": "Encontré una foto antigua tuya."},
+        {"text": "I didn't know that…", "translation": "No sabía que…"},
+        {"text": "Who took the photo?", "translation": "¿Quién hizo la foto?"},
+        {"text": "When did you…?", "translation": "¿Cuándo…? (con *you*, en pasado)"}
+      ],
+      "model": "Hi Uncle Karim,\n\nYesterday I found an old photo of you on a red motorbike. I didn't know that you had a motorbike! Where were you? Who took the photo? And why was there a chicken on your head?\n\nI asked Mum, but she didn't want to answer. She just laughed and made some tea. So please tell me everything. When did you buy it? Did Grandma know?\n\nI can keep a secret!\n\nLove,\nCharlie",
+      "checklist": [
+        "¿Has hecho al menos tres preguntas?",
+        "¿Has usado *did* + infinitivo en las preguntas (*When did you buy it?*)?",
+        "¿Has dejado el verbo en infinitivo después de *didn't*?",
+        "¿Has preguntado sin *did* con *be* y con *who* como sujeto (*Where were you? Who took the photo?*)?"
+      ]
+    },
+    {
+      "id": "en-w11",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Una visita el sábado",
+      "can": "Puedo contar los planes para una visita y proponer actividades.",
+      "task": "Una amistad que vive lejos viene a verte el sábado. Escríbele un mensaje de 50 a 80 palabras con los planes del día.",
+      "points": [
+        "Di dónde y a qué hora os encontráis.",
+        "Cuenta qué vais a hacer primero.",
+        "Propón dos actividades para elegir.",
+        "Añade un plan para la noche."
+      ],
+      "useful": [
+        {"text": "Let's meet at…", "translation": "Quedamos en…"},
+        {"text": "First, we're going to…", "translation": "Primero vamos a…"},
+        {"text": "Would you like to…?", "translation": "¿Te gustaría…?"},
+        {"text": "Shall we…?", "translation": "¿Y si…? (para proponer algo)"}
+      ],
+      "model": "Hi Noor,\n\nI'm so happy that you're coming on Saturday! Let's meet at the station at eleven. Look for a yellow umbrella.\n\nFirst, we're going to have lunch at my flat. In the afternoon, would you like to see the castle? Or shall we go to the market?\n\nIn the evening, my neighbours are coming for dinner. They're going to bring a guitar, but they only know one song. Let's learn the words!\n\nSee you soon,\nAlex",
+      "checklist": [
+        "¿Has dicho el lugar y la hora?",
+        "¿Has usado *be going to* con la forma correcta de *be* (*we're going to*)?",
+        "¿Has usado el presente continuo para lo que ya está acordado (*my neighbours are coming*)?",
+        "¿Has puesto *to* después de *would you like*, pero no después de *shall we* ni de *let's*?"
+      ]
+    },
+    {
+      "id": "en-w12",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "La compra de hoy",
+      "can": "Puedo explicar qué falta en casa y pedir que alguien lo compre.",
+      "task": "Hoy tienes gente a cenar, pero no puedes ir a la compra. Escribe un mensaje de 50 a 80 palabras a la persona que vive contigo.",
+      "points": [
+        "Di qué hay en casa y en qué cantidad.",
+        "Explica qué falta.",
+        "Pide lo que hay que comprar.",
+        "Haz una pregunta sobre la cena."
+      ],
+      "useful": [
+        {"text": "There isn't enough…", "translation": "No hay suficiente…"},
+        {"text": "We only have a few…", "translation": "Solo tenemos unos pocos… / unas pocas…"},
+        {"text": "Can you buy…, please?", "translation": "¿Puedes comprar…, por favor?"},
+        {"text": "How many people…?", "translation": "¿Cuántas personas…?"}
+      ],
+      "model": "Hi Sam,\n\nI looked in the kitchen this morning and we have a problem. There are too many potatoes and there isn't enough coffee! We only have a few eggs and a little cheese.\n\nCan you go to the supermarket, please? We need some coffee, two bottles of milk and a lot of fruit. But don't buy any potatoes!\n\nHow many people are coming tonight? And how many of them like potatoes?\n\nThanks,\nJo",
+      "checklist": [
+        "¿Has dicho lo que hay y lo que falta?",
+        "¿Has usado *many* y *a few* con lo que se cuenta (*a few eggs*)?",
+        "¿Has usado *much* y *a little* con lo que no se cuenta (*a little cheese*)?",
+        "¿Has puesto *enough* delante del nombre?"
+      ]
+    },
+    {
+      "id": "en-w13",
+      "level": "A2",
+      "topic": "sport",
+      "title": "Dos deportes frente a frente",
+      "can": "Puedo comparar dos deportes y recomendar uno.",
+      "task": "Una amistad quiere hacer deporte y duda entre dos que tú conoces. Escríbele un mensaje de 50 a 80 palabras: compáralos y recomiéndale uno.",
+      "points": [
+        "Di qué deporte te parece mejor para esa persona.",
+        "Compara los dos: el precio, la dificultad, el lugar…",
+        "Cuenta qué es lo peor del deporte que recomiendas.",
+        "Propón un día para probarlo."
+      ],
+      "useful": [
+        {"text": "I think … is better than …", "translation": "Creo que… es mejor que…"},
+        {"text": "It isn't as hard as…", "translation": "No es tan duro como…"},
+        {"text": "The worst thing about … is…", "translation": "Lo peor de… es…"},
+        {"text": "Do you want to come with me?", "translation": "¿Quieres venir conmigo?"}
+      ],
+      "model": "Hi, Noor!\n\nI think swimming is better than running for you. It's more relaxing, and it isn't as hard as running in winter. Running is cheaper, of course, because you only need good shoes. But the pool is nearer, and the water is warmer than the street!\n\nThe worst thing about swimming is my yellow hat. It's the ugliest hat in the world. Do you want to come with me on Thursday?\n\nRobin",
+      "checklist": [
+        "¿Has comparado los dos deportes y has recomendado uno?",
+        "¿Has usado *-er* con los adjetivos cortos (*cheaper*) y *more* con los largos (*more relaxing*)?",
+        "¿Has escrito *than* para decir «que» (*better than running*)?",
+        "¿Llevan *the* los superlativos (*the worst*, *the ugliest*)?"
+      ]
+    },
+    {
+      "id": "en-w14",
+      "level": "A2",
+      "topic": "work",
+      "title": "La cocina del trabajo",
+      "can": "Puedo escribir normas y consejos con humor.",
+      "task": "La cocina de tu trabajo, real o inventado, es un desastre. Escribe un cartel simpático de 50 a 80 palabras para que todo el mundo la cuide.",
+      "points": [
+        "Di qué es obligatorio.",
+        "Di qué está prohibido.",
+        "Explica algo que no hace falta hacer.",
+        "Da un consejo divertido."
+      ],
+      "useful": [
+        {"text": "You have to wash…", "translation": "Tienes que lavar…"},
+        {"text": "You mustn't eat…", "translation": "No debes comer…"},
+        {"text": "You don't have to…", "translation": "No hace falta que…"},
+        {"text": "You should…", "translation": "Deberías…"}
+      ],
+      "model": "Welcome to the office kitchen!\n\nThe rules are easy. You have to wash your cup, because cups can't swim. You must write your name on your lunch, and you mustn't eat other people's cheese. We know your name, Cheese Monster!\n\nYou don't have to make coffee for everybody, but you should say good morning. And you shouldn't talk to the microwave: it never listens.\n\nThank you!\n\nThe Kitchen Team",
+      "checklist": [
+        "¿Has incluido una obligación, una prohibición y un consejo?",
+        "¿Va el verbo sin *to* después de *must* y *should* (*you must write*)?",
+        "¿Has usado *mustn't* solo para lo que está prohibido?",
+        "¿Has usado *don't have to* para lo que no hace falta?"
+      ]
+    },
+    {
+      "id": "en-w15",
+      "level": "A2",
+      "topic": "education",
+      "title": "Lo que he aprendido este año",
+      "can": "Puedo contar qué he aprendido y qué me falta por aprender.",
+      "task": "La web de una escuela pide a la gente que cuente algo que ha aprendido este año, dentro o fuera de clase. Escribe tu mensaje, de 50 a 80 palabras.",
+      "points": [
+        "Di qué has aprendido.",
+        "Cuenta qué has hecho ya y qué no has hecho todavía.",
+        "Habla de un momento concreto y di cuándo fue.",
+        "Termina con una pregunta para quien te lea."
+      ],
+      "useful": [
+        {"text": "This year I've learnt to…", "translation": "Este año he aprendido a…"},
+        {"text": "I've already made…", "translation": "Ya he hecho…"},
+        {"text": "I haven't tried … yet.", "translation": "Todavía no he probado…"},
+        {"text": "Have you ever…?", "translation": "¿Alguna vez has…?"}
+      ],
+      "model": "Hello, everyone!\n\nThis year I've learnt to cook. I've already made soup, rice and three kinds of bread. I've never made a good omelette, but my neighbours have been very patient!\n\nMy best moment was in March. I cooked dinner for my family, and nobody asked for a pizza.\n\nI haven't tried fish yet, because my cat watches me all the time. Have you ever cooked with a cat in the kitchen?\n\nKim",
+      "checklist": [
+        "¿Has contado qué has aprendido y qué te falta?",
+        "¿Has usado *have* o *has* y el participio (*I've made*)?",
+        "¿Has usado el pasado simple al decir cuándo pasó (*in March, I cooked*)?",
+        "¿Está *yet* al final y *already* delante del participio?"
+      ]
+    },
+    {
+      "id": "en-w16",
+      "level": "A2",
+      "topic": "feelings",
+      "title": "Un mensaje para dar ánimos",
+      "can": "Puedo animar a alguien y prometerle algo.",
+      "task": "Alguien que te importa empieza mañana algo nuevo (un curso, un trabajo, una vida en otra ciudad) y tiene nervios. Escríbele un mensaje de 50 a 80 palabras.",
+      "points": [
+        "Di que entiendes cómo se siente.",
+        "Imagina cosas buenas que pasarán.",
+        "Da una solución por si algo sale mal.",
+        "Promete algo para cuando termine el día."
+      ],
+      "useful": [
+        {"text": "Everything will be fine.", "translation": "Todo irá bien."},
+        {"text": "If you forget…, …", "translation": "Si olvidas…, …"},
+        {"text": "When you finish, I'll…", "translation": "Cuando termines, yo…"},
+        {"text": "Good luck!", "translation": "¡Buena suerte!"}
+      ],
+      "model": "Hi, Alex!\n\nI know you're nervous about your new job, but everything will be fine. You'll meet nice people, and in a week you'll know all their names. If you forget one, just smile!\n\nI won't call you in the morning, because you'll be busy. But when you finish, I'll be in the café with two hot chocolates. If it's a good day, we'll have cake. If it's a bad day, we'll have two!\n\nGood luck!\n\nSam",
+      "checklist": [
+        "¿Has incluido una predicción y una promesa?",
+        "¿Has usado *will* o *won't* y el verbo sin *to* (*you'll meet*)?",
+        "¿Va el presente después de *if* (*if you forget*)?",
+        "¿Va también el presente después de *when* (*when you finish*)?"
+      ]
+    }
+  ]
+}

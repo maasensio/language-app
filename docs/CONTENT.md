@@ -38,6 +38,10 @@ and its translation is `translations.es.verb`. `with` is optional and `used` is 
 Cards of level A1 have `"present": "schläft"` (third person) instead of the past, and A2 has the three forms.
 Only German uses `past`; `perfect` is the everyday past of each language, and `content/index.json` gives its `name` and `subjects`.
 
+English nouns have no `gender`: `article` is `a`, `an` or, when they are not counted, `some` with `"plural": null`
+(`articleNotes` in `content/index.json` explains each one). In English `perfect` is the past simple, and `participle` goes with it from A2 on.
+`perfectAlso` lists another right past (`burned` for `burnt`).
+
 For an adjective, an adverb or a connector: `"word": { "base": "stolz", "with": "auf + Akkusativ", "comparative", "opposite", "used": "stolz" }`
 and `translations.es.word`. `oppositeAlso` lists other opposites with the same first letter. Only `base` and `used` are required; `comparative` is given when it is irregular.
 
@@ -58,6 +62,7 @@ Used in every lesson file. `why` is always present: one or two sentences in Span
 
 - An exercise has only one reasonable solution, or lists every reasonable one in `answers` / `also`.
 - The app ignores capitals, final punctuation and ä/ae, ß/ss. Never make an exercise depend on them.
+  In English, short and full forms (don't, do not) and American spelling are the same too.
   Missing accents are accepted with a note; add `"strict": true` if the accent is the point.
 - The position of `correct` varies. The right option is not always the longest one.
 - Questions can be answered only by understanding the text, not by common sense.

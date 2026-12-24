@@ -1,11 +1,35 @@
 // Corrects written answers with some tolerance and says what was different.
 
 const PUNCTUATION = /[.,;:!?¿¡"„“”»«…()]/g;
-const JOINERS = /['’‘`\-–—]/g; // They become spaces: "l'ami" and "l’ami" are the same.
+const JOINERS = /['’‘`´\-–—]/g; // They become spaces: "l'ami" and "l’ami" are the same.
 
-const words = (text) =>
+// English writes many words together when speaking: "don't" and "do not" are the same answer.
+// "'s" can be "is" or "has", and "'d" can be "would" or "had", so they are compared with both.
+const SHORT_FORMS = [
+  [/\bcan't\b|\bcannot\b/gi, "can not"], [/\bwon't\b/gi, "will not"], [/n't\b/gi, " not"], [/\blet's\b/gi, "let us"],
+  [/'m\b/gi, " am"], [/'re\b/gi, " are"], [/'ll\b/gi, " will"], [/'ve\b/gi, " have"], [/'d\b/gi, " 'd"],
+  // Only after these words: in "Anna's book" it means something else.
+  [/\b(he|she|it|that|what|where|when|who|why|how|there|here)'s\b/gi, "$1 's"],
+];
+const APOSTROPHE = /['’‘`´]/g;
+const longForm = (text) => SHORT_FORMS.reduce((result, [form, long]) => result.replace(form, long), text.replace(APOSTROPHE, "'"));
+const SAME_SHORT = { "'s": ["is", "has"], "'d": ["would", "had"] };
+// Without its apostrophe none of these is another word, unlike "its" or "well". Accepted with a note.
+const NO_APOSTROPHE = /^((do|does|did|is|are|was|were|ca|could|should|would|wo|have|has|had|must|need)nt|im|ive|youre|theyre|youve|theyve|weve|thats|whats|lets)$/;
+// American spelling, also right.
+const american = (word) => word.replace(/^(col|fav|flav|neighb|behavi|hum|harb)our/, "$1or").replace(/^(cent|theat|lit|met|kilomet)re(s?)$/, "$1er$2")
+  .replace(/^(travel|cancel)l/, "$1").replace(/^grey/, "gray").replace(/^(organ|real|recogn|apolog)is/, "$1iz");
+
+function sameEnglish(a, b, strict) {
+  const [x, y] = [a, b].map((word) => american(word.toLowerCase()));
+  return x === y || Boolean(SAME_SHORT[x]?.includes(y) || SAME_SHORT[y]?.includes(x)) ||
+    (!strict && NO_APOSTROPHE.test(x) && x === y.replace("'", "")) || (!strict && withoutAccents(x) === withoutAccents(y));
+}
+
+const words = (text, language) =>
   // Old Romanian keyboards write a cedilla instead of a comma.
-  text.normalize("NFC").replace(/[şţŞŢ]/g, (letter) => ({ ş: "ș", ţ: "ț", Ş: "Ș", Ţ: "Ț" })[letter]).replace(PUNCTUATION, " ").replace(JOINERS, " ").trim().split(/\s+/).filter(Boolean);
+  text.normalize("NFC").replace(/[şţŞŢ]/g, (letter) => ({ ş: "ș", ţ: "ț", Ş: "Ș", Ţ: "Ț" })[letter]).replace(PUNCTUATION, " ")
+    .replace(language === "en" ? /[\-–—]/g : JOINERS, " ").trim().split(/\s+/).filter(Boolean);
 
 const spelling = (word) =>
   word.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/œ/g, "oe").replace(/æ/g, "ae");
@@ -15,6 +39,7 @@ const withoutAccents = (word) => word.normalize("NFD").replace(/\p{M}/gu, "");
 // In German "a" and "ä" are different letters ("Mutter", "Mütter"), so only other languages forgive accents.
 const sameWord = (a, b, language, strict) => {
   if (language === "de") return spelling(a) === spelling(b);
+  if (language === "en") return sameEnglish(a, b, strict);
   const [x, y] = [a.toLowerCase(), b.toLowerCase()].map((word) => word.replace(/œ/g, "oe").replace(/æ/g, "ae"));
   return x === y || (!strict && withoutAccents(x) === withoutAccents(y));
 };
@@ -51,8 +76,16 @@ function align(typed, expected, same) {
 }
 
 function compare(text, answer, language, strict) {
-  const typed = words(text);
-  const expected = words(answer);
+  if (language !== "en") return compareWords(text, answer, language, strict);
+  // As written, unless the full forms are closer: the correction shows what the learner recognises.
+  const [plain, long] = [(each) => each.replace(APOSTROPHE, "'"), longForm]
+    .map((form) => ({ ...compareWords(form(text), form(answer), language, strict), answer }));
+  return long.errors < plain.errors ? long : plain;
+}
+
+function compareWords(text, answer, language, strict) {
+  const typed = words(text, language);
+  const expected = words(answer, language);
   const pairs = align(typed, expected, (a, b) => sameWord(a, b, language, strict));
   const typedOk = new Set(pairs.map(([index]) => index));
   const expectedOk = new Set(pairs.map(([, index]) => index));
@@ -75,8 +108,10 @@ function notesFor({ pairs }, language) {
       .find(([a, b]) => /^\p{Lu}/u.test(b) && /^\p{Ll}/u.test(a));
     if (small) notes.push(`Fíjate en la mayúscula: se escribe *${small[1]}*. En alemán la llevan todos los sustantivos.`);
   } else {
-    const accent = pairs.find(([a, b]) => a.toLowerCase() !== b.toLowerCase());
-    if (accent) notes.push(`Fíjate en los signos: se escribe *${accent[1]}*.`);
+    const accent = pairs.find(([a, b]) => a.toLowerCase() !== b.toLowerCase() && !/^'/.test(a) && !/^'/.test(b));
+    const signs = accent && (language !== "en" || accent[1].includes("'") || withoutAccents(accent[1]) !== accent[1]);
+    if (signs) notes.push(`Fíjate en los signos: se escribe *${accent[1]}*.`);
+    else if (accent) notes.push(`También se escribe *${accent[1]}*, que es la forma británica.`);
   }
   return notes;
 }

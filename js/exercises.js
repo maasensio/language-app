@@ -54,7 +54,8 @@ const withGap = (text, inside) => {
 let fieldNumber = 0;
 
 const letters = (course) => h("p", { class: "tip-small" },
-  course.id === "de" ? "Sin teclado alemán, escribe ae, oe, ue y ss." : "Si falta algún acento, se acepta igual y se te avisa.");
+  course.id === "de" ? "Sin teclado alemán, escribe ae, oe, ue y ss."
+    : course.id === "en" ? ["Da igual escribir ", target("en", "don't"), " o ", target("en", "do not"), "."] : "Si falta algún acento, se acepta igual y se te avisa.");
 
 function textInput(course, props = {}) {
   return h("input", {

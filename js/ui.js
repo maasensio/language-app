@@ -33,10 +33,10 @@ export const target = (language, text, tag = "span", className = "") =>
 
 const GENDERS = { m: "masculino", f: "femenino", n: "neutro" };
 
-// Colour and shape show the gender; the article or the label say it too.
+// Colour and shape show the gender; the article or the label say it too. English nouns have none.
 export function nounTag(language, noun) {
   const joined = /['’]$/.test(noun.article);
-  return h("span", { class: `noun gender-${noun.gender}`, lang: language },
+  return h("span", { class: noun.gender ? `noun gender-${noun.gender}` : "noun", lang: language },
     h("span", { class: "article" }, noun.article), joined ? "" : " ", h("span", { class: "target" }, noun.singular));
 }
 export const genderName = (noun) => GENDERS[noun.gender];

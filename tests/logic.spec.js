@@ -34,6 +34,18 @@ test("forgives accents in other languages with a note, unless they are the point
   expect(checkText("oraş", ["oraș"], "ro", true)).toMatchObject({ ok: true, notes: [] });
 });
 
+test("in English, short and long forms and both spellings are the same answer", async () => {
+  const { checkText } = await import("../js/check.js");
+  const right = [["I do not like it", "I don't like it."], ["He has got a dog", "He's got a dog."], ["he is late", "He's late."],
+    ["I would like a coffee", "I'd like a coffee."], ["He cannot swim", "He can't swim."], ["Let us go", "Let's go!"], ["doesn´t", "doesn't"]];
+  for (const [typed, answer] of right) expect.soft(checkText(typed, [answer], "en"), typed).toMatchObject({ ok: true, notes: [] });
+  expect(checkText("I dont like it", ["I don't like it."], "en")).toMatchObject({ ok: true, notes: ["Fíjate en los signos: se escribe *don't*."] });
+  expect(checkText("my favorite color", ["My favourite colour."], "en").ok).toBe(true);
+  // These are other words, or change the meaning.
+  for (const [typed, answer] of [["Its raining", "It's raining."], ["my sisters phone", "My sister's phone."], ["Anna is book", "Anna's book"],
+    ["She do not work here", "She doesn't work here."], ["for", "four"]]) expect.soft(checkText(typed, [answer], "en").ok, typed).toBe(false);
+});
+
 test("shows which words are wrong, compared with the closest answer", async () => {
   const { checkText } = await import("../js/check.js");
   const result = checkText("Ich warte für den Bus", ["Auf den Bus warte ich.", "Ich warte auf den Bus."], "de");

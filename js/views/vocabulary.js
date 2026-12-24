@@ -27,7 +27,7 @@ const wordDetails = (course, card) => h("div", { class: "details" },
   h("p", { class: "headword" }, wordTag(course, card)),
   h("p", {}, meaning(card)),
   card.verb?.present && h("p", {}, "Presente: ", target(course.id, card.verb.present)),
-  card.verb?.perfect && h("p", {}, "Pasado: ", target(course.id, [card.verb.past, card.verb.perfect].filter(Boolean).join(", "))),
+  card.verb?.perfect && h("p", {}, "Pasado: ", target(course.id, [card.verb.past, card.verb.perfect, card.verb.participle].filter(Boolean).join(", "))),
   card.noun && (card.noun.plural
     ? h("p", {}, "Plural: ", target(course.id, card.noun.plural))
     : h("p", {}, "Sin plural habitual")),
@@ -136,11 +136,12 @@ export const writeExercise = (card) => ({
 const articleExercise = (course, { noun, translations }) => ({
   type: "choice", question: `¿Qué artículo lleva *${noun.singular}* (${translations[SOURCE].noun})?`,
   optionLanguage: course.id, options: course.articles, correct: course.articles.indexOf(noun.article),
-  why: `*${noun.article}${/['’]$/.test(noun.article) ? "" : " "}${noun.singular}* es ${genderName(noun)}.${noun.plural ? ` Plural: *${noun.plural}*.` : ""}`,
+  why: `*${noun.article}${/['’]$/.test(noun.article) ? "" : " "}${noun.singular}*${noun.gender ? ` es ${genderName(noun)}.` : `: ${course.articleNotes[noun.article][SOURCE]}`}${noun.plural ? ` Plural: *${noun.plural}*.` : ""}`,
 });
 
 const pluralExercise = ({ noun, translations }) => {
-  const [first, ...rest] = noun.plural.split(" ");
+  // English plurals have no article: "ice creams" are two words of the same noun.
+  const [first, ...rest] = noun.gender ? noun.plural.split(" ") : [noun.plural];
   return {
     type: "transform", prompt: `Escribe el plural (${translations[SOURCE].noun})${rest.length > 0 ? `, con *${first}* o sin artículo` : ""}`,
     source: `${noun.article}${/['’]$/.test(noun.article) ? "" : " "}${noun.singular}`,
@@ -151,8 +152,8 @@ const pluralExercise = ({ noun, translations }) => {
 
 const pastExercise = ({ past: { name, subjects } }, card) => ({
   type: "transform", prompt: `Escribe el ${name} con ${subjects.map((word) => `*${word}*`).join(" o ")} (${meaning(card)})`, source: card.verb.infinitive,
-  answers: [...subjects.map((word) => `${word} ${card.verb.perfect}`), card.verb.perfect],
-  why: `Apréndelos juntos: ${[card.verb.infinitive, card.verb.past, card.verb.perfect].filter(Boolean).map((form) => `*${form}*`).join(", ")}.`,
+  answers: [card.verb.perfect, ...(card.verb.perfectAlso ?? [])].flatMap((form) => [...subjects.map((word) => `${word} ${form}`), form]),
+  why: `Apréndelos juntos: ${[card.verb.infinitive, card.verb.past, card.verb.perfect, card.verb.participle].filter(Boolean).map((form) => `*${form}*`).join(", ")}.`,
 });
 
 // The first letter rules out most of the other opposites that would also fit. The card lists the rest.

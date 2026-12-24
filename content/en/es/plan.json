@@ -1,0 +1,33 @@
+{
+  "units": [
+    {"id": "en-u01", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["en-g01", "en-r01", "en-l01", "en-w01"]},
+    {"id": "en-u02", "level": "A1", "title": "Mi familia y mis cosas", "topics": ["family", "technology"], "lessons": ["en-g02", "en-r02", "en-l02", "en-w02"]},
+    {"id": "en-u03", "level": "A1", "title": "En la cafetería", "topics": ["food", "shopping"], "lessons": ["en-g03", "en-r03", "en-l03", "en-w03"]},
+    {"id": "en-u04", "level": "A1", "title": "Un día cualquiera", "topics": ["leisure", "work"], "lessons": ["en-g04", "en-r04", "en-l04", "en-w04"]},
+    {"id": "en-u05", "level": "A1", "title": "Preguntar y negar", "topics": ["education", "culture"], "lessons": ["en-g05", "en-r05", "en-l05", "en-w05"]},
+    {"id": "en-u06", "level": "A1", "title": "La casa y el barrio", "topics": ["home", "city"], "lessons": ["en-g06", "en-r06", "en-l06", "en-w06"]},
+    {"id": "en-u07", "level": "A1", "title": "Saber, poder y pedir", "topics": ["sport", "health", "paperwork"], "lessons": ["en-g07", "en-r07", "en-l07", "en-w07"]},
+    {"id": "en-u08", "level": "A1", "title": "¿Qué está pasando?", "topics": ["travel", "nature", "society"], "lessons": ["en-g08", "en-r08", "en-l08", "en-w08"]},
+    {"id": "en-u09", "level": "A2", "title": "Contar lo que pasó", "topics": ["travel", "leisure"], "lessons": ["en-g09", "en-r09", "en-l09", "en-w09"]},
+    {"id": "en-u10", "level": "A2", "title": "Preguntar por el pasado", "topics": ["family", "culture"], "lessons": ["en-g10", "en-r10", "en-l10", "en-w10"]},
+    {"id": "en-u11", "level": "A2", "title": "Hacer planes", "topics": ["relationships", "conversation"], "lessons": ["en-g11", "en-r11", "en-l11", "en-w11"]},
+    {"id": "en-u12", "level": "A2", "title": "Cuánto y cuántos", "topics": ["food", "shopping"], "lessons": ["en-g12", "en-r12", "en-l12", "en-w12"]},
+    {"id": "en-u13", "level": "A2", "title": "Comparar", "topics": ["city", "nature", "sport"], "lessons": ["en-g13", "en-r13", "en-l13", "en-w13"]},
+    {"id": "en-u14", "level": "A2", "title": "Consejos y normas", "topics": ["health", "work", "paperwork"], "lessons": ["en-g14", "en-r14", "en-l14", "en-w14"]},
+    {"id": "en-u15", "level": "A2", "title": "¿Alguna vez has...?", "topics": ["education", "society"], "lessons": ["en-g15", "en-r15", "en-l15", "en-w15"]},
+    {"id": "en-u16", "level": "A2", "title": "Mañana y después", "topics": ["home", "technology", "feelings"], "lessons": ["en-g16", "en-r16", "en-l16", "en-w16"]}
+  ],
+  "media": [
+    {"level": "A1", "title": "Aprende inglés con Coffee Break English", "by": "Coffee Break Languages", "url": "https://shows.acast.com/coffee-break-english-espanol", "kind": "Pódcast", "use": "Clases de unos 15 minutos desde cero, con explicaciones en español. La lista de vocabulario pide registrarse; para escuchar no hace falta.", "start": {"title": "I'm very well, thanks", "url": "https://shows.acast.com/coffee-break-english-espanol/episodes/cbe1.01-imverywell-thanks-estoymuybien-gracias"}},
+    {"level": "A1", "title": "A1 listening", "by": "British Council", "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a1", "kind": "Audio con ejercicios", "use": "Doce audios de situaciones cotidianas y de trabajo, con transcripción y ejercicios. Las instrucciones son en inglés.", "start": {"title": "Ordering in a café", "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe"}},
+    {"level": "A2", "title": "Coffee Break English", "by": "Coffee Break Languages", "url": "https://coffeebreaklanguages.com/english/", "kind": "Pódcast", "use": "El primer nivel (A2) tiene diez lecciones, con explicaciones en inglés sencillo. El pódcast es gratis; el curso con vídeos, apuntes y ejercicios es de pago.", "start": {"title": "Catriona's holiday and the present tenses", "url": "https://coffeebreaklanguages.com/2021/04/cbe-1-01-rain-in-england-sun-in-italy-catrionas-holiday-and-the-present-tenses/"}},
+    {"level": "A2", "title": "LearnEnglish Podcasts", "by": "British Council", "url": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts", "kind": "Pódcast", "use": "Charlas, concursos, chistes y la historia de una estudiante que llega al Reino Unido, con transcripción y ejercicios. Este episodio es de A2, pero otros son de B1. Escúchalo por partes.", "start": {"title": "Series 1, Episode 01", "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-series/podcasts/s1/episode-01"}},
+    {"level": "A2", "title": "The Easy English Podcast", "by": "Easy English", "url": "https://www.easyenglish.fm/", "kind": "Pódcast", "use": "Conversaciones cotidianas sobre la vida británica. No indica nivel y es un reto para A2: escucha para captar la idea. La transcripción interactiva es de pago; escuchar es gratis.", "start": {"title": "10 Different Ways to Say 'SORRY'", "url": "https://www.easyenglish.fm/95"}}
+  ],
+  "sources": [
+    {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
+    {"title": "Core Inventory for General English (British Council y EAQUALS, 2.ª edición, 2015)", "url": "https://www.teachingenglish.org.uk/publications/case-studies-insights-and-research/british-council-eaquals-core-inventory-general", "use": "Situaciones, vocabulario y gramática de cada nivel."},
+    {"title": "A2 Key Vocabulary List (Cambridge English, 2025)", "url": "https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf", "use": "Palabras que conviene conocer al terminar A2, por orden alfabético y por temas."}
+  ],
+  "note": "El inventario presenta ya en A1 el pasado simple, los comparativos y el futuro con «going to»: aquí empiezan en A2. También sitúa en A2 el pasado continuo y «used to», que aquí dejamos para B1."
+}

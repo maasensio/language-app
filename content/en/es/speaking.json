@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "en-s01",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Mi tiempo libre",
+      "can": "Puedo hablar de lo que hago en mi tiempo libre.",
+      "task": "Una persona inglesa quiere saber qué haces en tu tiempo libre. Cuéntale qué te gusta, cuándo lo haces y con quién.",
+      "points": [
+        "Di qué te gusta hacer y cuándo lo haces.",
+        "Habla de alguien que lo hace contigo.",
+        "Di algo que no te gusta hacer."
+      ],
+      "useful": [
+        {"text": "In my free time, I like…", "translation": "En mi tiempo libre me gusta…"},
+        {"text": "On Saturdays, I go to…", "translation": "Los sábados voy a…"},
+        {"text": "She always wins.", "translation": "(Ella) siempre gana."},
+        {"text": "I don't like running.", "translation": "No me gusta correr."}
+      ],
+      "model": "In my free time, I like walking. On Saturdays, I go to the park with my friend Omar. He never walks fast, because he says hello to every dog. We walk for ten minutes and talk for an hour! In the evening, I usually play chess with my aunt Rosa on the phone. She always wins. I don't like running. I only run when I see my bus!",
+      "checklist": [
+        "¿Has dicho qué te gusta hacer y cuándo lo haces?",
+        "¿Has contado algo que hace otra persona?",
+        "¿Has dicho algo que no te gusta?",
+        "¿Has usado *like* + *-ing* (*I like walking*) y la *-s* con *he* o *she* (*she wins*)?"
+      ]
+    },
+    {
+      "id": "en-s02",
+      "level": "A1",
+      "topic": "home",
+      "title": "Mi rincón favorito",
+      "can": "Puedo describir mi lugar favorito de la casa.",
+      "task": "Hablas por teléfono con alguien que no conoce tu casa. Describe el rincón que más te gusta: un sillón, una ventana, la mesa de la cocina…",
+      "points": [
+        "Di qué rincón es y en qué parte de la casa está.",
+        "Cuenta qué hay allí y dónde está cada cosa.",
+        "Explica qué te gusta hacer en ese sitio y si hay algún problema."
+      ],
+      "useful": [
+        {"text": "My favourite place at home is…", "translation": "Mi lugar favorito de la casa es…"},
+        {"text": "It's next to…", "translation": "Está al lado de…"},
+        {"text": "There's… / There are…", "translation": "Hay…"},
+        {"text": "I like reading there.", "translation": "Me gusta leer allí."}
+      ],
+      "model": "My favourite place at home is an old green armchair. It's in the living room, next to the window. Behind it, there's a tall lamp, and there are some books on the floor. I like reading there in the evening. There's only one problem: my cat loves it too. She sleeps there all day, and I sit on the floor with the books!",
+      "checklist": [
+        "¿Has dicho en qué parte de la casa está?",
+        "¿Has nombrado al menos tres cosas que hay allí?",
+        "¿Has explicado qué te gusta hacer en ese sitio?",
+        "¿Has usado *there's* con una cosa y *there are* con varias?"
+      ]
+    },
+    {
+      "id": "en-s03",
+      "level": "A1",
+      "topic": "culture",
+      "title": "Lo que sé hacer y lo que no",
+      "can": "Puedo decir qué sé hacer y qué no sé hacer.",
+      "task": "En un grupo nuevo, cada persona cuenta qué se le da bien y qué se le da mal. Ahora te toca a ti.",
+      "points": [
+        "Di dos cosas que sabes hacer.",
+        "Di algo que no sabes hacer.",
+        "Cuenta qué sabe hacer otra persona y qué estás aprendiendo estos días."
+      ],
+      "useful": [
+        {"text": "I can … very well.", "translation": "Sé … muy bien."},
+        {"text": "I can't…, but…", "translation": "No sé…, pero…"},
+        {"text": "My neighbour can…", "translation": "Mi vecino sabe… / Mi vecina sabe…"},
+        {"text": "This month, I'm learning to…", "translation": "Este mes estoy aprendiendo a…"}
+      ],
+      "model": "I can cook very good rice and I can say “I'm hungry” in six languages. I can't sing, but I sing in the shower every morning. My neighbour Amir can play the guitar, and he's very patient. He only says: “Please close your window!” This month, I'm learning to dance. My left foot can dance very well. My right foot can't!",
+      "checklist": [
+        "¿Has dicho dos cosas que sabes hacer y una que no?",
+        "¿Has hablado también de otra persona?",
+        "¿Has contado qué estás aprendiendo?",
+        "¿Has usado *can* sin *to* y sin *-s* (*he can play*)?"
+      ]
+    },
+    {
+      "id": "en-s04",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Cómo nos conocimos",
+      "can": "Puedo contar cómo conocí a una persona.",
+      "task": "En una fiesta te preguntan cómo conociste a una persona importante para ti. Cuenta la historia, real o inventada.",
+      "points": [
+        "Di a quién conociste, cuándo y dónde.",
+        "Cuenta qué pasó ese día.",
+        "Explica cómo es vuestra relación ahora."
+      ],
+      "useful": [
+        {"text": "I met … five years ago.", "translation": "Conocí a … hace cinco años."},
+        {"text": "It was a Friday evening.", "translation": "Era un viernes por la tarde."},
+        {"text": "We talked about…", "translation": "Hablamos de…"},
+        {"text": "The next day, …", "translation": "Al día siguiente…"}
+      ],
+      "model": "I met my friend Samuel five years ago, at a launderette. It was a Friday evening, and we were the only people there. When I got home, I opened my bag and found twelve enormous football shirts! They weren't mine, so I went back. Samuel was there, with my red dressing gown in his hands. He didn't look angry; he laughed. We talked about football and terrible holidays for two hours. The next day, he invited me to a match. Now I'm in the team, and I wash the shirts!",
+      "checklist": [
+        "¿Has dicho cuándo y dónde conociste a esa persona?",
+        "¿Has contado qué pasó ese día?",
+        "¿Has explicado cómo es vuestra relación ahora?",
+        "¿Has usado el pasado (*I met*, *we talked*) y *didn't* + infinitivo para negar (*he didn't look*)?"
+      ]
+    },
+    {
+      "id": "en-s05",
+      "level": "A2",
+      "topic": "education",
+      "title": "Algo que quiero aprender",
+      "can": "Puedo hablar de algo que voy a aprender y de cómo lo haré.",
+      "task": "Una amiga te pregunta si tienes algún proyecto para este año. Háblale de algo que quieres aprender, real o inventado.",
+      "points": [
+        "Di qué vas a aprender y por qué.",
+        "Explica cuándo empiezas y cómo vas a practicar.",
+        "Cuenta qué harás si resulta difícil."
+      ],
+      "useful": [
+        {"text": "I'm going to learn to…", "translation": "Voy a aprender a…"},
+        {"text": "I'm starting on Tuesday.", "translation": "Empiezo el martes."},
+        {"text": "If it's difficult, I'll…", "translation": "Si es difícil, …"},
+        {"text": "I've never…", "translation": "Nunca he…"}
+      ],
+      "model": "I'm going to learn to swim. I've never liked cold water, but last summer my little nephew looked at me in the lake and asked: “Are you swimming or walking?” I'm starting on Tuesday, at the pool near my flat. The teacher is seventy-two and she swims faster than a fish. I'm going to practise twice a week. If it's difficult, I'll go more often. Next summer, when my nephew asks me again, I'll answer him from the middle of the lake!",
+      "checklist": [
+        "¿Has dicho qué vas a aprender y por qué?",
+        "¿Has explicado cuándo empiezas y cómo vas a practicar?",
+        "¿Has dicho qué harás si es difícil?",
+        "¿Has usado *going to* para los planes y el presente después de *if* (*if it's difficult, I'll…*)?"
+      ]
+    },
+    {
+      "id": "en-s06",
+      "level": "A2",
+      "topic": "city",
+      "title": "Dos lugares muy distintos",
+      "can": "Puedo comparar dos lugares que conozco.",
+      "task": "Alguien duda entre vivir en una ciudad y vivir en un pueblo. Compara dos lugares que conoces bien y di cuál prefieres.",
+      "points": [
+        "Di qué dos lugares son.",
+        "Compáralos: el tamaño, el ruido, la gente, la comida…",
+        "Explica en cuál te sientes mejor y da un consejo."
+      ],
+      "useful": [
+        {"text": "The city is bigger than…", "translation": "La ciudad es más grande que…"},
+        {"text": "It isn't as quiet as…", "translation": "No es tan tranquilo como…"},
+        {"text": "The best thing is…", "translation": "Lo mejor es…"},
+        {"text": "You should…", "translation": "Deberías…"}
+      ],
+      "model": "I know two places very well: my city and my grandparents' village. The city is bigger and more modern, and there are more things to do. The best thing in the village is the bread. But it isn't as quiet as people think: there are twenty houses and thirty cockerels! In the city, nobody knows my name. In the village, everybody knows what I had for breakfast. I'm happier there. You should try both, but don't buy an alarm clock for the village!",
+      "checklist": [
+        "¿Has dicho qué dos lugares comparas?",
+        "¿Has comparado al menos tres cosas?",
+        "¿Has explicado cuál prefieres y has dado un consejo?",
+        "¿Has usado *-er* con las palabras cortas (*bigger*) y *more* con las largas (*more modern*)?"
+      ]
+    }
+  ]
+}

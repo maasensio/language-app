@@ -94,6 +94,8 @@ Schools order a course in units: a situation, the language it needs, practice an
 - **In the app:** "Plan" does the same with our lessons. The order of topics and grammar was compared with public programmes:
   - German: the official *Rahmencurriculum für Integrationskurse* (BAMF, up to B1), which orders situations instead of grammar, and the B2 grammar list of the German adult education centres (DVV).
   - French: *Inventaire linguistique des contenus clés des niveaux du CECRL* (Eaquals and CIEP, 2015).
+  - English: *Core Inventory for General English* (British Council and EAQUALS, 2015) and the A2 Key vocabulary list
+    (Cambridge English, 2025).
   - Italian: guides of the CILS A1 and A2 exams (Università per Stranieri di Siena).
   - Romanian: *Descrierea minimală a limbii române* (Babeș-Bolyai University, Cluj).
 - **Limit:** none of these institutions has reviewed or endorsed the plans. The order of the grammar of German up to B1

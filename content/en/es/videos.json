@@ -1,0 +1,181 @@
+{
+  "videos": [
+    {
+      "id": "en-v01",
+      "youtube": "I_tRSrPru94",
+      "level": "A1",
+      "kind": "Conversación fácil",
+      "title": "How to introduce yourself: Easy English Conversations 💬 Episode 1",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Qué se dice al conocer a alguien, en una conversación en inglés fácil.",
+      "before": [
+        "¿Qué dices al conocer a alguien? Piensa en un saludo, una pregunta y una respuesta.",
+        "Escribe en inglés tu nombre y un dato sobre ti."
+      ],
+      "during": [
+        "Apunta los saludos y las preguntas que reconozcas.",
+        "Elige una frase para presentarte y repítela tres veces."
+      ],
+      "after": [
+        "Escribe un diálogo de cuatro frases entre dos personas que se conocen hoy.",
+        "Preséntate en voz alta y grábate. ¿Has dicho siempre *I* antes de *am*?"
+      ]
+    },
+    {
+      "id": "en-v02",
+      "youtube": "bq6GBbh3uhU",
+      "level": "A1",
+      "kind": "Conversación fácil",
+      "title": "How to talk about your daily routine: Easy English Conversations 💬 Episode 4",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Verbos básicos para contar lo que haces cada día y lo que desayunas.",
+      "before": [
+        "Piensa en cuatro cosas que haces casi todos los días. ¿Cuáles sabes decir en inglés?",
+        "¿Qué desayunas? Haz una lista en inglés con lo que ya sepas."
+      ],
+      "during": [
+        "Anota cinco palabras que reconozcas: acciones, comidas u horas.",
+        "Fíjate en los verbos: ¿oyes alguno que termine en *-s*?"
+      ],
+      "after": [
+        "Escribe tu día en cuatro frases cortas en inglés.",
+        "Cuenta el día de otra persona con *he* o *she*, y revisa la *-s* de los verbos."
+      ]
+    },
+    {
+      "id": "en-v03",
+      "youtube": "SHXPpsIJTb0",
+      "level": "A1",
+      "kind": "Conversación fácil",
+      "title": "Asking for and giving directions: Easy English Conversations 💬 Episode 5",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Cómo preguntar por un lugar y explicar cómo se llega.",
+      "before": [
+        "Piensa en tres lugares de tu barrio y busca cómo se dicen en inglés.",
+        "¿Cómo preguntarías en inglés dónde está la estación?"
+      ],
+      "during": [
+        "Apunta los lugares que reconozcas.",
+        "Anota una forma de preguntar por un sitio y otra de responder.",
+        "Si te pierdes, para el vídeo y dibuja lo que hayas entendido."
+      ],
+      "after": [
+        "Explica en inglés cómo ir de tu casa a una tienda cercana.",
+        "Escribe una pregunta y una respuesta sobre un lugar de tu barrio."
+      ]
+    },
+    {
+      "id": "en-v04",
+      "youtube": "aiUGN3TDvw4",
+      "level": "A1",
+      "kind": "Conversación fácil",
+      "title": "How to talk about activities: Easy English Conversations 💬 Episode 6",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Cómo decir qué está haciendo alguien ahora mismo, con el presente continuo.",
+      "before": [
+        "Mira a tu alrededor: ¿qué está pasando? Dilo en inglés con dos verbos.",
+        "Repasa cómo se forma el presente continuo: *am*, *is* o *are* y un verbo en *-ing*."
+      ],
+      "during": [
+        "Apunta los verbos en *-ing* que oigas.",
+        "Para el vídeo dos veces y di en inglés qué ves en la imagen."
+      ],
+      "after": [
+        "Busca una foto con gente y describe en tres frases qué hace cada persona.",
+        "Escribe una frase con lo que haces ahora y otra con lo que haces cada día."
+      ]
+    },
+    {
+      "id": "en-v05",
+      "youtube": "kTf0V4HyFtM",
+      "level": "A2",
+      "kind": "Conversación fácil",
+      "title": "Talk about what you did last weekend: Easy English Conversations 💬 Episode 13",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Cómo contar lo que hiciste el fin de semana, con el pasado simple.",
+      "before": [
+        "¿Qué hiciste el fin de semana pasado? Piensa en tres cosas.",
+        "Escribe en inglés el pasado de cinco verbos que uses mucho."
+      ],
+      "during": [
+        "Anota los verbos en pasado que oigas y separa los que terminan en *-ed*.",
+        "Apunta una pregunta con *did*."
+      ],
+      "after": [
+        "Escribe cinco frases sobre tu fin de semana, una de ellas con *didn't*.",
+        "Prepara tres preguntas en inglés sobre el fin de semana de otra persona."
+      ]
+    },
+    {
+      "id": "en-v06",
+      "youtube": "lrTRNbC3BDQ",
+      "level": "A2",
+      "kind": "Conversación en inglés fácil",
+      "title": "Talking about weekend plans 🏊‍♀️🚴💃 Real Easy English",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Una conversación sobre el fin de semana, para hablar de tus planes y de lo seguros que son.",
+      "before": [
+        "¿Qué planes tienes para el próximo fin de semana? Piensa en uno seguro y en otro que aún está en duda.",
+        "Repasa cómo se habla de planes con *going to* y con el presente continuo."
+      ],
+      "during": [
+        "Apunta los planes que entiendas.",
+        "Anota una expresión que sirva para decir si un plan es seguro o no."
+      ],
+      "after": [
+        "Escribe un mensaje en inglés para proponer un plan.",
+        "Contesta a tu mensaje: primero acepta y después di que no, con una excusa."
+      ]
+    },
+    {
+      "id": "en-v07",
+      "youtube": "b7WcAmzNZ88",
+      "level": "A2",
+      "kind": "Conversaciones cotidianas",
+      "title": "Everyday Conversations and Vocabulary for Shopping | Easy English 227",
+      "channel": "Easy English",
+      "channelUrl": "https://www.youtube.com/@EasyEnglishVideos",
+      "about": "Conversaciones y vocabulario para ir de compras. El canal no indica el nivel: si te cuesta, ponte los subtítulos en inglés y ve por partes.",
+      "before": [
+        "Haz en inglés una lista de seis cosas que compras a menudo.",
+        "¿Qué se dice en una tienda? Escribe dos frases en inglés para pedir o preguntar algo."
+      ],
+      "during": [
+        "Anota cinco palabras relacionadas con las compras.",
+        "Elige una frase útil, para el vídeo y repítela en voz alta."
+      ],
+      "after": [
+        "Escribe un diálogo de seis frases en una tienda.",
+        "Cuenta en tres frases qué fue lo último que compraste y dónde."
+      ]
+    },
+    {
+      "id": "en-v08",
+      "youtube": "5VGtCbFclgk",
+      "level": "A2",
+      "kind": "Conversación fácil",
+      "title": "How to compare things in English - Easy English Conversations 💬 Episode 18",
+      "channel": "BBC Learning English",
+      "channelUrl": "https://www.youtube.com/@bbclearningenglish",
+      "about": "Comparaciones entre quienes presentan el programa: fuerza, canto y hasta pasteles.",
+      "before": [
+        "Compara en inglés dos comidas, dos ciudades o dos animales.",
+        "Repasa cómo se forman el comparativo y el superlativo de *strong*, *good* y *difficult*."
+      ],
+      "during": [
+        "Haz dos columnas y apunta comparativos y superlativos.",
+        "Anota una frase completa con *than* o con *the*."
+      ],
+      "after": [
+        "Escribe tres frases para comparar a personas de tu familia o de tu grupo de amistades.",
+        "Inventa un premio en inglés para alguien que conozcas y explica por qué lo merece."
+      ]
+    }
+  ]
+}

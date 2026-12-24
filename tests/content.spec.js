@@ -60,7 +60,7 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
         expect.soft(card.sentence, card.id).toMatch(/[.!?…]$/);
         expect.soft(es.sentence, card.id).toMatch(/[.!?…]$/);
         if (verb) {
-          expect.soft(allFilled([verb.infinitive, verb.used, es.verb, ...(card.level === "A1" ? [verb.present] : [verb.perfect]), ...(id === "de" && card.level !== "A1" ? [verb.past] : [])]), `${card.id}: verb`).toBe(true);
+          expect.soft(allFilled([verb.infinitive, verb.used, es.verb, ...(card.level === "A1" ? [verb.present] : [verb.perfect]), ...(id === "de" && card.level !== "A1" ? [verb.past] : []), ...(id === "en" && card.level !== "A1" ? [verb.participle] : [])]), `${card.id}: verb`).toBe(true);
           expect.soft(card.sentence.match(new RegExp(`(?<!\\p{L})${verb.used}(?!\\p{L})`, "gu")), `${card.id}: used once`).toHaveLength(1);
           if (id === "de") expect.soft(verb.infinitive.startsWith("sich "), `${card.id}: reflexive`).toBe(/ sich( |$)/.test(verb.perfect ?? verb.present));
           continue;
@@ -74,7 +74,11 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
         expect.soft(noun.plural === null || filled(noun.plural), `${card.id}: plural`).toBe(true);
         expect.soft((noun.also ?? []).every((word) => filled(word) && word !== noun.singular), `${card.id}: also`).toBe(true);
         expect.soft(articles, card.id).toContain(noun.article);
-        expect.soft(["m", "f", "n"], card.id).toContain(noun.gender);
+        if (id === "en") {
+          // No gender in English. What is not counted has "some" and no plural.
+          expect.soft(noun.gender, card.id).toBeUndefined();
+          expect.soft(noun.article === "some", `${card.id}: some`).toBe(noun.plural === null);
+        } else expect.soft(["m", "f", "n"], card.id).toContain(noun.gender);
       }
       if (id === "de") {
         const gender = { der: "m", die: "f", das: "n" };

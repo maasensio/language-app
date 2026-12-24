@@ -9,12 +9,14 @@
 @font-face { font-family: Bodoni; src: url("../fonts/bodoni-latin-ext.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+0300-036F, U+1E00-1EFF; }
 @font-face { font-family: Yeseva; src: url("../fonts/yeseva-latin.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
 @font-face { font-family: Yeseva; src: url("../fonts/yeseva-latin-ext.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+0300-036F, U+1E00-1EFF; }
+@font-face { font-family: Besley; src: url("../fonts/besley-latin.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: Besley; src: url("../fonts/besley-latin-ext.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+0300-036F, U+1E00-1EFF; }
 
 :root[data-language] body::before {
   content: ""; display: block; height: calc(1.5rem + env(safe-area-inset-top));
   background: var(--frieze) left bottom / auto 1.5rem repeat-x;
 }
-:root[data-language] h1 { font-size: 2.125rem; }
+:root[data-language] h1 { font-size: 2.125rem; overflow-wrap: anywhere; }
 :root[data-language] body[data-screen="bienvenida"]::before { display: none; }
 @media (max-width: 55.99rem) { :root[data-language] main { padding-top: 1.25rem; } }
 
@@ -52,6 +54,25 @@
 }
 :root[data-language="fr"] .panel { border: 6px solid #2f7d5b; }
 :root[data-language="fr"] .panel:not(.pictured), :root[data-language="fr"] .inside { box-shadow: inset 0 0 0 2px #ffffff; }
+
+/* United Kingdom: bottle green and brass like an old pub sign, post-box red and a tartan ribbon.
+   The titles use a Clarendon, a typeface cut in London in 1845. */
+:root[data-language="en"] {
+  --paper: #edf3ec; --surface: #ffffff; --ink: #12281f; --muted: #465c51; --line: #c0d0c4; --control: #69806f;
+  --petrol: #0f4a38; --petrol-text: #ffffff; --petrol-soft: #d3e8dc; --sun: #e2b04a; --sun-ink: #12281f;
+  --action: #0f4a38; --action-text: #ffffff; --light: #f3d486; --light-ink: #12281f;
+  --mark: #b3202c; --dot: #f3d486; --dot-radius: 50%; --icon: #b3202c;
+  --radius: 0.375rem; --big-radius: 0.5rem; --art-radius: 0.5rem;
+  --display: Besley, var(--learned); --display-weight: 700;
+  --frieze: url("../themes/en/frieze.svg");
+}
+:root[data-language="en"][data-scheme="dark"] {
+  --paper: #0c1b15; --surface: #172b22; --ink: #eef5ee; --muted: #afc2b5; --line: #345041; --control: #84a08f;
+  --petrol: #14533f; --action: #f3d486; --action-text: #12281f; --icon: #f3d486;
+  --right: #8bd6a0; --right-soft: #16382a; --wrong: #ffa3b1; --wrong-soft: #45202a;
+  --masculine: #9cc4ff; --feminine: #ffa3b1; --neuter: #8bd6a0;
+}
+:root[data-language="en"] .panel:not(.pictured), :root[data-language="en"] .inside { box-shadow: inset 0 0 0 3px #0f4a38, inset 0 0 0 5px #e2b04a; }
 
 /* Italy: lemons, terracotta and painted tiles. The titles use a Bodoni, first cut in Parma. */
 :root[data-language="it"] {

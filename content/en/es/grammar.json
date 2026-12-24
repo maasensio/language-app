@@ -1,0 +1,484 @@
+{
+  "topics": [
+    {
+      "id": "en-g01",
+      "level": "A1",
+      "title": "Ser y estar: el verbo be",
+      "can": "Puedo decir quién soy, cómo estoy y cuántos años tengo.",
+      "explanation": [
+        "*Be* vale para «ser» y para «estar»: *I am Ana* (soy Ana), *I am at home* (estoy en casa). Al hablar casi siempre se acorta: *I'm, you're, he's, she's, it's, we're, they're*.",
+        "En español decimos «es tarde», sin sujeto. En inglés el sujeto **siempre** se dice: *It is late*. Para cosas, animales, la hora y el tiempo se usa *it*. *You* sirve para «tú», «usted», «vosotros» y «ustedes».",
+        "Para negar, añade *not*: *I am not cold, she isn't here, they aren't here*. Para preguntar, cambia el orden, con el verbo delante: *You are ready. Are you ready?*",
+        "La edad, el hambre, la sed, el frío, el calor y el miedo no «se tienen»: van con *be*. *I am thirty* (tengo treinta años), *I am hungry* (tengo hambre), *I am afraid* (tengo miedo)."
+      ],
+      "table": {"head": ["Persona", "Afirmación", "Negación", "Pregunta"], "rows": [["I", "I am", "I am not", "Am I?"], ["you", "you are", "you aren't", "Are you?"], ["he / she / it", "she is", "she isn't", "Is she?"], ["we", "we are", "we aren't", "Are we?"], ["they", "they are", "they aren't", "Are they?"]]},
+      "examples": [
+        {"text": "I'm at work, but I'm happy.", "translation": "Estoy en el trabajo, pero estoy feliz."},
+        {"text": "Is it cold today?", "translation": "¿Hace frío hoy?"},
+        {"text": "He is twenty and she is thirty.", "translation": "Él tiene veinte años y ella, treinta."},
+        {"text": "We aren't hungry.", "translation": "No tenemos hambre."}
+      ],
+      "tip": "Para contestar con pocas palabras, repite el verbo: *Are you hungry? Yes, I am. / No, I'm not.* Un *yes* solo puede sonar un poco seco.",
+      "exercises": [
+        {"type": "gap", "text": "We ___ in the park.", "answers": ["are"], "hint": "estar, en afirmativa", "why": "Con *we*, el verbo *be* es *are*."},
+        {"type": "choice", "question": "Nora ___ thirsty.", "options": ["has", "is", "are"], "correct": 1, "why": "La sed va con *be*, no con «tener». Con *Nora* (*she*) la forma es *is*."},
+        {"type": "fix", "text": "I have thirty years.", "answers": ["I am thirty.", "I am thirty years old."], "why": "La edad se dice con *be*: *I am thirty*. Si añades *years*, hace falta también *old*."},
+        {"type": "order", "answer": "Are Emma and Tom hungry?", "also": ["Are Tom and Emma hungry?"], "translation": "¿Tienen hambre Emma y Tom?", "why": "En la pregunta, el verbo va delante de las personas. El hambre va con *be*."},
+        {"type": "transform", "prompt": "Ponlo en negativa.", "source": "I am cold.", "answers": ["I am not cold."], "why": "Para negar, *not* va detrás del verbo."},
+        {"type": "choice", "question": "Leo isn't here. ___ at home.", "options": ["Is", "He", "He's"], "correct": 2, "why": "Hacen falta el sujeto y el verbo: *He's* es *he is*. En inglés no se puede decir solo *Is at home*."},
+        {"type": "transform", "prompt": "Conviértelo en pregunta.", "source": "She is nervous.", "answers": ["Is she nervous?"], "why": "Para preguntar, *is* pasa delante de *she*."},
+        {"type": "gap", "text": "I ___ afraid of dogs.", "answers": ["am"], "hint": "be, en afirmativa", "why": "«Tengo miedo» se dice *I am afraid*. Con *I*, el verbo *be* es *am*."}
+      ]
+    },
+    {
+      "id": "en-g02",
+      "level": "A1",
+      "title": "Tener y de quién es: have, my, your y 's",
+      "can": "Puedo decir qué tengo y de quién son las cosas.",
+      "explanation": [
+        "*Have* es «tener»: *I have a sister*. Solo cambia con *he, she, it*: *she has a sister*. En el Reino Unido oirás mucho *have got*, que significa lo mismo: *I have got a sister, she has got a sister*. Con *have got*, la negación y la pregunta van como con *be*: *I haven't got a car. Have you got a car?*",
+        "*My, your, our*… no cambian en plural: *my brother, my brothers* (mi hermano, mis hermanos). Sin nombre detrás hay otras formas: *it's mine* (es mío), *is it yours?* (¿es tuyo?).",
+        "«Su» tiene varias traducciones, según de quién es la cosa: *his* (de él), *her* (de ella), *its* (de una cosa o un animal), *their* (de ellos o ellas). *Ana and her brother* es «Ana y su hermano»: decimos *her* porque hablamos de Ana.",
+        "Para decir «el móvil de mi hermana», el inglés le da la vuelta: primero la persona con *'s* y después la cosa, sin artículo: *my sister's phone*. Si el plural ya acaba en *-s*, solo se añade el apóstrofo: *my parents' house*."
+      ],
+      "table": {"head": ["Persona", "Tener", "Mi, tu, su…"], "rows": [["I", "have", "my"], ["you", "have", "your"], ["he", "has", "his"], ["she", "has", "her"], ["it", "has", "its"], ["we", "have", "our"], ["they", "have", "their"]]},
+      "examples": [
+        {"text": "I have two brothers.", "translation": "Tengo dos hermanos."},
+        {"text": "Omar has a new phone. His phone is red.", "translation": "Omar tiene un móvil nuevo. Su móvil es rojo."},
+        {"text": "This is my sister's room.", "translation": "Esta es la habitación de mi hermana."},
+        {"text": "They have got a cat. Their cat is fat.", "translation": "Tienen un gato. Su gato está gordo."}
+      ],
+      "tip": "*'s* puede ser tres cosas. En *Anna's happy* es *is* (Anna está feliz). En *Anna's got a cat* es *has* (Anna tiene un gato). En *Anna's phone* indica de quién es (el móvil de Anna).",
+      "exercises": [
+        {"type": "gap", "text": "My brother ___ two cats.", "answers": ["has", "has got"], "hint": "tener", "why": "Con *my brother* (*he*) se dice *has*. También vale *has got*."},
+        {"type": "choice", "question": "Emma is here with ___ dad.", "options": ["his", "she", "her"], "correct": 2, "why": "Es el padre de ella, así que decimos *her*. *His* sería «de él»."},
+        {"type": "transform", "prompt": "Dilo de forma más natural, con *'s*.", "source": "The phone of my sister is new.", "answers": ["My sister's phone is new."], "why": "Primero va la persona con *'s* y después la cosa, sin *the*."},
+        {"type": "gap", "text": "The car is old, but ___ doors are new.", "answers": ["its"], "hint": "sus (del coche)", "why": "Para una cosa se usa *its*. No lleva apóstrofo: *it's* es *it is*."},
+        {"type": "choice", "question": "___ is very slow.", "options": ["Tom's laptop", "The Tom's laptop", "The laptop Tom"], "correct": 0, "why": "La persona va delante con *'s*. Con un nombre propio no se pone *the*."},
+        {"type": "fix", "text": "My sister have a tablet.", "answers": ["My sister has a tablet.", "My sister has got a tablet.", "My sisters have a tablet.", "My sisters have got a tablet.", "My sister's got a tablet."], "why": "Con *my sister* (*she*), *have* cambia a *has*. En plural, *my sisters have*."},
+        {"type": "order", "answer": "Our grandmother has a very old radio.", "translation": "Nuestra abuela tiene una radio muy antigua.", "why": "*Old* va delante de *radio*, y *very* delante de *old*."},
+        {"type": "transform", "prompt": "Habla de Lucy: cambia *I* por *she* y *my* por la palabra que corresponde.", "source": "I have my keys.", "answers": ["She has her keys.", "She has got her keys."], "why": "Con *she* se dice *has*, y las llaves de ella son *her keys*."}
+      ]
+    },
+    {
+      "id": "en-g03",
+      "level": "A1",
+      "title": "Una, unos y nada: a, an, some, any y los plurales",
+      "can": "Puedo pedir comida y bebida y decir qué cantidad quiero.",
+      "explanation": [
+        "«Un» y «una» son *a*: *a cake, a table*. Delante de un sonido de vocal, *an*: *an apple, an egg, an hour* (la *h* de *hour* no suena).",
+        "El plural lleva *-s*: *two cakes*. Se añade *-es* detrás de *s, x, ch, sh* (*sandwiches*) y en algunas palabras en *-o* (*tomatoes*), y una consonante con *y* pasa a *-ies* (*strawberries*). Algunos son irregulares, como *children* (niños) y *people* (gente). Ojo: *people* es plural: *people are*.",
+        "*Water, milk, bread, rice, cheese* no se cuentan: no llevan *a* ni plural. Para «un poco de» o «unos» se usa *some*: *some bread, some eggs*. En negaciones y en la mayoría de las preguntas se usa *any*: *We haven't got any milk. Have you got any eggs?*",
+        "Cuando hablas de algo en general, no pongas artículo: *Coffee is expensive* (el café es caro). Para pedir con educación, aprende *I'd like…* (quisiera…): *I'd like some water, please*."
+      ],
+      "table": {"head": ["Uno", "Varios", "Qué cambia"], "rows": [["a cake", "cakes", "-s"], ["a sandwich", "sandwiches", "-es"], ["a strawberry", "strawberries", "-y, -ies"], ["a knife", "knives", "-fe, -ves"], ["a child", "children", "irregular"], ["a person", "people", "irregular"]]},
+      "examples": [
+        {"text": "I'd like an orange juice and some toast, please.", "translation": "Quisiera un zumo de naranja y unas tostadas, por favor."},
+        {"text": "Have you got any tomatoes?", "translation": "¿Tiene tomates?"},
+        {"text": "We haven't got any bread.", "translation": "No tenemos pan."},
+        {"text": "Strawberries are expensive in winter.", "translation": "Las fresas son caras en invierno."}
+      ],
+      "tip": "En una pregunta para pedir u ofrecer algo oirás *some*, porque se espera un «sí»: *Would you like some tea?* (¿Quieres té?).",
+      "exercises": [
+        {"type": "gap", "text": "I'd like ___ apple, please.", "answers": ["an"], "hint": "a / an", "why": "*Apple* empieza por sonido de vocal, así que lleva *an*."},
+        {"type": "choice", "question": "Have you got ___ milk?", "options": ["a", "any", "an"], "correct": 1, "why": "La leche no se cuenta, y en esta pregunta se usa *any*."},
+        {"type": "transform", "prompt": "Ponlo todo en plural.", "source": "The strawberry is cold.", "answers": ["The strawberries are cold."], "why": "La *-y* detrás de consonante pasa a *-ies*, y el verbo es *are*. *Cold* no cambia."},
+        {"type": "fix", "text": "The childs are hungry.", "answers": ["The children are hungry.", "The child is hungry."], "why": "El plural de *child* es irregular: *children*. En singular, *the child is*."},
+        {"type": "choice", "question": "I'd like ___ bread, please.", "options": ["a", "an", "some"], "correct": 2, "why": "*Bread* no se cuenta en inglés: se dice *some bread*, sin *a*."},
+        {"type": "gap", "text": "Two cheese ___, please.", "answers": ["sandwiches"], "hint": "sandwich, en plural", "why": "Detrás de *ch* se añade *-es*: *sandwiches*."},
+        {"type": "order", "answer": "I'd like some soup and a glass of water.", "also": ["I'd like a glass of water and some soup."], "translation": "Quisiera sopa y un vaso de agua.", "why": "*Soup* no se cuenta y lleva *some*. El vaso sí se cuenta: *a glass*."},
+        {"type": "transform", "prompt": "Ponlo en negativa.", "source": "We have got some sugar.", "answers": ["We haven't got any sugar.", "We don't have any sugar.", "We have no sugar.", "We have got no sugar."], "why": "En la negación, *some* pasa a *any*. *Not* se une a *have*: *haven't got*."}
+      ]
+    },
+    {
+      "id": "en-g04",
+      "level": "A1",
+      "title": "El presente: lo que haces cada día",
+      "can": "Puedo contar qué hago cada día y a qué hora.",
+      "explanation": [
+        "El presente es muy fácil: el verbo no cambia, salvo con *he, she, it*, que añade *-s*. *I work, you work, we work, they work*, pero *she works*. Como el verbo casi no cambia, el sujeto siempre se dice.",
+        "A veces esa *-s* cambia un poco la palabra, igual que en los plurales: *watch, watches; study, studies*. También *go, goes* y *do, does*. *Have* ya lo conoces: *has*.",
+        "*Always* (siempre), *usually* (normalmente), *sometimes* (a veces) y *never* (nunca) van **delante** del verbo: *I always walk*. Con *be* van **detrás**: *I am always late*. *Never* ya es negativo, así que el verbo va en afirmativa: *I never cook*.",
+        "Para decir cuándo, usa *at* con la hora (*at seven*), *on* con los días (*on Monday*) e *in* con las partes del día, los meses y las estaciones (*in the morning, in July*). Aprende dos casos especiales: *at night* y *at the weekend*."
+      ],
+      "table": {"head": ["I, you, we, they", "he, she, it", "Qué cambia"], "rows": [["play", "plays", "-s"], ["watch", "watches", "-es"], ["go", "goes", "-es"], ["study", "studies", "-y, -ies"], ["have", "has", "irregular"]]},
+      "examples": [
+        {"text": "I get up at eight.", "translation": "Me levanto a las ocho."},
+        {"text": "My aunt sings in the shower.", "translation": "Mi tía canta en la ducha."},
+        {"text": "We usually play cards on Fridays.", "translation": "Normalmente jugamos a las cartas los viernes."},
+        {"text": "He is never at home at the weekend.", "translation": "Nunca está en casa los fines de semana."}
+      ],
+      "tip": "Un truco: *at* es un punto (*at six*), *on* es un día (*on Sunday*) e *in* es un periodo (*in the morning, in summer*).",
+      "exercises": [
+        {"type": "gap", "text": "My neighbour ___ the piano at night.", "answers": ["plays"], "hint": "play", "why": "*My neighbour* es *he* o *she*, y el verbo lleva *-s*. Con vocal delante de la *y*, no cambia nada más."},
+        {"type": "choice", "question": "We play football ___ Sunday.", "options": ["on", "in", "at"], "correct": 0, "why": "Con los días de la semana se usa *on*."},
+        {"type": "order", "answer": "She always drinks tea in the morning.", "also": ["In the morning she always drinks tea."], "translation": "Ella siempre bebe té por la mañana.", "why": "*Always* va delante del verbo. Las partes del día llevan *in*."},
+        {"type": "gap", "text": "Nadia ___ English on Tuesdays.", "answers": ["studies"], "hint": "study", "why": "Con *she*, la *-y* de *study* pasa a *-ies*, porque delante hay una consonante."},
+        {"type": "transform", "prompt": "Cambia *I* por *he*.", "source": "I watch films at the weekend.", "answers": ["He watches films at the weekend."], "why": "Detrás de *ch* se añade *-es*: *watches*."},
+        {"type": "fix", "text": "He goes always to the park.", "answers": ["He always goes to the park."], "why": "*Always* va delante del verbo, no detrás como en español."},
+        {"type": "choice", "question": "The film ___ at ten.", "options": ["finishs", "finishes", "finish"], "correct": 1, "why": "*The film* es *it*. Detrás de *sh* se añade *-es*: *finishes*."},
+        {"type": "transform", "prompt": "Añade *never* en su sitio.", "source": "I am late.", "answers": ["I am never late."], "why": "Con *be*, *never* va detrás del verbo."}
+      ]
+    },
+    {
+      "id": "en-g05",
+      "level": "A1",
+      "title": "Preguntar y negar: do y does",
+      "can": "Puedo hacer preguntas, contestarlas y decir lo que no hago.",
+      "explanation": [
+        "En español basta con cambiar la entonación: «¿Vives aquí?». En inglés hace falta una palabra más al principio, *do*, que no se traduce: *Do you live here?* Con *he, she, it* es *does*.",
+        "Para negar, se pone *don't* o *doesn't* delante del verbo. La *-s* pasa a *does* y el verbo se queda sin ella: *she works, does she work?, she doesn't work*. El verbo *be* no necesita *do*: *Are you ready?*",
+        "*What* (qué), *where* (dónde), *when* (cuándo), *who* (quién), *why* (por qué) y *how* (cómo) van delante de todo: *Where do you live?* Para contestar «sí» o «no», se repite *do*: *Yes, I do. No, she doesn't.*",
+        "*Me, him, her, it, us, them* van detrás del verbo o de una preposición: «la conozco» es *I know her*, y «con ella», *with her*. Y si te gusta hacer algo, detrás de *like* el verbo suele llevar *-ing*: *I like reading*."
+      ],
+      "table": {"head": ["Persona", "Pregunta", "Negación", "Respuesta corta", "Detrás del verbo"], "rows": [["I", "do I work?", "I don't work", "Yes, I do.", "me"], ["you", "do you work?", "you don't work", "Yes, you do.", "you"], ["he", "does he work?", "he doesn't work", "Yes, he does.", "him"], ["she", "does she work?", "she doesn't work", "Yes, she does.", "her"], ["it", "does it work?", "it doesn't work", "Yes, it does.", "it"], ["we", "do we work?", "we don't work", "Yes, we do.", "us"], ["they", "do they work?", "they don't work", "Yes, they do.", "them"]]},
+      "examples": [
+        {"text": "Do you speak French?", "translation": "¿Hablas francés?"},
+        {"text": "My father doesn't like coffee.", "translation": "A mi padre no le gusta el café."},
+        {"text": "When does the museum open?", "translation": "¿Cuándo abre el museo?"},
+        {"text": "They are my cousins. I love them.", "translation": "Son mis primos. Los quiero mucho."}
+      ],
+      "tip": "Si hay *does*, la *-s* ya está puesta: no la repitas en el verbo. Una sola *-s* por frase es suficiente.",
+      "exercises": [
+        {"type": "gap", "text": "We like ___ in the kitchen.", "answers": ["dancing"], "hint": "dance, con -ing", "why": "Detrás de *like*, el verbo suele llevar *-ing*. *Dance* pierde la *-e*: *dancing*."},
+        {"type": "choice", "question": "“___ do you live?” “In Valencia.”", "options": ["Who", "When", "Where", "Why"], "correct": 2, "why": "La respuesta es un lugar, así que se pregunta con *where* (dónde)."},
+        {"type": "transform", "prompt": "Pon la frase en negativo.", "source": "He likes museums.", "answers": ["He doesn't like museums."], "why": "Con *he* se usa *doesn't*, y *like* pierde la *-s*."},
+        {"type": "gap", "text": "My uncle is very funny. I love ___.", "answers": ["him"], "hint": "mi tío", "why": "Detrás del verbo, *he* se convierte en *him*. En español iría delante: «lo quiero»."},
+        {"type": "order", "answer": "What time does the film start?", "translation": "¿A qué hora empieza la película?", "why": "Primero la pregunta (*what time*), luego *does*, la persona o cosa y el verbo sin *-s*."},
+        {"type": "choice", "question": "“Do your parents like jazz?”", "options": ["Yes, they like.", "Yes, they do.", "Yes, they are.", "Yes, they does."], "correct": 1, "why": "La respuesta corta repite *do*, no el verbo. Con *they* es *do*, no *does*."},
+        {"type": "fix", "text": "He doesn't works on Fridays.", "answers": ["He doesn't work on Fridays."], "why": "La *-s* ya está en *doesn't*. El verbo va sin ella: *work*."},
+        {"type": "transform", "prompt": "Convierte la frase en una pregunta.", "source": "She lives in Dublin.", "answers": ["Does she live in Dublin?"], "why": "Con *she*, la pregunta empieza por *does* y el verbo pierde la *-s*: *live*."}
+      ]
+    },
+    {
+      "id": "en-g06",
+      "level": "A1",
+      "title": "Hay, este y dónde está",
+      "can": "Puedo decir qué hay en una casa o en un barrio y dónde está cada cosa.",
+      "explanation": [
+        "«Hay» tiene dos formas en inglés: *there is* (o *there's*) para una cosa y *there are* para varias. *There is a lamp. There are two lamps.* Para preguntar, se cambia el orden: *Is there a lift?*",
+        "No confundas «hay» y «está». *There is a bank in my street* es «hay un banco». *The bank is in my street* es «el banco está». Con varias cosas, en preguntas y negaciones se usa *any*: *There aren't any chairs*.",
+        "*This* (uno) y *these* (varios) señalan lo que está cerca. *That* y *those*, lo que está lejos: valen para «ese» y para «aquel». No cambian con el masculino o el femenino.",
+        "Para decir dónde: *in* (dentro de), *on* (encima de, tocando), *under* (debajo de), *next to* (al lado de), *behind* (detrás de), *between* (entre dos) y *opposite* (enfrente de). *Opposite* no lleva *of* ni *to*: *opposite the park*."
+      ],
+      "table": {"head": ["", "Una cosa", "Varias cosas"], "rows": [["hay", "there is a chair", "there are two chairs"], ["no hay", "there isn't a chair", "there aren't any chairs"], ["¿hay?", "is there a chair?", "are there any chairs?"], ["cerca", "this chair", "these chairs"], ["lejos", "that chair", "those chairs"]]},
+      "examples": [
+        {"text": "There is a mirror behind the door.", "translation": "Hay un espejo detrás de la puerta."},
+        {"text": "Are there any shops near your house?", "translation": "¿Hay tiendas cerca de tu casa?"},
+        {"text": "These cups are clean, but those glasses are dirty.", "translation": "Estas tazas están limpias, pero esos vasos están sucios."},
+        {"text": "The school is opposite the park.", "translation": "El colegio está enfrente del parque."}
+      ],
+      "tip": "«En» puede ser *in* u *on*. Piensa si la cosa está dentro o encima: *in the box* (en la caja), *on the table* (en la mesa).",
+      "exercises": [
+        {"type": "choice", "question": "___ three windows in the kitchen.", "options": ["There is", "There are", "They are", "There have"], "correct": 1, "why": "Son varias ventanas, así que «hay» es *there are*."},
+        {"type": "gap", "text": "The cat is ___ the sofa, next to your shoes.", "answers": ["under", "underneath", "beneath"], "hint": "debajo de", "why": "«Debajo de» es *under*, sin ninguna palabra más."},
+        {"type": "transform", "prompt": "Pon la frase en negativo.", "source": "There is a lift in the building.", "answers": ["There isn't a lift in the building.", "There is no lift in the building."], "why": "Se añade *not* a *is*: *there isn't*. También se puede decir *there is no lift*."},
+        {"type": "choice", "question": "The café is ___ the bank and the library.", "options": ["in", "under", "on", "between"], "correct": 3, "why": "Hay un edificio a cada lado, unidos con *and*: el café está entre los dos, *between*."},
+        {"type": "transform", "prompt": "Pon toda la frase en plural.", "source": "This plate is clean.", "answers": ["These plates are clean."], "why": "Cambian *this*, el nombre y el verbo. El adjetivo, *clean*, nunca cambia."},
+        {"type": "fix", "text": "Is a cat on the roof.", "answers": ["There is a cat on the roof.", "A cat is on the roof.", "Is there a cat on the roof?"], "why": "En español «hay» va sin nada delante. En inglés hace falta *there*: *there is*."},
+        {"type": "order", "answer": "Is there a bus stop near here?", "translation": "¿Hay una parada de autobús cerca de aquí?", "why": "En la pregunta, *is* pasa delante de *there*."},
+        {"type": "gap", "text": "___ houses over there are very old.", "answers": ["Those"], "hint": "aquellas", "why": "Son varias y están lejos (*over there*), así que se usa *those*."}
+      ]
+    },
+    {
+      "id": "en-g07",
+      "level": "A1",
+      "title": "Saber, poder y pedir: can y las instrucciones",
+      "can": "Puedo decir lo que sé hacer, pedir permiso y ayuda, y dar instrucciones.",
+      "explanation": [
+        "*Can* sirve para «poder» y también para «saber hacer algo»: *I can swim* es «sé nadar». Es igual con todas las personas, sin *-s*: *I can, she can, they can*. Detrás va el verbo solo, sin *to*: *she can drive*.",
+        "No necesita *do*. Para negar se dice *can't*, y para preguntar se cambia el orden: *Can you swim? Yes, I can. No, I can't.*",
+        "Con *Can I...?* pides permiso y con *Can you...?* pides un favor, como «¿puedo?» y «¿puedes?». Con *please* suena más amable: *Can you help me, please?* Y con *Could you...?*, todavía más.",
+        "Para dar instrucciones, usa el verbo solo, sin sujeto: *Sit down*. Vale para «siéntate», «siéntese» y «sentaos». En negativo, pon *don't* delante: *Don't run*."
+      ],
+      "table": {"head": ["Para…", "En inglés", "En español"], "rows": [["saber hacer algo", "I can swim.", "Sé nadar."], ["poder o no poder", "She can't come today.", "Hoy no puede venir."], ["pedir permiso", "Can I sit here?", "¿Puedo sentarme aquí?"], ["pedir un favor", "Can you help me?", "¿Puedes ayudarme?"], ["dar una instrucción", "Open the window.", "Abre la ventana."], ["decir que no se haga", "Don't open the door.", "No abras la puerta."]]},
+      "examples": [
+        {"text": "My sister can play the drums.", "translation": "Mi hermana sabe tocar la batería."},
+        {"text": "We can't find the tickets.", "translation": "No podemos encontrar las entradas."},
+        {"text": "Can I use your phone, please?", "translation": "¿Puedo usar tu teléfono, por favor?"},
+        {"text": "Don't forget your towel.", "translation": "No olvides la toalla."}
+      ],
+      "tip": "En medio de una frase, *can* casi no se oye: suena parecido a «ken». En cambio, *can't* se dice con fuerza y, en el inglés británico, con una «a» larga.",
+      "exercises": [
+        {"type": "gap", "text": "My grandmother ___ ski very well, but she doesn't like snow.", "answers": ["can"], "hint": "sabe", "why": "«Sabe esquiar» es *she can ski*. *Can* nunca lleva *-s*."},
+        {"type": "choice", "question": "___ I open the window, please?", "options": ["Do", "Am", "Can", "Does"], "correct": 2, "why": "Para pedir permiso se usa *Can I...?*, como «¿puedo...?»."},
+        {"type": "transform", "prompt": "Pon la instrucción en negativo.", "source": "Run near the pool.", "answers": ["Don't run near the pool."], "why": "En las instrucciones se niega con *don't* delante del verbo, para cualquier persona."},
+        {"type": "fix", "text": "He can to play tennis.", "answers": ["He can play tennis."], "why": "Detrás de *can*, el verbo va solo, sin *to*. Es como en español: «sabe jugar»."},
+        {"type": "choice", "question": "Quieres pedir que nadie toque una puerta. ¿Qué escribes?", "options": ["Don't touch the door.", "No touch the door.", "Not touch the door.", "Doesn't touch the door."], "correct": 0, "why": "Una instrucción negativa siempre empieza por *don't* y el verbo."},
+        {"type": "transform", "prompt": "Convierte la frase en una pregunta.", "source": "You can help me.", "answers": ["Can you help me?"], "why": "Con *can* no se usa *do*: solo se cambia el orden, *can you*."},
+        {"type": "order", "answer": "Can you write your name here, please?", "also": ["Please can you write your name here?", "Can you please write your name here?"], "translation": "¿Puedes escribir tu nombre aquí, por favor?", "why": "*Can you* y el verbo sin *to*. *Here* va después de *your name*, no entre el verbo y el nombre."},
+        {"type": "gap", "text": "Leo ___ come to the class: he works on Mondays.", "answers": ["can't"], "hint": "no puede", "why": "«No puede» es *can't*, igual con *he* que con *I*."}
+      ]
+    },
+    {
+      "id": "en-g08",
+      "level": "A1",
+      "title": "El presente continuo: I'm reading",
+      "can": "Puedo contar lo que está pasando ahora y distinguirlo de lo que pasa siempre.",
+      "explanation": [
+        "Se forma como «estar» + gerundio: *am, is* o *are* y el verbo con *-ing*. *I'm reading* es «estoy leyendo». No olvides *am, is* o *are*: sin ellos, la frase queda incompleta.",
+        "Para negar se añade *not* y para preguntar se cambia el orden, como siempre con *be*: *It isn't raining. Are you listening?*",
+        "En español, «¿qué haces?» puede ser ahora o cada día. En inglés se distingue: *What are you doing?* es ahora, y *What do you do?* es en general (y muchas veces, en qué trabajas). *I usually walk, but today I'm driving.*",
+        "Algunos verbos casi nunca van con *-ing*, aunque hables de ahora mismo: *know, want, like, need, understand*. *I want a coffee now*."
+      ],
+      "table": {"head": ["El verbo acaba en…", "Verbo", "Con -ing"], "rows": [["casi todos: + -ing", "read", "reading"], ["-e: la pierde", "write", "writing"], ["-ie: cambia a -y", "lie", "lying"], ["una sola vocal y consonante (verbo corto): la dobla, salvo *w, x, y*", "run", "running"]]},
+      "examples": [
+        {"text": "Look! It's snowing.", "translation": "¡Mira! Está nevando."},
+        {"text": "We're waiting for the bus.", "translation": "Estamos esperando el autobús."},
+        {"text": "He isn't sleeping, he's thinking.", "translation": "No está durmiendo, está pensando."},
+        {"text": "She works in a bank, but today she's working at home.", "translation": "Trabaja en un banco, pero hoy está trabajando en casa."}
+      ],
+      "tip": "Fíjate en las pistas: *now, today, look!* suelen ir con *-ing*. *Always, usually, every day* suelen ir con el presente simple.",
+      "exercises": [
+        {"type": "gap", "text": "Look! The dog is ___ in the sea.", "answers": ["swimming"], "hint": "swim", "why": "*Swim* es un verbo corto, con una vocal y una consonante al final. Dobla la *m*: *swimming*."},
+        {"type": "choice", "question": "We usually ___ by train, but today we're flying.", "options": ["travel", "are travelling", "travels", "travelling"], "correct": 0, "why": "*Usually* indica una costumbre, así que va el presente simple: *we travel*."},
+        {"type": "transform", "prompt": "Convierte la frase en una pregunta.", "source": "They are waiting for us.", "answers": ["Are they waiting for us?"], "why": "Se cambia el orden de *they* y *are*. No hace falta *do*."},
+        {"type": "gap", "text": "I'm ___ a postcard to my aunt.", "answers": ["writing"], "hint": "write", "why": "*Write* pierde la *-e* antes de *-ing*, y solo lleva una *t*: *writing*."},
+        {"type": "fix", "text": "My brother cooking dinner.", "answers": ["My brother is cooking dinner.", "My brother's cooking dinner.", "My brother cooks dinner."], "why": "Falta *is*. Es como en español: «está cocinando», no solo «cocinando»."},
+        {"type": "choice", "question": "I ___ that woman. She's my dentist.", "options": ["am knowing", "knowing", "know", "knows"], "correct": 2, "why": "*Know* no se usa con *-ing*. En español tampoco dices «la estoy conociendo» si ya la conoces: dices «la conozco»."},
+        {"type": "order", "answer": "What are you doing at the station?", "translation": "¿Qué estás haciendo en la estación?", "why": "Primero *what*, después *are you* y el verbo con *-ing*."},
+        {"type": "transform", "prompt": "Cambia *every day* por *now* y adapta el verbo.", "source": "She runs in the park every day.", "answers": ["She is running in the park now.", "Now she is running in the park.", "She is now running in the park.", "She is running now in the park."], "why": "Con *now* se usa *is* y el verbo con *-ing*. *Run* dobla la *n*: *running*."}
+      ]
+    },
+    {
+      "id": "en-g09",
+      "level": "A2",
+      "title": "El pasado: I worked, I went",
+      "can": "Puedo contar lo que hice ayer o hace unos días.",
+      "explanation": [
+        "Para contar algo terminado (ayer, la semana pasada, hace dos años) se usa el *past simple*. Casi todos los verbos añaden *-ed*: *work → worked*. Y hay una buena noticia: la forma es igual para todas las personas. *I worked* es «trabajé» y *she worked*, «trabajó», sin *-s*.",
+        "Al escribir hay pequeños cambios: si el verbo acaba en *-e*, solo se añade *-d* (*live → lived*); la *-y* después de consonante pasa a *-ied* (*study → studied*); y algunos verbos cortos doblan la última letra (*stop → stopped*).",
+        "Muchos verbos muy usados son irregulares y hay que aprenderlos: *go → went, have → had, see → saw, take → took, get → got*. Tampoco cambian con la persona: *I went, he went, they went*. Solo *be* tiene dos formas: *was* y *were*.",
+        "«Hace dos días» se dice *two days ago*: *ago* va **detrás** del tiempo, al revés que «hace». Con *yesterday* y *last* no se pone artículo ni preposición: *last week* (la semana pasada), *last night* (anoche)."
+      ],
+      "table": {"head": ["Infinitivo", "Pasado", "Español"], "rows": [["work", "I worked", "trabajé"], ["live", "I lived", "viví"], ["study", "I studied", "estudié"], ["go", "I went", "fui (a un lugar)"], ["have", "I had", "tuve"], ["be (I / he / she / it)", "I was", "estuve, fui"], ["be (you / we / they)", "we were", "estuvimos, fuimos"]]},
+      "examples": [
+        {"text": "We went to the mountains last weekend.", "translation": "Fuimos a la montaña el fin de semana pasado."},
+        {"text": "She lived in Cardiff ten years ago.", "translation": "Vivía en Cardiff hace diez años."},
+        {"text": "I was cold, but the party was fun.", "translation": "Tenía frío, pero la fiesta fue divertida."},
+        {"text": "They saw a fox in the garden yesterday.", "translation": "Ayer vieron un zorro en el jardín."}
+      ],
+      "tip": "La *-e-* de *-ed* casi nunca se oye: *worked* suena «workt» y *lived*, «livd». Solo se pronuncia «id» después de *t* o *d*: *wanted, needed*.",
+      "exercises": [
+        {"type": "gap", "text": "Last night, we ___ at home.", "answers": ["were"], "hint": "be, en pasado", "why": "Con *we, you* y *they*, el pasado de *be* es *were*."},
+        {"type": "choice", "question": "My brother ___ to Dublin two years ago.", "options": ["goes", "goed", "went"], "correct": 2, "why": "*Two years ago* pide pasado, y *go* es irregular: *went*."},
+        {"type": "gap", "text": "The bus ___ in front of the museum and we got off.", "answers": ["stopped"], "hint": "stop, en pasado", "why": "*Stop* dobla la última letra antes de *-ed*: *stopped*."},
+        {"type": "transform", "prompt": "Pon la frase en pasado. Empieza por *Yesterday*.", "source": "She studies in the kitchen.", "answers": ["Yesterday, she studied in the kitchen."], "why": "La *-y* de *study* pasa a *-ied*. En pasado no hay *-s* con *she*."},
+        {"type": "fix", "text": "I saw Marta ago three days.", "answers": ["I saw Marta three days ago.", "Three days ago, I saw Marta."], "why": "*Ago* va detrás del tiempo: *three days ago* es «hace tres días»."},
+        {"type": "order", "answer": "We had dinner with my cousins last Friday.", "also": ["Last Friday, we had dinner with my cousins.", "We had dinner last Friday with my cousins."], "translation": "El viernes pasado cenamos con mis primos.", "why": "*Had* es el pasado de *have*. *Last Friday* va sin artículo, al final o al principio."},
+        {"type": "choice", "question": "My grandparents ___ very happy at the party last Saturday.", "options": ["was", "were", "are"], "correct": 1, "why": "*My grandparents* equivale a *they*: *they were*."},
+        {"type": "transform", "prompt": "Pon la frase en pasado. Empieza por *Last night*.", "source": "He takes a taxi and gets home at one.", "answers": ["Last night, he took a taxi and got home at one."], "why": "Los dos verbos son irregulares: *take → took* y *get → got*."}
+      ]
+    },
+    {
+      "id": "en-g10",
+      "level": "A2",
+      "title": "Preguntar en pasado: Did you see it?",
+      "can": "Puedo preguntar por el pasado y decir qué no pasó.",
+      "explanation": [
+        "En el pasado, las preguntas se hacen con *did* para todas las personas: *Did you sleep well?* (¿dormiste bien?), *Where did she go?* (¿adónde fue?). Es lo mismo que *do* y *does* en presente, pero con una sola forma.",
+        "La negación es *didn't*: *I didn't sleep*. Fíjate en que *did* ya lleva el pasado, así que el otro verbo vuelve al **infinitivo**: *I saw*, pero *I didn't see* y *Did you see?* Nunca *I didn't saw*.",
+        "El verbo *be* no necesita *did*. Para preguntar, cambia de sitio con el sujeto: *Were you at home?* Para negar, añade *not*: *it wasn't cold, they weren't ready*.",
+        "Si preguntas quién hizo algo, *who* ya es el sujeto y no hace falta *did*: *Who called?* (¿quién llamó?). Compara: *Who did you call?* (¿a quién llamaste?). Aquí el sujeto es *you*."
+      ],
+      "table": {"head": ["Tipo de frase", "be", "Otros verbos"], "rows": [["Afirmación", "She was here.", "She came."], ["Negación", "She wasn't here.", "She didn't come."], ["Pregunta", "Was she here?", "Did she come?"], ["Respuesta corta: sí", "Yes, she was.", "Yes, she did."], ["Respuesta corta: no", "No, she wasn't.", "No, she didn't."]]},
+      "examples": [
+        {"text": "Did you like the concert?", "translation": "¿Te gustó el concierto?"},
+        {"text": "We didn't have an umbrella.", "translation": "No teníamos paraguas."},
+        {"text": "Were your parents angry?", "translation": "¿Estaban enfadados tus padres?"},
+        {"text": "Who told you the secret?", "translation": "¿Quién te contó el secreto?"}
+      ],
+      "tip": "«Nací» se dice con *be*: *I was born in May*. Por eso se pregunta *When were you born?*, sin *did*.",
+      "exercises": [
+        {"type": "gap", "text": "___ you sleep well last night?", "answers": ["Did"], "hint": "do, en pasado y sin negación", "why": "*Sleep* está en infinitivo y *last night* es pasado: la pregunta se hace con *did*."},
+        {"type": "choice", "question": "Sorry, I ___ your message.", "options": ["didn't saw", "didn't see", "not saw"], "correct": 1, "why": "*Didn't* ya lleva el pasado. Después va el infinitivo: *see*."},
+        {"type": "gap", "text": "Where ___ you at eight o'clock? I called you three times.", "answers": ["were"], "hint": "be, en pasado", "why": "Con *be* no se usa *did*: *Where were you?*"},
+        {"type": "transform", "prompt": "Pon la frase en negativo.", "source": "Grandma found her glasses.", "answers": ["Grandma didn't find her glasses."], "why": "*Found* vuelve al infinitivo, *find*, porque *didn't* ya indica el pasado."},
+        {"type": "fix", "text": "What time did the film started?", "answers": ["What time did the film start?"], "why": "El pasado solo se marca una vez, en *did*. El otro verbo va en infinitivo: *start*."},
+        {"type": "order", "answer": "What did you have for breakfast this morning?", "also": ["What did you have this morning for breakfast?"], "translation": "¿Qué desayunaste esta mañana?", "why": "El orden es palabra interrogativa + *did* + sujeto + infinitivo."},
+        {"type": "choice", "question": "— ___ my chocolate? — Your nephew!", "options": ["Who ate", "Who did eat", "Who did you eat"], "correct": 0, "why": "*Who* es el sujeto, la persona que se comió el chocolate, así que no se usa *did*."},
+        {"type": "transform", "prompt": "Haz la pregunta. Empieza por *Where*.", "source": "They lived in Cardiff.", "answers": ["Where did they live?"], "why": "*Lived* se reparte en *did* y *live*: *Where did they live?*"}
+      ]
+    },
+    {
+      "id": "en-g11",
+      "level": "A2",
+      "title": "Planes: I'm going to cook, I'm meeting Ana",
+      "can": "Puedo hablar de mis planes, quedar con alguien y proponer algo.",
+      "explanation": [
+        "Para un plan o una intención se usa *be going to* + infinitivo, muy parecido a «voy a»: *I'm going to cook* (voy a cocinar). No olvides *be*: se dice *she is going to call*, no *she going to call*. Para preguntar y negar, como siempre con *be*: *Are you going to come? I'm not going to wait.*",
+        "Si ya está acordado con alguien y tiene fecha, es muy normal el presente continuo: *I'm meeting Ana on Friday* (he quedado con Ana el viernes). El español usa el presente, «el viernes ceno con Ana», pero en inglés no se dice *I have dinner with Ana on Friday*, sino *I'm having dinner with Ana on Friday*.",
+        "Para proponer algo que hacéis a la vez hay dos formas, con el verbo **sin** *to*: *Let's go!* (¡vamos!) y *Shall we go?* (¿vamos?).",
+        "Para invitar se usa *Would you like to…?* (¿te gustaría…?), esta vez **con** *to*: *Would you like to come?* Para aceptar: *I'd love to!* Para decir que no con amabilidad: *I'm sorry, I can't.*"
+      ],
+      "table": {"head": ["Para…", "Forma", "Ejemplo"], "rows": [["contar un plan", "be going to + infinitivo", "I'm going to learn Greek."], ["hablar de una cita", "be + -ing + fecha", "I'm seeing Tom on Monday."], ["proponer", "Let's + infinitivo", "Let's take a taxi."], ["proponer preguntando", "Shall we + infinitivo", "Shall we take a taxi?"], ["invitar", "Would you like to + infinitivo", "Would you like to dance?"]]},
+      "examples": [
+        {"text": "We're going to paint the kitchen yellow.", "translation": "Vamos a pintar la cocina de amarillo."},
+        {"text": "What are you doing on Saturday?", "translation": "¿Qué haces el sábado?"},
+        {"text": "Shall we have a coffee?", "translation": "¿Tomamos un café?"},
+        {"text": "Would you like to come with us?", "translation": "¿Te gustaría venir con nosotros?"}
+      ],
+      "tip": "*Would you like…?* sirve para invitar y *Do you like…?*, para preguntar por gustos: *Would you like to dance?* (¿quieres bailar?), *Do you like dancing?* (¿te gusta bailar?).",
+      "exercises": [
+        {"type": "gap", "text": "We're ___ to paint the bathroom tomorrow.", "answers": ["going"], "hint": "go, con -ing", "why": "El plan se dice con *be going to* + infinitivo: *we're going to paint*."},
+        {"type": "choice", "question": "It's Omar's birthday! Let's ___ a cake.", "options": ["to make", "making", "make"], "correct": 2, "why": "Después de *let's* va el infinitivo sin *to*: *let's make*."},
+        {"type": "gap", "text": "I'm ___ my cousin at the station at six this evening.", "answers": ["meeting"], "hint": "meet, con -ing", "why": "Es una cita con hora: presente continuo, *I'm meeting*."},
+        {"type": "transform", "prompt": "Di que es un plan: usa *be going to*.", "source": "I call my aunt.", "answers": ["I'm going to call my aunt."], "why": "*Be* se adapta a la persona, *I'm*, y *call* queda en infinitivo."},
+        {"type": "fix", "text": "Would you like go to the cinema on Saturday?", "answers": ["Would you like to go to the cinema on Saturday?"], "why": "Con *would you like* hace falta *to* antes del verbo: *would you like to go*."},
+        {"type": "order", "answer": "Are they going to come by train?", "translation": "¿Van a venir en tren?", "why": "En la pregunta, *are* va delante del sujeto: *Are they going to…?*"},
+        {"type": "choice", "question": "— It's very hot in here. — ___ open the window?", "options": ["Shall we", "Let's", "Would you like"], "correct": 0, "why": "Es una propuesta en forma de pregunta: *Shall we…?* *Let's* no hace preguntas y a *would you like* le falta *to*."},
+        {"type": "transform", "prompt": "Propón lo mismo con *Shall we…?*", "source": "Let's have lunch outside.", "answers": ["Shall we have lunch outside?"], "why": "Tanto *let's* como *shall we* llevan el infinitivo sin *to*: *have*."}
+      ]
+    },
+    {
+      "id": "en-g12",
+      "level": "A2",
+      "title": "How much? How many? Cantidades",
+      "can": "Puedo hablar de cantidades y preguntar cuánto hay o cuánto cuesta.",
+      "explanation": [
+        "El español dice «mucho» y «muchos»; el inglés usa dos palabras distintas. *Many* va con lo que se puede contar, en plural: *many eggs*. *Much* va con lo que no se cuenta: *much milk*. Para preguntar: *How many eggs? How much milk?*",
+        "En frases afirmativas, lo más natural es *a lot of*, que vale para todo: *a lot of eggs, a lot of milk*. *Much* se usa sobre todo en preguntas y negaciones: *There isn't much milk.*",
+        "Para cantidades pequeñas: *a few* con lo que se cuenta (*a few eggs*, unos pocos huevos) y *a little* con lo que no se cuenta (*a little milk*, un poco de leche).",
+        "«Demasiado» es *too much* o *too many*, con la misma regla: *too much salt, too many people*. «Suficiente» es *enough*, siempre delante del nombre: *enough chairs, enough time*."
+      ],
+      "table": {"head": ["Español", "Se puede contar", "No se puede contar"], "rows": [["¿cuánto?, ¿cuántos?", "How many eggs?", "How much milk?"], ["mucho, muchos", "a lot of eggs", "a lot of milk"], ["no mucho, no muchos", "not many eggs", "not much milk"], ["un poco de, unos pocos", "a few eggs", "a little milk"], ["demasiado, demasiados", "too many eggs", "too much milk"], ["suficiente, suficientes", "enough eggs", "enough milk"]]},
+      "examples": [
+        {"text": "How much are these shoes?", "translation": "¿Cuánto cuestan estos zapatos?"},
+        {"text": "We have a lot of time.", "translation": "Tenemos mucho tiempo."},
+        {"text": "There are too many cars in this street.", "translation": "Hay demasiados coches en esta calle."},
+        {"text": "I only have a little money.", "translation": "Solo tengo un poco de dinero."}
+      ],
+      "tip": "En inglés, *money* no se cuenta: *How much money do you have?* Lo que se cuenta son las monedas y las libras: *How many pounds?*",
+      "exercises": [
+        {"type": "gap", "text": "How ___ sugar do you take in your tea?", "answers": ["much"], "why": "*Sugar* no se cuenta: *how much sugar*."},
+        {"type": "choice", "question": "There are ___ people in this lift. Let's wait.", "options": ["too much", "enough of", "too many"], "correct": 2, "why": "*People* es plural y se cuenta: *too many people*."},
+        {"type": "gap", "text": "I can't buy the lamp. I don't have ___ money.", "answers": ["enough"], "hint": "suficiente", "why": "*Enough* va delante del nombre: *enough money*."},
+        {"type": "transform", "prompt": "Haz la pregunta. Empieza por *How many*.", "source": "She has three brothers.", "answers": ["How many brothers does she have?", "How many brothers has she got?"], "why": "*How many* va seguido del nombre en plural. Después, *does* + sujeto + infinitivo."},
+        {"type": "fix", "text": "There is a few soup in the pan.", "answers": ["There is a little soup in the pan.", "There is some soup in the pan.", "There is a bit of soup in the pan."], "why": "*Soup* no se cuenta: se dice *a little soup*. *A few* necesita un plural."},
+        {"type": "order", "answer": "We don't have enough chairs for everybody.", "translation": "No tenemos sillas suficientes para todo el mundo.", "why": "En español «suficientes» puede ir detrás, pero *enough* va delante del nombre: *enough chairs*."},
+        {"type": "choice", "question": "Wait for me! I only need ___ minutes.", "options": ["a few", "a little", "much"], "correct": 0, "why": "Los minutos se cuentan: *a few minutes*."},
+        {"type": "transform", "prompt": "Pon la frase en negativo y usa *much* o *many*.", "source": "There's a lot of snow in the garden.", "answers": ["There isn't much snow in the garden."], "why": "*Snow* no se cuenta, así que en la negación va *much*."}
+      ]
+    },
+    {
+      "id": "en-g13",
+      "level": "A2",
+      "title": "Comparar: bigger, more expensive, the best",
+      "can": "Puedo comparar lugares, personas y cosas, y decir cuál destaca.",
+      "explanation": [
+        "En español, «más» sirve para todo. En inglés depende de lo largo que sea el adjetivo. Los cortos añaden *-er*: *cheap → cheaper* (más barato). Los largos llevan *more* delante: *more expensive* (más caro). Nunca van las dos cosas a la vez. «Que» se dice *than*: *cheaper than the bus*.",
+        "Al añadir *-er*, a veces cambia la ortografía. Si la palabra acaba en una sola vocal y una sola consonante, esta se suele doblar: *big → bigger, hot → hotter*. La *-y* pasa a *-i*: *easy → easier, happy → happier*. Casi todos los demás adjetivos de dos sílabas llevan *more*: *more boring, more famous*. *Quiet* es una excepción: *quieter*.",
+        "Para decir «el más…», los cortos llevan *the* y *-est*, y los largos, *the most*: *the cheapest, the most expensive*. Después, con un lugar, el español dice «de» y el inglés dice *in*: *the highest mountain in the world* (la montaña más alta del mundo).",
+        "«Tan… como» es *as… as*: *My bike is as old as my car*. En negativo es muy frecuente, a menudo donde en español decimos «menos… que»: *The lake isn't as cold as the sea* (el lago está menos frío que el mar)."
+      ],
+      "table": {"head": ["Adjetivo", "Más…", "El más…"], "rows": [["cheap", "cheaper", "the cheapest"], ["nice", "nicer", "the nicest"], ["big", "bigger", "the biggest"], ["easy", "easier", "the easiest"], ["beautiful", "more beautiful", "the most beautiful"], ["good", "better", "the best"], ["bad", "worse", "the worst"], ["far", "further", "the furthest"]]},
+      "examples": [
+        {"text": "The park is quieter than the beach.", "translation": "El parque es más tranquilo que la playa."},
+        {"text": "This is the most interesting street in the city.", "translation": "Esta es la calle más interesante de la ciudad."},
+        {"text": "Your dog is as big as my sofa!", "translation": "¡Tu perro es tan grande como mi sofá!"},
+        {"text": "My brother is a bad singer, but I'm worse.", "translation": "Mi hermano canta mal, pero yo canto peor."}
+      ],
+      "tip": "Para decir «mucho más» se usa *much* con el comparativo: *much bigger, much more expensive*. *Very* no vale aquí: se dice *very big*, pero *much bigger*.",
+      "exercises": [
+        {"type": "gap", "text": "This hill is ___ than the church.", "answers": ["higher"], "hint": "high, en comparativo", "why": "*High* es corto: se añade *-er*. *Than* significa «que»."},
+        {"type": "choice", "question": "Your garden is ___ than my kitchen.", "options": ["more big", "the biggest", "biger", "bigger"], "correct": 3, "why": "*Big* es corto y acaba en una sola vocal y una sola consonante: se dobla la *g* y se añade *-er*."},
+        {"type": "fix", "text": "This is the most old bridge in the city.", "answers": ["This is the oldest bridge in the city."], "why": "*Old* es corto: el superlativo es *the oldest*, sin *most*."},
+        {"type": "gap", "text": "Skiing is ___ expensive than running.", "answers": ["more"], "hint": "más", "why": "*Expensive* es largo y no admite *-er*: lleva *more* delante."},
+        {"type": "order", "answer": "The river isn't as cold as the lake.", "translation": "El río no está tan frío como el lago.", "why": "«Tan… como» es *as… as*, con el adjetivo en medio."},
+        {"type": "choice", "question": "It's the longest river ___ the world.", "options": ["in", "of", "than"], "correct": 0, "why": "Después del superlativo, con un lugar, se usa *in* donde el español dice «de»."},
+        {"type": "transform", "prompt": "Di lo mismo con *expensive*. Empieza por *The bus*.", "source": "The train is cheaper than the bus.", "answers": ["The bus is more expensive than the train."], "why": "Si el tren es más barato, el autobús es más caro: *more expensive than*."},
+        {"type": "gap", "text": "I'm a bad cook, but my cousin is ___ than me.", "answers": ["worse"], "hint": "el comparativo de bad", "why": "*Bad* es irregular: *bad, worse, the worst*. Es como «malo, peor»."}
+      ]
+    },
+    {
+      "id": "en-g14",
+      "level": "A2",
+      "title": "Consejos y normas: should, must, have to",
+      "can": "Puedo dar consejos y decir qué es obligatorio, qué está prohibido y qué no hace falta.",
+      "explanation": [
+        "*Should* sirve para dar consejos, como «deberías»: *You should rest* (deberías descansar). *Must* y *have to* expresan obligación, como «debes» y «tienes que». Muchas veces valen los dos, aunque *have to* es más frecuente al hablar.",
+        "*Should* y *must* funcionan como *can*: son iguales para todas las personas, sin *-s*, y el verbo va detrás sin *to*: *she should go, he must pay*. Su negativo es *shouldn't* y *mustn't*. Para preguntar, *should* va delante: *Should I call?*",
+        "*Have to* funciona como un verbo normal: cambia con *he, she, it* (*she has to work*) y necesita *do* para preguntar y negar: *Do I have to pay? He doesn't have to come.*",
+        "Cuidado con los negativos, porque no significan lo mismo. *You mustn't open it* es una prohibición: no debes abrirlo. *You don't have to open it* quiere decir que no hace falta: puedes abrirlo o no."
+      ],
+      "table": {"head": ["Forma", "Para qué sirve", "Ejemplo"], "rows": [["should", "consejo: deberías", "You should sleep more."], ["shouldn't", "consejo: no deberías", "You shouldn't run."], ["must", "obligación: debes", "You must sign here."], ["have to", "obligación: tienes que", "You have to pay today."], ["mustn't", "prohibición: no debes", "You mustn't park here."], ["don't have to", "no hace falta", "You don't have to wait."]]},
+      "examples": [
+        {"text": "You should drink more water.", "translation": "Deberías beber más agua."},
+        {"text": "My sister has to work on Saturday.", "translation": "Mi hermana tiene que trabajar el sábado."},
+        {"text": "You mustn't use your phone here.", "translation": "Aquí no se puede usar el móvil."},
+        {"text": "We don't have to wear a tie.", "translation": "No hace falta que llevemos corbata."}
+      ],
+      "tip": "Para hablar del pasado se usa *had to*: *I had to wait for an hour* (tuve que esperar una hora). *Must* no tiene un pasado propio con este significado.",
+      "exercises": [
+        {"type": "choice", "question": "You ___ get up early tomorrow, but you can if you want.", "options": ["mustn't", "don't have to", "has to"], "correct": 1, "why": "Si puede elegir, no hay prohibición: simplemente no hace falta, *don't have to*."},
+        {"type": "gap", "text": "My sister ___ wear a uniform at work.", "answers": ["has to"], "hint": "have to, en presente", "why": "Con *she*, *have to* pasa a *has to*."},
+        {"type": "fix", "text": "You must to sign here.", "answers": ["You must sign here.", "You have to sign here."], "why": "Después de *must*, el verbo va sin *to*, igual que con *can*. *You have to sign* también es correcto."},
+        {"type": "gap", "text": "You look tired. You ___ go to bed early tonight.", "answers": ["should"], "hint": "deberías, en una palabra", "why": "Es un consejo, no una obligación: *should* y el verbo sin *to*."},
+        {"type": "order", "answer": "Do I have to bring a photo?", "translation": "¿Tengo que traer una foto?", "why": "*Have to* necesita *do* para preguntar, como cualquier verbo normal."},
+        {"type": "choice", "question": "The floor is wet. You ___ run here!", "options": ["don't have to", "should", "mustn't"], "correct": 2, "why": "Es una prohibición: *mustn't*. *Don't have to* solo diría que no hace falta correr."},
+        {"type": "transform", "prompt": "Pon la frase en negativo.", "source": "He has to pay today.", "answers": ["He doesn't have to pay today."], "why": "Se niega con *doesn't*, y *has* vuelve a ser *have*. Significa que no hace falta que pague hoy."},
+        {"type": "transform", "prompt": "Da el mismo consejo con *should*. Empieza por *You*.", "source": "Don't work so late.", "answers": ["You shouldn't work so late."], "why": "El consejo negativo es *shouldn't* y el verbo sin *to*: «no deberías trabajar hasta tan tarde»."}
+      ]
+    },
+    {
+      "id": "en-g15",
+      "level": "A2",
+      "title": "¿Alguna vez has…? El present perfect",
+      "can": "Puedo hablar de lo que he hecho en la vida y de lo que acabo de hacer.",
+      "explanation": [
+        "Se forma como en español: *have* (haber) y el participio. *I have finished* es «he terminado». Con *he, she, it* se usa *has*: *she has finished*. Al hablar se acorta: *I've finished, she's finished*. Para preguntar, *have* va delante: *Have you finished?*",
+        "El participio de los verbos regulares acaba en *-ed*, igual que el pasado. Los irregulares hay que aprenderlos: *see → seen, go → gone, write → written*.",
+        "Se usa mucho con *ever* (alguna vez, en preguntas), *never* (nunca), *just* (hace un momento) y *already* (ya), que van delante del participio. *Yet* va al final: en preguntas es «ya» y en negativo, «todavía no». *Have you eaten yet? I haven't eaten yet.*",
+        "Si dices cuándo pasó, en un tiempo terminado, hay que usar el pasado simple: *I've seen that film*, pero *I saw that film yesterday* (ayer vi esa película). Cuidado, porque en español a veces decimos «he llegado hace dos horas», y en inglés solo vale *I arrived two hours ago*. Con *yesterday, last week, in 2010* o *two days ago* nunca va *have*."
+      ],
+      "table": {"head": ["Infinitivo", "Pasado", "Participio"], "rows": [["be", "was / were", "been"], ["do", "did", "done"], ["eat", "ate", "eaten"], ["go", "went", "gone"], ["have", "had", "had"], ["make", "made", "made"], ["see", "saw", "seen"], ["write", "wrote", "written"]]},
+      "examples": [
+        {"text": "Have you ever slept in a tent?", "translation": "¿Has dormido alguna vez en una tienda de campaña?"},
+        {"text": "I've never been to Ireland.", "translation": "Nunca he estado en Irlanda."},
+        {"text": "She has just started a course.", "translation": "Acaba de empezar un curso."},
+        {"text": "We met Omar last year.", "translation": "Conocimos a Omar el año pasado."}
+      ],
+      "tip": "*He's gone to Rome* significa que se ha ido a Roma y sigue allí. *He's been to Rome* significa que ha estado allí y ya ha vuelto. Por eso se pregunta *Have you ever been to…?*",
+      "exercises": [
+        {"type": "gap", "text": "Have you ever ___ snails?", "answers": ["eaten"], "hint": "eat, en participio", "why": "*Eat* es irregular: *eat, ate, eaten*. Con *have* va el participio."},
+        {"type": "choice", "question": "I ___ my keys yesterday.", "options": ["have lost", "have lose", "lost"], "correct": 2, "why": "*Yesterday* es un tiempo terminado: pide el pasado simple, *lost*."},
+        {"type": "gap", "text": "She ___ never seen the sea.", "answers": ["has"], "hint": "have, en presente", "why": "Con *she* se usa *has* y el participio *seen*."},
+        {"type": "fix", "text": "I have seen that film last week.", "answers": ["I saw that film last week.", "I have seen that film."], "why": "*Last week* es un tiempo terminado y no va con *have seen*. Se dice *I saw*, o se quita *last week*."},
+        {"type": "choice", "question": "Mia isn't here. She has ___ left.", "options": ["just", "yet", "ever"], "correct": 0, "why": "*Just* indica que algo ha pasado hace un momento: «se acaba de ir». *Yet* iría al final."},
+        {"type": "order", "answer": "We haven't finished the course yet.", "also": ["We haven't yet finished the course."], "translation": "Todavía no hemos terminado el curso.", "why": "*Yet* va normalmente al final de la frase negativa."},
+        {"type": "transform", "prompt": "Añade *already* a la frase.", "source": "I have done my homework.", "answers": ["I have already done my homework.", "I have done my homework already."], "why": "*Already* va entre *have* y el participio. También puede ir al final."},
+        {"type": "transform", "prompt": "Pregunta si ha pasado alguna vez. Usa *ever*.", "source": "You have been to Scotland.", "answers": ["Have you ever been to Scotland?"], "why": "*Have* pasa delante de *you*, y *ever* va justo antes del participio."}
+      ]
+    },
+    {
+      "id": "en-g16",
+      "level": "A2",
+      "title": "El futuro con will y las condiciones con if",
+      "can": "Puedo hacer predicciones y promesas, y decir qué pasará si se cumple una condición.",
+      "explanation": [
+        "*Will* y el verbo sin *to* equivalen a «hablaré, hablarás…», pero es más fácil: la forma es igual para todas las personas. *I will call, she will call*. Al hablar se acorta: *I'll call, she'll call*. El negativo es *won't*: *It won't rain*. Para preguntar, *will* va delante: *Will you come?*",
+        "Sirve para predicciones (*You'll love this film*), para promesas (*I won't forget*) y para lo que decides en ese mismo momento. Si suena el teléfono, en español dices «ya lo cojo»; en inglés, *I'll answer it*, no *I answer it*.",
+        "Para un plan que ya tenías, se usa *going to*: *I'm going to paint the kitchen; I bought the paint yesterday*. *Will* suena a que se te acaba de ocurrir.",
+        "Con *if* pasa como con «si»: detrás va el presente, y *will* va en la otra parte. *If it rains, we'll stay at home* (si llueve, nos quedaremos en casa). Con *when* también va el presente, donde el español dice «cuando llegue»: *When I arrive, I'll call you*."
+      ],
+      "table": {"head": ["Para qué sirve", "Inglés", "Español"], "rows": [["predicción", "It'll be cold tomorrow.", "Mañana hará frío."], ["promesa", "I won't tell anyone.", "No se lo diré a nadie."], ["decisión de ahora", "I'll open the window.", "Abro la ventana."], ["condición", "If you call, I'll come.", "Si llamas, vendré."], ["después de when", "When you call, I'll come.", "Cuando llames, vendré."]]},
+      "examples": [
+        {"text": "One day, robots will clean our homes.", "translation": "Un día, los robots limpiarán nuestras casas."},
+        {"text": "Don't worry, I won't be late.", "translation": "No te preocupes, no llegaré tarde."},
+        {"text": "If you're hungry, I'll make a sandwich.", "translation": "Si tienes hambre, haré un sándwich."},
+        {"text": "Will you be at home tonight?", "translation": "¿Estarás en casa esta noche?"}
+      ],
+      "tip": "Puedes cambiar el orden de las dos partes. Si *if* o *when* va en medio, no se pone coma: *I'll call you when I arrive*.",
+      "exercises": [
+        {"type": "choice", "question": "If it ___ tomorrow, we'll stay at home.", "options": ["will rain", "rains", "rained"], "correct": 1, "why": "Después de *if* va el presente, como en «si llueve». *Will* va en la otra parte."},
+        {"type": "gap", "text": "It's a secret. I promise I ___ tell anyone.", "answers": ["won't"], "hint": "will, en negativo", "why": "El negativo de *will* es *won't*. Aquí es una promesa."},
+        {"type": "gap", "text": "When she ___ home, she'll read your message.", "answers": ["gets"], "hint": "get, en presente", "why": "Después de *when* va el presente, aunque hablemos del futuro. Con *she* lleva *-s*."},
+        {"type": "fix", "text": "When I will arrive, I'll call you.", "answers": ["When I arrive, I'll call you."], "why": "Donde el español dice «cuando llegue», el inglés usa el presente: *when I arrive*."},
+        {"type": "choice", "question": "That box looks heavy. Wait, ___ you!", "options": ["I help", "I helping", "I'll help"], "correct": 2, "why": "Lo decides en ese momento: *I'll help you*, donde en español basta con «te ayudo»."},
+        {"type": "order", "answer": "The battery won't last all day.", "translation": "La batería no durará todo el día.", "why": "*Won't* va delante del verbo, que no cambia: *won't last*."},
+        {"type": "transform", "prompt": "Pon la frase en futuro con *will*. Empieza por *Tomorrow*.", "source": "The house is quiet.", "answers": ["Tomorrow the house will be quiet."], "why": "Después de *will* va el infinitivo sin *to*: *is* pasa a *be*."},
+        {"type": "transform", "prompt": "Convierte la frase en una pregunta.", "source": "They will like the new flat.", "answers": ["Will they like the new flat?"], "why": "Para preguntar, *will* pasa delante de *they*. No hace falta *do*."}
+      ]
+    }
+  ]
+}

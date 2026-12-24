@@ -1,0 +1,693 @@
+{
+  "audios": [
+    {
+      "id": "en-l01",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "At the front door",
+      "situation": "Dos personas están en la calle, delante de su edificio. La puerta no se abre.",
+      "can": "Puedo entender a dos personas que se presentan.",
+      "lines": [
+        {"speaker": "A", "text": "Hello! Are you OK?"},
+        {"speaker": "B", "text": "Yes, I'm fine, thanks. And you?"},
+        {"speaker": "A", "text": "I'm fine, but the door isn't!"},
+        {"speaker": "B", "text": "Are you new here?"},
+        {"speaker": "A", "text": "Yes, I am. I'm Hana. I'm in flat ten."},
+        {"speaker": "B", "text": "I'm Leo. Nice to meet you, Hana!"},
+        {"speaker": "A", "text": "Nice to meet you too. Are you cold?"},
+        {"speaker": "B", "text": "No, I'm not cold. I'm hungry!"},
+        {"speaker": "A", "text": "I'm hungry too. And this is a pizza!"},
+        {"speaker": "B", "text": "A pizza? Is it hot?"},
+        {"speaker": "A", "text": "Yes, it is. It's hot and it's very big."},
+        {"speaker": "B", "text": "Hana, you are a fantastic neighbour!"}
+      ],
+      "glossary": [
+        {"word": "the door", "translation": "la puerta"},
+        {"word": "I'm fine", "translation": "estoy bien"},
+        {"word": "the flat", "translation": "el piso"},
+        {"word": "Nice to meet you", "translation": "Mucho gusto"},
+        {"word": "too", "translation": "también"},
+        {"word": "this is", "translation": "esto es"},
+        {"word": "the neighbour", "translation": "el vecino, la vecina"},
+        {"word": "hot", "translation": "caliente"},
+        {"word": "big", "translation": "grande"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿En qué piso vive Hana?", "options": ["En el dos", "En el doce", "En el diez"], "correct": 2, "why": "Hana dice: *I'm in flat ten.*"},
+        {"type": "choice", "question": "¿Qué sabemos de Hana?", "options": ["Es nueva en el edificio", "Es amiga de Leo desde hace años", "Tiene mucho frío"], "correct": 0, "why": "Leo pregunta *Are you new here?* y ella contesta *Yes, I am*."},
+        {"type": "choice", "question": "¿Qué le pasa a Leo?", "options": ["Tiene frío", "Tiene hambre", "Tiene miedo"], "correct": 1, "why": "Lo dice así: *I'm not cold. I'm hungry!*"},
+        {"type": "choice", "question": "¿Cómo es la pizza?", "options": ["Está fría y es grande", "Está caliente y es pequeña", "Está caliente y es grande"], "correct": 2, "why": "*It's hot and it's very big.*"}
+      ],
+      "dictation": [
+        "I'm fine, but the door isn't!",
+        "I'm in flat ten.",
+        "No, I'm not cold."
+      ]
+    },
+    {
+      "id": "en-l02",
+      "level": "A1",
+      "topic": "family",
+      "title": "Dad is behind the tree",
+      "situation": "Dos personas miran una foto de familia en papel.",
+      "can": "Puedo entender quién es quién en una foto de familia.",
+      "lines": [
+        {"speaker": "A", "text": "Is this your family?"},
+        {"speaker": "B", "text": "Yes, it is! This is my grandmother. She's eighty."},
+        {"speaker": "A", "text": "She has a big guitar!"},
+        {"speaker": "B", "text": "Yes, but it's my sister's guitar."},
+        {"speaker": "A", "text": "And the man with the hat? Is he your dad?"},
+        {"speaker": "B", "text": "No, he's my mum's cousin. My dad is behind the tree."},
+        {"speaker": "A", "text": "Behind the tree?"},
+        {"speaker": "B", "text": "Yes. He's very shy. Look, this is his shoe!"},
+        {"speaker": "A", "text": "Have you got a photo of his face?"},
+        {"speaker": "B", "text": "Yes, I have. It's here, on my phone."},
+        {"speaker": "A", "text": "Oh! He has a very nice smile!"},
+        {"speaker": "B", "text": "No, that's my uncle. My dad is behind the door!"}
+      ],
+      "glossary": [
+        {"word": "the hat", "translation": "el sombrero"},
+        {"word": "the cousin", "translation": "el primo, la prima"},
+        {"word": "behind the tree", "translation": "detrás del árbol"},
+        {"word": "shy", "translation": "tímido, tímida"},
+        {"word": "Look", "translation": "Mira"},
+        {"word": "the shoe", "translation": "el zapato"},
+        {"word": "the face", "translation": "la cara"},
+        {"word": "the smile", "translation": "la sonrisa"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿De quién es la guitarra?", "options": ["De la hermana de B", "De la abuela de B", "Del padre de B"], "correct": 0, "why": "La tiene la abuela, pero B explica: *it's my sister's guitar*."},
+        {"type": "choice", "question": "¿Quién es el hombre del sombrero?", "options": ["El padre de B", "El tío de B", "Un primo de la madre de B"], "correct": 2, "why": "B dice: *he's my mum's cousin*."},
+        {"type": "choice", "question": "¿Qué se ve del padre en la primera foto?", "options": ["La cara", "Un zapato", "El sombrero"], "correct": 1, "why": "Está detrás del árbol: *this is his shoe!*"},
+        {"type": "choice", "question": "¿Qué pasa en la segunda foto?", "options": ["El padre está escondido otra vez", "El padre sonríe", "La abuela está detrás de la puerta"], "correct": 0, "why": "Quien sonríe es el tío. *My dad is behind the door!*"}
+      ],
+      "dictation": [
+        "She has a big guitar!",
+        "My dad is behind the tree.",
+        "He has a very nice smile!"
+      ]
+    },
+    {
+      "id": "en-l03",
+      "level": "A1",
+      "topic": "food",
+      "title": "A table for two",
+      "situation": "Una persona entra en una cafetería a desayunar.",
+      "can": "Puedo entender qué pide alguien en una cafetería.",
+      "lines": [
+        {"speaker": "A", "text": "Good morning! I'd like a table for two, please."},
+        {"speaker": "B", "text": "Of course. This table is free."},
+        {"speaker": "A", "text": "Thank you. I'd like an omelette and some orange juice."},
+        {"speaker": "B", "text": "Very good. And for your friend?"},
+        {"speaker": "A", "text": "Some water for Oscar, please. Have you got any sausages?"},
+        {"speaker": "B", "text": "Yes, we have. Big sausages or small sausages?"},
+        {"speaker": "A", "text": "One small sausage, please. He's on a diet."},
+        {"speaker": "B", "text": "Is Oscar in the street?"},
+        {"speaker": "A", "text": "No, he's here, under the table."},
+        {"speaker": "B", "text": "Under the table? Oh! Hello, Oscar!"},
+        {"speaker": "A", "text": "He's very hungry today."},
+        {"speaker": "B", "text": "What a beautiful dog! The sausage is free!"}
+      ],
+      "glossary": [
+        {"word": "Of course", "translation": "Por supuesto"},
+        {"word": "free", "translation": "libre; también, gratis"},
+        {"word": "the omelette", "translation": "la tortilla francesa"},
+        {"word": "the sausage", "translation": "la salchicha"},
+        {"word": "on a diet", "translation": "a dieta"},
+        {"word": "the street", "translation": "la calle"},
+        {"word": "What a beautiful dog!", "translation": "¡Qué perro tan bonito!"},
+        {"word": "under the table", "translation": "debajo de la mesa"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué bebe la persona que pide?", "options": ["Zumo de naranja", "Agua", "Café"], "correct": 0, "why": "Para sí pide *some orange juice*. El agua es para Oscar."},
+        {"type": "choice", "question": "¿Qué salchicha pide para Oscar?", "options": ["Una grande", "Dos pequeñas", "Una pequeña"], "correct": 2, "why": "*One small sausage, please.*"},
+        {"type": "choice", "question": "¿Por qué pide solo eso?", "options": ["Porque Oscar no tiene hambre", "Porque Oscar está a dieta", "Porque es muy cara"], "correct": 1, "why": "Lo explica así: *He's on a diet.* Hambre sí tiene."},
+        {"type": "choice", "question": "¿Dónde está Oscar?", "options": ["Debajo de la mesa", "En la calle", "En otra mesa"], "correct": 0, "why": "*He's here, under the table.* ¡Es un perro!"}
+      ],
+      "dictation": [
+        "This table is free.",
+        "Have you got any sausages?",
+        "He's very hungry today."
+      ]
+    },
+    {
+      "id": "en-l04",
+      "level": "A1",
+      "topic": "work",
+      "title": "Black and white",
+      "situation": "Una persona intenta adivinar en qué trabaja su amigo Ivan.",
+      "can": "Puedo entender a alguien que habla de su trabajo y de sus horarios.",
+      "lines": [
+        {"speaker": "A", "text": "Hi, Ivan! Are you tired?"},
+        {"speaker": "B", "text": "Yes, a bit. I start work at six in the morning."},
+        {"speaker": "A", "text": "At six! Are you a baker?"},
+        {"speaker": "B", "text": "No, I'm not. I work with thirty noisy friends."},
+        {"speaker": "A", "text": "Are you a teacher?"},
+        {"speaker": "B", "text": "No! My friends eat fish for breakfast."},
+        {"speaker": "A", "text": "Fish for breakfast?"},
+        {"speaker": "B", "text": "Yes, every day. And they always wear black and white."},
+        {"speaker": "A", "text": "Black and white? Are they waiters?"},
+        {"speaker": "B", "text": "No, they're penguins! I work at the zoo."},
+        {"speaker": "A", "text": "Penguins! Now I understand the smell!"},
+        {"speaker": "B", "text": "Sorry! I usually have a shower at home."}
+      ],
+      "glossary": [
+        {"word": "a bit", "translation": "un poco"},
+        {"word": "the baker", "translation": "el panadero, la panadera"},
+        {"word": "noisy", "translation": "ruidoso, ruidosa"},
+        {"word": "to wear", "translation": "llevar puesto"},
+        {"word": "the waiter", "translation": "el camarero"},
+        {"word": "the penguin", "translation": "el pingüino"},
+        {"word": "the smell", "translation": "el olor"},
+        {"word": "to have a shower", "translation": "ducharse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuándo empieza a trabajar Ivan?", "options": ["A las seis de la tarde", "A las diez de la mañana", "A las seis de la mañana"], "correct": 2, "why": "Dice: *I start work at six in the morning.*"},
+        {"type": "choice", "question": "¿Qué desayunan sus «amigos»?", "options": ["Pan", "Pescado", "Nada"], "correct": 1, "why": "*My friends eat fish for breakfast.*"},
+        {"type": "choice", "question": "¿Dónde trabaja Ivan?", "options": ["En un zoo", "En un colegio", "En un restaurante"], "correct": 0, "why": "Al final lo cuenta: *I work at the zoo.*"},
+        {"type": "choice", "question": "¿Dónde se ducha Ivan normalmente?", "options": ["En el trabajo", "En la piscina", "En casa"], "correct": 2, "why": "*I usually have a shower at home.* Por eso todavía huele a pescado."}
+      ],
+      "dictation": [
+        "I start work at six in the morning.",
+        "My friends eat fish for breakfast.",
+        "I usually have a shower at home."
+      ]
+    },
+    {
+      "id": "en-l05",
+      "level": "A1",
+      "topic": "culture",
+      "title": "Five minutes before the play",
+      "situation": "Una persona hace una encuesta en la puerta de un teatro.",
+      "can": "Puedo entender preguntas sencillas sobre gustos y costumbres.",
+      "lines": [
+        {"speaker": "A", "text": "Hello! Do you have a minute? I have some questions about the theatre."},
+        {"speaker": "B", "text": "Yes, of course. The play starts at eight."},
+        {"speaker": "A", "text": "Great! Do you come here often?"},
+        {"speaker": "B", "text": "Yes, I do. I come every Friday."},
+        {"speaker": "A", "text": "Wonderful! So you love the theatre."},
+        {"speaker": "B", "text": "No, I don't. I like watching films at home."},
+        {"speaker": "A", "text": "Oh! And do you like this play?"},
+        {"speaker": "B", "text": "Not really. It's three hours long and I don't understand it."},
+        {"speaker": "A", "text": "Then why do you come?"},
+        {"speaker": "B", "text": "Because my husband is in it. He's very happy when he sees me."},
+        {"speaker": "A", "text": "How nice! Who is he? The king?"},
+        {"speaker": "B", "text": "No, the king talks a lot. My husband is the tree!"}
+      ],
+      "glossary": [
+        {"word": "the play", "translation": "la obra de teatro"},
+        {"word": "of course", "translation": "claro, por supuesto"},
+        {"word": "often", "translation": "a menudo"},
+        {"word": "not really", "translation": "la verdad es que no"},
+        {"word": "to understand", "translation": "entender"},
+        {"word": "the husband", "translation": "el marido"},
+        {"word": "the king", "translation": "el rey"},
+        {"word": "a lot", "translation": "mucho"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuándo va B al teatro?", "options": ["Todos los viernes", "Una vez al mes", "Todos los días"], "correct": 0, "why": "B dice: *I come every Friday.*"},
+        {"type": "choice", "question": "¿Qué prefiere hacer B?", "options": ["Leer en la cama", "Ir a conciertos", "Ver películas en casa"], "correct": 2, "why": "No le gusta el teatro: *I like watching films at home.*"},
+        {"type": "choice", "question": "¿Qué opina B de la obra?", "options": ["Que es corta y divertida", "Que es larga y no se entiende", "Que es triste, pero bonita"], "correct": 1, "why": "Dura tres horas y B dice: *I don't understand it.*"},
+        {"type": "choice", "question": "¿Qué papel hace el marido de B?", "options": ["El de árbol", "El de rey", "No actúa: vende las entradas"], "correct": 0, "why": "El rey es otro actor: *My husband is the tree!*"}
+      ],
+      "dictation": [
+        "I come every Friday.",
+        "I like watching films at home.",
+        "Then why do you come?"
+      ]
+    },
+    {
+      "id": "en-l06",
+      "level": "A1",
+      "topic": "home",
+      "title": "Where is the cat?",
+      "situation": "A va a dar de comer al gato de B y llama por teléfono desde el piso.",
+      "can": "Puedo entender dónde están las cosas en una casa.",
+      "lines": [
+        {"speaker": "A", "text": "Hi! I'm in your flat. The door is open, but I don't see the cat."},
+        {"speaker": "B", "text": "The door is open? That's strange. Is he under the bed?"},
+        {"speaker": "A", "text": "No. There are some shoes and a sandwich under the bed."},
+        {"speaker": "B", "text": "A sandwich? I never eat in my bedroom! Is he behind the sofa?"},
+        {"speaker": "A", "text": "No, he isn't. This red sofa is lovely!"},
+        {"speaker": "B", "text": "Red? My sofa is green! My flat is number six, opposite the lift."},
+        {"speaker": "A", "text": "Oh no! This is number nine!"},
+        {"speaker": "B", "text": "Are there any people in the flat?"},
+        {"speaker": "A", "text": "No, there aren't. But there's a very big dog between me and the door."},
+        {"speaker": "B", "text": "Oh dear! Is he angry?"},
+        {"speaker": "A", "text": "No, but he looks hungry."},
+        {"speaker": "B", "text": "Then the sandwich is for him!"}
+      ],
+      "glossary": [
+        {"word": "the flat", "translation": "el piso"},
+        {"word": "strange", "translation": "raro, rara"},
+        {"word": "lovely", "translation": "precioso, preciosa"},
+        {"word": "the lift", "translation": "el ascensor"},
+        {"word": "oh dear!", "translation": "¡madre mía!"},
+        {"word": "angry", "translation": "enfadado, enfadada"},
+        {"word": "he looks hungry", "translation": "parece que tiene hambre"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hay debajo de la cama?", "options": ["El gato", "Zapatos y un sándwich", "Una caja vacía"], "correct": 1, "why": "A dice: *There are some shoes and a sandwich under the bed.*"},
+        {"type": "choice", "question": "¿De qué color es el sofá de B?", "options": ["Verde", "Rojo", "Azul"], "correct": 0, "why": "El sofá rojo es el del otro piso. B dice: *My sofa is green!*"},
+        {"type": "choice", "question": "¿Qué problema tiene A?", "options": ["Se ha dejado las llaves dentro", "El ascensor no funciona", "Está en otro piso"], "correct": 2, "why": "B vive en el número seis y A está en el nueve: *This is number nine!*"},
+        {"type": "choice", "question": "¿Dónde está el perro?", "options": ["Entre A y la puerta", "Detrás del sofá", "Al lado del ascensor"], "correct": 0, "why": "*There's a very big dog between me and the door.*"}
+      ],
+      "dictation": [
+        "I never eat in my bedroom!",
+        "My flat is number six, opposite the lift.",
+        "Are there any people in the flat?"
+      ]
+    },
+    {
+      "id": "en-l07",
+      "level": "A1",
+      "topic": "paperwork",
+      "title": "The wrong photo",
+      "situation": "Una persona quiere hacerse el carné de la biblioteca.",
+      "can": "Puedo entender qué me piden para hacer un trámite sencillo.",
+      "lines": [
+        {"speaker": "A", "text": "Good morning. Can I have a library card, please?"},
+        {"speaker": "B", "text": "Of course. Write your name and address here, please."},
+        {"speaker": "A", "text": "OK. Can I use your pen?"},
+        {"speaker": "B", "text": "Yes, here you are. Can I see your passport?"},
+        {"speaker": "A", "text": "Sorry, I don't have it with me. But I have a photo."},
+        {"speaker": "B", "text": "Let me see. But this is a photo of a horse!"},
+        {"speaker": "A", "text": "Yes, that's Daisy. I'm behind her. Can you see my hat?"},
+        {"speaker": "B", "text": "I'm sorry, I can't use this photo. Come back with your passport, please."},
+        {"speaker": "A", "text": "All right. And can Daisy have a card too?"},
+        {"speaker": "B", "text": "A horse? Does she have a passport?"},
+        {"speaker": "A", "text": "Yes, she does. All horses here have a passport!"},
+        {"speaker": "B", "text": "Then she can have a card, but you can't!"}
+      ],
+      "glossary": [
+        {"word": "the library card", "translation": "el carné de la biblioteca"},
+        {"word": "the address", "translation": "la dirección"},
+        {"word": "here you are", "translation": "aquí tienes"},
+        {"word": "let me see", "translation": "a ver, déjame ver"},
+        {"word": "the horse", "translation": "el caballo, la yegua"},
+        {"word": "come back", "translation": "vuelve"},
+        {"word": "all right", "translation": "de acuerdo"},
+        {"word": "too", "translation": "también"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué le deja B a A?", "options": ["Un libro", "Un sombrero", "Un bolígrafo"], "correct": 2, "why": "A pregunta: *Can I use your pen?* Y B se lo da: *here you are*."},
+        {"type": "choice", "question": "¿Qué se ve en la foto?", "options": ["Una yegua y un sombrero", "La cara de A", "La casa de A"], "correct": 0, "why": "Es *a photo of a horse*. De A solo se ve el sombrero."},
+        {"type": "choice", "question": "¿Qué tiene que traer A?", "options": ["Otra foto", "El pasaporte", "Una carta con su dirección"], "correct": 1, "why": "B dice: *Come back with your passport, please.*"},
+        {"type": "choice", "question": "¿Quién tiene pasaporte, según A?", "options": ["Su familia", "Nadie", "Daisy"], "correct": 2, "why": "A contesta por Daisy: *Yes, she does. All horses here have a passport!*"}
+      ],
+      "dictation": [
+        "Can I use your pen?",
+        "Can you see my hat?",
+        "Come back with your passport, please."
+      ]
+    },
+    {
+      "id": "en-l08",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Greetings from the car",
+      "situation": "A llama por teléfono a B, que está de vacaciones.",
+      "can": "Puedo entender qué está haciendo alguien en este momento.",
+      "lines": [
+        {"speaker": "A", "text": "Hello! How's the holiday? What are you doing?"},
+        {"speaker": "B", "text": "We're sitting in the car and we're eating cold soup."},
+        {"speaker": "A", "text": "In the car? Why aren't you on the beach?"},
+        {"speaker": "B", "text": "Because it's raining. It always rains when we go to the beach!"},
+        {"speaker": "A", "text": "Oh dear! And what are the children doing?"},
+        {"speaker": "B", "text": "They're playing cards in the caravan. They're very happy."},
+        {"speaker": "A", "text": "Poor you! Here the sun is shining. I'm in your garden."},
+        {"speaker": "B", "text": "Thank you! Are you watering my plants?"},
+        {"speaker": "A", "text": "Yes, of course. They're drinking a lot of water."},
+        {"speaker": "B", "text": "And what's that music? Is somebody singing?"},
+        {"speaker": "A", "text": "Sorry, I can't hear you! We're dancing!"},
+        {"speaker": "B", "text": "We? Are you having a party in my garden?"}
+      ],
+      "glossary": [
+        {"word": "the holiday", "translation": "las vacaciones"},
+        {"word": "the soup", "translation": "la sopa"},
+        {"word": "the caravan", "translation": "la caravana"},
+        {"word": "poor you!", "translation": "¡pobre!, ¡qué pena me das!"},
+        {"word": "the sun is shining", "translation": "hace sol"},
+        {"word": "to water", "translation": "regar"},
+        {"word": "somebody", "translation": "alguien"},
+        {"word": "to have a party", "translation": "hacer una fiesta"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde está comiendo B?", "options": ["En la playa", "En el coche", "En la caravana"], "correct": 1, "why": "B dice: *We're sitting in the car and we're eating cold soup.*"},
+        {"type": "choice", "question": "¿Qué tiempo hace donde está B?", "options": ["Hace sol", "Hace viento", "Llueve"], "correct": 2, "why": "No están en la playa *because it's raining*. El sol está donde A."},
+        {"type": "choice", "question": "¿Qué están haciendo los niños?", "options": ["Jugar a las cartas", "Dormir", "Comer sopa"], "correct": 0, "why": "*They're playing cards in the caravan.*"},
+        {"type": "choice", "question": "¿Qué descubre B al final?", "options": ["Que A no riega las plantas", "Que A está de fiesta en su jardín", "Que en su casa también llueve"], "correct": 1, "why": "Oye música, A dice *We're dancing!* y B lo entiende todo."}
+      ],
+      "dictation": [
+        "Why aren't you on the beach?",
+        "They're playing cards in the caravan.",
+        "Are you watering my plants?"
+      ]
+    },
+    {
+      "id": "en-l09",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "Sausages at midnight",
+      "situation": "Dos personas hablan el lunes de una noche de acampada.",
+      "can": "Puedo entender a alguien que cuenta qué hizo el fin de semana.",
+      "lines": [
+        {"speaker": "A", "text": "Good morning! You look tired."},
+        {"speaker": "B", "text": "I am! I went camping on Saturday."},
+        {"speaker": "A", "text": "Oh, I love camping! Where do you usually go?"},
+        {"speaker": "B", "text": "To the lake. But this time we stayed in my sister's garden."},
+        {"speaker": "A", "text": "In her garden? That's easy!"},
+        {"speaker": "B", "text": "Yes. We put up the tent in ten minutes and cooked some sausages."},
+        {"speaker": "A", "text": "Lovely!"},
+        {"speaker": "B", "text": "Then a fox came and ate the sausages. And at midnight it came back with three friends, so we all ran into the house."},
+        {"speaker": "A", "text": "Good idea. A warm bed!"},
+        {"speaker": "B", "text": "The children took the beds and the dog took the sofa. I slept in the bath!"},
+        {"speaker": "A", "text": "Poor you! And the tent?"},
+        {"speaker": "B", "text": "The tent was perfect. The foxes slept there all night!"}
+      ],
+      "glossary": [
+        {"word": "the tent", "translation": "la tienda de campaña"},
+        {"word": "to put up (put)", "translation": "montar"},
+        {"word": "the sausage", "translation": "la salchicha"},
+        {"word": "the fox", "translation": "el zorro"},
+        {"word": "midnight", "translation": "la medianoche"},
+        {"word": "to run (ran)", "translation": "correr"},
+        {"word": "the bath", "translation": "la bañera"},
+        {"word": "poor you!", "translation": "¡pobre!, ¡vaya faena!"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde acamparon esta vez?", "options": ["Junto a un lago", "En un bosque", "En un jardín"], "correct": 2, "why": "*This time we stayed in my sister's garden.* Al lago van normalmente."},
+        {"type": "choice", "question": "¿Qué pasó con las salchichas?", "options": ["Se las comió un zorro", "Se quemaron", "Se las comió el perro"], "correct": 0, "why": "*A fox came and ate the sausages.*"},
+        {"type": "choice", "question": "¿Por qué entraron en la casa?", "options": ["Porque hacía demasiado calor", "Porque volvió el zorro con otros tres", "Porque empezó a llover"], "correct": 1, "why": "*At midnight it came back with three friends, so we all ran into the house.*"},
+        {"type": "choice", "question": "¿Dónde durmió la persona que cuenta la historia?", "options": ["En el sofá", "En la tienda", "En la bañera"], "correct": 2, "why": "*I slept in the bath!* El sofá era del perro, y la tienda, de los zorros."}
+      ],
+      "dictation": [
+        "I went camping on Saturday.",
+        "I slept in the bath!",
+        "The foxes slept there all night!"
+      ]
+    },
+    {
+      "id": "en-l10",
+      "level": "A2",
+      "topic": "family",
+      "title": "Two floors and a dance",
+      "situation": "Un hermano y una hermana preparan unas palabras para el aniversario de sus padres.",
+      "can": "Puedo entender una conversación sobre una historia de familia.",
+      "lines": [
+        {"speaker": "A", "text": "I'm writing something for the anniversary. Where did Mum and Dad meet?"},
+        {"speaker": "B", "text": "At a dance. Mum told me the story years ago."},
+        {"speaker": "A", "text": "Really? Dad told me a different story. He said it was in a lift!"},
+        {"speaker": "B", "text": "In a lift? When did he tell you that?"},
+        {"speaker": "A", "text": "Last night. He said the lift stopped between two floors, and they were there for two hours."},
+        {"speaker": "B", "text": "Poor Dad! He hates small spaces. Was he afraid?"},
+        {"speaker": "A", "text": "Yes, he was. So Mum started to sing."},
+        {"speaker": "B", "text": "Did it help?"},
+        {"speaker": "A", "text": "No, it didn't. You know her voice! So then she asked him to dance."},
+        {"speaker": "B", "text": "In the lift?"},
+        {"speaker": "A", "text": "Yes! And when the door opened, they didn't stop."},
+        {"speaker": "B", "text": "So Mum was right. It was a dance!"}
+      ],
+      "glossary": [
+        {"word": "the anniversary", "translation": "el aniversario"},
+        {"word": "to meet (met)", "translation": "conocerse"},
+        {"word": "the dance", "translation": "el baile"},
+        {"word": "the lift", "translation": "el ascensor"},
+        {"word": "the floor", "translation": "la planta, el piso"},
+        {"word": "to hate", "translation": "odiar"},
+        {"word": "the voice", "translation": "la voz"},
+        {"word": "to be right", "translation": "tener razón"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Quién contó la historia del ascensor?", "options": ["La madre", "El padre", "Un vecino"], "correct": 1, "why": "*Dad told me a different story. He said it was in a lift!* La madre habló de un baile."},
+        {"type": "choice", "question": "¿Cuánto tiempo pasaron en el ascensor?", "options": ["Dos horas", "Dos minutos", "Toda la noche"], "correct": 0, "why": "*They were there for two hours.* También eran dos los pisos entre los que se paró."},
+        {"type": "choice", "question": "¿Por qué cantó la madre?", "options": ["Porque era su cumpleaños", "Porque quería practicar", "Porque el padre tenía miedo"], "correct": 2, "why": "El padre odia los sitios pequeños y tenía miedo: *So Mum started to sing.*"},
+        {"type": "choice", "question": "¿Qué hicieron cuando se abrió la puerta?", "options": ["Siguieron bailando", "Salieron corriendo", "Llamaron a un técnico"], "correct": 0, "why": "*When the door opened, they didn't stop.* Así que las dos historias son verdad."}
+      ],
+      "dictation": [
+        "Dad told me a different story.",
+        "When did he tell you that?",
+        "So then she asked him to dance."
+      ]
+    },
+    {
+      "id": "en-l11",
+      "level": "A2",
+      "topic": "conversation",
+      "title": "Early birds",
+      "situation": "Dos personas intentan quedar para el fin de semana.",
+      "can": "Puedo entender cómo dos personas buscan un día y una hora para quedar.",
+      "lines": [
+        {"speaker": "A", "text": "Would you like to go for a walk on Sunday?"},
+        {"speaker": "B", "text": "I'd love to! What time?"},
+        {"speaker": "A", "text": "Let's meet at five."},
+        {"speaker": "B", "text": "Great. We can have tea after the walk."},
+        {"speaker": "A", "text": "No, no. Five in the morning! We're going to listen to the birds."},
+        {"speaker": "B", "text": "In the morning? Sorry, I can't. I'm meeting someone at five."},
+        {"speaker": "A", "text": "At five in the morning? Who?"},
+        {"speaker": "B", "text": "My bed."},
+        {"speaker": "A", "text": "Very funny! What are you doing on Saturday?"},
+        {"speaker": "B", "text": "I'm having lunch with my mother, but I'm free in the evening."},
+        {"speaker": "A", "text": "Perfect! There are owls in the forest. Shall we meet at midnight?"},
+        {"speaker": "B", "text": "I have a different idea. Let's watch a film about birds. On my sofa!"}
+      ],
+      "glossary": [
+        {"word": "to go for a walk", "translation": "ir a dar un paseo"},
+        {"word": "I'd love to!", "translation": "¡me encantaría!"},
+        {"word": "the bird", "translation": "el pájaro"},
+        {"word": "someone", "translation": "alguien"},
+        {"word": "funny", "translation": "gracioso, graciosa"},
+        {"word": "free", "translation": "libre"},
+        {"word": "the owl", "translation": "el búho"},
+        {"word": "the forest", "translation": "el bosque"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Para qué quiere salir tan temprano la persona que invita?", "options": ["Para ver amanecer", "Para evitar el calor", "Para oír los pájaros"], "correct": 2, "why": "*We're going to listen to the birds.*"},
+        {"type": "choice", "question": "¿Con quién ha quedado la otra persona el domingo a las cinco?", "options": ["Con nadie: quiere dormir", "Con su madre", "Con alguien del trabajo"], "correct": 0, "why": "Es una broma: ha quedado con su cama, *my bed*."},
+        {"type": "choice", "question": "¿Qué plan tiene la persona invitada el sábado a mediodía?", "options": ["Ir al bosque", "Comer con su madre", "Ver una película"], "correct": 1, "why": "*I'm having lunch with my mother.* Por la tarde no tiene planes."},
+        {"type": "choice", "question": "¿Qué propone al final la persona invitada?", "options": ["Salir a medianoche", "Dejarlo para otro fin de semana", "Ver una película en casa"], "correct": 2, "why": "*Let's watch a film about birds. On my sofa!* Lo de medianoche era idea de la persona que invita."}
+      ],
+      "dictation": [
+        "Would you like to go for a walk on Sunday?",
+        "What are you doing on Saturday?",
+        "Let's watch a film about birds."
+      ]
+    },
+    {
+      "id": "en-l12",
+      "level": "A2",
+      "topic": "food",
+      "title": "Pancakes for twelve",
+      "situation": "Dos personas están en la cocina antes de una comida con invitados.",
+      "can": "Puedo entender qué hay y qué falta para preparar una receta.",
+      "lines": [
+        {"speaker": "A", "text": "Right, let's make the pancakes! How much flour do we have?"},
+        {"speaker": "B", "text": "A lot! There are three bags."},
+        {"speaker": "A", "text": "Great. And how many eggs are there?"},
+        {"speaker": "B", "text": "Only a few. Four. Oh! Three. One is on the floor now."},
+        {"speaker": "A", "text": "Be careful! And is there any milk?"},
+        {"speaker": "B", "text": "There's a little, but it isn't enough. The cat was thirsty."},
+        {"speaker": "A", "text": "Oh no! How many people are coming?"},
+        {"speaker": "B", "text": "Twelve. You always invite too many people!"},
+        {"speaker": "A", "text": "And you always give the cat too much milk! Can we make twelve pancakes?"},
+        {"speaker": "B", "text": "No, but we can make one. A very, very big one!"},
+        {"speaker": "A", "text": "And how do we turn it?"},
+        {"speaker": "B", "text": "Good question. How many hands do we have?"}
+      ],
+      "glossary": [
+        {"word": "the pancake", "translation": "la tortita"},
+        {"word": "the flour", "translation": "la harina"},
+        {"word": "the bag", "translation": "la bolsa, el paquete"},
+        {"word": "be careful!", "translation": "¡ten cuidado!"},
+        {"word": "to be thirsty", "translation": "tener sed"},
+        {"word": "to invite", "translation": "invitar"},
+        {"word": "to turn", "translation": "dar la vuelta a"},
+        {"word": "the hand", "translation": "la mano"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿De qué hay mucho?", "options": ["De leche", "De harina", "De huevos"], "correct": 1, "why": "*A lot! There are three bags.* Huevos hay pocos, y leche, muy poca."},
+        {"type": "choice", "question": "¿Cuántos huevos quedan al final?", "options": ["Tres", "Cuatro", "Doce"], "correct": 0, "why": "Había cuatro, pero uno se cae: *One is on the floor now.*"},
+        {"type": "choice", "question": "¿Por qué falta leche?", "options": ["Porque se cayó al suelo", "Porque nadie fue a comprarla", "Porque se la bebió el gato"], "correct": 2, "why": "*The cat was thirsty.*"},
+        {"type": "choice", "question": "¿Qué solución proponen?", "options": ["Invitar a menos gente", "Hacer una sola tortita enorme", "Hacer tortitas muy pequeñas"], "correct": 1, "why": "*We can make one. A very, very big one!*"}
+      ],
+      "dictation": [
+        "How much flour do we have?",
+        "There's a little, but it isn't enough.",
+        "You always invite too many people!"
+      ]
+    },
+    {
+      "id": "en-l13",
+      "level": "A2",
+      "topic": "city",
+      "title": "Bus or bike?",
+      "situation": "Dos personas han quedado en una cafetería y hablan por teléfono por el camino.",
+      "can": "Puedo entender una conversación que compara formas de moverse por la ciudad.",
+      "lines": [
+        {"speaker": "A", "text": "Hi! I'm on the number six bus. Where are you?"},
+        {"speaker": "B", "text": "I'm on my way too. My bike is much faster than your bus!"},
+        {"speaker": "A", "text": "Not today. There's less traffic than usual."},
+        {"speaker": "B", "text": "But a bike is cheaper than the bus."},
+        {"speaker": "A", "text": "True, but the bus is more comfortable. And it's raining!"},
+        {"speaker": "B", "text": "I love the rain! And remember: the last person buys the coffee."},
+        {"speaker": "A", "text": "Fine. I'm going to have the biggest cake in the café! What can you see now?"},
+        {"speaker": "B", "text": "The library. It's the most beautiful building in the city."},
+        {"speaker": "A", "text": "That's funny. I can see the library too."},
+        {"speaker": "B", "text": "Really? What a surprise!"},
+        {"speaker": "A", "text": "Wait a moment. Is that your red helmet? You're on my bus!"},
+        {"speaker": "B", "text": "All right, all right! The bus isn't as fast as my bike, but it's drier!"}
+      ],
+      "glossary": [
+        {"word": "on my way", "translation": "de camino"},
+        {"word": "less", "translation": "menos"},
+        {"word": "the traffic", "translation": "el tráfico"},
+        {"word": "than usual", "translation": "que de costumbre"},
+        {"word": "comfortable", "translation": "cómodo"},
+        {"word": "the library", "translation": "la biblioteca (no la librería)"},
+        {"word": "the building", "translation": "el edificio"},
+        {"word": "the helmet", "translation": "el casco"},
+        {"word": "dry", "translation": "seco"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo está hoy el tráfico?", "options": ["Peor que otros días", "Igual que siempre", "Mejor que otros días"], "correct": 2, "why": "*There's less traffic than usual.*"},
+        {"type": "choice", "question": "¿Qué hará la persona que llegue después?", "options": ["Pagar el café", "Hacer una tarta", "Volver en autobús"], "correct": 0, "why": "*The last person buys the coffee.*"},
+        {"type": "choice", "question": "¿Qué ven las dos personas por el camino?", "options": ["Un hospital", "La biblioteca", "La estación"], "correct": 1, "why": "Una dice que ve *the library* y la otra responde: *I can see the library too*."},
+        {"type": "choice", "question": "¿Dónde está en realidad la persona de la bici?", "options": ["En la cafetería", "En su casa", "En el mismo autobús"], "correct": 2, "why": "La otra persona reconoce su casco rojo: *You're on my bus!*"}
+      ],
+      "dictation": [
+        "There's less traffic than usual.",
+        "I can see the library too.",
+        "Is that your red helmet?"
+      ]
+    },
+    {
+      "id": "en-l14",
+      "level": "A2",
+      "topic": "paperwork",
+      "title": "Don't smile, please",
+      "situation": "Una persona necesita un pasaporte nuevo y habla con alguien de la oficina.",
+      "can": "Puedo entender qué hay que hacer para conseguir un documento.",
+      "lines": [
+        {"speaker": "A", "text": "Good morning. I'd like a new passport, please."},
+        {"speaker": "B", "text": "Of course. First, you have to fill in this form."},
+        {"speaker": "A", "text": "Do I have to do it now?"},
+        {"speaker": "B", "text": "No, you can do it at home. But we have to take your photo today."},
+        {"speaker": "A", "text": "Great! I love photos!"},
+        {"speaker": "B", "text": "I'm sorry, but you mustn't smile. And you must take off your hat."},
+        {"speaker": "A", "text": "Oh no! My hair is terrible today."},
+        {"speaker": "B", "text": "Don't worry, you don't have to look beautiful. But you should look at the camera."},
+        {"speaker": "A", "text": "I can't stop smiling! Can you tell me something sad?"},
+        {"speaker": "B", "text": "Yes. The form has twenty pages."},
+        {"speaker": "A", "text": "Twenty pages? Quick, take the photo now!"},
+        {"speaker": "B", "text": "Perfect! It's the saddest photo of the week."}
+      ],
+      "glossary": [
+        {"word": "the passport", "translation": "el pasaporte"},
+        {"word": "fill in", "translation": "rellenar"},
+        {"word": "the form", "translation": "el formulario"},
+        {"word": "smile", "translation": "sonreír"},
+        {"word": "take off", "translation": "quitarse"},
+        {"word": "the hair", "translation": "el pelo"},
+        {"word": "look beautiful", "translation": "salir bien, tener buen aspecto"},
+        {"word": "stop smiling", "translation": "dejar de sonreír"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde puede rellenar el formulario?", "options": ["En casa", "Solo en la oficina", "En la biblioteca"], "correct": 0, "why": "*You can do it at home.* Lo que hay que hacer hoy es la foto."},
+        {"type": "choice", "question": "¿Qué está prohibido en la foto?", "options": ["Mirar a la cámara", "Sonreír", "Llevar corbata"], "correct": 1, "why": "*You mustn't smile.*"},
+        {"type": "choice", "question": "¿Por qué no quiere quitarse el sombrero?", "options": ["Porque tiene frío", "Porque es un regalo", "Porque no le gusta cómo tiene el pelo"], "correct": 2, "why": "*My hair is terrible today.*"},
+        {"type": "choice", "question": "¿Qué consigue que deje de sonreír?", "options": ["Una historia triste", "Lo largo que es el formulario", "El precio del pasaporte"], "correct": 1, "why": "Pide algo triste y le dicen: *The form has twenty pages.*"}
+      ],
+      "dictation": [
+        "First, you have to fill in this form.",
+        "My hair is terrible today.",
+        "The form has twenty pages."
+      ]
+    },
+    {
+      "id": "en-l15",
+      "level": "A2",
+      "topic": "society",
+      "title": "The street party",
+      "situation": "Dos personas de la misma calle preparan una comida para todo el vecindario.",
+      "can": "Puedo entender una conversación sobre lo que ya está hecho y lo que falta.",
+      "lines": [
+        {"speaker": "A", "text": "Have you put the tables in the street yet?"},
+        {"speaker": "B", "text": "Yes, I've just finished. And I've already made the lemonade."},
+        {"speaker": "A", "text": "Great! Have the neighbours arrived?"},
+        {"speaker": "B", "text": "Yes! There are about fifty people outside."},
+        {"speaker": "A", "text": "Fifty? Only twenty people live in our street!"},
+        {"speaker": "B", "text": "That's strange. And I've never seen that man with the guitar."},
+        {"speaker": "A", "text": "Wait. Where did you leave the invitations?"},
+        {"speaker": "B", "text": "In Garden Road. I went to every house on Monday."},
+        {"speaker": "A", "text": "But we live in Garden Street!"},
+        {"speaker": "B", "text": "Oh no! I've invited the wrong street!"},
+        {"speaker": "A", "text": "What are we going to do? They look so happy!"},
+        {"speaker": "B", "text": "Well, they've brought six cakes. I think we have new neighbours!"}
+      ],
+      "glossary": [
+        {"word": "the street party", "translation": "la fiesta en la calle"},
+        {"word": "the lemonade", "translation": "la limonada"},
+        {"word": "the neighbour", "translation": "el vecino, la vecina"},
+        {"word": "about fifty", "translation": "unos cincuenta"},
+        {"word": "strange", "translation": "raro"},
+        {"word": "the invitation", "translation": "la invitación"},
+        {"word": "the wrong street", "translation": "la calle equivocada"},
+        {"word": "bring, brought", "translation": "traer, traído"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué acaba de hacer una de las dos personas?", "options": ["Preparar las tartas", "Escribir las invitaciones", "Poner las mesas"], "correct": 2, "why": "Habla de las mesas cuando dice: *I've just finished.*"},
+        {"type": "choice", "question": "¿Por qué sorprende que haya cincuenta personas?", "options": ["Porque en su calle vive menos gente", "Porque está lloviendo", "Porque la fiesta es mañana"], "correct": 0, "why": "*Only twenty people live in our street!*"},
+        {"type": "choice", "question": "¿Qué error descubren?", "options": ["Pusieron mal la hora", "Las invitaciones llegaron a otra calle", "Olvidaron invitar al guitarrista"], "correct": 1, "why": "Las dejó en *Garden Road*, pero viven en *Garden Street*."},
+        {"type": "choice", "question": "¿Qué ha traído la gente?", "options": ["Limonada", "Sillas", "Tartas"], "correct": 2, "why": "*They've brought six cakes.* La limonada ya estaba hecha."}
+      ],
+      "dictation": [
+        "There are about fifty people outside.",
+        "Where did you leave the invitations?",
+        "I've invited the wrong street!"
+      ]
+    },
+    {
+      "id": "en-l16",
+      "level": "A2",
+      "topic": "home",
+      "title": "Looking after Boris",
+      "situation": "Alguien se va de viaje y habla en la puerta de su piso con la persona que se lo va a cuidar.",
+      "can": "Puedo entender instrucciones y promesas sobre el cuidado de una casa.",
+      "lines": [
+        {"speaker": "A", "text": "My train leaves in an hour. Thank you for looking after my flat!"},
+        {"speaker": "B", "text": "No problem. I'll come every evening after work."},
+        {"speaker": "A", "text": "If you forget Boris, he'll be very sad."},
+        {"speaker": "B", "text": "Who's Boris? Have you got a cat?"},
+        {"speaker": "A", "text": "No, Boris is my plant. He's next to the window."},
+        {"speaker": "B", "text": "OK. I'll give him some water."},
+        {"speaker": "A", "text": "Only a little! And if you talk to him, he'll grow faster."},
+        {"speaker": "B", "text": "I'm sorry, but I won't talk to a plant."},
+        {"speaker": "A", "text": "Please! He'll miss me. When I arrive, I'll call him."},
+        {"speaker": "B", "text": "All right, I'll say hello to Boris. Where's the key?"},
+        {"speaker": "A", "text": "It's in my bag. No, wait... It's on the kitchen table!"},
+        {"speaker": "B", "text": "And you've just closed the door! Maybe Boris will open it."}
+      ],
+      "glossary": [
+        {"word": "look after", "translation": "cuidar"},
+        {"word": "forget", "translation": "olvidar"},
+        {"word": "the plant", "translation": "la planta"},
+        {"word": "grow", "translation": "crecer"},
+        {"word": "faster", "translation": "más deprisa"},
+        {"word": "he'll miss me", "translation": "me echará de menos"},
+        {"word": "the key", "translation": "la llave"},
+        {"word": "maybe", "translation": "quizá"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuándo irá a la casa la persona que la cuida?", "options": ["Por la mañana temprano", "Después del trabajo", "Solo el fin de semana"], "correct": 1, "why": "*I'll come every evening after work.*"},
+        {"type": "choice", "question": "¿Quién es Boris?", "options": ["Una planta", "Un gato", "Un vecino"], "correct": 0, "why": "*Boris is my plant.* Lo del gato era solo una pregunta."},
+        {"type": "choice", "question": "¿Qué pasará si alguien habla con Boris?", "options": ["Se pondrá triste", "Necesitará más agua", "Crecerá más deprisa"], "correct": 2, "why": "*If you talk to him, he'll grow faster.*"},
+        {"type": "choice", "question": "¿Qué problema hay al final?", "options": ["El tren ya se ha ido", "La llave está dentro del piso", "Boris no está en su sitio"], "correct": 1, "why": "La llave está *on the kitchen table* y la puerta ya está cerrada."}
+      ],
+      "dictation": [
+        "I'll come every evening after work.",
+        "He's next to the window.",
+        "And you've just closed the door!"
+      ]
+    }
+  ]
+}
