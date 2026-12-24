@@ -22,7 +22,7 @@ const wordDetails = (course, card) => h("div", { class: "details" },
   h("p", { class: "headword" }, wordTag(course, card)),
   h("p", {}, meaning(card)),
   card.verb?.present && h("p", {}, "Presente: ", target(course.id, card.verb.present)),
-  card.verb?.perfect && h("p", {}, "Pasado: ", target(course.id, `${card.verb.past}, ${card.verb.perfect}`)),
+  card.verb?.perfect && h("p", {}, "Pasado: ", target(course.id, [card.verb.past, card.verb.perfect].filter(Boolean).join(", "))),
   card.noun && (card.noun.plural
     ? h("p", {}, "Plural: ", target(course.id, card.noun.plural))
     : h("p", {}, "Sin plural habitual")),
@@ -142,17 +142,17 @@ const pluralExercise = ({ noun, translations }) => {
   };
 };
 
-const perfectExercise = (card) => ({
-  type: "transform", prompt: `Escribe el Perfekt con *er* o *es* (${meaning(card)})`, source: card.verb.infinitive,
-  answers: [`er ${card.verb.perfect}`, `es ${card.verb.perfect}`, card.verb.perfect],
-  why: `Las tres formas: *${card.verb.infinitive}*, *${card.verb.past}*, *${card.verb.perfect}*.`,
+const pastExercise = ({ past: { name, subjects } }, card) => ({
+  type: "transform", prompt: `Escribe el ${name} con ${subjects.map((word) => `*${word}*`).join(" o ")} (${meaning(card)})`, source: card.verb.infinitive,
+  answers: [...subjects.map((word) => `${word} ${card.verb.perfect}`), card.verb.perfect],
+  why: `Apréndelos juntos: ${[card.verb.infinitive, card.verb.past, card.verb.perfect].filter(Boolean).map((form) => `*${form}*`).join(", ")}.`,
 });
 
 const PRACTICE = {
   escribir: ["Escribir la palabra", "Completa frases con la palabra que falta", (card) => clozeOf(card) && writeExercise(card)],
   articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun?.article) && articleExercise(course, card)],
   plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun?.plural && pluralExercise(card)],
-  pasado: ["Pasado", "Escribe el Perfekt de cada verbo", (card) => card.verb?.perfect && perfectExercise(card)],
+  pasado: ["Pasado", "Escribe cada verbo en pasado", (card, course) => card.verb?.perfect && pastExercise(course, card)],
 };
 
 // Words already seen and, until there are enough, some of the chosen level.

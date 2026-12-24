@@ -60,9 +60,9 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
         expect.soft(card.sentence, card.id).toMatch(/[.!?…]$/);
         expect.soft(es.sentence, card.id).toMatch(/[.!?…]$/);
         if (verb) {
-          expect.soft(allFilled([verb.infinitive, verb.used, es.verb, ...(card.level === "A1" ? [verb.present] : [verb.past, verb.perfect])]), `${card.id}: verb`).toBe(true);
+          expect.soft(allFilled([verb.infinitive, verb.used, es.verb, ...(card.level === "A1" ? [verb.present] : [verb.perfect]), ...(id === "de" && card.level !== "A1" ? [verb.past] : [])]), `${card.id}: verb`).toBe(true);
           expect.soft(card.sentence.match(new RegExp(`(?<!\\p{L})${verb.used}(?!\\p{L})`, "gu")), `${card.id}: used once`).toHaveLength(1);
-          expect.soft(verb.infinitive.startsWith("sich "), `${card.id}: reflexive`).toBe(/ sich( |$)/.test(verb.perfect ?? verb.present));
+          if (id === "de") expect.soft(verb.infinitive.startsWith("sich "), `${card.id}: reflexive`).toBe(/ sich( |$)/.test(verb.perfect ?? verb.present));
           continue;
         }
         expect.soft(filled(noun.singular) && filled(es.noun), `${card.id}: noun`).toBe(true);

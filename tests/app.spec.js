@@ -472,6 +472,16 @@ test("the list of words can be searched in both languages, without accents", asy
   await expect(found).toHaveCount(0);
 });
 
+test("the past is practised with the name it has in each language", async ({ page }) => {
+  const { cards: french } = require("../content/fr/cards.json");
+  await open(page, "#/vocabulario/pasado", { language: "fr", level: "A2" });
+  await expect(page.locator(".exercise .question")).toContainText("passé composé con il");
+  const infinitive = await page.locator(".exercise .sentence").textContent();
+  const { verb } = french.find((each) => each.verb?.infinitive === infinitive);
+  await answer(page, { type: "transform", answers: [`Il ${verb.perfect}.`] });
+  await expect(page.locator(".feedback.ok")).toBeVisible();
+});
+
 test("beginners learn verbs in the present, without practice of the past", async ({ page }) => {
   const card = cards.find(({ verb, level }) => verb && level === "A1");
   await open(page, "#/repaso", { level: "A1", progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } } } });

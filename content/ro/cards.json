@@ -87,6 +87,14 @@
       "translations": { "es": { "sentence": "Tengo una pregunta.", "noun": "la pregunta" } }
     },
     {
+      "id": "ro-201",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Eu vorbesc puțin românește.",
+      "verb": { "infinitive": "a vorbi", "present": "vorbește", "used": "vorbesc" },
+      "translations": { "es": { "sentence": "Hablo un poco de rumano.", "verb": "hablar" } }
+    },
+    {
       "id": "ro-008",
       "level": "A1",
       "topic": "food",
@@ -95,12 +103,28 @@
       "translations": { "es": { "sentence": "Quiero un pan, por favor.", "noun": "el pan" } }
     },
     {
+      "id": "ro-207",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Noi mâncăm supă în fiecare zi.",
+      "verb": { "infinitive": "a mânca", "present": "mănâncă", "used": "mâncăm" },
+      "translations": { "es": { "sentence": "Comemos sopa todos los días.", "verb": "comer" } }
+    },
+    {
       "id": "ro-009",
       "level": "A1",
       "topic": "family",
       "sentence": "Ai o soră mai mare?",
       "noun": { "article": "o", "singular": "soră", "plural": "două surori", "gender": "f" },
       "translations": { "es": { "sentence": "¿Tienes una hermana mayor?", "noun": "la hermana" } }
+    },
+    {
+      "id": "ro-223",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Ea are trei frați mai mici.",
+      "verb": { "infinitive": "a avea", "present": "are", "used": "are" },
+      "translations": { "es": { "sentence": "Ella tiene tres hermanos menores.", "verb": "tener" } }
     },
     {
       "id": "ro-010",
@@ -117,12 +141,28 @@
       }
     },
     {
+      "id": "ro-225",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Pisica doarme mereu pe laptop.",
+      "verb": { "infinitive": "a dormi", "present": "doarme", "used": "doarme" },
+      "translations": { "es": { "sentence": "El gato siempre duerme encima del portátil.", "verb": "dormir" } }
+    },
+    {
       "id": "ro-011",
       "level": "A1",
       "topic": "city",
       "sentence": "Locuiesc într-un oraș mic.",
       "noun": { "article": "un", "singular": "oraș", "plural": "două orașe", "gender": "n" },
       "translations": { "es": { "sentence": "Vivo en una ciudad pequeña.", "noun": "la ciudad" } }
+    },
+    {
+      "id": "ro-217",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Acest autobuz merge la gară?",
+      "verb": { "infinitive": "a merge", "with": "la", "present": "merge", "used": "merge" },
+      "translations": { "es": { "sentence": "¿Este autobús va a la estación?", "verb": "ir" } }
     },
     {
       "id": "ro-012",
@@ -149,6 +189,14 @@
       "translations": { "es": { "sentence": "¿Te tomas un té conmigo?", "noun": "el té" } }
     },
     {
+      "id": "ro-208",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Ea bea cafeaua fără zahăr.",
+      "verb": { "infinitive": "a bea", "present": "bea", "used": "bea" },
+      "translations": { "es": { "sentence": "Ella toma el café sin azúcar.", "verb": "beber, tomar" } }
+    },
+    {
       "id": "ro-015",
       "level": "A1",
       "topic": "health",
@@ -165,6 +213,14 @@
       "translations": { "es": { "sentence": "Tengo una habitación con balcón.", "noun": "la habitación" } }
     },
     {
+      "id": "ro-226",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Ea deschide fereastra în fiecare dimineață.",
+      "verb": { "infinitive": "a deschide", "present": "deschide", "used": "deschide" },
+      "translations": { "es": { "sentence": "Ella abre la ventana todas las mañanas.", "verb": "abrir" } }
+    },
+    {
       "id": "ro-017",
       "level": "A1",
       "topic": "city",
@@ -179,12 +235,28 @@
       }
     },
     {
+      "id": "ro-218",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Noi locuim lângă o brutărie.",
+      "verb": { "infinitive": "a locui", "present": "locuiește", "used": "locuim", "also": ["stăm"] },
+      "translations": { "es": { "sentence": "Vivimos al lado de una panadería.", "verb": "vivir, residir" } }
+    },
+    {
       "id": "ro-018",
       "level": "A1",
       "topic": "nature",
       "sentence": "Ce floare frumoasă!",
       "noun": { "article": "o", "singular": "floare", "plural": "două flori", "gender": "f" },
       "translations": { "es": { "sentence": "¡Qué flor tan bonita!", "noun": "la flor" } }
+    },
+    {
+      "id": "ro-227",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Toamna plouă mult la munte.",
+      "verb": { "infinitive": "a ploua", "present": "plouă", "used": "plouă" },
+      "translations": { "es": { "sentence": "En otoño llueve mucho en la montaña.", "verb": "llover" } }
     },
     {
       "id": "ro-019",
@@ -217,6 +289,14 @@
       "translations": { "es": { "sentence": "Como una manzana cada día.", "noun": "la manzana" } }
     },
     {
+      "id": "ro-209",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Bunicul gătește foarte bine.",
+      "verb": { "infinitive": "a găti", "present": "gătește", "used": "gătește" },
+      "translations": { "es": { "sentence": "El abuelo cocina muy bien.", "verb": "cocinar" } }
+    },
+    {
       "id": "ro-022",
       "level": "A1",
       "topic": "family",
@@ -225,12 +305,28 @@
       "translations": { "es": { "sentence": "Tienen un niño pequeño.", "noun": "el niño, el hijo" } }
     },
     {
+      "id": "ro-224",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Duminica o vizităm pe bunica.",
+      "verb": { "infinitive": "a vizita", "with": "pe", "present": "vizitează", "used": "vizităm" },
+      "translations": { "es": { "sentence": "Los domingos visitamos a la abuela.", "verb": "visitar" } }
+    },
+    {
       "id": "ro-023",
       "level": "A1",
       "topic": "travel",
       "sentence": "Un bilet până la Brașov, vă rog.",
       "noun": { "article": "un", "singular": "bilet", "plural": "două bilete", "gender": "n" },
       "translations": { "es": { "sentence": "Un billete hasta Brașov, por favor.", "noun": "el billete" } }
+    },
+    {
+      "id": "ro-231",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Trenul pleacă la ora opt.",
+      "verb": { "infinitive": "a pleca", "present": "pleacă", "used": "pleacă" },
+      "translations": { "es": { "sentence": "El tren sale a las ocho.", "verb": "salir, irse" } }
     },
     {
       "id": "ro-024",
@@ -257,12 +353,28 @@
       "translations": { "es": { "sentence": "Busco una farmacia abierta.", "noun": "la farmacia" } }
     },
     {
+      "id": "ro-230",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Mă doare puțin capul.",
+      "verb": { "infinitive": "a durea", "present": "doare", "used": "doare" },
+      "translations": { "es": { "sentence": "Me duele un poco la cabeza.", "verb": "doler" } }
+    },
+    {
       "id": "ro-027",
       "level": "A1",
       "topic": "conversation",
       "sentence": "Nu înțeleg acest cuvânt.",
       "noun": { "article": "un", "singular": "cuvânt", "plural": "două cuvinte", "gender": "n" },
       "translations": { "es": { "sentence": "No entiendo esta palabra.", "noun": "la palabra" } }
+    },
+    {
+      "id": "ro-202",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Copilul întreabă mereu de ce.",
+      "verb": { "infinitive": "a întreba", "present": "întreabă", "used": "întreabă" },
+      "translations": { "es": { "sentence": "El niño siempre pregunta por qué.", "verb": "preguntar" } }
     },
     {
       "id": "ro-028",
@@ -303,6 +415,14 @@
       "translations": { "es": { "sentence": "Es un buen precio.", "noun": "el precio" } }
     },
     {
+      "id": "ro-228",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Cât costă aceste mere?",
+      "verb": { "infinitive": "a costa", "present": "costă", "used": "costă" },
+      "translations": { "es": { "sentence": "¿Cuánto cuestan estas manzanas?", "verb": "costar" } }
+    },
+    {
       "id": "ro-032",
       "level": "A1",
       "topic": "feelings",
@@ -333,6 +453,14 @@
       "sentence": "Vedem un film diseară?",
       "noun": { "article": "un", "singular": "film", "plural": "două filme", "gender": "n" },
       "translations": { "es": { "sentence": "¿Vemos una película esta noche?", "noun": "la película" } }
+    },
+    {
+      "id": "ro-211",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Seara ascultăm muzică veche.",
+      "verb": { "infinitive": "a asculta", "present": "ascultă", "used": "ascultăm" },
+      "translations": { "es": { "sentence": "Por la noche escuchamos música antigua.", "verb": "escuchar" } }
     },
     {
       "id": "ro-036",
@@ -406,6 +534,14 @@
       "translations": { "es": { "sentence": "¿Quiere una bolsa?", "noun": "la bolsa" } }
     },
     {
+      "id": "ro-229",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Eu cumpăr fructe de la piață.",
+      "verb": { "infinitive": "a cumpăra", "with": "de la", "present": "cumpără", "used": "cumpăr" },
+      "translations": { "es": { "sentence": "Compro fruta en el mercado.", "verb": "comprar" } }
+    },
+    {
       "id": "ro-044",
       "level": "A1",
       "topic": "nature",
@@ -454,6 +590,14 @@
       "translations": { "es": { "sentence": "Tenemos un vecino muy amable.", "noun": "el vecino" } }
     },
     {
+      "id": "ro-203",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Ea îi cunoaște pe toți vecinii.",
+      "verb": { "infinitive": "a cunoaște", "with": "pe", "present": "cunoaște", "used": "cunoaște", "also": ["știe"] },
+      "translations": { "es": { "sentence": "Ella conoce a todos los vecinos.", "verb": "conocer" } }
+    },
+    {
       "id": "ro-050",
       "level": "A1",
       "topic": "technology",
@@ -464,12 +608,28 @@
       }
     },
     {
+      "id": "ro-221",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Telefonul sună mereu când dorm.",
+      "verb": { "infinitive": "a suna", "present": "sună", "used": "sună" },
+      "translations": { "es": { "sentence": "El teléfono siempre suena cuando duermo.", "verb": "sonar" } }
+    },
+    {
       "id": "ro-051",
       "level": "A1",
       "topic": "culture",
       "sentence": "Îmi place acest cântec.",
       "noun": { "article": "un", "singular": "cântec", "plural": "două cântece", "gender": "n" },
       "translations": { "es": { "sentence": "Me gusta esta canción.", "noun": "la canción" } }
+    },
+    {
+      "id": "ro-232",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Corul cântă duminica în biserică.",
+      "verb": { "infinitive": "a cânta", "present": "cântă", "used": "cântă" },
+      "translations": { "es": { "sentence": "El coro canta los domingos en la iglesia.", "verb": "cantar" } }
     },
     {
       "id": "ro-052",
@@ -512,6 +672,14 @@
       "translations": { "es": { "sentence": "Hoy tenemos una lección fácil.", "noun": "la lección" } }
     },
     {
+      "id": "ro-213",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "De ce înveți limba română?",
+      "verb": { "infinitive": "a învăța", "present": "învață", "used": "înveți" },
+      "translations": { "es": { "sentence": "¿Por qué aprendes rumano?", "verb": "aprender" } }
+    },
+    {
       "id": "ro-057",
       "level": "A1",
       "topic": "shopping",
@@ -546,6 +714,14 @@
       }
     },
     {
+      "id": "ro-215",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Vecinii mei aleargă dimineața în parc.",
+      "verb": { "infinitive": "a alerga", "present": "aleargă", "used": "aleargă" },
+      "translations": { "es": { "sentence": "Mis vecinos corren por la mañana en el parque.", "verb": "correr" } }
+    },
+    {
       "id": "ro-061",
       "level": "A1",
       "topic": "work",
@@ -574,6 +750,14 @@
       "sentence": "Am o surpriză pentru tine.",
       "noun": { "article": "o", "singular": "surpriză", "plural": "două surprize", "gender": "f" },
       "translations": { "es": { "sentence": "Tengo una sorpresa para ti.", "noun": "la sorpresa" } }
+    },
+    {
+      "id": "ro-205",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Bebelușul râde când vede pisica.",
+      "verb": { "infinitive": "a râde", "present": "râde", "used": "râde" },
+      "translations": { "es": { "sentence": "El bebé se ríe cuando ve al gato.", "verb": "reírse" } }
     },
     {
       "id": "ro-064",
@@ -608,6 +792,14 @@
       "sentence": "Este un joc pentru toată familia.",
       "noun": { "article": "un", "singular": "joc", "plural": "două jocuri", "gender": "n" },
       "translations": { "es": { "sentence": "Es un juego para toda la familia.", "noun": "el juego" } }
+    },
+    {
+      "id": "ro-212",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Ea citește o carte pe plajă.",
+      "verb": { "infinitive": "a citi", "present": "citește", "used": "citește" },
+      "translations": { "es": { "sentence": "Ella lee un libro en la playa.", "verb": "leer" } }
     },
     {
       "id": "ro-068",
@@ -650,6 +842,14 @@
       "translations": { "es": { "sentence": "No sé qué contraseña tengo.", "noun": "la contraseña" } }
     },
     {
+      "id": "ro-222",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Internetul nu funcționează aici.",
+      "verb": { "infinitive": "a funcționa", "present": "funcționează", "used": "funcționează", "also": ["merge"] },
+      "translations": { "es": { "sentence": "Internet no funciona aquí.", "verb": "funcionar" } }
+    },
+    {
       "id": "ro-073",
       "level": "A1",
       "topic": "home",
@@ -672,6 +872,14 @@
       "sentence": "Avem o profesoară foarte bună.",
       "noun": { "article": "o", "singular": "profesoară", "plural": "două profesoare", "gender": "f" },
       "translations": { "es": { "sentence": "Tenemos una profesora muy buena.", "noun": "la profesora" } }
+    },
+    {
+      "id": "ro-214",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Profesoara scrie pe tablă.",
+      "verb": { "infinitive": "a scrie", "present": "scrie", "used": "scrie" },
+      "translations": { "es": { "sentence": "La profesora escribe en la pizarra.", "verb": "escribir" } }
     },
     {
       "id": "ro-076",
@@ -710,12 +918,28 @@
       "translations": { "es": { "sentence": "¿Vienes a la fiesta el sábado?", "noun": "la fiesta" } }
     },
     {
+      "id": "ro-204",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Andrei o iubește pe Maria.",
+      "verb": { "infinitive": "a iubi", "with": "pe", "present": "iubește", "used": "iubește", "also": ["adoră"] },
+      "translations": { "es": { "sentence": "Andrei quiere a Maria.", "verb": "querer, amar" } }
+    },
+    {
       "id": "ro-080",
       "level": "A1",
       "topic": "sport",
       "sentence": "Merg la piscină de două ori pe săptămână.",
       "noun": { "article": "o", "singular": "piscină", "plural": "două piscine", "gender": "f" },
       "translations": { "es": { "sentence": "Voy a la piscina dos veces por semana.", "noun": "la piscina" } }
+    },
+    {
+      "id": "ro-216",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Fratele meu înoată ca un pește.",
+      "verb": { "infinitive": "a înota", "present": "înoată", "used": "înoată" },
+      "translations": { "es": { "sentence": "Mi hermano nada como un pez.", "verb": "nadar" } }
     },
     {
       "id": "ro-081",
@@ -748,6 +972,14 @@
       "sentence": "Trebuie să completați un formular.",
       "noun": { "article": "un", "singular": "formular", "plural": "două formulare", "gender": "n" },
       "translations": { "es": { "sentence": "Tiene que rellenar un formulario.", "noun": "el formulario" } }
+    },
+    {
+      "id": "ro-219",
+      "level": "A1",
+      "topic": "paperwork",
+      "sentence": "Unde semnez acest formular?",
+      "verb": { "infinitive": "a semna", "present": "semnează", "used": "semnez" },
+      "translations": { "es": { "sentence": "¿Dónde firmo este formulario?", "verb": "firmar" } }
     },
     {
       "id": "ro-085",
@@ -790,12 +1022,28 @@
       "translations": { "es": { "sentence": "Al mediodía como con un compañero.", "noun": "el compañero" } }
     },
     {
+      "id": "ro-210",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "Sora mea lucrează într-un spital.",
+      "verb": { "infinitive": "a lucra", "present": "lucrează", "used": "lucrează", "also": ["muncește"] },
+      "translations": { "es": { "sentence": "Mi hermana trabaja en un hospital.", "verb": "trabajar" } }
+    },
+    {
       "id": "ro-090",
       "level": "A1",
       "topic": "feelings",
       "sentence": "Îți trimit o îmbrățișare mare.",
       "noun": { "article": "o", "singular": "îmbrățișare", "plural": "două îmbrățișări", "gender": "f" },
       "translations": { "es": { "sentence": "Te mando un abrazo grande.", "noun": "el abrazo" } }
+    },
+    {
+      "id": "ro-206",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "De ce plânge copilul?",
+      "verb": { "infinitive": "a plânge", "present": "plânge", "used": "plânge" },
+      "translations": { "es": { "sentence": "¿Por qué llora el niño?", "verb": "llorar" } }
     },
     {
       "id": "ro-091",
@@ -878,6 +1126,14 @@
       "sentence": "Vara aceasta mergem la o nuntă.",
       "noun": { "article": "o", "singular": "nuntă", "plural": "două nunți", "gender": "f" },
       "translations": { "es": { "sentence": "Este verano vamos a una boda.", "noun": "la boda" } }
+    },
+    {
+      "id": "ro-220",
+      "level": "A1",
+      "topic": "society",
+      "sentence": "Ea ajută o vecină în vârstă.",
+      "verb": { "infinitive": "a ajuta", "present": "ajută", "used": "ajută" },
+      "translations": { "es": { "sentence": "Ella ayuda a una vecina mayor.", "verb": "ayudar" } }
     },
     {
       "id": "ro-101",
@@ -1016,6 +1272,14 @@
       }
     },
     {
+      "id": "ro-257",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Noi am ajuns la gară prea târziu.",
+      "verb": { "infinitive": "a ajunge", "with": "la", "present": "ajunge", "perfect": "a ajuns", "used": "ajuns" },
+      "translations": { "es": { "sentence": "Llegamos a la estación demasiado tarde.", "verb": "llegar" } }
+    },
+    {
       "id": "ro-113",
       "level": "A2",
       "topic": "food",
@@ -1024,6 +1288,14 @@
       "translations": {
         "es": { "sentence": "Pon otra cucharada de azúcar en la masa.", "noun": "la cuchara, la cucharada" }
       }
+    },
+    {
+      "id": "ro-238",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "El a gustat ciorba și a zâmbit.",
+      "verb": { "infinitive": "a gusta", "present": "gustă", "perfect": "a gustat", "used": "gustat" },
+      "translations": { "es": { "sentence": "Él probó la sopa y sonrió.", "verb": "probar (comida)" } }
     },
     {
       "id": "ro-114",
@@ -1064,12 +1336,28 @@
       "translations": { "es": { "sentence": "Ya no queda nada en la nevera.", "noun": "la nevera" } }
     },
     {
+      "id": "ro-251",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Azi ne-am trezit foarte târziu.",
+      "verb": { "infinitive": "a se trezi", "present": "se trezește", "perfect": "s-a trezit", "used": "trezit", "also": ["sculat"] },
+      "translations": { "es": { "sentence": "Hoy nos hemos despertado muy tarde.", "verb": "despertarse" } }
+    },
+    {
       "id": "ro-118",
       "level": "A2",
       "topic": "nature",
       "sentence": "Vara ne scăldăm într-un râu din apropiere.",
       "noun": { "article": "un", "singular": "râu", "plural": "două râuri", "gender": "n" },
       "translations": { "es": { "sentence": "En verano nos bañamos en un río cercano.", "noun": "el río" } }
+    },
+    {
+      "id": "ro-253",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "În grădină cresc roșii și ardei.",
+      "verb": { "infinitive": "a crește", "present": "crește", "perfect": "a crescut", "used": "cresc" },
+      "translations": { "es": { "sentence": "En el huerto crecen tomates y pimientos.", "verb": "crecer" } }
     },
     {
       "id": "ro-119",
@@ -1103,6 +1391,14 @@
       }
     },
     {
+      "id": "ro-244",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Turistul s-a rătăcit în centrul vechi.",
+      "verb": { "infinitive": "a se rătăci", "present": "se rătăcește", "perfect": "s-a rătăcit", "used": "rătăcit", "also": ["pierdut"] },
+      "translations": { "es": { "sentence": "El turista se perdió en el casco antiguo.", "verb": "perderse (no encontrar el camino)" } }
+    },
+    {
       "id": "ro-122",
       "level": "A2",
       "topic": "health",
@@ -1111,6 +1407,14 @@
       "translations": {
         "es": { "sentence": "Tuve un resfriado y me quedé en la cama.", "noun": "el resfriado" }
       }
+    },
+    {
+      "id": "ro-256",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Copilul a răcit în vacanță.",
+      "verb": { "infinitive": "a răci", "present": "răcește", "perfect": "a răcit", "used": "răcit" },
+      "translations": { "es": { "sentence": "El niño se resfrió en vacaciones.", "verb": "resfriarse" } }
     },
     {
       "id": "ro-123",
@@ -1137,6 +1441,14 @@
       }
     },
     {
+      "id": "ro-239",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Noi am comandat două supe și o salată.",
+      "verb": { "infinitive": "a comanda", "present": "comandă", "perfect": "a comandat", "used": "comandat", "also": ["cerut"] },
+      "translations": { "es": { "sentence": "Hemos pedido dos sopas y una ensalada.", "verb": "pedir (en un restaurante)" } }
+    },
+    {
       "id": "ro-125",
       "level": "A2",
       "topic": "relationships",
@@ -1145,6 +1457,14 @@
       "translations": {
         "es": { "sentence": "He recibido una invitación al cumpleaños de Vlad.", "noun": "la invitación" }
       }
+    },
+    {
+      "id": "ro-234",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Frații s-au certat pentru telecomandă.",
+      "verb": { "infinitive": "a se certa", "present": "se ceartă", "perfect": "s-a certat", "used": "certat" },
+      "translations": { "es": { "sentence": "Los hermanos se pelearon por el mando.", "verb": "pelearse, discutir" } }
     },
     {
       "id": "ro-126",
@@ -1157,6 +1477,14 @@
       }
     },
     {
+      "id": "ro-248",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "El a descărcat aplicația pe telefon.",
+      "verb": { "infinitive": "a descărca", "present": "descarcă", "perfect": "a descărcat", "used": "descărcat" },
+      "translations": { "es": { "sentence": "Él ha descargado la aplicación en el móvil.", "verb": "descargar" } }
+    },
+    {
       "id": "ro-127",
       "level": "A2",
       "topic": "family",
@@ -1165,12 +1493,28 @@
       "translations": { "es": { "sentence": "Tengo un primo que vive en Canadá.", "noun": "el primo" } }
     },
     {
+      "id": "ro-250",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Sora mea s-a născut în martie.",
+      "verb": { "infinitive": "a se naște", "present": "se naște", "perfect": "s-a născut", "used": "născut" },
+      "translations": { "es": { "sentence": "Mi hermana nació en marzo.", "verb": "nacer" } }
+    },
+    {
       "id": "ro-128",
       "level": "A2",
       "topic": "home",
       "sentence": "Am dormit pe canapea fiindcă aveam musafiri.",
       "noun": { "article": "o", "singular": "canapea", "plural": "două canapele", "gender": "f" },
       "translations": { "es": { "sentence": "Dormí en el sofá porque tenía invitados.", "noun": "el sofá" } }
+    },
+    {
+      "id": "ro-252",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Ea a reparat robinetul cu bandă adezivă.",
+      "verb": { "infinitive": "a repara", "present": "repară", "perfect": "a reparat", "used": "reparat" },
+      "translations": { "es": { "sentence": "Ella arregló el grifo con cinta adhesiva.", "verb": "arreglar, reparar" } }
     },
     {
       "id": "ro-129",
@@ -1183,12 +1527,28 @@
       }
     },
     {
+      "id": "ro-241",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Ieri ne-am plimbat pe malul lacului.",
+      "verb": { "infinitive": "a se plimba", "present": "se plimbă", "perfect": "s-a plimbat", "used": "plimbat" },
+      "translations": { "es": { "sentence": "Ayer paseamos por la orilla del lago.", "verb": "pasear" } }
+    },
+    {
       "id": "ro-130",
       "level": "A2",
       "topic": "shopping",
       "sentence": "Caut o geantă mai ușoară decât aceasta.",
       "noun": { "article": "o", "singular": "geantă", "plural": "două genți", "gender": "f" },
       "translations": { "es": { "sentence": "Busco un bolso más ligero que este.", "noun": "el bolso" } }
+    },
+    {
+      "id": "ro-254",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Putem să plătim cu cardul?",
+      "verb": { "infinitive": "a plăti", "present": "plătește", "perfect": "a plătit", "used": "plătim", "also": ["achităm"] },
+      "translations": { "es": { "sentence": "¿Podemos pagar con tarjeta?", "verb": "pagar" } }
     },
     {
       "id": "ro-131",
@@ -1211,6 +1571,14 @@
       }
     },
     {
+      "id": "ro-258",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Vara asta o să zburăm la Atena.",
+      "verb": { "infinitive": "a zbura", "with": "la", "present": "zboară", "perfect": "a zburat", "used": "zburăm" },
+      "translations": { "es": { "sentence": "Este verano volaremos a Atenas.", "verb": "volar" } }
+    },
+    {
       "id": "ro-133",
       "level": "A2",
       "topic": "conversation",
@@ -1219,6 +1587,14 @@
       "translations": {
         "es": { "sentence": "Contó un chiste y se rieron todos.", "noun": "el chiste, la broma" }
       }
+    },
+    {
+      "id": "ro-233",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Bunicul ne-a povestit despre satul lui.",
+      "verb": { "infinitive": "a povesti", "with": "despre", "present": "povestește", "perfect": "a povestit", "used": "povestit", "also": ["vorbit"] },
+      "translations": { "es": { "sentence": "El abuelo nos ha contado cosas de su pueblo.", "verb": "contar, relatar" } }
     },
     {
       "id": "ro-134",
@@ -1261,6 +1637,14 @@
       }
     },
     {
+      "id": "ro-236",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Te rog, nu te supăra pe mine!",
+      "verb": { "infinitive": "a se supăra", "with": "pe", "present": "se supără", "perfect": "s-a supărat", "used": "supăra", "also": ["enerva"] },
+      "translations": { "es": { "sentence": "¡Por favor, no te enfades conmigo!", "verb": "enfadarse" } }
+    },
+    {
       "id": "ro-138",
       "level": "A2",
       "topic": "home",
@@ -1281,6 +1665,14 @@
       }
     },
     {
+      "id": "ro-243",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Echipa noastră nu câștigă niciodată acasă.",
+      "verb": { "infinitive": "a câștiga", "present": "câștigă", "perfect": "a câștigat", "used": "câștigă", "also": ["învinge"] },
+      "translations": { "es": { "sentence": "Nuestro equipo nunca gana en casa.", "verb": "ganar" } }
+    },
+    {
       "id": "ro-140",
       "level": "A2",
       "topic": "culture",
@@ -1289,6 +1681,14 @@
       "translations": {
         "es": { "sentence": "En su pueblo hay una costumbre muy antigua.", "noun": "la costumbre" }
       }
+    },
+    {
+      "id": "ro-259",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "La nuntă au dansat toți invitații.",
+      "verb": { "infinitive": "a dansa", "present": "dansează", "perfect": "a dansat", "used": "dansat" },
+      "translations": { "es": { "sentence": "En la boda bailaron todos los invitados.", "verb": "bailar" } }
     },
     {
       "id": "ro-141",
@@ -1307,6 +1707,14 @@
       "translations": { "es": { "sentence": "¿Puedo darte un consejo?", "noun": "el consejo" } }
     },
     {
+      "id": "ro-235",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Ea s-a împrietenit cu noua vecină.",
+      "verb": { "infinitive": "a se împrieteni", "with": "cu", "present": "se împrietenește", "perfect": "s-a împrietenit", "used": "împrietenit" },
+      "translations": { "es": { "sentence": "Ella se ha hecho amiga de la nueva vecina.", "verb": "hacerse amigo" } }
+    },
+    {
       "id": "ro-143",
       "level": "A2",
       "topic": "technology",
@@ -1315,6 +1723,14 @@
       "translations": {
         "es": { "sentence": "No te llamé porque ya no tenía batería.", "noun": "la batería, la pila" }
       }
+    },
+    {
+      "id": "ro-249",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Unde pot să încarc telefonul?",
+      "verb": { "infinitive": "a încărca", "present": "încarcă", "perfect": "a încărcat", "used": "încarc" },
+      "translations": { "es": { "sentence": "¿Dónde puedo cargar el móvil?", "verb": "cargar" } }
     },
     {
       "id": "ro-144",
@@ -1355,6 +1771,14 @@
       }
     },
     {
+      "id": "ro-242",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Elevul a uitat iar caietul acasă.",
+      "verb": { "infinitive": "a uita", "present": "uită", "perfect": "a uitat", "used": "uitat" },
+      "translations": { "es": { "sentence": "El alumno ha vuelto a olvidar el cuaderno en casa.", "verb": "olvidar" } }
+    },
+    {
       "id": "ro-148",
       "level": "A2",
       "topic": "health",
@@ -1373,6 +1797,14 @@
       "translations": {
         "es": { "sentence": "Puede cambiar la blusa si tiene el tique.", "noun": "el tique" }
       }
+    },
+    {
+      "id": "ro-255",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Aș vrea să schimb această cămașă.",
+      "verb": { "infinitive": "a schimba", "present": "schimbă", "perfect": "a schimbat", "used": "schimb" },
+      "translations": { "es": { "sentence": "Me gustaría cambiar esta camisa.", "verb": "cambiar" } }
     },
     {
       "id": "ro-150",
@@ -1487,6 +1919,14 @@
       }
     },
     {
+      "id": "ro-237",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Mă bucur că ești aici.",
+      "verb": { "infinitive": "a se bucura", "with": "că", "present": "se bucură", "perfect": "s-a bucurat", "used": "bucur" },
+      "translations": { "es": { "sentence": "Me alegro de que estés aquí.", "verb": "alegrarse" } }
+    },
+    {
       "id": "ro-160",
       "level": "A2",
       "topic": "paperwork",
@@ -1495,6 +1935,14 @@
       "translations": {
         "es": { "sentence": "Para inscribirse tiene que escribir una solicitud.", "noun": "la solicitud" }
       }
+    },
+    {
+      "id": "ro-245",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Trebuie să completați acest formular.",
+      "verb": { "infinitive": "a completa", "present": "completează", "perfect": "a completat", "used": "completați" },
+      "translations": { "es": { "sentence": "Usted tiene que rellenar este formulario.", "verb": "rellenar" } }
     },
     {
       "id": "ro-161",
@@ -1523,6 +1971,14 @@
       "translations": {
         "es": { "sentence": "Anoche vi una obra de teatro divertida.", "noun": "la obra, la pieza" }
       }
+    },
+    {
+      "id": "ro-260",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Grăbește-te, că începe filmul!",
+      "verb": { "infinitive": "a începe", "present": "începe", "perfect": "a început", "used": "începe" },
+      "translations": { "es": { "sentence": "¡Date prisa, que empieza la película!", "verb": "empezar" } }
     },
     {
       "id": "ro-164",
@@ -1665,6 +2121,14 @@
       "translations": {
         "es": { "sentence": "Mañana tiene una entrevista y está un poco nerviosa.", "noun": "la entrevista" }
       }
+    },
+    {
+      "id": "ro-240",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Hotelul a angajat doi bucătari noi.",
+      "verb": { "infinitive": "a angaja", "present": "angajează", "perfect": "a angajat", "used": "angajat" },
+      "translations": { "es": { "sentence": "El hotel ha contratado a dos cocineros nuevos.", "verb": "contratar" } }
     },
     {
       "id": "ro-178",
@@ -1843,6 +2307,14 @@
       }
     },
     {
+      "id": "ro-246",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Pașaportul meu a expirat luna trecută.",
+      "verb": { "infinitive": "a expira", "present": "expiră", "perfect": "a expirat", "used": "expirat" },
+      "translations": { "es": { "sentence": "Mi pasaporte caducó el mes pasado.", "verb": "caducar" } }
+    },
+    {
       "id": "ro-195",
       "level": "A2",
       "topic": "education",
@@ -1901,6 +2373,14 @@
           "noun": "el voluntario"
         }
       }
+    },
+    {
+      "id": "ro-247",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "La alegeri a votat tot satul.",
+      "verb": { "infinitive": "a vota", "present": "votează", "perfect": "a votat", "used": "votat" },
+      "translations": { "es": { "sentence": "En las elecciones votó todo el pueblo.", "verb": "votar" } }
     }
   ]
 }

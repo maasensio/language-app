@@ -2,6 +2,7 @@
   "languages": [
     {
       "id": "de",
+      "past": {"name": "Perfekt", "subjects": ["er", "es"]},
       "speechLocale": "de-DE",
       "names": {
         "es": "Alemán"
@@ -24,6 +25,7 @@
     },
     {
       "id": "fr",
+      "past": {"name": "passé composé", "subjects": ["il"]},
       "speechLocale": "fr-FR",
       "names": {
         "es": "Francés"
@@ -45,6 +47,7 @@
     },
     {
       "id": "it",
+      "past": {"name": "passato prossimo", "subjects": ["lui"]},
       "speechLocale": "it-IT",
       "names": {
         "es": "Italiano"
@@ -66,6 +69,7 @@
     },
     {
       "id": "ro",
+      "past": {"name": "perfect compus", "subjects": ["el"]},
       "speechLocale": "ro-RO",
       "names": {
         "es": "Rumano"

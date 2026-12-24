@@ -121,6 +121,14 @@
       "translations": { "es": { "sentence": "Un té, por favor.", "noun": "el té" } }
     },
     {
+      "id": "fr-208",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Le chat mange encore mon fromage.",
+      "verb": { "infinitive": "manger", "present": "mange", "used": "mange" },
+      "translations": { "es": { "sentence": "El gato se está comiendo otra vez mi queso.", "verb": "comer" } }
+    },
+    {
       "id": "fr-013",
       "level": "A1",
       "topic": "leisure",
@@ -145,12 +153,28 @@
       "translations": { "es": { "sentence": "Tengo una pregunta.", "noun": "la pregunta" } }
     },
     {
+      "id": "fr-201",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Ma voisine parle très vite le matin.",
+      "verb": { "infinitive": "parler", "present": "parle", "used": "parle" },
+      "translations": { "es": { "sentence": "Mi vecina habla muy rápido por la mañana.", "verb": "hablar" } }
+    },
+    {
       "id": "fr-016",
       "level": "A1",
       "topic": "home",
       "sentence": "La cuisine est petite.",
       "noun": { "article": "une", "singular": "cuisine", "plural": "des cuisines", "gender": "f" },
       "translations": { "es": { "sentence": "La cocina es pequeña.", "noun": "la cocina" } }
+    },
+    {
+      "id": "fr-205",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Mes cousins habitent à Lyon avec cinq chats.",
+      "verb": { "infinitive": "habiter", "with": "à + ville", "present": "habite", "used": "habitent", "also": ["vivent"] },
+      "translations": { "es": { "sentence": "Mis primos viven en Lyon con cinco gatos.", "verb": "vivir, residir" } }
     },
     {
       "id": "fr-017",
@@ -161,6 +185,14 @@
       "translations": { "es": { "sentence": "Mi hermano tiene diez años.", "noun": "el hermano" } }
     },
     {
+      "id": "fr-203",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Ma sœur est très drôle.",
+      "verb": { "infinitive": "être", "present": "est", "used": "est" },
+      "translations": { "es": { "sentence": "Mi hermana es muy graciosa.", "verb": "ser, estar" } }
+    },
+    {
       "id": "fr-018",
       "level": "A1",
       "topic": "city",
@@ -169,12 +201,28 @@
       "translations": { "es": { "sentence": "Vivo en esta calle.", "noun": "la calle" } }
     },
     {
+      "id": "fr-206",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Paul va au marché à vélo.",
+      "verb": { "infinitive": "aller", "present": "va", "used": "va" },
+      "translations": { "es": { "sentence": "Paul va al mercado en bici.", "verb": "ir" } }
+    },
+    {
       "id": "fr-019",
       "level": "A1",
       "topic": "food",
       "sentence": "Elle mange une pomme.",
       "noun": { "article": "une", "singular": "pomme", "plural": "des pommes", "gender": "f" },
       "translations": { "es": { "sentence": "Ella come una manzana.", "noun": "la manzana" } }
+    },
+    {
+      "id": "fr-209",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Les enfants boivent du lait chaud.",
+      "verb": { "infinitive": "boire", "present": "boit", "used": "boivent" },
+      "translations": { "es": { "sentence": "Los niños beben leche caliente.", "verb": "beber" } }
     },
     {
       "id": "fr-020",
@@ -193,12 +241,28 @@
       "translations": { "es": { "sentence": "Tengo el pasaporte en el bolso.", "noun": "el pasaporte" } }
     },
     {
+      "id": "fr-210",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Nous prenons le train de huit heures.",
+      "verb": { "infinitive": "prendre", "present": "prend", "used": "prenons" },
+      "translations": { "es": { "sentence": "Tomamos el tren de las ocho.", "verb": "tomar, coger" } }
+    },
+    {
       "id": "fr-022",
       "level": "A1",
       "topic": "nature",
       "sentence": "Il y a un arbre devant la maison.",
       "noun": { "article": "un", "singular": "arbre", "plural": "des arbres", "gender": "m" },
       "translations": { "es": { "sentence": "Hay un árbol delante de la casa.", "noun": "el árbol" } }
+    },
+    {
+      "id": "fr-227",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Nous regardons les étoiles depuis le balcon.",
+      "verb": { "infinitive": "regarder", "present": "regarde", "used": "regardons", "also": ["observons"] },
+      "translations": { "es": { "sentence": "Miramos las estrellas desde el balcón.", "verb": "mirar" } }
     },
     {
       "id": "fr-023",
@@ -209,12 +273,28 @@
       "translations": { "es": { "sentence": "La escuela empieza a las ocho.", "noun": "la escuela" } }
     },
     {
+      "id": "fr-220",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Nous apprenons dix mots par jour.",
+      "verb": { "infinitive": "apprendre", "present": "apprend", "used": "apprenons" },
+      "translations": { "es": { "sentence": "Aprendemos diez palabras al día.", "verb": "aprender" } }
+    },
+    {
       "id": "fr-024",
       "level": "A1",
       "topic": "shopping",
       "sentence": "Combien coûte cette chemise ?",
       "noun": { "article": "une", "singular": "chemise", "plural": "des chemises", "gender": "f" },
       "translations": { "es": { "sentence": "¿Cuánto cuesta esta camisa?", "noun": "la camisa" } }
+    },
+    {
+      "id": "fr-211",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Je voudrais un kilo de tomates, s'il vous plaît.",
+      "verb": { "infinitive": "vouloir", "present": "veut", "used": "voudrais" },
+      "translations": { "es": { "sentence": "Querría un kilo de tomates, por favor.", "verb": "querer" } }
     },
     {
       "id": "fr-025",
@@ -225,12 +305,28 @@
       "translations": { "es": { "sentence": "Busco una farmacia.", "noun": "la farmacia" } }
     },
     {
+      "id": "fr-213",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Tu dois boire beaucoup d'eau.",
+      "verb": { "infinitive": "devoir", "present": "doit", "used": "dois" },
+      "translations": { "es": { "sentence": "Tienes que beber mucha agua.", "verb": "deber, tener que" } }
+    },
+    {
       "id": "fr-026",
       "level": "A1",
       "topic": "leisure",
       "sentence": "Nous regardons un film.",
       "noun": { "article": "un", "singular": "film", "plural": "des films", "gender": "m" },
       "translations": { "es": { "sentence": "Estamos viendo una película.", "noun": "la película", "note": "En francés es masculino: *un film*." } }
+    },
+    {
+      "id": "fr-217",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Mon voisin écoute toujours la même chanson.",
+      "verb": { "infinitive": "écouter", "present": "écoute", "used": "écoute" },
+      "translations": { "es": { "sentence": "Mi vecino escucha siempre la misma canción.", "verb": "escuchar" } }
     },
     {
       "id": "fr-027",
@@ -241,12 +337,28 @@
       "translations": { "es": { "sentence": "Mi hija se llama Emma.", "noun": "la hija, la chica" } }
     },
     {
+      "id": "fr-204",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Mon oncle a trois chiens et un perroquet.",
+      "verb": { "infinitive": "avoir", "present": "a", "used": "a" },
+      "translations": { "es": { "sentence": "Mi tío tiene tres perros y un loro.", "verb": "tener" } }
+    },
+    {
       "id": "fr-028",
       "level": "A1",
       "topic": "home",
       "sentence": "Ta chambre est très jolie.",
       "noun": { "article": "une", "singular": "chambre", "plural": "des chambres", "gender": "f" },
       "translations": { "es": { "sentence": "Tu habitación es muy bonita.", "noun": "la habitación, el dormitorio" } }
+    },
+    {
+      "id": "fr-225",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Les voisins se lèvent à cinq heures.",
+      "verb": { "infinitive": "se lever", "present": "se lève", "used": "lèvent" },
+      "translations": { "es": { "sentence": "Los vecinos se levantan a las cinco.", "verb": "levantarse" } }
     },
     {
       "id": "fr-029",
@@ -273,6 +385,14 @@
       "translations": { "es": { "sentence": "Le escribo un mensaje a Julie.", "noun": "el mensaje" } }
     },
     {
+      "id": "fr-223",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Mon père cherche son téléphone dans le frigo.",
+      "verb": { "infinitive": "chercher", "present": "cherche", "used": "cherche" },
+      "translations": { "es": { "sentence": "Mi padre busca su teléfono en la nevera.", "verb": "buscar" } }
+    },
+    {
       "id": "fr-032",
       "level": "A1",
       "topic": "work",
@@ -289,12 +409,28 @@
       "translations": { "es": { "sentence": "¿Quién es esa mujer?", "noun": "la mujer", "note": "Se pronuncia «fam»." } }
     },
     {
+      "id": "fr-214",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Julie aime un homme très timide.",
+      "verb": { "infinitive": "aimer", "present": "aime", "used": "aime", "also": ["adore"] },
+      "translations": { "es": { "sentence": "Julie quiere a un hombre muy tímido.", "verb": "querer, amar" } }
+    },
+    {
       "id": "fr-034",
       "level": "A1",
       "topic": "travel",
       "sentence": "Notre hôtel est près de la plage.",
       "noun": { "article": "un", "singular": "hôtel", "plural": "des hôtels", "gender": "m" },
       "translations": { "es": { "sentence": "Nuestro hotel está cerca de la playa.", "noun": "el hotel" } }
+    },
+    {
+      "id": "fr-229",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Le bus arrive toujours en retard.",
+      "verb": { "infinitive": "arriver", "present": "arrive", "used": "arrive" },
+      "translations": { "es": { "sentence": "El autobús siempre llega tarde.", "verb": "llegar" } }
     },
     {
       "id": "fr-035",
@@ -313,12 +449,28 @@
       "translations": { "es": { "sentence": "No entiendo esta palabra.", "noun": "la palabra" } }
     },
     {
+      "id": "fr-202",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Il ne répond jamais au téléphone.",
+      "verb": { "infinitive": "répondre", "present": "répond", "used": "répond" },
+      "translations": { "es": { "sentence": "Él nunca contesta al teléfono.", "verb": "contestar, responder" } }
+    },
+    {
       "id": "fr-037",
       "level": "A1",
       "topic": "shopping",
       "sentence": "Avez-vous un sac ?",
       "noun": { "article": "un", "singular": "sac", "plural": "des sacs", "gender": "m" },
       "translations": { "es": { "sentence": "¿Tiene una bolsa?", "noun": "la bolsa, el bolso" } }
+    },
+    {
+      "id": "fr-228",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Elle achète toujours trop de pain.",
+      "verb": { "infinitive": "acheter", "present": "achète", "used": "achète" },
+      "translations": { "es": { "sentence": "Ella siempre compra demasiado pan.", "verb": "comprar" } }
     },
     {
       "id": "fr-038",
@@ -345,6 +497,14 @@
       "translations": { "es": { "sentence": "Toca la guitarra.", "noun": "la guitarra", "note": "Instrumentos: *jouer de*. Deportes y juegos: *jouer à*." } }
     },
     {
+      "id": "fr-219",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Ils dansent dans le salon le samedi.",
+      "verb": { "infinitive": "danser", "present": "danse", "used": "dansent" },
+      "translations": { "es": { "sentence": "Ellos bailan en el salón los sábados.", "verb": "bailar" } }
+    },
+    {
       "id": "fr-041",
       "level": "A1",
       "topic": "food",
@@ -361,6 +521,14 @@
       "translations": { "es": { "sentence": "La llave está encima de la mesa.", "noun": "la llave" } }
     },
     {
+      "id": "fr-226",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Le chien dort sur mon canapé.",
+      "verb": { "infinitive": "dormir", "present": "dort", "used": "dort" },
+      "translations": { "es": { "sentence": "El perro duerme en mi sofá.", "verb": "dormir" } }
+    },
+    {
       "id": "fr-043",
       "level": "A1",
       "topic": "education",
@@ -369,12 +537,28 @@
       "translations": { "es": { "sentence": "El profesor habla despacio.", "noun": "el profesor" } }
     },
     {
+      "id": "fr-221",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Le professeur écrit au tableau.",
+      "verb": { "infinitive": "écrire", "present": "écrit", "used": "écrit" },
+      "translations": { "es": { "sentence": "El profesor escribe en la pizarra.", "verb": "escribir" } }
+    },
+    {
       "id": "fr-044",
       "level": "A1",
       "topic": "culture",
       "sentence": "Ce tableau est magnifique.",
       "noun": { "article": "un", "singular": "tableau", "plural": "des tableaux", "gender": "m" },
       "translations": { "es": { "sentence": "Este cuadro es magnífico.", "noun": "el cuadro" } }
+    },
+    {
+      "id": "fr-218",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Son fils joue du piano à minuit.",
+      "verb": { "infinitive": "jouer", "with": "de + instrument", "present": "joue", "used": "joue" },
+      "translations": { "es": { "sentence": "Su hijo toca el piano a medianoche.", "verb": "tocar (un instrumento)" } }
     },
     {
       "id": "fr-045",
@@ -407,6 +591,14 @@
       "sentence": "Elle nage à la piscine.",
       "noun": { "article": "une", "singular": "piscine", "plural": "des piscines", "gender": "f" },
       "translations": { "es": { "sentence": "Nada en la piscina.", "noun": "la piscina" } }
+    },
+    {
+      "id": "fr-207",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Ma grand-mère fait du yoga dans la cuisine.",
+      "verb": { "infinitive": "faire", "with": "de + sport", "present": "fait", "used": "fait" },
+      "translations": { "es": { "sentence": "Mi abuela hace yoga en la cocina.", "verb": "hacer" } }
     },
     {
       "id": "fr-049",
@@ -465,12 +657,28 @@
       "translations": { "es": { "sentence": "Es un regalo para ti.", "noun": "el regalo" } }
     },
     {
+      "id": "fr-230",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Je connais très bien sa meilleure amie.",
+      "verb": { "infinitive": "connaître", "present": "connaît", "used": "connais" },
+      "translations": { "es": { "sentence": "Conozco muy bien a su mejor amiga.", "verb": "conocer" } }
+    },
+    {
       "id": "fr-056",
       "level": "A1",
       "topic": "technology",
       "sentence": "Mon ordinateur est très lent.",
       "noun": { "article": "un", "singular": "ordinateur", "plural": "des ordinateurs", "gender": "m" },
       "translations": { "es": { "sentence": "Mi ordenador va muy lento.", "noun": "el ordenador" } }
+    },
+    {
+      "id": "fr-224",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Ma tante envoie des photos de ses plats.",
+      "verb": { "infinitive": "envoyer", "present": "envoie", "used": "envoie" },
+      "translations": { "es": { "sentence": "Mi tía envía fotos de sus platos.", "verb": "enviar, mandar" } }
     },
     {
       "id": "fr-057",
@@ -577,12 +785,28 @@
       "translations": { "es": { "sentence": "Mi vecino es muy amable.", "noun": "el vecino" } }
     },
     {
+      "id": "fr-231",
+      "level": "A1",
+      "topic": "society",
+      "sentence": "Elles aident les personnes âgées du quartier.",
+      "verb": { "infinitive": "aider", "present": "aide", "used": "aident" },
+      "translations": { "es": { "sentence": "Ellas ayudan a las personas mayores del barrio.", "verb": "ayudar" } }
+    },
+    {
       "id": "fr-070",
       "level": "A1",
       "topic": "sport",
       "sentence": "Elle a un nouveau vélo.",
       "noun": { "article": "un", "singular": "vélo", "plural": "des vélos", "gender": "m" },
       "translations": { "es": { "sentence": "Tiene una bicicleta nueva.", "noun": "la bicicleta" } }
+    },
+    {
+      "id": "fr-222",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Elle nage comme un petit poisson.",
+      "verb": { "infinitive": "nager", "present": "nage", "used": "nage" },
+      "translations": { "es": { "sentence": "Ella nada como un pececito.", "verb": "nadar" } }
     },
     {
       "id": "fr-071",
@@ -607,6 +831,14 @@
       "sentence": "Cette nuit, j'ai fait un rêve.",
       "noun": { "article": "un", "singular": "rêve", "plural": "des rêves", "gender": "m" },
       "translations": { "es": { "sentence": "Esta noche he tenido un sueño.", "noun": "el sueño" } }
+    },
+    {
+      "id": "fr-232",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Mon oncle rit avant la fin de ses blagues.",
+      "verb": { "infinitive": "rire", "present": "rit", "used": "rit" },
+      "translations": { "es": { "sentence": "Mi tío se ríe antes del final de sus chistes.", "verb": "reírse" } }
     },
     {
       "id": "fr-074",
@@ -689,6 +921,22 @@
       "translations": { "es": { "sentence": "La reunión empieza a las nueve.", "noun": "la reunión" } }
     },
     {
+      "id": "fr-215",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "Mon frère travaille dans une boulangerie.",
+      "verb": { "infinitive": "travailler", "present": "travaille", "used": "travaille" },
+      "translations": { "es": { "sentence": "Mi hermano trabaja en una panadería.", "verb": "trabajar" } }
+    },
+    {
+      "id": "fr-216",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "Elle commence à travailler à six heures.",
+      "verb": { "infinitive": "commencer", "present": "commence", "used": "commence" },
+      "translations": { "es": { "sentence": "Ella empieza a trabajar a las seis.", "verb": "empezar, comenzar" } }
+    },
+    {
       "id": "fr-084",
       "level": "A1",
       "topic": "conversation",
@@ -719,6 +967,14 @@
       "sentence": "Vous devez remplir ce formulaire.",
       "noun": { "article": "un", "singular": "formulaire", "plural": "des formulaires", "gender": "m" },
       "translations": { "es": { "sentence": "Tiene que rellenar este formulario.", "noun": "el formulario" } }
+    },
+    {
+      "id": "fr-212",
+      "level": "A1",
+      "topic": "paperwork",
+      "sentence": "Vous pouvez signer ici, en bas.",
+      "verb": { "infinitive": "pouvoir", "present": "peut", "used": "pouvez" },
+      "translations": { "es": { "sentence": "Usted puede firmar aquí, abajo.", "verb": "poder" } }
     },
     {
       "id": "fr-088",
@@ -937,6 +1193,14 @@
       "translations": { "es": { "sentence": "La berenjena es mi verdura favorita desde siempre.", "noun": "la verdura" } }
     },
     {
+      "id": "fr-243",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Papa a encore brûlé le gâteau.",
+      "verb": { "infinitive": "brûler", "present": "brûle", "perfect": "a brûlé", "used": "brûlé" },
+      "translations": { "es": { "sentence": "Papá ha vuelto a quemar la tarta.", "verb": "quemar" } }
+    },
+    {
       "id": "fr-115",
       "level": "A2",
       "topic": "sport",
@@ -961,6 +1225,14 @@
       "translations": { "es": { "sentence": "Cruzaron la frontera a pie.", "noun": "la frontera" } }
     },
     {
+      "id": "fr-239",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Ils sont partis en vacances sans leurs valises.",
+      "verb": { "infinitive": "partir", "present": "part", "perfect": "est parti", "used": "partis" },
+      "translations": { "es": { "sentence": "Ellos se han ido de vacaciones sin sus maletas.", "verb": "irse, marcharse" } }
+    },
+    {
       "id": "fr-118",
       "level": "A2",
       "topic": "health",
@@ -969,12 +1241,28 @@
       "translations": { "es": { "sentence": "Anoche me rompí un diente.", "noun": "el diente", "note": "En francés es femenino: *une dent*." } }
     },
     {
+      "id": "fr-245",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Il s'est blessé au genou samedi dernier.",
+      "verb": { "infinitive": "se blesser", "with": "à + partie du corps", "present": "se blesse", "perfect": "s'est blessé", "used": "blessé" },
+      "translations": { "es": { "sentence": "Él se lesionó la rodilla el sábado pasado.", "verb": "lesionarse, herirse" } }
+    },
+    {
       "id": "fr-119",
       "level": "A2",
       "topic": "home",
       "sentence": "Nos amis habitent au troisième étage, sans ascenseur.",
       "noun": { "article": "un", "singular": "étage", "plural": "des étages", "gender": "m" },
       "translations": { "es": { "sentence": "Nuestros amigos viven en el tercer piso, sin ascensor.", "noun": "el piso, la planta" } }
+    },
+    {
+      "id": "fr-244",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Le chat a cassé le vase de tante Odile.",
+      "verb": { "infinitive": "casser", "present": "casse", "perfect": "a cassé", "used": "cassé", "also": ["brisé"] },
+      "translations": { "es": { "sentence": "El gato ha roto el jarrón de la tía Odile.", "verb": "romper" } }
     },
     {
       "id": "fr-120",
@@ -1001,12 +1289,28 @@
       "translations": { "es": { "sentence": "Esta noche no se ve ni una estrella.", "noun": "la estrella" } }
     },
     {
+      "id": "fr-246",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Il a plu pendant toute la randonnée.",
+      "verb": { "infinitive": "pleuvoir", "present": "pleut", "perfect": "a plu", "used": "plu" },
+      "translations": { "es": { "sentence": "Llovió durante toda la excursión.", "verb": "llover" } }
+    },
+    {
       "id": "fr-123",
       "level": "A2",
       "topic": "city",
       "sentence": "Tournez à droite après le feu rouge.",
       "noun": { "article": "un", "singular": "feu", "plural": "des feux", "gender": "m" },
       "translations": { "es": { "sentence": "Gire a la derecha después del semáforo.", "noun": "el semáforo, el fuego", "note": "*Feu* es «fuego»; en la calle, «semáforo»." } }
+    },
+    {
+      "id": "fr-251",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Elle est descendue au mauvais arrêt.",
+      "verb": { "infinitive": "descendre", "present": "descend", "perfect": "est descendu", "used": "descendue" },
+      "translations": { "es": { "sentence": "Ella se bajó en la parada equivocada.", "verb": "bajar, bajarse" } }
     },
     {
       "id": "fr-124",
@@ -1017,6 +1321,14 @@
       "translations": { "es": { "sentence": "Había demasiada gente en la caja.", "noun": "la caja (para pagar)" } }
     },
     {
+      "id": "fr-257",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "On peut payer par carte au marché.",
+      "verb": { "infinitive": "payer", "present": "paie", "perfect": "a payé", "used": "payer", "also": ["régler"] },
+      "translations": { "es": { "sentence": "Se puede pagar con tarjeta en el mercado.", "verb": "pagar" } }
+    },
+    {
       "id": "fr-125",
       "level": "A2",
       "topic": "leisure",
@@ -1025,12 +1337,28 @@
       "translations": { "es": { "sentence": "Si hace buen tiempo, el domingo daremos un paseo.", "noun": "el paseo" } }
     },
     {
+      "id": "fr-254",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Elle essaie de finir ce puzzle depuis lundi.",
+      "verb": { "infinitive": "essayer", "with": "de + infinitif", "present": "essaie", "perfect": "a essayé", "used": "essaie", "also": ["essaye", "tente"] },
+      "translations": { "es": { "sentence": "Ella lleva intentando terminar este puzle desde el lunes.", "verb": "intentar" } }
+    },
+    {
       "id": "fr-126",
       "level": "A2",
       "topic": "relationships",
       "sentence": "Elle va déménager à Lyon avec son copain.",
       "noun": { "article": "un", "singular": "copain", "plural": "des copains", "gender": "m" },
       "translations": { "es": { "sentence": "Se va a mudar a Lyon con su novio.", "noun": "el novio, el amigo", "note": "*Son copain* suele ser su pareja; *un copain*, un amigo." } }
+    },
+    {
+      "id": "fr-242",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Ils se sont mariés sur une petite île.",
+      "verb": { "infinitive": "se marier", "present": "se marie", "perfect": "s'est marié", "used": "mariés" },
+      "translations": { "es": { "sentence": "Ellos se casaron en una isla pequeña.", "verb": "casarse" } }
     },
     {
       "id": "fr-127",
@@ -1049,12 +1377,28 @@
       "translations": { "es": { "sentence": "La comida estaba mucho mejor que la última vez.", "noun": "la comida" } }
     },
     {
+      "id": "fr-260",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Il faut goûter cette soupe avant de parler.",
+      "verb": { "infinitive": "goûter", "present": "goûte", "perfect": "a goûté", "used": "goûter" },
+      "translations": { "es": { "sentence": "Hay que probar esta sopa antes de hablar.", "verb": "probar (comida)" } }
+    },
+    {
       "id": "fr-129",
       "level": "A2",
       "topic": "technology",
       "sentence": "J'ai fait tomber mon portable et l'écran s'est cassé.",
       "noun": { "article": "un", "singular": "écran", "plural": "des écrans", "gender": "m" },
       "translations": { "es": { "sentence": "Se me ha caído el móvil y se ha roto la pantalla.", "noun": "la pantalla" } }
+    },
+    {
+      "id": "fr-236",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Elle a oublié son mot de passe.",
+      "verb": { "infinitive": "oublier", "present": "oublie", "perfect": "a oublié", "used": "oublié" },
+      "translations": { "es": { "sentence": "Ella ha olvidado su contraseña.", "verb": "olvidar" } }
     },
     {
       "id": "fr-130",
@@ -1065,6 +1409,14 @@
       "translations": { "es": { "sentence": "Mi primo acaba de tener un bebé.", "noun": "el primo" } }
     },
     {
+      "id": "fr-233",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Mon grand-père est né dans un train.",
+      "verb": { "infinitive": "naître", "present": "naît", "perfect": "est né", "used": "né" },
+      "translations": { "es": { "sentence": "Mi abuelo nació en un tren.", "verb": "nacer" } }
+    },
+    {
       "id": "fr-131",
       "level": "A2",
       "topic": "education",
@@ -1073,12 +1425,28 @@
       "translations": { "es": { "sentence": "Ha sacado la mejor nota de la clase.", "noun": "la nota" } }
     },
     {
+      "id": "fr-258",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Tu vas réussir ton examen, c'est sûr.",
+      "verb": { "infinitive": "réussir", "present": "réussit", "perfect": "a réussi", "used": "réussir" },
+      "translations": { "es": { "sentence": "Vas a aprobar el examen, seguro.", "verb": "aprobar" } }
+    },
+    {
       "id": "fr-132",
       "level": "A2",
       "topic": "health",
       "sentence": "Je ne peux pas courir, j'ai mal au genou.",
       "noun": { "article": "un", "singular": "genou", "plural": "des genoux", "gender": "m" },
       "translations": { "es": { "sentence": "No puedo correr, me duele la rodilla.", "noun": "la rodilla" } }
+    },
+    {
+      "id": "fr-253",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Mon oncle va arrêter de fumer lundi.",
+      "verb": { "infinitive": "arrêter", "present": "arrête", "perfect": "a arrêté", "used": "arrêter", "also": ["cesser"] },
+      "translations": { "es": { "sentence": "Mi tío va a dejar de fumar el lunes.", "verb": "dejar de, parar" } }
     },
     {
       "id": "fr-133",
@@ -1097,6 +1465,14 @@
       "translations": { "es": { "sentence": "La obra era tan divertida que todo el mundo se reía.", "noun": "la obra de teatro", "note": "*Pièce* también significa «habitación» y «moneda»." } }
     },
     {
+      "id": "fr-240",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Nous avons visité le musée en vingt minutes.",
+      "verb": { "infinitive": "visiter", "present": "visite", "perfect": "a visité", "used": "visité" },
+      "translations": { "es": { "sentence": "Visitamos el museo en veinte minutos.", "verb": "visitar" } }
+    },
+    {
       "id": "fr-135",
       "level": "A2",
       "topic": "home",
@@ -1111,6 +1487,14 @@
       "sentence": "Il s'entraîne tous les jours pour la course.",
       "noun": { "article": "une", "singular": "course", "plural": "des courses", "gender": "f" },
       "translations": { "es": { "sentence": "Entrena todos los días para la carrera.", "noun": "la carrera", "note": "En plural, *faire les courses* es «hacer la compra»." } }
+    },
+    {
+      "id": "fr-237",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Lucas est tombé de son vélo hier.",
+      "verb": { "infinitive": "tomber", "present": "tombe", "perfect": "est tombé", "used": "tombé" },
+      "translations": { "es": { "sentence": "Lucas se cayó de su bici ayer.", "verb": "caerse" } }
     },
     {
       "id": "fr-137",
@@ -1129,12 +1513,28 @@
       "translations": { "es": { "sentence": "Por culpa de la lluvia, el pícnic está cancelado.", "noun": "la lluvia" } }
     },
     {
+      "id": "fr-247",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Nous avons vu un renard dans le jardin.",
+      "verb": { "infinitive": "voir", "present": "voit", "perfect": "a vu", "used": "vu" },
+      "translations": { "es": { "sentence": "Vimos un zorro en el jardín.", "verb": "ver" } }
+    },
+    {
       "id": "fr-139",
       "level": "A2",
       "topic": "conversation",
       "sentence": "Je ne suis pas du même avis que toi.",
       "noun": { "article": "un", "singular": "avis", "plural": "des avis", "gender": "m" },
       "translations": { "es": { "sentence": "No opino lo mismo que tú.", "noun": "la opinión" } }
+    },
+    {
+      "id": "fr-248",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Un touriste a demandé son chemin à un pigeon.",
+      "verb": { "infinitive": "demander", "present": "demande", "perfect": "a demandé", "used": "demandé" },
+      "translations": { "es": { "sentence": "Un turista le preguntó el camino a una paloma.", "verb": "preguntar, pedir" } }
     },
     {
       "id": "fr-140",
@@ -1217,6 +1617,14 @@
       "translations": { "es": { "sentence": "Está enfadada porque le has mentido.", "noun": "el enfado, la ira", "note": "«Estar enfadado» es *être en colère*." } }
     },
     {
+      "id": "fr-250",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Toute la salle a pleuré à la fin.",
+      "verb": { "infinitive": "pleurer", "present": "pleure", "perfect": "a pleuré", "used": "pleuré" },
+      "translations": { "es": { "sentence": "Toda la sala lloró al final.", "verb": "llorar" } }
+    },
+    {
       "id": "fr-150",
       "level": "A2",
       "topic": "city",
@@ -1257,12 +1665,28 @@
       "translations": { "es": { "sentence": "Es el jugador más rápido del equipo.", "noun": "el jugador" } }
     },
     {
+      "id": "fr-238",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Notre équipe a enfin gagné un match.",
+      "verb": { "infinitive": "gagner", "present": "gagne", "perfect": "a gagné", "used": "gagné" },
+      "translations": { "es": { "sentence": "Nuestro equipo por fin ha ganado un partido.", "verb": "ganar" } }
+    },
+    {
       "id": "fr-155",
       "level": "A2",
       "topic": "family",
       "sentence": "Le bébé a enfin dormi toute la nuit.",
       "noun": { "article": "un", "singular": "bébé", "plural": "des bébés", "gender": "m" },
       "translations": { "es": { "sentence": "El bebé por fin ha dormido toda la noche.", "noun": "el bebé" } }
+    },
+    {
+      "id": "fr-259",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Nous allons nous occuper du bébé ce soir.",
+      "verb": { "infinitive": "s'occuper", "with": "de", "present": "s'occupe", "perfect": "s'est occupé", "used": "occuper" },
+      "translations": { "es": { "sentence": "Vamos a ocuparnos del bebé esta noche.", "verb": "ocuparse, cuidar" } }
     },
     {
       "id": "fr-156",
@@ -1279,6 +1703,14 @@
       "sentence": "Le spectacle va commencer, éteignez vos téléphones !",
       "noun": { "article": "un", "singular": "spectacle", "plural": "des spectacles", "gender": "m" },
       "translations": { "es": { "sentence": "El espectáculo va a empezar, ¡apaguen sus teléfonos!", "noun": "el espectáculo" } }
+    },
+    {
+      "id": "fr-241",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Elle a lu ce roman en une nuit.",
+      "verb": { "infinitive": "lire", "present": "lit", "perfect": "a lu", "used": "lu" },
+      "translations": { "es": { "sentence": "Ella leyó esta novela en una noche.", "verb": "leer" } }
     },
     {
       "id": "fr-158",
@@ -1329,6 +1761,14 @@
       "translations": { "es": { "sentence": "¿Qué profesión querías tener en tu infancia?", "noun": "la profesión, el oficio" } }
     },
     {
+      "id": "fr-249",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Ma cousine a trouvé un emploi dans un zoo.",
+      "verb": { "infinitive": "trouver", "present": "trouve", "perfect": "a trouvé", "used": "trouvé" },
+      "translations": { "es": { "sentence": "Mi prima ha encontrado un empleo en un zoo.", "verb": "encontrar" } }
+    },
+    {
       "id": "fr-164",
       "level": "A2",
       "topic": "nature",
@@ -1369,6 +1809,22 @@
       "translations": { "es": { "sentence": "Su expediente está completo, recibirá una respuesta pronto.", "noun": "el expediente" } }
     },
     {
+      "id": "fr-234",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Il a perdu son passeport deux fois.",
+      "verb": { "infinitive": "perdre", "present": "perd", "perfect": "a perdu", "used": "perdu" },
+      "translations": { "es": { "sentence": "Él ha perdido su pasaporte dos veces.", "verb": "perder" } }
+    },
+    {
+      "id": "fr-235",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Vous avez rempli le mauvais formulaire.",
+      "verb": { "infinitive": "remplir", "present": "remplit", "perfect": "a rempli", "used": "rempli", "also": ["complété"] },
+      "translations": { "es": { "sentence": "Usted ha rellenado el formulario equivocado.", "verb": "rellenar" } }
+    },
+    {
       "id": "fr-169",
       "level": "A2",
       "topic": "education",
@@ -1383,6 +1839,14 @@
       "sentence": "Quelle joie de vous revoir après tant d'années !",
       "noun": { "article": "une", "singular": "joie", "plural": "des joies", "gender": "f" },
       "translations": { "es": { "sentence": "¡Qué alegría volver a veros después de tantos años!", "noun": "la alegría" } }
+    },
+    {
+      "id": "fr-252",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Nous ne nous ennuyons jamais chez toi.",
+      "verb": { "infinitive": "s'ennuyer", "present": "s'ennuie", "perfect": "s'est ennuyé", "used": "ennuyons" },
+      "translations": { "es": { "sentence": "Nunca nos aburrimos en tu casa.", "verb": "aburrirse" } }
     },
     {
       "id": "fr-171",
@@ -1511,6 +1975,22 @@
       "sentence": "Cette loi va changer la vie de beaucoup de gens.",
       "noun": { "article": "une", "singular": "loi", "plural": "des lois", "gender": "f" },
       "translations": { "es": { "sentence": "Esta ley va a cambiar la vida de mucha gente.", "noun": "la ley" } }
+    },
+    {
+      "id": "fr-255",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Elle vote toujours pour le même parti.",
+      "verb": { "infinitive": "voter", "with": "pour", "present": "vote", "perfect": "a voté", "used": "vote" },
+      "translations": { "es": { "sentence": "Ella siempre vota al mismo partido.", "verb": "votar" } }
+    },
+    {
+      "id": "fr-256",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Tout le quartier participe à la fête.",
+      "verb": { "infinitive": "participer", "with": "à", "present": "participe", "perfect": "a participé", "used": "participe" },
+      "translations": { "es": { "sentence": "Todo el barrio participa en la fiesta.", "verb": "participar" } }
     },
     {
       "id": "fr-187",

@@ -119,12 +119,28 @@
       "translations": { "es": { "sentence": "Quisiera un vaso de agua.", "noun": "el agua" } }
     },
     {
+      "id": "it-208",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Il venerdì mangiamo sempre la pizza.",
+      "verb": { "infinitive": "mangiare", "present": "mangia", "used": "mangiamo" },
+      "translations": { "es": { "sentence": "Los viernes comemos siempre pizza.", "verb": "comer" } }
+    },
+    {
       "id": "it-012",
       "level": "A1",
       "topic": "family",
       "sentence": "Ho un fratello e una sorella.",
       "noun": { "article": "il", "singular": "fratello", "plural": "i fratelli", "gender": "m" },
       "translations": { "es": { "sentence": "Tengo un hermano y una hermana.", "noun": "el hermano" } }
+    },
+    {
+      "id": "it-220",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "I miei nonni vivono in campagna.",
+      "verb": { "infinitive": "vivere", "present": "vive", "used": "vivono" },
+      "translations": { "es": { "sentence": "Mis abuelos viven en el campo.", "verb": "vivir" } }
     },
     {
       "id": "it-013",
@@ -135,12 +151,28 @@
       "translations": { "es": { "sentence": "Tengo una pregunta.", "noun": "la pregunta" } }
     },
     {
+      "id": "it-201",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Mia zia parla sempre al telefono.",
+      "verb": { "infinitive": "parlare", "present": "parla", "used": "parla" },
+      "translations": { "es": { "sentence": "Mi tía habla siempre por teléfono.", "verb": "hablar" } }
+    },
+    {
       "id": "it-014",
       "level": "A1",
       "topic": "city",
       "sentence": "La piazza è molto bella.",
       "noun": { "article": "la", "singular": "piazza", "plural": "le piazze", "gender": "f" },
       "translations": { "es": { "sentence": "La plaza es muy bonita.", "noun": "la plaza" } }
+    },
+    {
+      "id": "it-215",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Domani andiamo in centro a piedi.",
+      "verb": { "infinitive": "andare", "with": "a / in", "present": "va", "used": "andiamo" },
+      "translations": { "es": { "sentence": "Mañana vamos al centro a pie.", "verb": "ir" } }
     },
     {
       "id": "it-015",
@@ -157,6 +189,14 @@
       "sentence": "La chiave è sul tavolo.",
       "noun": { "article": "la", "singular": "chiave", "plural": "le chiavi", "gender": "f" },
       "translations": { "es": { "sentence": "La llave está en la mesa.", "noun": "la llave" } }
+    },
+    {
+      "id": "it-221",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Il gatto dorme sul divano tutto il giorno.",
+      "verb": { "infinitive": "dormire", "present": "dorme", "used": "dorme" },
+      "translations": { "es": { "sentence": "El gato duerme en el sofá todo el día.", "verb": "dormir" } }
     },
     {
       "id": "it-017",
@@ -181,12 +221,28 @@
       }
     },
     {
+      "id": "it-226",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Quanto costano queste scarpe rosse?",
+      "verb": { "infinitive": "costare", "present": "costa", "used": "costano" },
+      "translations": { "es": { "sentence": "¿Cuánto cuestan estos zapatos rojos?", "verb": "costar" } }
+    },
+    {
       "id": "it-019",
       "level": "A1",
       "topic": "travel",
       "sentence": "Il treno parte alle nove.",
       "noun": { "article": "il", "singular": "treno", "plural": "i treni", "gender": "m" },
       "translations": { "es": { "sentence": "El tren sale a las nueve.", "noun": "el tren" } }
+    },
+    {
+      "id": "it-229",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Il treno parte tra cinque minuti.",
+      "verb": { "infinitive": "partire", "present": "parte", "used": "parte" },
+      "translations": { "es": { "sentence": "El tren sale dentro de cinco minutos.", "verb": "salir, irse" } }
     },
     {
       "id": "it-020",
@@ -205,12 +261,28 @@
       "translations": { "es": { "sentence": "Como pan con aceite.", "noun": "el pan" } }
     },
     {
+      "id": "it-209",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Mio padre beve il caffè senza zucchero.",
+      "verb": { "infinitive": "bere", "present": "beve", "used": "beve" },
+      "translations": { "es": { "sentence": "Mi padre bebe el café sin azúcar.", "verb": "beber" } }
+    },
+    {
       "id": "it-022",
       "level": "A1",
       "topic": "feelings",
       "sentence": "Ho paura del buio.",
       "noun": { "article": "la", "singular": "paura", "plural": "le paure", "gender": "f" },
       "translations": { "es": { "sentence": "Me da miedo la oscuridad.", "noun": "el miedo" } }
+    },
+    {
+      "id": "it-206",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Il bambino ha paura del buio.",
+      "verb": { "infinitive": "avere", "present": "ha", "used": "ha" },
+      "translations": { "es": { "sentence": "El niño tiene miedo a la oscuridad.", "verb": "tener" } }
     },
     {
       "id": "it-023",
@@ -245,12 +317,28 @@
       "translations": { "es": { "sentence": "El espejo está en el baño.", "noun": "el espejo" } }
     },
     {
+      "id": "it-222",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Perché non apri la finestra?",
+      "verb": { "infinitive": "aprire", "present": "apre", "used": "apri" },
+      "translations": { "es": { "sentence": "¿Por qué no abres la ventana?", "verb": "abrir" } }
+    },
+    {
       "id": "it-027",
       "level": "A1",
       "topic": "conversation",
       "sentence": "Come si dice questa parola in italiano?",
       "noun": { "article": "la", "singular": "parola", "plural": "le parole", "gender": "f" },
       "translations": { "es": { "sentence": "¿Cómo se dice esta palabra en italiano?", "noun": "la palabra" } }
+    },
+    {
+      "id": "it-202",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Come si chiama il tuo cane?",
+      "verb": { "infinitive": "chiamarsi", "present": "si chiama", "used": "chiama" },
+      "translations": { "es": { "sentence": "¿Cómo se llama tu perro?", "verb": "llamarse" } }
     },
     {
       "id": "it-028",
@@ -261,12 +349,28 @@
       "translations": { "es": { "sentence": "Tengo que ir al médico.", "noun": "el médico" } }
     },
     {
+      "id": "it-228",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Mia nonna sta molto meglio oggi.",
+      "verb": { "infinitive": "stare", "present": "sta", "used": "sta" },
+      "translations": { "es": { "sentence": "Mi abuela está mucho mejor hoy.", "verb": "estar (de salud)" } }
+    },
+    {
       "id": "it-029",
       "level": "A1",
       "topic": "nature",
       "sentence": "Il mare è calmo stamattina.",
       "noun": { "article": "il", "singular": "mare", "plural": "i mari", "gender": "m" },
       "translations": { "es": { "sentence": "El mar está tranquilo esta mañana.", "noun": "el mar" } }
+    },
+    {
+      "id": "it-224",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Dalla finestra vediamo il mare.",
+      "verb": { "infinitive": "vedere", "present": "vede", "used": "vediamo" },
+      "translations": { "es": { "sentence": "Desde la ventana vemos el mar.", "verb": "ver" } }
     },
     {
       "id": "it-030",
@@ -281,6 +385,14 @@
           "note": "«Carta» también significa «papel». La carta que se envía es «la lettera»."
         }
       }
+    },
+    {
+      "id": "it-227",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Al mercato compro pane e frutta.",
+      "verb": { "infinitive": "comprare", "present": "compra", "used": "compro" },
+      "translations": { "es": { "sentence": "En el mercado compro pan y fruta.", "verb": "comprar" } }
     },
     {
       "id": "it-031",
@@ -299,6 +411,14 @@
       "translations": { "es": { "sentence": "El autobús pasa cada diez minutos.", "noun": "el autobús" } }
     },
     {
+      "id": "it-216",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Quando arriva il prossimo autobus?",
+      "verb": { "infinitive": "arrivare", "present": "arriva", "used": "arriva" },
+      "translations": { "es": { "sentence": "¿Cuándo llega el próximo autobús?", "verb": "llegar" } }
+    },
+    {
       "id": "it-033",
       "level": "A1",
       "topic": "food",
@@ -315,12 +435,28 @@
       "translations": { "es": { "sentence": "El estudiante hace los deberes.", "noun": "el estudiante" } }
     },
     {
+      "id": "it-212",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Luca studia matematica con sua cugina.",
+      "verb": { "infinitive": "studiare", "present": "studia", "used": "studia" },
+      "translations": { "es": { "sentence": "Luca estudia matemáticas con su prima.", "verb": "estudiar" } }
+    },
+    {
       "id": "it-035",
       "level": "A1",
       "topic": "relationships",
       "sentence": "Questo regalo è per te.",
       "noun": { "article": "il", "singular": "regalo", "plural": "i regali", "gender": "m" },
       "translations": { "es": { "sentence": "Este regalo es para ti.", "noun": "el regalo" } }
+    },
+    {
+      "id": "it-204",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Tu conosci già la mia amica Lucia?",
+      "verb": { "infinitive": "conoscere", "present": "conosce", "used": "conosci" },
+      "translations": { "es": { "sentence": "¿Tú ya conoces a mi amiga Lucia?", "verb": "conocer" } }
     },
     {
       "id": "it-036",
@@ -331,12 +467,28 @@
       "translations": { "es": { "sentence": "La cocina es pequeña pero luminosa.", "noun": "la cocina" } }
     },
     {
+      "id": "it-223",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "La domenica mio fratello si alza a mezzogiorno.",
+      "verb": { "infinitive": "alzarsi", "present": "si alza", "used": "alza" },
+      "translations": { "es": { "sentence": "Los domingos mi hermano se levanta a mediodía.", "verb": "levantarse" } }
+    },
+    {
       "id": "it-037",
       "level": "A1",
       "topic": "travel",
       "sentence": "La valigia è troppo pesante.",
       "noun": { "article": "la", "singular": "valigia", "plural": "le valigie", "gender": "f" },
       "translations": { "es": { "sentence": "La maleta pesa demasiado.", "noun": "la maleta" } }
+    },
+    {
+      "id": "it-230",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Buongiorno, vorrei due biglietti per Roma.",
+      "verb": { "infinitive": "volere", "present": "vuole", "used": "vorrei" },
+      "translations": { "es": { "sentence": "Buenos días, quisiera dos billetes para Roma.", "verb": "querer" } }
     },
     {
       "id": "it-038",
@@ -347,6 +499,14 @@
       "translations": { "es": { "sentence": "Doy un paseo después de cenar.", "noun": "el paseo" } }
     },
     {
+      "id": "it-211",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "La sera leggo un libro a letto.",
+      "verb": { "infinitive": "leggere", "present": "legge", "used": "leggo" },
+      "translations": { "es": { "sentence": "Por la noche leo un libro en la cama.", "verb": "leer" } }
+    },
+    {
       "id": "it-039",
       "level": "A1",
       "topic": "technology",
@@ -355,12 +515,28 @@
       "translations": { "es": { "sentence": "No recuerdo la contraseña.", "noun": "la contraseña" } }
     },
     {
+      "id": "it-219",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Questa stampante non funziona mai.",
+      "verb": { "infinitive": "funzionare", "present": "funziona", "used": "funziona" },
+      "translations": { "es": { "sentence": "Esta impresora no funciona nunca.", "verb": "funcionar" } }
+    },
+    {
       "id": "it-040",
       "level": "A1",
       "topic": "nature",
       "sentence": "Il gatto dorme sulla sedia.",
       "noun": { "article": "il", "singular": "gatto", "plural": "i gatti", "gender": "m" },
       "translations": { "es": { "sentence": "El gato duerme en la silla.", "noun": "el gato" } }
+    },
+    {
+      "id": "it-225",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "In autunno piove quasi ogni giorno.",
+      "verb": { "infinitive": "piovere", "present": "piove", "used": "piove" },
+      "translations": { "es": { "sentence": "En otoño llueve casi todos los días.", "verb": "llover" } }
     },
     {
       "id": "it-041",
@@ -403,6 +579,14 @@
       "translations": { "es": { "sentence": "Esta canción es muy famosa.", "noun": "la canción" } }
     },
     {
+      "id": "it-231",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Stasera guardiamo un vecchio film italiano.",
+      "verb": { "infinitive": "guardare", "present": "guarda", "used": "guardiamo" },
+      "translations": { "es": { "sentence": "Esta noche vemos una película italiana antigua.", "verb": "ver, mirar" } }
+    },
+    {
       "id": "it-046",
       "level": "A1",
       "topic": "shopping",
@@ -419,12 +603,28 @@
       "translations": { "es": { "sentence": "Hoy estoy de buen humor.", "noun": "el humor (estado de ánimo)" } }
     },
     {
+      "id": "it-207",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Perché sei così triste oggi?",
+      "verb": { "infinitive": "essere", "present": "è", "used": "sei" },
+      "translations": { "es": { "sentence": "¿Por qué estás tan triste hoy?", "verb": "ser, estar" } }
+    },
+    {
       "id": "it-048",
       "level": "A1",
       "topic": "sport",
       "sentence": "Vado in piscina due volte alla settimana.",
       "noun": { "article": "la", "singular": "piscina", "plural": "le piscine", "gender": "f" },
       "translations": { "es": { "sentence": "Voy a la piscina dos veces por semana.", "noun": "la piscina" } }
+    },
+    {
+      "id": "it-213",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Il sabato giochiamo a calcio nel parco.",
+      "verb": { "infinitive": "giocare", "with": "a", "present": "gioca", "used": "giochiamo" },
+      "translations": { "es": { "sentence": "Los sábados jugamos al fútbol en el parque.", "verb": "jugar" } }
     },
     {
       "id": "it-049",
@@ -451,6 +651,14 @@
       "translations": { "es": { "sentence": "¿Puedes repetir la frase, por favor?", "noun": "la frase" } }
     },
     {
+      "id": "it-203",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Scusi, non capisco questa parola.",
+      "verb": { "infinitive": "capire", "present": "capisce", "used": "capisco" },
+      "translations": { "es": { "sentence": "Perdone, no entiendo esta palabra.", "verb": "entender" } }
+    },
+    {
       "id": "it-052",
       "level": "A1",
       "topic": "education",
@@ -473,6 +681,14 @@
       "sentence": "La mia vicina parla con le piante.",
       "noun": { "article": "la", "singular": "vicina", "plural": "le vicine", "gender": "f" },
       "translations": { "es": { "sentence": "Mi vecina habla con las plantas.", "noun": "la vecina" } }
+    },
+    {
+      "id": "it-205",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Il nonno ama ancora la nonna.",
+      "verb": { "infinitive": "amare", "present": "ama", "used": "ama" },
+      "translations": { "es": { "sentence": "El abuelo todavía ama a la abuela.", "verb": "amar" } }
     },
     {
       "id": "it-055",
@@ -569,6 +785,14 @@
       "translations": { "es": { "sentence": "La reunión termina a las once.", "noun": "la reunión" } }
     },
     {
+      "id": "it-210",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "Mia sorella lavora in un ospedale.",
+      "verb": { "infinitive": "lavorare", "present": "lavora", "used": "lavora" },
+      "translations": { "es": { "sentence": "Mi hermana trabaja en un hospital.", "verb": "trabajar" } }
+    },
+    {
       "id": "it-066",
       "level": "A1",
       "topic": "home",
@@ -601,6 +825,14 @@
       "translations": { "es": { "sentence": "El cuadro más pequeño es el más bonito.", "noun": "el cuadro" } }
     },
     {
+      "id": "it-232",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Mia madre ascolta sempre la stessa canzone.",
+      "verb": { "infinitive": "ascoltare", "present": "ascolta", "used": "ascolta" },
+      "translations": { "es": { "sentence": "Mi madre escucha siempre la misma canción.", "verb": "escuchar" } }
+    },
+    {
       "id": "it-070",
       "level": "A1",
       "topic": "city",
@@ -615,6 +847,14 @@
       "sentence": "La bicicletta di Anna è gialla.",
       "noun": { "article": "la", "singular": "bicicletta", "plural": "le biciclette", "gender": "f" },
       "translations": { "es": { "sentence": "La bicicleta de Anna es amarilla.", "noun": "la bicicleta" } }
+    },
+    {
+      "id": "it-214",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Anna corre tre chilometri ogni mattina.",
+      "verb": { "infinitive": "correre", "present": "corre", "used": "corre" },
+      "translations": { "es": { "sentence": "Anna corre tres kilómetros cada mañana.", "verb": "correr" } }
     },
     {
       "id": "it-072",
@@ -693,6 +933,14 @@
       "sentence": "Manca la firma in fondo alla pagina.",
       "noun": { "article": "la", "singular": "firma", "plural": "le firme", "gender": "f" },
       "translations": { "es": { "sentence": "Falta la firma al final de la página.", "noun": "la firma" } }
+    },
+    {
+      "id": "it-217",
+      "level": "A1",
+      "topic": "paperwork",
+      "sentence": "Dove firmo questo documento?",
+      "verb": { "infinitive": "firmare", "present": "firma", "used": "firmo" },
+      "translations": { "es": { "sentence": "¿Dónde firmo este documento?", "verb": "firmar" } }
     },
     {
       "id": "it-081",
@@ -851,6 +1099,14 @@
       "sentence": "Anche il sindaco va in bicicletta.",
       "noun": { "article": "il", "singular": "sindaco", "plural": "i sindaci", "gender": "m" },
       "translations": { "es": { "sentence": "El alcalde también va en bicicleta.", "noun": "el alcalde" } }
+    },
+    {
+      "id": "it-218",
+      "level": "A1",
+      "topic": "society",
+      "sentence": "I vicini aiutano sempre la signora Rosa.",
+      "verb": { "infinitive": "aiutare", "present": "aiuta", "used": "aiutano" },
+      "translations": { "es": { "sentence": "Los vecinos ayudan siempre a la señora Rosa.", "verb": "ayudar" } }
     },
     {
       "id": "it-100",
@@ -1039,6 +1295,14 @@
       }
     },
     {
+      "id": "it-238",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Il nonno ha bruciato di nuovo la torta.",
+      "verb": { "infinitive": "bruciare", "present": "brucia", "perfect": "ha bruciato", "used": "bruciato" },
+      "translations": { "es": { "sentence": "El abuelo ha quemado otra vez la tarta.", "verb": "quemar" } }
+    },
+    {
       "id": "it-121",
       "level": "A2",
       "topic": "city",
@@ -1049,6 +1313,14 @@
       }
     },
     {
+      "id": "it-245",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Il turista si è perso vicino al museo.",
+      "verb": { "infinitive": "perdersi", "present": "si perde", "perfect": "si è perso", "used": "perso", "also": ["perduto"] },
+      "translations": { "es": { "sentence": "El turista se perdió cerca del museo.", "verb": "perderse" } }
+    },
+    {
       "id": "it-122",
       "level": "A2",
       "topic": "travel",
@@ -1057,6 +1329,14 @@
       "translations": {
         "es": { "sentence": "Me gustaría reservar una habitación con vistas al jardín.", "noun": "la habitación" }
       }
+    },
+    {
+      "id": "it-259",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Marco è sceso dal treno alla stazione sbagliata.",
+      "verb": { "infinitive": "scendere", "with": "da", "present": "scende", "perfect": "è sceso", "used": "sceso" },
+      "translations": { "es": { "sentence": "Marco se bajó del tren en la estación equivocada.", "verb": "bajar" } }
     },
     {
       "id": "it-123",
@@ -1073,6 +1353,14 @@
       }
     },
     {
+      "id": "it-257",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Mio cugino si è rotto il braccio destro.",
+      "verb": { "infinitive": "rompersi", "present": "si rompe", "perfect": "si è rotto", "used": "rotto" },
+      "translations": { "es": { "sentence": "Mi primo se ha roto el brazo derecho.", "verb": "romperse" } }
+    },
+    {
       "id": "it-124",
       "level": "A2",
       "topic": "technology",
@@ -1083,12 +1371,28 @@
       }
     },
     {
+      "id": "it-249",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Qualcuno ha spento il mio computer.",
+      "verb": { "infinitive": "spegnere", "present": "spegne", "perfect": "ha spento", "used": "spento" },
+      "translations": { "es": { "sentence": "Alguien ha apagado mi ordenador.", "verb": "apagar" } }
+    },
+    {
       "id": "it-125",
       "level": "A2",
       "topic": "home",
       "sentence": "Il bagno è più grande della cucina.",
       "noun": { "article": "il", "singular": "bagno", "plural": "i bagni", "gender": "m" },
       "translations": { "es": { "sentence": "El baño es más grande que la cocina.", "noun": "el baño" } }
+    },
+    {
+      "id": "it-253",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Sabato scorso Giulio è rimasto a casa.",
+      "verb": { "infinitive": "rimanere", "present": "rimane", "perfect": "è rimasto", "used": "rimasto", "also": ["restato"] },
+      "translations": { "es": { "sentence": "El sábado pasado Giulio se quedó en casa.", "verb": "quedarse" } }
     },
     {
       "id": "it-126",
@@ -1105,12 +1409,28 @@
       }
     },
     {
+      "id": "it-251",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Ieri è nato il figlio di Marta.",
+      "verb": { "infinitive": "nascere", "present": "nasce", "perfect": "è nato", "used": "nato" },
+      "translations": { "es": { "sentence": "Ayer nació el hijo de Marta.", "verb": "nacer" } }
+    },
+    {
       "id": "it-127",
       "level": "A2",
       "topic": "nature",
       "sentence": "Nel bosco abbiamo visto una volpe con i suoi cuccioli.",
       "noun": { "article": "il", "singular": "bosco", "plural": "i boschi", "gender": "m" },
       "translations": { "es": { "sentence": "En el bosque vimos una zorra con sus crías.", "noun": "el bosque" } }
+    },
+    {
+      "id": "it-255",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Il limone in giardino è cresciuto molto.",
+      "verb": { "infinitive": "crescere", "present": "cresce", "perfect": "è cresciuto", "used": "cresciuto" },
+      "translations": { "es": { "sentence": "El limonero del jardín ha crecido mucho.", "verb": "crecer" } }
     },
     {
       "id": "it-128",
@@ -1123,12 +1443,28 @@
       }
     },
     {
+      "id": "it-256",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Luca ha speso troppo al supermercato.",
+      "verb": { "infinitive": "spendere", "present": "spende", "perfect": "ha speso", "used": "speso" },
+      "translations": { "es": { "sentence": "Luca ha gastado demasiado en el supermercado.", "verb": "gastar (dinero)" } }
+    },
+    {
       "id": "it-129",
       "level": "A2",
       "topic": "work",
       "sentence": "Il mio capo è più giovane di me.",
       "noun": { "article": "il", "singular": "capo", "plural": "i capi", "gender": "m" },
       "translations": { "es": { "sentence": "Mi jefe es más joven que yo.", "noun": "el jefe" } }
+    },
+    {
+      "id": "it-239",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Enrico cerca di arrivare puntuale al lavoro.",
+      "verb": { "infinitive": "cercare", "with": "di + infinito", "present": "cerca", "perfect": "ha cercato", "used": "cerca" },
+      "translations": { "es": { "sentence": "Enrico intenta llegar puntual al trabajo.", "verb": "intentar" } }
     },
     {
       "id": "it-130",
@@ -1139,6 +1475,14 @@
       "translations": { "es": { "sentence": "¿Puede escribir aquí su dirección, por favor?", "noun": "la dirección" } }
     },
     {
+      "id": "it-246",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "L'impiegato ha chiesto due fotografie.",
+      "verb": { "infinitive": "chiedere", "present": "chiede", "perfect": "ha chiesto", "used": "chiesto" },
+      "translations": { "es": { "sentence": "El empleado ha pedido dos fotografías.", "verb": "pedir" } }
+    },
+    {
       "id": "it-131",
       "level": "A2",
       "topic": "culture",
@@ -1147,12 +1491,28 @@
       "translations": { "es": { "sentence": "La novela me ha gustado más que la película.", "noun": "la novela" } }
     },
     {
+      "id": "it-260",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Chi ha dipinto questo quadro?",
+      "verb": { "infinitive": "dipingere", "present": "dipinge", "perfect": "ha dipinto", "used": "dipinto" },
+      "translations": { "es": { "sentence": "¿Quién ha pintado este cuadro?", "verb": "pintar" } }
+    },
+    {
       "id": "it-132",
       "level": "A2",
       "topic": "sport",
       "sentence": "Mi alleno in palestra tre volte alla settimana.",
       "noun": { "article": "la", "singular": "palestra", "plural": "le palestre", "gender": "f" },
       "translations": { "es": { "sentence": "Entreno en el gimnasio tres veces por semana.", "noun": "el gimnasio" } }
+    },
+    {
+      "id": "it-243",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Finalmente la nostra squadra ha vinto una partita.",
+      "verb": { "infinitive": "vincere", "present": "vince", "perfect": "ha vinto", "used": "vinto" },
+      "translations": { "es": { "sentence": "Nuestro equipo por fin ha ganado un partido.", "verb": "ganar" } }
     },
     {
       "id": "it-133",
@@ -1165,6 +1525,14 @@
       }
     },
     {
+      "id": "it-233",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Ho scritto a Marco, ma non ha risposto.",
+      "verb": { "infinitive": "rispondere", "with": "a", "present": "risponde", "perfect": "ha risposto", "used": "risposto" },
+      "translations": { "es": { "sentence": "He escrito a Marco, pero no ha respondido.", "verb": "responder" } }
+    },
+    {
       "id": "it-134",
       "level": "A2",
       "topic": "feelings",
@@ -1173,12 +1541,28 @@
       "translations": { "es": { "sentence": "Cuando vio la tarta, lloró de alegría.", "noun": "la alegría" } }
     },
     {
+      "id": "it-237",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Alla fine del film Paolo ha pianto.",
+      "verb": { "infinitive": "piangere", "present": "piange", "perfect": "ha pianto", "used": "pianto" },
+      "translations": { "es": { "sentence": "Al final de la película Paolo lloró.", "verb": "llorar" } }
+    },
+    {
       "id": "it-135",
       "level": "A2",
       "topic": "education",
       "sentence": "Il maestro ci ha raccontato una storia incredibile.",
       "noun": { "article": "il", "singular": "maestro", "plural": "i maestri", "gender": "m" },
       "translations": { "es": { "sentence": "El maestro nos contó una historia increíble.", "noun": "el maestro" } }
+    },
+    {
+      "id": "it-242",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Mio nonno ha imparato a usare internet.",
+      "verb": { "infinitive": "imparare", "with": "a + infinito", "present": "impara", "perfect": "ha imparato", "used": "imparato" },
+      "translations": { "es": { "sentence": "Mi abuelo ha aprendido a usar internet.", "verb": "aprender" } }
     },
     {
       "id": "it-136",
@@ -1191,6 +1575,14 @@
       }
     },
     {
+      "id": "it-241",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Mia figlia si diverte con una scatola vuota.",
+      "verb": { "infinitive": "divertirsi", "present": "si diverte", "perfect": "si è divertito", "used": "diverte" },
+      "translations": { "es": { "sentence": "Mi hija se divierte con una caja vacía.", "verb": "divertirse" } }
+    },
+    {
       "id": "it-137",
       "level": "A2",
       "topic": "society",
@@ -1199,6 +1591,14 @@
       "translations": {
         "es": { "sentence": "Un voluntario nos ayudó a encontrar el camino.", "noun": "el voluntario" }
       }
+    },
+    {
+      "id": "it-248",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Il paese ha scelto una nuova sindaca.",
+      "verb": { "infinitive": "scegliere", "present": "sceglie", "perfect": "ha scelto", "used": "scelto" },
+      "translations": { "es": { "sentence": "El pueblo ha elegido una nueva alcaldesa.", "verb": "elegir" } }
     },
     {
       "id": "it-138",
@@ -1215,12 +1615,28 @@
       }
     },
     {
+      "id": "it-235",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Ieri Sara ha incontrato un vecchio amico.",
+      "verb": { "infinitive": "incontrare", "present": "incontra", "perfect": "ha incontrato", "used": "incontrato" },
+      "translations": { "es": { "sentence": "Ayer Sara se encontró con un viejo amigo.", "verb": "encontrarse con" } }
+    },
+    {
       "id": "it-139",
       "level": "A2",
       "topic": "home",
       "sentence": "Hai lasciato la luce accesa tutta la notte.",
       "noun": { "article": "la", "singular": "luce", "plural": "le luci", "gender": "f" },
       "translations": { "es": { "sentence": "Has dejado la luz encendida toda la noche.", "noun": "la luz" } }
+    },
+    {
+      "id": "it-254",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Chi pulisce il bagno questa settimana?",
+      "verb": { "infinitive": "pulire", "present": "pulisce", "perfect": "ha pulito", "used": "pulisce" },
+      "translations": { "es": { "sentence": "¿Quién limpia el baño esta semana?", "verb": "limpiar" } }
     },
     {
       "id": "it-140",
@@ -1263,12 +1679,28 @@
       "translations": { "es": { "sentence": "Me duele la garganta: quizá he cogido frío.", "noun": "la garganta" } }
     },
     {
+      "id": "it-258",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Il medico dice che devi smettere di fumare.",
+      "verb": { "infinitive": "smettere", "with": "di + infinito", "present": "smette", "perfect": "ha smesso", "used": "smettere" },
+      "translations": { "es": { "sentence": "El médico dice que tienes que dejar de fumar.", "verb": "dejar (de hacer algo)" } }
+    },
+    {
       "id": "it-144",
       "level": "A2",
       "topic": "technology",
       "sentence": "Il mio computer è più vecchio del tuo.",
       "noun": { "article": "il", "singular": "computer", "plural": "i computer", "gender": "m" },
       "translations": { "es": { "sentence": "Mi ordenador es más viejo que el tuyo.", "noun": "el ordenador" } }
+    },
+    {
+      "id": "it-250",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Puoi scaricare la mappa sul telefono.",
+      "verb": { "infinitive": "scaricare", "present": "scarica", "perfect": "ha scaricato", "used": "scaricare" },
+      "translations": { "es": { "sentence": "Puedes descargar el mapa en el móvil.", "verb": "descargar" } }
     },
     {
       "id": "it-145",
@@ -1291,12 +1723,28 @@
       }
     },
     {
+      "id": "it-252",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "I miei zii si sono sposati al mare.",
+      "verb": { "infinitive": "sposarsi", "present": "si sposa", "perfect": "si è sposato", "used": "sposati" },
+      "translations": { "es": { "sentence": "Mis tíos se casaron en la playa.", "verb": "casarse" } }
+    },
+    {
       "id": "it-147",
       "level": "A2",
       "topic": "conversation",
       "sentence": "È un segreto: non dirlo a nessuno!",
       "noun": { "article": "il", "singular": "segreto", "plural": "i segreti", "gender": "m" },
       "translations": { "es": { "sentence": "Es un secreto: ¡no se lo digas a nadie!", "noun": "el secreto" } }
+    },
+    {
+      "id": "it-234",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Che cosa ha detto il professore?",
+      "verb": { "infinitive": "dire", "present": "dice", "perfect": "ha detto", "used": "detto" },
+      "translations": { "es": { "sentence": "¿Qué ha dicho el profesor?", "verb": "decir" } }
     },
     {
       "id": "it-148",
@@ -1325,6 +1773,14 @@
       "translations": { "es": { "sentence": "Me han ofrecido un sueldo más alto.", "noun": "el sueldo" } }
     },
     {
+      "id": "it-240",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Stasera finisco di lavorare alle otto.",
+      "verb": { "infinitive": "finire", "with": "di + infinito", "present": "finisce", "perfect": "ha finito", "used": "finisco" },
+      "translations": { "es": { "sentence": "Esta tarde termino de trabajar a las ocho.", "verb": "terminar" } }
+    },
+    {
       "id": "it-151",
       "level": "A2",
       "topic": "sport",
@@ -1333,6 +1789,14 @@
       "translations": {
         "es": { "sentence": "Después del entrenamiento tenía un hambre de lobo.", "noun": "el entrenamiento" }
       }
+    },
+    {
+      "id": "it-244",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Domani Elena si allenerà con la squadra.",
+      "verb": { "infinitive": "allenarsi", "present": "si allena", "perfect": "si è allenato", "used": "allenerà" },
+      "translations": { "es": { "sentence": "Mañana Elena entrenará con el equipo.", "verb": "entrenar" } }
     },
     {
       "id": "it-152",
@@ -1353,6 +1817,14 @@
       "translations": {
         "es": { "sentence": "¡Me han puesto una multa por dos minutos de retraso!", "noun": "la multa" }
       }
+    },
+    {
+      "id": "it-247",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Deve compilare il modulo con una penna nera.",
+      "verb": { "infinitive": "compilare", "present": "compila", "perfect": "ha compilato", "used": "compilare", "also": ["completare"] },
+      "translations": { "es": { "sentence": "Usted tiene que rellenar el formulario con un bolígrafo negro.", "verb": "rellenar" } }
     },
     {
       "id": "it-154",
@@ -1391,6 +1863,14 @@
       "sentence": "Il loro matrimonio è stato semplice ma bellissimo.",
       "noun": { "article": "il", "singular": "matrimonio", "plural": "i matrimoni", "gender": "m" },
       "translations": { "es": { "sentence": "Su boda fue sencilla pero preciosa.", "noun": "la boda; el matrimonio" } }
+    },
+    {
+      "id": "it-236",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Sofia non si fida del suo vicino.",
+      "verb": { "infinitive": "fidarsi", "with": "di", "present": "si fida", "perfect": "si è fidato", "used": "fida" },
+      "translations": { "es": { "sentence": "Sofia no se fía de su vecino.", "verb": "fiarse" } }
     },
     {
       "id": "it-158",
