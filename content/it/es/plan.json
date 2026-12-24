@@ -1,17 +1,17 @@
 {
   "units": [
     {"id": "it-u01", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["it-g01", "it-r01", "it-l09", "it-w01"]},
-    {"id": "it-u02", "level": "A1", "title": "En el bar", "topics": ["food", "culture"], "lessons": ["it-g02", "it-r09", "it-l01"]},
-    {"id": "it-u03", "level": "A1", "title": "Un día cualquiera", "topics": ["leisure", "sport", "work", "health"], "lessons": ["it-g03", "it-r02", "it-l04"]},
-    {"id": "it-u04", "level": "A1", "title": "Preguntar por la ciudad", "topics": ["city", "paperwork", "society", "education"], "lessons": ["it-g04", "it-r04", "it-l02"]},
-    {"id": "it-u05", "level": "A1", "title": "En familia", "topics": ["family", "shopping", "technology"], "lessons": ["it-g05", "it-r03", "it-l03"]},
+    {"id": "it-u02", "level": "A1", "title": "En el bar", "topics": ["food", "culture"], "lessons": ["it-g02", "it-r09", "it-l01", "it-w07"]},
+    {"id": "it-u03", "level": "A1", "title": "Un día cualquiera", "topics": ["leisure", "sport", "work", "health"], "lessons": ["it-g03", "it-r02", "it-l04", "it-w08"]},
+    {"id": "it-u04", "level": "A1", "title": "Preguntar por la ciudad", "topics": ["city", "paperwork", "society", "education"], "lessons": ["it-g04", "it-r04", "it-l02", "it-w09"]},
+    {"id": "it-u05", "level": "A1", "title": "En familia", "topics": ["family", "shopping", "technology"], "lessons": ["it-g05", "it-r03", "it-l03", "it-w10"]},
     {"id": "it-u06", "level": "A1", "title": "La casa y las vacaciones", "topics": ["home", "travel", "nature"], "lessons": ["it-g06", "it-r10", "it-l10", "it-w02", "it-w03"]},
     {"id": "it-u07", "level": "A2", "title": "Contar lo que ha pasado", "topics": ["travel", "leisure"], "lessons": ["it-g07", "it-r06", "it-l11", "it-w04"]},
-    {"id": "it-u08", "level": "A2", "title": "Buscar y comprar", "topics": ["shopping", "technology", "city"], "lessons": ["it-g08", "it-r11", "it-l07"]},
+    {"id": "it-u08", "level": "A2", "title": "Buscar y comprar", "topics": ["shopping", "technology", "city"], "lessons": ["it-g08", "it-r11", "it-l07", "it-w11"]},
     {"id": "it-u09", "level": "A2", "title": "Resolver problemas", "topics": ["health", "home", "work", "paperwork"], "lessons": ["it-g09", "it-r12", "it-l05", "it-l06", "it-w05"]},
     {"id": "it-u10", "level": "A2", "title": "Cuando era más joven", "topics": ["family", "feelings", "culture"], "lessons": ["it-g10", "it-r05", "it-w06"]},
-    {"id": "it-u11", "level": "A2", "title": "Comparar", "topics": ["sport", "education", "relationships"], "lessons": ["it-g11", "it-r08", "it-l08"]},
-    {"id": "it-u12", "level": "A2", "title": "Ir, volver y tener", "topics": ["nature", "food", "society", "conversation"], "lessons": ["it-g12", "it-r07", "it-l12"]}
+    {"id": "it-u11", "level": "A2", "title": "Comparar", "topics": ["sport", "education", "relationships"], "lessons": ["it-g11", "it-r08", "it-l08", "it-w12"]},
+    {"id": "it-u12", "level": "A2", "title": "Ir, volver y tener", "topics": ["nature", "food", "society", "conversation"], "lessons": ["it-g12", "it-r07", "it-l12", "it-w13"]}
   ],
   "media": [
     {"level": "A1", "title": "Coffee Break Italian", "by": "Coffee Break Languages", "url": "https://coffeebreaklanguages.com/coffeebreakitalian/", "kind": "Pódcast", "use": "Clases de unos 20 minutos desde cero. Las explicaciones son en inglés.", "start": {"title": "Saying hello and goodbye in Italian", "url": "https://shows.acast.com/coffeebreakitalian/episodes/d19ffe38-fc9b-4bbf-a270-f4b9bb1d61b9"}},

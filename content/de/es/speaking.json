@@ -16,12 +16,12 @@
         {"text": "Das ist meine Nachbarin.", "translation": "Es mi vecina."},
         {"text": "Sie wohnt in …", "translation": "Vive en…"},
         {"text": "Sie kann gut …", "translation": "Sabe… muy bien."},
-        {"text": "Wir … oft zusammen.", "translation": "A menudo… en compañía."}
+        {"text": "Wir … oft zusammen.", "translation": "A menudo… con otras personas."}
       ],
       "model": "Ich erzähle von meiner Oma. Sie heißt Rosa und ist achtzig Jahre alt. Sie wohnt in einem kleinen Haus am Meer und arbeitet nicht mehr. Sie kann gut tanzen und sehr laut lachen. Am Sonntag kochen wir oft zusammen. Meine Oma macht immer zu viel Suppe. Dann essen wir bis Mittwoch Suppe!",
       "checklist": [
         "¿Has dicho quién es y dónde vive?",
-        "¿Has contado algo que hacéis en compañía?",
+        "¿Has contado algo que hacéis con otras personas?",
         "¿Has hablado sin leer un texto entero?",
         "¿Has puesto el infinitivo al final con *kann*?"
       ]

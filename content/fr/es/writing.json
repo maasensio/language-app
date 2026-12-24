@@ -165,6 +165,194 @@
         "¿Hay al menos una comparación con *plus* o *moins*?",
         "¿Has escrito *plus de* o *moins de* delante de los nombres?"
       ]
+    },
+    {
+      "id": "fr-w07",
+      "level": "A1",
+      "topic": "food",
+      "title": "Abre mi café",
+      "can": "Puedo escribir un anuncio sencillo de un café.",
+      "task": "Imagina que abres un café. Escribe el anuncio para la puerta, de 30 a 50 palabras, para que entre la gente del barrio.",
+      "points": [
+        "Da la bienvenida y di cómo se llama el café.",
+        "Cuenta qué hay en el local.",
+        "Di qué se puede comer y beber.",
+        "Añade un detalle divertido."
+      ],
+      "useful": [
+        { "text": "Bienvenue au café…", "translation": "Te damos la bienvenida al café…" },
+        { "text": "Ici, il y a…", "translation": "Aquí hay…" },
+        { "text": "Le gâteau est délicieux.", "translation": "La tarta está deliciosa." },
+        { "text": "C'est ouvert le dimanche.", "translation": "Está abierto los domingos." }
+      ],
+      "model": "Bienvenue au café Le Nuage ! Ici, il y a une petite terrasse, un jardin et des livres. Le matin, le chocolat est très chaud. L'après-midi, il y a une soupe et un gâteau au citron. La musique est horrible, mais les crêpes sont parfaites !",
+      "checklist": [
+        "¿Has dicho cómo se llama el café?",
+        "¿Has nombrado algo de comer y algo de beber?",
+        "¿Cada nombre lleva su artículo en el género correcto (*un gâteau*, *une soupe*)?",
+        "¿Has usado *un*, *une* o *des* para decir qué hay y *le*, *la* o *les* para describirlo?"
+      ]
+    },
+    {
+      "id": "fr-w08",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "El diario de un gato",
+      "can": "Puedo contar qué pasa en un día normal.",
+      "task": "Un gato, un perro u otro animal de casa escribe su diario. Ponte en su lugar y cuenta su día en 30 a 50 palabras, para hacer reír a tus amistades.",
+      "points": [
+        "Di qué haces por la mañana.",
+        "Cuenta qué hacen las personas de la casa.",
+        "Explica qué hacéis por la noche."
+      ],
+      "useful": [
+        { "text": "Cher journal, …", "translation": "Querido diario:" },
+        { "text": "Le matin, je regarde…", "translation": "Por la mañana miro…" },
+        { "text": "L'après-midi, …", "translation": "Por la tarde…" },
+        { "text": "Quelle journée !", "translation": "¡Menudo día!" }
+      ],
+      "model": "Cher journal, le matin, je regarde les oiseaux par la fenêtre. À midi, je mange du poisson. L'après-midi, les humains travaillent et moi, je marche sur l'ordinateur. Le soir, nous écoutons de la musique. La nuit, ils ferment la porte et je chante. Quelle journée !",
+      "checklist": [
+        "¿Has hablado de distintos momentos del día?",
+        "¿Has contado qué hacen las personas de la casa?",
+        "¿Los verbos en *-er* terminan en *-e* con *je* y en *-ent* con *ils* o *elles*?",
+        "¿Has escrito *-ons* con *nous* (*nous écoutons*)?"
+      ]
+    },
+    {
+      "id": "fr-w09",
+      "level": "A1",
+      "topic": "city",
+      "title": "Preguntas para el vecindario",
+      "can": "Puedo pedir información práctica sobre una ciudad.",
+      "task": "Acabas de llegar a una ciudad francesa y todavía no la conoces. Escribe en el foro del barrio, en 30 a 50 palabras, para pedir ayuda.",
+      "points": [
+        "Saluda y di dónde vives.",
+        "Di algo que no conoces o no tienes.",
+        "Haz al menos dos preguntas sobre la ciudad.",
+        "Da las gracias."
+      ],
+      "useful": [
+        { "text": "Je ne connais pas…", "translation": "No conozco…" },
+        { "text": "Où est-ce que je trouve… ?", "translation": "¿Dónde encuentro…?" },
+        { "text": "Est-ce que … est ouvert ?", "translation": "¿Está abierto…?" },
+        { "text": "Je n'ai pas de…", "translation": "No tengo…" }
+      ],
+      "model": "Bonjour ! J'habite près du pont, mais je ne connais pas la ville. Où est-ce que je trouve un bon marché ? Est-ce que le musée est ouvert le lundi ? Et pourquoi est-ce que le bus 4 n'arrive jamais ? Je n'ai pas de voiture ! Merci beaucoup !",
+      "checklist": [
+        "¿Has saludado y has dado las gracias?",
+        "¿Hay al menos dos preguntas claras?",
+        "¿La negación tiene sus dos partes, *ne* o *n'* delante del verbo y *pas* o *jamais* detrás?",
+        "¿Has puesto *est-ce que* después de *où*, *quand* o *pourquoi*?"
+      ]
+    },
+    {
+      "id": "fr-w10",
+      "level": "A1",
+      "topic": "family",
+      "title": "Una foto de familia",
+      "can": "Puedo describir a varias personas en una foto.",
+      "task": "Envías a Inès, una amiga francesa, una foto de una fiesta familiar, real o inventada. Escribe un mensaje de 30 a 50 palabras para explicarle quién sale.",
+      "points": [
+        "Di quiénes están en la foto.",
+        "Describe cómo son o qué llevan.",
+        "Cuenta qué hacen.",
+        "Señala algo gracioso."
+      ],
+      "useful": [
+        { "text": "Sur la photo, il y a…", "translation": "En la foto están…" },
+        { "text": "mes grands-parents", "translation": "mis abuelos" },
+        { "text": "Ils portent des chapeaux.", "translation": "Llevan sombreros." },
+        { "text": "Regarde les chiens !", "translation": "¡Mira los perros!" }
+      ],
+      "model": "Salut Inès ! Sur la photo, il y a mes grands-parents, mes deux sœurs et mes cousins. Mes sœurs portent des chapeaux verts. Mes cousins sont petits et ils mangent tous les gâteaux. Regarde les chiens ! Ils dorment sous les manteaux. Bises, Sacha",
+      "checklist": [
+        "¿Has dicho quiénes son las personas de la foto?",
+        "¿Has contado qué hacen?",
+        "¿Has escrito la *-s* o la *-x* del plural, aunque no se oiga (*des chiens*, *des gâteaux*)?",
+        "¿Los adjetivos también van en plural (*des chapeaux verts*)?"
+      ]
+    },
+    {
+      "id": "fr-w11",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Una página del diario de viaje",
+      "can": "Puedo contar en un diario cómo fue un día de viaje.",
+      "task": "Estás de viaje y hoy nada ha salido según el plan. Escribe la página de tu diario, de 50 a 80 palabras, para recordar el día dentro de unos años.",
+      "points": [
+        "Di a qué hora salisteis y adónde.",
+        "Cuenta qué salió mal.",
+        "Explica qué hicisteis en su lugar.",
+        "Di cómo terminó el día."
+      ],
+      "useful": [
+        { "text": "Nous sommes partis à…", "translation": "Salimos a las…" },
+        { "text": "la mauvaise gare", "translation": "la estación equivocada" },
+        { "text": "Nous n'avons pas vu…", "translation": "No vimos…" },
+        { "text": "Finalement, …", "translation": "Al final…" }
+      ],
+      "model": "Mardi 4 juin\n\nCe matin, mes parents et moi, nous sommes partis à sept heures pour visiter un château. Dans le train, tout le monde a dormi et nous sommes descendus à la mauvaise gare !\n\nNous n'avons pas vu le château, mais nous avons trouvé un petit marché et j'ai goûté six fromages. Finalement, une dame très gentille est venue avec son tracteur et nous avons traversé la campagne jusqu'à l'hôtel.",
+      "checklist": [
+        "¿Has contado los hechos en orden?",
+        "¿Has explicado qué salió mal y cómo terminó el día?",
+        "¿Has usado *être* con *partir*, *descendre* o *venir* y *avoir* con *visiter*, *trouver* o *voir*?",
+        "¿El participio con *être* concuerda con el sujeto (*nous sommes partis*, *elle est venue*)?"
+      ]
+    },
+    {
+      "id": "fr-w12",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Un regalo de despedida",
+      "can": "Puedo comparar opciones de compra y pedir una opinión.",
+      "task": "Rosa y Paul, del piso de al lado, se mudan y queréis hacerles un regalo. Escribe un mensaje de 50 a 80 palabras a Jade, del segundo piso, para elegirlo.",
+      "points": [
+        "Explica para quién es el regalo y por qué.",
+        "Presenta dos ideas y da tu opinión sobre cada una.",
+        "Pide ayuda a Jade.",
+        "Di qué vas a hacer después."
+      ],
+      "useful": [
+        { "text": "Je voudrais leur offrir…", "translation": "Me gustaría regalarles…" },
+        { "text": "Je la trouve très belle.", "translation": "Me parece muy bonita." },
+        { "text": "Tu peux leur demander… ?", "translation": "¿Puedes preguntarles…?" },
+        { "text": "Qu'est-ce que tu en penses ?", "translation": "¿Qué te parece?" }
+      ],
+      "model": "Salut Jade !\n\nRosa et Paul déménagent samedi et je voudrais leur offrir un cadeau. J'ai vu une lampe jaune. Je la trouve très belle, mais elle est chère. Il y a aussi un jeu de cartes. Je le connais bien et il est très drôle.\n\nTu peux leur demander s'ils aiment jouer ? Attention, c'est un secret ! La vendeuse est sympa : je vais lui téléphoner demain pour réserver le cadeau.\n\nBises,\nCamille",
+      "checklist": [
+        "¿Has presentado dos ideas y has dado tu opinión?",
+        "¿Has usado *le*, *la* o *les* para no repetir el nombre de los objetos?",
+        "¿Has usado *lui* para una persona y *leur* para varias con *offrir*, *demander* o *téléphoner*?",
+        "¿El pronombre va delante del verbo o del infinitivo (*je la trouve*, *je vais lui téléphoner*)?"
+      ]
+    },
+    {
+      "id": "fr-w13",
+      "level": "A2",
+      "topic": "city",
+      "title": "Un sitio que recomiendo",
+      "can": "Puedo escribir una reseña de un lugar que conozco bien.",
+      "task": "Una web de tu ciudad busca reseñas de mercados, parques o cafés. Escribe una de 50 a 80 palabras para quienes están de visita.",
+      "points": [
+        "Di qué lugar es y cada cuánto vas.",
+        "Cuenta qué hay y en qué cantidad.",
+        "Explica qué se puede hacer allí.",
+        "Menciona un problema y da un consejo."
+      ],
+      "useful": [
+        { "text": "J'y vais tous les samedis.", "translation": "Voy todos los sábados." },
+        { "text": "Il y en a plus de vingt.", "translation": "Hay más de veinte." },
+        { "text": "On peut y manger…", "translation": "Allí se puede comer…" },
+        { "text": "Il n'y en a pas.", "translation": "No hay." }
+      ],
+      "model": "J'adore le marché de la place Verte et j'y vais tous les samedis avec mon grand panier. Vous cherchez des fromages ? Il y en a plus de vingt ! Les tomates sont délicieuses aussi et j'en achète toujours trop.\n\nOn peut y manger une bonne soupe pour quatre euros. Le seul problème, ce sont les chaises : il n'y en a pas ! Mon conseil : arrivez avant dix heures.",
+      "checklist": [
+        "¿Has dicho qué te gusta y cuál es el problema?",
+        "¿Has dado un consejo?",
+        "¿Has usado *y* para no repetir el lugar (*j'y vais*)?",
+        "¿Has usado *en* con las cantidades (*il y en a vingt*, *j'en achète trop*)?"
+      ]
     }
   ]
 }

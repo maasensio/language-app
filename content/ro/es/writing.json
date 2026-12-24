@@ -164,6 +164,167 @@
         "¿Has dado un consejo?",
         "¿Has saludado y te has despedido?"
       ]
+    },
+    {
+      "id": "ro-w07",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "Lista de cumpărături",
+      "can": "Puedo escribir una nota para pedir que me traigan algo del mercado.",
+      "task": "Hoy cocinas tú, y la persona con la que compartes piso va al mercado. Déjale una nota en la cocina (30-50 palabras).",
+      "points": [
+        "Saluda y di qué vas a cocinar",
+        "Pide tres cosas del mercado",
+        "Di qué tenéis ya en casa",
+        "Añade un postre y da las gracias"
+      ],
+      "useful": [
+        { "text": "Diseară fac...", "translation": "Esta noche hago..." },
+        { "text": "Te rog, cumpără...", "translation": "Por favor, compra..." },
+        { "text": "Avem deja...", "translation": "Ya tenemos..." },
+        { "text": "Pentru desert vreau...", "translation": "De postre quiero..." }
+      ],
+      "model": "Bună, Ilinca! Diseară fac o supă pentru toată lumea. Te rog, cumpără de la piață un morcov, o ceapă și niște roșii. Avem deja un pui și niște cartofi. Pentru desert vreau o ciocolată mare, nu o ciocolată mică! Mulțumesc!",
+      "checklist": [
+        "¿Has dicho qué vas a cocinar?",
+        "¿Has pedido al menos tres cosas?",
+        "¿Has puesto *un*, *o* o *niște* delante de cada cosa?",
+        "¿Has pedido las cosas con *te rog* y has dado las gracias?"
+      ]
+    },
+    {
+      "id": "ro-w08",
+      "level": "A1",
+      "topic": "family",
+      "title": "Sâmbăta la noi acasă",
+      "can": "Puedo contar qué hace cada persona de mi casa un día normal.",
+      "task": "En un foro de rumano preguntan cómo es un sábado en cada casa. Escribe una publicación sobre la tuya, real o inventada (30-50 palabras).",
+      "points": [
+        "Qué haces tú",
+        "Qué hacen otras dos personas o animales",
+        "Qué hacéis en familia por la noche"
+      ],
+      "useful": [
+        { "text": "Sâmbăta, la noi acasă...", "translation": "Los sábados, en nuestra casa..." },
+        { "text": "Eu gătesc.", "translation": "Yo cocino." },
+        { "text": "Părinții mei merg la...", "translation": "Mis padres van a..." },
+        { "text": "Seara mâncăm împreună.", "translation": "Por la noche cenamos en familia." }
+      ],
+      "model": "Sâmbăta, la noi acasă, toată lumea lucrează. Eu gătesc și vorbesc cu plantele. Fratele meu spală vasele și cântă foarte tare. Părinții mei merg la piață. Numai câinele doarme și nu ajută pe nimeni! Seara mâncăm împreună și ascultăm muzică.",
+      "checklist": [
+        "¿Has contado qué haces tú y qué hacen las demás personas?",
+        "¿Has cambiado el final del verbo según la persona (*eu vorbesc*, *el cântă*, *noi mâncăm*)?",
+        "¿Has usado al menos cinco verbos distintos?",
+        "¿Has dicho en qué momento del día pasa algo?"
+      ]
+    },
+    {
+      "id": "ro-w09",
+      "level": "A1",
+      "topic": "nature",
+      "title": "Un monstru simpatic",
+      "can": "Puedo describir un personaje y decir cuántas cosas tiene.",
+      "task": "Una biblioteca prepara un libro infantil sobre los monstruos amables del bosque. Inventa uno y descríbelo (30-50 palabras).",
+      "points": [
+        "Cómo se llama",
+        "Cómo es su cuerpo: cuántos ojos, orejas o pies tiene",
+        "Dónde vive y qué hay allí",
+        "Qué come"
+      ],
+      "useful": [
+        { "text": "Monstrul meu se numește...", "translation": "Mi monstruo se llama..." },
+        { "text": "Are trei ochi verzi.", "translation": "Tiene tres ojos verdes." },
+        { "text": "Locuiește în pădure.", "translation": "Vive en el bosque." },
+        { "text": "Nu este periculos.", "translation": "No es peligroso." }
+      ],
+      "model": "Monstrul meu se numește Bubu. Are trei ochi verzi, două nasuri mici și patru urechi. Are și opt picioare, dar numai doi pantofi! Locuiește în pădure, printre copaci și flori. Mănâncă mere, pere și ciuperci. Nu este periculos și are mulți prieteni.",
+      "checklist": [
+        "¿Has dicho cómo se llama y dónde vive?",
+        "¿Has nombrado al menos tres partes del cuerpo?",
+        "¿Has formado los plurales sin *-s* (*ochi*, *urechi*, *picioare*)?",
+        "¿Has elegido bien entre *doi* y *două* (*doi pantofi*, *două nasuri*)?"
+      ]
+    },
+    {
+      "id": "ro-w10",
+      "level": "A2",
+      "topic": "home",
+      "title": "Ai grijă de casa mea!",
+      "can": "Puedo dejar instrucciones sencillas para cuidar mi casa.",
+      "task": "Te vas una semana y una amiga cuidará de tu casa. Escríbele un mensaje con las instrucciones (50-80 palabras).",
+      "points": [
+        "Dale las gracias",
+        "Explica dónde está la llave",
+        "Di qué tiene que hacer con las plantas y con un animal",
+        "Avisa de algo curioso y di qué hacer si hay un problema"
+      ],
+      "useful": [
+        { "text": "Mulțumesc că ai grijă de...", "translation": "Gracias por cuidar de..." },
+        { "text": "Am lăsat-o la...", "translation": "La he dejado en..." },
+        { "text": "Le uzi marți și vineri.", "translation": "Las riegas el martes y el viernes." },
+        { "text": "Dacă nu găsești ceva, sună-mă.", "translation": "Si no encuentras algo, llámame." }
+      ],
+      "model": "Bună, Dana! Mulțumesc că ai grijă de casa mea. Cheia? Am lăsat-o la vecina de la parter. Florile sunt în balcon: le uzi marți și vineri, dar nu prea mult. Motanul doarme pe frigider. Îl hrănești dimineața și seara. După masă o să plângă la ușă, dar nu-l crede: l-ai hrănit deja! Dacă nu găsești ceva, sună-mă. Te îmbrățișez, Alex",
+      "checklist": [
+        "¿Se entiende dónde está la llave?",
+        "¿Has explicado qué hacer con las plantas y con el animal?",
+        "¿Has usado *îl*, *o*, *îi* o *le* para no repetir los nombres?",
+        "¿Has puesto *o* detrás del verbo en el pasado (*am lăsat-o*)?"
+      ]
+    },
+    {
+      "id": "ro-w11",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Ce îi dăm Mariei?",
+      "can": "Puedo proponer un regalo según los gustos de otra persona.",
+      "task": "Se acerca el cumpleaños de una amiga común y queréis hacerle un regalo a medias. Escribe a Irina para proponerle una idea (50-80 palabras).",
+      "points": [
+        "Di cuándo es el cumpleaños",
+        "Cuenta qué le regalasteis el año pasado y qué pasó",
+        "Explica qué le gusta y propón un regalo con su precio",
+        "Da tu opinión y ofrece otra idea"
+      ],
+      "useful": [
+        { "text": "Anul trecut i-am dat...", "translation": "El año pasado le dimos..." },
+        { "text": "Îi plac lucrurile amuzante.", "translation": "Le gustan las cosas divertidas." },
+        { "text": "Ce zici de...?", "translation": "¿Qué te parece...?" },
+        { "text": "Dacă nu-ți place ideea...", "translation": "Si no te gusta la idea..." }
+      ],
+      "model": "Bună, Irina! Vineri este ziua Mariei și încă nu avem cadou. Anul trecut i-am dat o plantă, dar pisica ei a mâncat-o. Mariei îi place ceaiul și îi plac lucrurile amuzante. Ce zici de o cană în formă de rață? Costă optzeci de lei. Mie îmi place mult! Dacă nu-ți place ideea, putem să-i facem o prăjitură cu ciocolată. Îți scriu diseară. Te îmbrățișez, Alex",
+      "checklist": [
+        "¿Se entiende qué regalo propones y por qué?",
+        "¿Has usado *îi place* con una cosa y *îi plac* con varias?",
+        "¿Has contado qué le regalasteis con *i-am dat*?",
+        "¿Has dado tu opinión con *îmi place* o *nu-mi place*?"
+      ]
+    },
+    {
+      "id": "ro-w12",
+      "level": "A2",
+      "topic": "family",
+      "title": "Cine e cine?",
+      "can": "Puedo explicar quién es quién en una foto.",
+      "task": "Envías a un amigo rumano una foto de una fiesta familiar, real o inventada. Escríbele quién es quién (50-80 palabras).",
+      "points": [
+        "Di de qué fiesta es la foto",
+        "Presenta al menos a tres personas y su relación con otras",
+        "Di de quién es algo que se ve: una casa, un animal, un objeto",
+        "Explica dónde estás tú y hazle una pregunta"
+      ],
+      "useful": [
+        { "text": "Îți trimit o poză de la...", "translation": "Te envío una foto de..." },
+        { "text": "Lângă ea este...", "translation": "Al lado de ella está..." },
+        { "text": "fiul vecinilor", "translation": "el hijo de los vecinos" },
+        { "text": "Eu nu apar în poză.", "translation": "Yo no salgo en la foto." }
+      ],
+      "model": "Dragă Vlad, îți trimit o poză de la ziua bunicii. Doamna cu pălărie roșie este sora bunicii. Lângă ea este Luca, fiul vecinilor. Copilul de sub masă este nepotul lui Radu, un prieten de familie. Casa din spate este casa unchiului meu, iar câinele surorii mele mănâncă tortul! Eu nu apar în poză, pentru că am făcut-o eu. Tu ai o poză cu toată familia ta? Te îmbrățișez, Alex",
+      "checklist": [
+        "¿Has dicho de qué fiesta es la foto?",
+        "¿Se entiende quién es cada persona?",
+        "¿Has cambiado el final de la palabra para decir de quién es algo (*casa unchiului*, *sora bunicii*)?",
+        "¿Has puesto *lui* delante de los nombres de hombre (*nepotul lui Radu*)?"
+      ]
     }
   ]
 }

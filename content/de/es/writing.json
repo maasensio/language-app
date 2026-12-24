@@ -516,6 +516,544 @@
       ],
       "model": "Liebe Swantje,\n\ndas kenne ich gut! Am Anfang freut man sich, und nach zwei Wochen ist das Sofa wieder stärker. An deiner Stelle würde ich nicht jeden Tag trainieren, sondern nur zweimal in der Woche. Außerdem könntest du einen Sport suchen, der dir wirklich Spaß macht. Laufen finde ich zum Beispiel langweilig, aber beim Tanzen vergesse ich die Zeit.\n\nMir hilft es, wenn jemand auf mich wartet. Wie wäre es, wenn wir am Donnerstag zusammen zu einem Tanzkurs gehen? Die erste Stunde kostet nichts.\n\nLiebe Grüße\nRobin",
       "checklist": ["¿He tratado los cuatro puntos?", "¿He dado los consejos con *könntest*, *würde* o *solltest*?", "¿He explicado algo con *weil* o *wenn*?", "¿Suena amable y no como una orden?"]
+    },
+    {
+      "id": "de-w23",
+      "level": "A1",
+      "topic": "food",
+      "title": "Das ist keine Suppe!",
+      "can": "Puedo describir lo que hay en una mesa y decir que algo no es lo que parece.",
+      "task": "Estás desayunando en un café y mandas una foto a una persona conocida. Escríbele un mensaje de 30 a 45 palabras para explicar qué se ve.",
+      "points": [
+        "Di qué hay en la mesa.",
+        "Di cómo es una de las cosas.",
+        "Nombra algo que no es lo que parece."
+      ],
+      "useful": [
+        { "text": "Das ist mein Frühstück.", "translation": "Este es mi desayuno." },
+        { "text": "Hier ist ein Tee / eine Suppe / ein Brot.", "translation": "Aquí hay un té / una sopa / un pan." },
+        { "text": "Nein, das ist kein … / keine …", "translation": "No, eso no es un… / una…" },
+        { "text": "Das Brot ist sehr gut.", "translation": "El pan está muy bueno." }
+      ],
+      "model": "Hallo Robin! Das ist mein Frühstück im Café. Hier ist ein Tee, und das ist ein Käsebrot. Das Brot ist sehr gut. Und was ist das? Eine Suppe? Nein, das ist keine Suppe. Das ist ein Kaffee! Die Tasse ist so groß! Bis bald\nMika",
+      "checklist": [
+        "¿Lleva cada nombre su artículo (*ein Tee*, *eine Suppe*, *das Brot*)?",
+        "¿Has negado los nombres con *kein* o *keine*?",
+        "¿Has escrito los nombres con mayúscula?",
+        "¿Se entiende qué es lo que engaña?"
+      ]
+    },
+    {
+      "id": "de-w24",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Ein Tag zu zweit",
+      "can": "Puedo contar qué hago cada día y qué hace un animal de la casa.",
+      "task": "En un grupo de internet, la gente cuenta cómo es un día con su animal. Escribe un texto de 30 a 45 palabras sobre un animal real o inventado y tú.",
+      "points": [
+        "Di quién es y dónde vive.",
+        "Cuenta qué hace por la mañana y qué haces tú.",
+        "Cuenta qué hacéis por la noche.",
+        "Termina con una pregunta."
+      ],
+      "useful": [
+        { "text": "… wohnt bei mir.", "translation": "… vive conmigo." },
+        { "text": "Am Morgen schläft er / sie lange.", "translation": "Por la mañana duerme hasta tarde." },
+        { "text": "Dann arbeite ich.", "translation": "Después trabajo." },
+        { "text": "Am Abend kochen wir.", "translation": "Por la noche cocinamos." }
+      ],
+      "model": "Flocke ist ein Hund und wohnt bei mir. Am Morgen schläft er lange, und ich trinke Kaffee. Dann arbeite ich, und er liegt auf dem Sofa. Am Abend kochen wir: Ich koche, und er isst! Und dein Hund? Schläft er auch so viel?",
+      "checklist": [
+        "¿Lleva cada verbo la terminación de su persona (*ich arbeite*, *er wohnt*)?",
+        "¿Has cambiado la vocal con *er* y *sie* (*schläft*, *isst*, *liest*)?",
+        "¿Está el verbo en segundo lugar detrás de *am Morgen* o *dann*?",
+        "¿Has terminado con una pregunta?"
+      ]
+    },
+    {
+      "id": "de-w25",
+      "level": "A1",
+      "topic": "city",
+      "title": "Fragen vor der Reise",
+      "can": "Puedo hacer preguntas sencillas sobre una ciudad que no conozco.",
+      "task": "Mañana llegas a Graz y vas a dormir en casa de Andrea, una persona que conoce bien la ciudad. Escríbele un mensaje de 30 a 45 palabras con tus preguntas.",
+      "points": [
+        "Di cuándo llegas.",
+        "Cuenta algo que no tienes o no conoces.",
+        "Haz al menos tres preguntas sobre la casa y la ciudad."
+      ],
+      "useful": [
+        { "text": "Morgen komme ich nach…", "translation": "Mañana llego a…" },
+        { "text": "Ich kenne die Stadt nicht.", "translation": "No conozco la ciudad." },
+        { "text": "Ist das weit?", "translation": "¿Está lejos?" },
+        { "text": "Wann fährt der letzte Bus?", "translation": "¿Cuándo sale el último autobús?" }
+      ],
+      "model": "Hallo Andrea! Morgen komme ich nach Graz. Ich kenne die Stadt nicht, und ich habe kein Auto. Wo ist deine Wohnung? Ist das weit? Wann fährt der letzte Bus? Und hast du eine Katze? Ich mag Katzen sehr! Danke und bis morgen\nLuca",
+      "checklist": [
+        "¿Empiezan por el verbo las preguntas de sí o no (*Ist das weit?*)?",
+        "¿Va el verbo justo detrás de *wo*, *wann* o *wie*?",
+        "¿Has usado *kein* con nombres sin artículo o con *ein* (*kein Auto*) y *nicht* en los demás casos (*Ich kenne die Stadt nicht*)?",
+        "¿Hay al menos tres preguntas?"
+      ]
+    },
+    {
+      "id": "de-w26",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "Kannst du für mich einkaufen?",
+      "can": "Puedo decir qué necesito y qué no necesito de la tienda.",
+      "task": "Tienes un resfriado y no puedes salir. Nico, que vive en tu edificio, va a hacer la compra. Déjale una nota de 30 a 45 palabras.",
+      "points": [
+        "Di por qué no sales de casa.",
+        "Pide tres cosas.",
+        "Di algo que no necesitas.",
+        "Di dónde está el dinero y da las gracias."
+      ],
+      "useful": [
+        { "text": "Kannst du für mich einkaufen?", "translation": "¿Puedes hacerme la compra?" },
+        { "text": "Ich brauche einen … / eine … / ein …", "translation": "Necesito un… / una…" },
+        { "text": "Ich brauche keinen Kaffee.", "translation": "No necesito café." },
+        { "text": "Das Geld ist auf dem Tisch.", "translation": "El dinero está en la mesa." }
+      ],
+      "model": "Hallo Nico! Ich bin krank und bleibe heute zu Hause. Kannst du für mich einkaufen? Ich brauche einen Salat, eine Zitrone und ein Brot. Ich brauche keinen Kaffee, aber ich möchte einen Kuchen! Das Geld ist auf dem Tisch. Vielen Dank!\nRobin",
+      "checklist": [
+        "¿Has usado *einen* o *keinen* con los nombres masculinos?",
+        "¿Se quedan igual *eine* y *ein* con los femeninos y los neutros?",
+        "¿Has pedido tres cosas?",
+        "¿Has dado las gracias?"
+      ]
+    },
+    {
+      "id": "de-w27",
+      "level": "A2",
+      "topic": "city",
+      "title": "So kommst du zu mir",
+      "can": "Puedo explicar por escrito cómo llegar a mi casa.",
+      "task": "Tu amiga Anja viene a verte por primera vez y su móvil no tiene mapas. Escríbele las indicaciones en un mensaje de 50 a 70 palabras. Puedes inventar los detalles.",
+      "points": [
+        "Di qué transporte tiene que tomar.",
+        "Explica por dónde se va después.",
+        "Di qué hay al lado de tu casa.",
+        "Avisa de algo que puede confundirla."
+      ],
+      "useful": [
+        { "text": "Du kommst am besten mit … zu mir.", "translation": "Lo mejor es que vengas en…" },
+        { "text": "Vom Bahnhof fährst du bis zum / bis zur …", "translation": "Desde la estación vas hasta…" },
+        { "text": "Mein Haus steht neben …", "translation": "Mi casa está al lado de…" },
+        { "text": "Ich wohne erst seit … hier.", "translation": "Solo llevo … viviendo aquí." }
+      ],
+      "model": "Liebe Anja, du kommst am besten mit der Straßenbahn zu mir. Vom Bahnhof fährst du bis zum Krankenhaus. Von dort gehst du fünf Minuten zu Fuß. Mein Haus steht neben einer Bäckerei. Achtung: Ich wohne erst seit einem Monat hier, und an der Tür steht noch ein anderer Name. Du musst bei Familie Kurz klingeln. Bis Samstag! Liebe Grüße\nNoa",
+      "checklist": [
+        "¿Has usado el dativo detrás de *mit*, *von*, *zu* y *seit* (*mit der Straßenbahn*, *seit einem Monat*)?",
+        "¿Has unido *zu dem* y *von dem* (*zum*, *vom*)?",
+        "¿Podría llegar alguien solo con tu mensaje?",
+        "¿Has avisado de lo que puede confundir?"
+      ]
+    },
+    {
+      "id": "de-w28",
+      "level": "A2",
+      "topic": "education",
+      "title": "Meine alte Schule",
+      "can": "Puedo contar cómo era mi escuela y qué ha cambiado.",
+      "task": "Tu antigua escuela cumple cien años y reúne recuerdos para una exposición. Escribe un texto de 50 a 70 palabras. Puedes inventarlo.",
+      "points": [
+        "Di cómo era la escuela.",
+        "Cuenta algo que teníais que hacer o que no podíais hacer.",
+        "Recuerda algo divertido.",
+        "Di qué es distinto hoy."
+      ],
+      "useful": [
+        { "text": "Früher war meine Schule…", "translation": "Antes mi escuela era…" },
+        { "text": "Wir mussten…", "translation": "Teníamos que…" },
+        { "text": "Wir durften nicht…", "translation": "No podíamos… (no nos dejaban)" },
+        { "text": "Heute gibt es…", "translation": "Hoy hay…" }
+      ],
+      "model": "Früher war meine Schule sehr klein. Wir waren nur zwölf Kinder und hatten eine Lehrerin für alle Fächer. Im Winter mussten wir Holz für den Ofen mitbringen. Wir durften nicht laut sprechen, aber der Papagei von Frau Moll durfte alles sagen! Er konnte sogar bis zehn zählen. Heute gibt es dort viele Computer, aber leider keinen Papagei.",
+      "checklist": [
+        "¿Has usado *war* y *hatte* para describir el pasado?",
+        "¿Has escrito sin diéresis *konnte*, *musste* y *durfte*?",
+        "¿Está el segundo verbo al final (*mussten … mitbringen*)?",
+        "¿Has comparado la escuela de antes con la de hoy?"
+      ]
+    },
+    {
+      "id": "de-w29",
+      "level": "A2",
+      "topic": "food",
+      "title": "Drei Eisdielen im Test",
+      "can": "Puedo comparar varios sitios y decir cuál prefiero.",
+      "task": "Has probado tres heladerías de tu ciudad. Escribe una reseña de 50 a 70 palabras para la página web del barrio. Puedes cambiar las heladerías por otros sitios.",
+      "points": [
+        "Di qué has probado.",
+        "Compara los precios o el tamaño.",
+        "Di cuál tiene el mejor sabor o el sitio más bonito.",
+        "Explica adónde prefieres ir tú."
+      ],
+      "useful": [
+        { "text": "… ist billiger als …", "translation": "… es más barata que…" },
+        { "text": "so klein wie eine Kirsche", "translation": "tan pequeño como una cereza" },
+        { "text": "Am schönsten sitzt man…", "translation": "Donde mejor se está es…" },
+        { "text": "Ich gehe am liebsten…", "translation": "Donde más me gusta ir es…" }
+      ],
+      "model": "Ich habe drei Eisdielen getestet. Die Eisdiele am Bahnhof ist billiger als die anderen, aber eine Kugel ist dort so klein wie eine Kirsche. Am Markt ist das Eis teurer, und man wartet länger. Dafür schmeckt es viel besser! Am schönsten sitzt man im Park, leider mit vielen Wespen. Ich gehe am liebsten zum Markt und esse dort Zitroneneis.",
+      "checklist": [
+        "¿Has formado el comparativo con *-er* y *als* (*billiger als*)?",
+        "¿Has usado *am …sten* para decir cuál gana?",
+        "¿Llevan diéresis las formas que la necesitan (*größer*, *länger*)?",
+        "¿Queda claro cuál prefieres?"
+      ]
+    },
+    {
+      "id": "de-w30",
+      "level": "B1",
+      "topic": "health",
+      "title": "Una semana sin café",
+      "can": "Puedo contar en un diario por qué cambio una costumbre y qué dudas tengo.",
+      "task": "Esta semana estás probando a vivir sin algo que tomas o haces cada día: el café, el azúcar, el ascensor… Escribe una página de diario de unas 90 palabras.",
+      "points": [
+        "Di qué has dejado y por qué.",
+        "Cuenta qué opina otra persona.",
+        "Describe cómo te sientes hoy.",
+        "Di qué harás si aguantas y qué duda tienes."
+      ],
+      "useful": [
+        { "text": "Ich verzichte auf …, weil …", "translation": "Renuncio a…, porque…" },
+        { "text": "Meine Ärztin meint, dass …", "translation": "Mi médica opina que…" },
+        { "text": "Wenn ich bis Sonntag durchhalte, …", "translation": "Si aguanto hasta el domingo…" },
+        { "text": "Ich frage mich, ob …", "translation": "Me pregunto si…" }
+      ],
+      "model": "Mittwoch, dritter Tag ohne Kaffee\n\nIch verzichte auf Kaffee, weil ich oft Magenschmerzen habe. Meine Ärztin meint, dass sechs Tassen am Tag einfach zu viel sind. Leider hat sie recht.\n\nHeute Morgen war ich so müde, dass ich Salz in den Tee getan habe. Am Nachmittag ging es mir aber schon besser, und mein Magen war endlich ruhig. Wenn ich bis Sonntag durchhalte, kaufe ich mir eine schöne Teekanne.\n\nIch frage mich nur, ob ich morgen an der Bäckerei vorbeigehen kann. Dort riecht es immer so gut nach Kaffee!",
+      "checklist": [
+        "¿He puesto el verbo al final detrás de *weil*, *dass*, *wenn* y *ob*?",
+        "¿He usado *ob* para la duda y *wenn* para la condición?",
+        "¿He separado las frases con una coma?",
+        "¿Se entiende por qué lo hago y cómo me siento?"
+      ]
+    },
+    {
+      "id": "de-w31",
+      "level": "B1",
+      "topic": "paperwork",
+      "title": "Tu primer trámite aquí",
+      "can": "Puedo explicar qué hay que hacer, qué está prohibido y qué no hace falta en un trámite.",
+      "task": "Tu amigo Jannik se acaba de mudar a tu ciudad y tiene que registrar su nueva dirección. Escríbele un mensaje de unas 90 palabras con instrucciones. Puedes inventar los detalles.",
+      "points": [
+        "Di adónde tiene que ir y qué debe llevar.",
+        "Di algo que no hace falta.",
+        "Avísale de algo que está prohibido.",
+        "Cuéntale algo que supones o que has oído decir."
+      ],
+      "useful": [
+        { "text": "Du musst dich beim Bürgeramt anmelden.", "translation": "Tienes que registrarte en la oficina municipal." },
+        { "text": "Fotos musst du nicht mitbringen.", "translation": "No hace falta que lleves fotos." },
+        { "text": "Dort darf man nicht …", "translation": "Allí no se puede… (está prohibido)" },
+        { "text": "… soll sehr nett sein.", "translation": "Dicen que … es muy amable." }
+      ],
+      "model": "Hallo Jannik,\n\nwillkommen in der Stadt! Du musst dich bald beim Bürgeramt anmelden. Am besten machst du online einen Termin, sonst musst du lange warten. Deinen Ausweis und das Formular vom Vermieter brauchst du unbedingt. Fotos musst du nicht mitbringen.\n\nIm Wartebereich darf man nicht telefonieren und auch nichts essen. Ich durfte letztes Jahr nicht einmal meinen Apfel auspacken!\n\nDer Mann in Zimmer 12 soll sehr nett sein. Er muss viel Geduld haben, denn dort stellen alle dieselben Fragen. Du kannst mich gern anrufen, wenn du etwas nicht verstehst.\n\nLiebe Grüße\nToni",
+      "checklist": [
+        "¿He distinguido *nicht müssen* (no hace falta) de *nicht dürfen* (está prohibido)?",
+        "¿Está el segundo verbo al final y sin *zu*?",
+        "¿He usado *soll* o *muss* para algo que supongo o he oído?",
+        "¿Sabe Jannik adónde ir y qué llevar?"
+      ]
+    },
+    {
+      "id": "de-w32",
+      "level": "B1",
+      "topic": "family",
+      "title": "Instrucciones para conocer a mi familia",
+      "can": "Puedo describir a varias personas y contar un recuerdo.",
+      "task": "Kim va a conocer a tu familia en una fiesta el domingo. Escríbele un correo de unas 90 palabras para que sepa quién es quién. La familia puede ser inventada.",
+      "points": [
+        "Di para qué escribes.",
+        "Presenta al menos a tres personas con un detalle de cada una.",
+        "Cuenta un recuerdo.",
+        "Termina con un consejo o un deseo."
+      ],
+      "useful": [
+        { "text": "Die Frau, die …, ist meine Tante.", "translation": "La mujer que… es mi tía." },
+        { "text": "Der Mann, den du … hörst, ist …", "translation": "El hombre al que oyes… es…" },
+        { "text": "Meine Cousins, mit denen ich …", "translation": "Mis primos, con los que yo…" },
+        { "text": "Ich erinnere mich gern an den Tag, an dem …", "translation": "Me gusta recordar el día en que…" }
+      ],
+      "model": "Hallo Kim,\n\nam Sonntag lernst du endlich meine Familie kennen. Hier ist eine kleine Hilfe für dich.\n\nDie Frau, die dich an der Tür dreimal umarmt, ist meine Tante Rosa. Der Mann, den du in der Küche singen hörst, ist Onkel Bernd. Meine Cousins, mit denen ich früher jeden Sommer verbracht habe, reden immer alle gleichzeitig.\n\nIch erinnere mich gern an den Tag, an dem Oma uns ein Kartenspiel beigebracht hat. Sie hat jede Runde gewonnen! Spiel also nie mit ihr um Geld.\n\nIch freue mich auf dich!\n\nLiebe Grüße\nSam",
+      "checklist": [
+        "¿Tiene cada relativo el género y el número de su palabra (*die Frau, die*; *der Mann, den*)?",
+        "¿He puesto el verbo al final de las frases de relativo?",
+        "¿Va la preposición delante del relativo (*mit denen*, *an dem*)?",
+        "¿Se puede reconocer a cada persona?"
+      ]
+    },
+    {
+      "id": "de-w33",
+      "level": "B1",
+      "topic": "society",
+      "title": "La noche en que nos conocimos",
+      "can": "Puedo contar cómo cambió la vida de un lugar y en qué momento.",
+      "task": "La revista de tu barrio busca historias sobre la vida en el vecindario. Escribe un texto de unas 90 palabras sobre algo que cambió tu calle o tu edificio. Puedes inventarlo.",
+      "points": [
+        "Di cómo era la vida allí al principio.",
+        "Cuenta qué pasó un día.",
+        "Explica qué hacía la gente mientras tanto.",
+        "Di qué ha cambiado desde entonces."
+      ],
+      "useful": [
+        { "text": "Als ich in die …straße zog, …", "translation": "Cuando me mudé a la calle…" },
+        { "text": "Immer wenn ich jemanden traf, …", "translation": "Siempre que me encontraba con alguien…" },
+        { "text": "Während wir warteten, …", "translation": "Mientras esperábamos…" },
+        { "text": "Seit wir uns kennen, …", "translation": "Desde que nos conocemos…" }
+      ],
+      "model": "Als ich in die Lindenstraße zog, kannte ich dort niemanden. Immer wenn ich jemanden im Treppenhaus traf, sagten wir nur kurz „Hallo“.\n\nDann fiel an einem Abend im Januar der Strom aus. Während wir im Dunkeln warteten, holte eine Nachbarin Kerzen und ein Nachbar seine Gitarre. Wir saßen zusammen auf der Treppe und sangen, bis das Licht wieder anging. Einige waren fast ein bisschen traurig.\n\nSeit wir uns kennen, essen wir jeden Monat gemeinsam im Hof. Und manchmal, wenn es dunkel wird, machen wir das Licht absichtlich aus.",
+      "checklist": [
+        "¿He usado *als* para lo que pasó una vez y *wenn* para lo que se repetía?",
+        "¿Está el verbo al final detrás de *während*, *bis* y *seit*?",
+        "¿He usado el presente con *seit* si la situación continúa?",
+        "¿Se nota la diferencia entre antes y ahora?"
+      ]
+    },
+    {
+      "id": "de-w34",
+      "level": "B1",
+      "topic": "conversation",
+      "title": "A las siete y media, no a las ocho y media",
+      "can": "Puedo aclarar un malentendido, disculparme y proponer una solución.",
+      "task": "Tu amiga Frauke te esperaba ayer delante del cine a las siete y media, *halb acht*. Tú entendiste las ocho y media. Escríbele un mensaje de unas 90 palabras.",
+      "points": [
+        "Pide disculpas.",
+        "Explica el malentendido y sus consecuencias.",
+        "Cuenta qué hiciste al final.",
+        "Propón algo para compensarla."
+      ],
+      "useful": [
+        { "text": "Es tut mir sehr leid, dass …", "translation": "Siento mucho que…" },
+        { "text": "Deshalb bin ich erst um … gekommen.", "translation": "Por eso no llegué hasta las…" },
+        { "text": "Außerdem war mein Akku leer.", "translation": "Además, me había quedado sin batería." },
+        { "text": "…, sonst …", "translation": "…; si no, …" }
+      ],
+      "model": "Liebe Frauke,\n\nes tut mir sehr leid, dass du gestern so lange warten musstest. Du hast „halb acht“ geschrieben, und ich habe an 8:30 Uhr gedacht. Deshalb bin ich erst um halb neun gekommen. Außerdem war mein Akku leer, sonst hätte ich dich angerufen.\n\nDu warst natürlich nicht mehr da. Trotzdem bin ich ins Kino gegangen, und der Film war leider wunderbar.\n\nDarf ich dich am Samstag zum Essen einladen? Schreib mir die Uhrzeit diesmal bitte mit Zahlen, sonst komme ich wieder eine Stunde zu spät!\n\nLiebe Grüße\nKai",
+      "checklist": [
+        "¿Va el verbo justo detrás de *deshalb*, *trotzdem*, *sonst* y *außerdem*?",
+        "¿He usado al menos tres de esas palabras?",
+        "¿Se entiende cómo surgió el malentendido?",
+        "¿He pedido disculpas y propuesto algo concreto?"
+      ]
+    },
+    {
+      "id": "de-w35",
+      "level": "B1",
+      "topic": "work",
+      "title": "Abrimos en abril",
+      "can": "Puedo anunciar un proyecto, hacer promesas y dar un pronóstico.",
+      "task": "Vas a abrir un pequeño negocio: un taller, una tienda, una escuela… Escribe un anuncio de unas 90 palabras para la gente del barrio.",
+      "points": [
+        "Di qué abres, dónde y cuándo.",
+        "Explica qué ofrecerás.",
+        "Haz una promesa a tu clientela.",
+        "Di cómo crees que irán las cosas al principio."
+      ],
+      "useful": [
+        { "text": "Bald ist es so weit!", "translation": "¡Ya falta poco!" },
+        { "text": "Ich werde … anbieten.", "translation": "Ofreceré…" },
+        { "text": "Ich verspreche euch: …", "translation": "Os prometo una cosa: …" },
+        { "text": "Am Anfang wird wohl nicht alles klappen.", "translation": "Al principio seguramente no saldrá todo bien." }
+      ],
+      "model": "Bald ist es so weit! Am 3. April eröffne ich in der Mühlgasse eine kleine Werkstatt für alte Radios und Lampen.\n\nIch werde eure Geräte reparieren und samstags Kurse anbieten. Dort werdet ihr lernen, wie man einfache Fehler selbst findet.\n\nIch verspreche euch: Ich werde immer ehrlich sagen, ob sich eine Reparatur lohnt. Und kein Radio wird länger als zwei Wochen bei mir bleiben.\n\nAm Anfang wird wohl nicht alles klappen, und mein Kaffee wird vielleicht zu stark sein. Aber langweilig wird es bestimmt nicht!\n\nIch freue mich auf euch!\nJona",
+      "checklist": [
+        "¿He usado *werden* con el infinitivo al final para promesas y pronósticos?",
+        "¿He conjugado bien *werden* (*ich werde*, *es wird*, *ihr werdet*)?",
+        "¿He usado el presente con una fecha para los planes seguros?",
+        "¿Quedan claros el lugar, la fecha y lo que ofrezco?"
+      ]
+    },
+    {
+      "id": "de-w36",
+      "level": "B1",
+      "topic": "culture",
+      "title": "Un retrato con una oreja caída",
+      "can": "Puedo encargar un trabajo y explicar con qué fin lo quiero.",
+      "task": "Quieres regalar un retrato de un animal o de una persona. Escribe un correo formal de unas 90 palabras a la pintora, Frau Adler.",
+      "points": [
+        "Di qué quieres encargar y para quién es.",
+        "Di qué le envías y para qué.",
+        "Explica algo que no hace falta que haga.",
+        "Pregunta por el precio y la fecha."
+      ],
+      "useful": [
+        { "text": "Ich möchte bei Ihnen … malen lassen.", "translation": "Me gustaría encargarle que pinte…" },
+        { "text": "…, damit Sie … gut sehen können.", "translation": "…, para que pueda ver bien…" },
+        { "text": "Sie brauchen … nicht zu …", "translation": "No hace falta que…" },
+        { "text": "Könnten Sie mir bitte sagen, …?", "translation": "¿Podría decirme…?" }
+      ],
+      "model": "Sehr geehrte Frau Adler,\n\nich möchte bei Ihnen ein Porträt von unserem Hund Bruno malen lassen. Es ist ein Geschenk für meine Eltern, die im Juni ihre silberne Hochzeit feiern.\n\nIch schicke Ihnen drei Fotos, damit Sie sein Gesicht gut sehen können. Sein linkes Ohr hängt immer. Sie brauchen es nicht zu korrigieren, denn genau so lieben wir ihn. Den Rahmen lasse ich später in einem Geschäft machen.\n\nKönnten Sie mir bitte sagen, was das Bild kostet und wann es fertig ist?\n\nMit freundlichen Grüßen\nAlex Winter",
+      "checklist": [
+        "¿He usado *lassen* con el infinitivo al final para lo que hace otra persona?",
+        "¿He puesto el verbo al final detrás de *damit*?",
+        "¿He escrito *zu* con *nicht brauchen*?",
+        "¿Es formal el correo: *Sie*, saludo y despedida?"
+      ]
+    },
+    {
+      "id": "de-w37",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Así se hace",
+      "can": "Puedo explicar paso a paso cómo se hace algo.",
+      "task": "Un pequeño museo de oficios busca textos para sus paneles. Explica a sus visitantes cómo se hace un objeto o un producto, con unas 130 palabras.",
+      "points": [
+        "Di qué se hace, dónde y con qué material.",
+        "Describe al menos tres pasos en orden.",
+        "Compara cómo se hacía antes y cómo se hace ahora.",
+        "Termina con un detalle que casi nadie conoce."
+      ],
+      "useful": [
+        { "text": "Zuerst wird … sortiert.", "translation": "Primero se clasifica…" },
+        { "text": "Anschließend werden … gepresst.", "translation": "A continuación se prensan…" },
+        { "text": "Früher wurde … von Hand gemacht.", "translation": "Antes … se hacía a mano." },
+        { "text": "Was kaum jemand weiß: …", "translation": "Lo que casi nadie sabe: …" }
+      ],
+      "model": "In der alten Mühle am Bach wird seit 1720 Papier hergestellt, und zwar aus alten Hemden und Betttüchern.\n\nZuerst wird der Stoff sortiert und in kleine Stücke geschnitten. Danach wird er mit viel Wasser zu einem dünnen Brei zerstampft. In diesen Brei wird ein feines Sieb getaucht. Das Wasser läuft ab, und eine dünne Schicht bleibt zurück. Anschließend werden die Bögen gepresst und zum Trocknen aufgehängt.\n\nFrüher wurden die schweren Hämmer von einem Wasserrad angetrieben. Heute wird diese Arbeit von einem kleinen Motor übernommen. Das Sieb wird jedoch immer noch von Hand bewegt.\n\nWas kaum jemand weiß: Das fertige Papier muss mehrere Wochen gelagert werden, bevor es verkauft werden kann. Wer es eilig hat, ist hier also falsch. Dafür hält ein Blatt aus dieser Mühle länger als wir alle.",
+      "checklist": [
+        "¿Se entiende el proceso sin haberlo visto nunca?",
+        "¿He usado la pasiva con *werden* + participio en varios pasos?",
+        "¿He usado *wurde* o *wurden* para contar cómo se hacía antes?",
+        "¿He ordenado los pasos con palabras como *zuerst*, *danach* o *anschließend*?"
+      ]
+    },
+    {
+      "id": "de-w38",
+      "level": "B2",
+      "topic": "family",
+      "title": "Un retrato para el álbum",
+      "can": "Puedo retratar a una persona de mi familia con una anécdota.",
+      "task": "Tu familia prepara un álbum con recuerdos de varias generaciones. Escribe un retrato de unas 130 palabras sobre alguien con un oficio o una costumbre curiosa.",
+      "points": [
+        "Presenta a la persona y su oficio o costumbre.",
+        "Describe cómo trataba a los demás.",
+        "Cuenta una anécdota con otra persona.",
+        "Explica qué has aprendido de ella."
+      ],
+      "useful": [
+        { "text": "Wenn von … die Rede ist, …", "translation": "Cuando se habla de…" },
+        { "text": "Von Verwandten und Bekannten …", "translation": "De parientes y conocidos…" },
+        { "text": "Er fragte den Jungen, ob …", "translation": "Le preguntó al niño si…" },
+        { "text": "Von ihm habe ich etwas Wichtiges gelernt: …", "translation": "De él he aprendido algo importante: …" }
+      ],
+      "model": "Wenn von meinem Großonkel Albert die Rede ist, lächelt die ganze Familie. Er war nämlich Puppendoktor.\n\nIn seiner Werkstatt saßen Kinder und Erwachsene nebeneinander und warteten auf ihre Patienten. Jedem Kunden gab er ein Rezept mit, auf dem zum Beispiel „drei Tage Bettruhe“ stand. Von Verwandten und Bekannten nahm er nie Geld. Dafür verlangte er etwas Süßes, am liebsten Kirschkuchen.\n\nEinmal brachte ihm ein kleiner Junge einen Bären ohne Ohren. Mein Großonkel fragte den Jungen ganz ernst, ob der Patient noch gut höre. Dann nähte er dem Bären zwei neue Ohren an, eins davon aus dem Stoff seines eigenen Hutes.\n\nVon ihm habe ich etwas Wichtiges gelernt: Auch kleine Sorgen verdienen Zeit. Den Bären gibt es übrigens noch. Er gehört heute einem älteren Herrn, der längst selbst Enkel hat.",
+      "checklist": [
+        "¿Puede imaginarse a la persona alguien que no la conoció?",
+        "¿He puesto la *-n* en palabras como *den Jungen*, *dem Kunden* o *dem Herrn*?",
+        "¿He usado algún adjetivo como sustantivo, con mayúscula: *Bekannte*, *Erwachsene*, *etwas Süßes*?",
+        "¿Muestra la anécdota cómo era la persona?"
+      ]
+    },
+    {
+      "id": "de-w39",
+      "level": "B2",
+      "topic": "sport",
+      "title": "Un partido, varias versiones",
+      "can": "Puedo contar versiones distintas de un mismo hecho sin tomar partido.",
+      "task": "En un partido entre dos calles de tu barrio ocurrió algo raro y cada cual da su versión. Escribe una crónica de unas 130 palabras para la revista del barrio.",
+      "points": [
+        "Resume qué pasó y cómo quedó el partido.",
+        "Recoge lo que dicen al menos dos personas.",
+        "Incluye una pregunta y su respuesta en estilo indirecto.",
+        "Termina con un dato que deje la duda abierta."
+      ],
+      "useful": [
+        { "text": "Sie sagt, sie habe … gesehen.", "translation": "Dice que ha visto…" },
+        { "text": "Er erklärte dagegen, das sei …", "translation": "Él, en cambio, explicó que eso era…" },
+        { "text": "Auf die Frage, ob …, antwortete sie, …", "translation": "A la pregunta de si…, respondió que…" },
+        { "text": "Dazu wollte sich niemand äußern.", "translation": "Nadie quiso hacer declaraciones al respecto." }
+      ],
+      "model": "Das Spiel zwischen der Blumenstraße und dem Lerchenweg endete am Sonntag schon nach siebzig Minuten, weil der Ball verschwunden war. Es stand 2:2.\n\nDie Torhüterin der Blumenstraße sagt, sie habe den Ball zuletzt über dem Kiosk gesehen. Der Wind sei einfach zu stark gewesen. Der Trainer des Lerchenwegs erklärte dagegen, das sei Unsinn. Ein großer brauner Hund habe den Ball vom Platz getragen. Die Besitzer des Hundes behaupten, ihr Tier interessiere sich nicht für Fußball. Außerdem hätten sie zu dieser Zeit zu Hause Kuchen gegessen.\n\nAuf die Frage, ob das Spiel wiederholt werde, antwortete die Schiedsrichterin, das hänge ganz vom Ball ab.\n\nAm Montag lag er übrigens wieder auf dem Platz, frisch gewaschen und mit einer kleinen Schleife. Dazu wollte sich niemand äußern.",
+      "checklist": [
+        "¿Queda claro quién dice cada cosa?",
+        "¿He usado *sei* y *habe* para citar palabras ajenas?",
+        "¿He usado *hätten* con un sujeto en plural, porque *haben* coincide con el indicativo?",
+        "¿He contado las versiones sin decidir quién tiene razón?"
+      ]
+    },
+    {
+      "id": "de-w40",
+      "level": "B2",
+      "topic": "shopping",
+      "title": "Se vende, con historia incluida",
+      "can": "Puedo describir un objeto con detalle y sinceridad para venderlo.",
+      "task": "Te mudas y vendes un objeto de segunda mano al que tienes cariño. Escribe un anuncio de unas 130 palabras que dé ganas de quedárselo.",
+      "points": [
+        "Presenta el objeto: edad, material y aspecto.",
+        "Reconoce con sinceridad uno o dos defectos.",
+        "Cuenta un recuerdo relacionado con él.",
+        "Di el precio, las condiciones y a quién se lo darías."
+      ],
+      "useful": [
+        { "text": "Zu verkaufen: ein leise knarrender …", "translation": "Se vende: un… que cruje suavemente" },
+        { "text": "ein sorgfältig gepflegtes Stück", "translation": "una pieza cuidada con esmero" },
+        { "text": "Auch die Fehler möchte ich nicht verschweigen: …", "translation": "Tampoco quiero callarme los defectos: …" },
+        { "text": "Bei Interesse genügt eine kurze Nachricht.", "translation": "Si te interesa, basta con un mensaje corto." }
+      ],
+      "model": "Zu verkaufen: ein leise knarrender Schaukelstuhl mit Vergangenheit.\n\nEr ist etwa sechzig Jahre alt und aus dunkel lackiertem Holz. Die geschwungenen Armlehnen sind glatt wie Kastanien, und der mit grünem Stoff bezogene Sitz ist noch erstaunlich bequem.\n\nAuch die Fehler möchte ich nicht verschweigen: Auf der Rückseite sieht man eine gebrochene, aber gut geklebte Stelle. An der linken Armlehne hat außerdem eine schlecht gelaunte Katze ihre Spuren hinterlassen.\n\nIn diesem Stuhl habe ich unzählige Regentage verbracht, mit einer dampfenden Tasse Tee in der Hand und der inzwischen schnurrenden Katze auf den Knien. Leider ist in meiner neuen Wohnung kein Platz für ihn.\n\nEr kostet vierzig Euro und muss abgeholt werden. Am liebsten gebe ich ihn jemandem mit wachsenden Bücherstapeln und etwas Geduld. Bei Interesse genügt eine kurze Nachricht.",
+      "checklist": [
+        "¿Se puede imaginar el objeto sin ver una foto?",
+        "¿He usado participios delante del sustantivo, como *knarrend* (en curso) y *geklebt* (ya hecho)?",
+        "¿Llevan esos participios la terminación correcta del adjetivo?",
+        "¿Es sincero el anuncio con los defectos y claro con las condiciones?"
+      ]
+    },
+    {
+      "id": "de-w41",
+      "level": "B2",
+      "topic": "food",
+      "title": "La nevera de todo el edificio",
+      "can": "Puedo explicar normas y posibilidades con un tono amable.",
+      "task": "En el patio de tu edificio hay una nevera compartida para no tirar comida. Escribe un cartel de unas 130 palabras con las normas para el vecindario.",
+      "points": [
+        "Explica para qué sirve la nevera.",
+        "Pon dos o tres normas claras.",
+        "Da una idea para aprovechar restos de comida.",
+        "Avisa de una particularidad de la nevera."
+      ],
+      "useful": [
+        { "text": "… lässt sich ganz einfach teilen.", "translation": "… se puede compartir muy fácilmente." },
+        { "text": "Alle Lebensmittel sind mit … zu beschriften.", "translation": "Todos los alimentos deben etiquetarse con…" },
+        { "text": "… ist noch gut essbar.", "translation": "… todavía se puede comer sin problema." },
+        { "text": "Nicht mehr zu retten war …", "translation": "Ya no se pudo salvar…" }
+      ],
+      "model": "Liebe Nachbarinnen und Nachbarn,\n\nseit einem Monat steht im Hof unser gemeinsamer Kühlschrank. Was zu Hause übrig bleibt, lässt sich hier ganz einfach teilen.\n\nDamit das weiterhin klappt, gibt es drei Regeln. Alle Lebensmittel sind mit Inhalt und Datum zu beschriften. Gekochtes ist spätestens nach zwei Tagen zu entfernen. Rohes Fleisch und roher Fisch bleiben bitte zu Hause, denn sie lassen sich hier nicht sicher lagern.\n\nVieles ist länger haltbar, als man denkt. Auch eine krumme Gurke ist noch gut essbar, und aus hartem Brot lassen sich wunderbare Knödel machen. Nicht mehr zu retten war leider der Joghurt, der letzte Woche von allein die Tür geöffnet hat.\n\nApropos Tür: Sie lässt sich nur mit etwas Kraft schließen. Bitte drückt, bis es klickt!\n\nGuten Appetit wünscht\neure Hausgemeinschaft",
+      "checklist": [
+        "¿Se entiende qué se puede dejar y qué no?",
+        "¿He usado *lässt sich* o *lassen sich* + infinitivo para decir lo que se puede hacer?",
+        "¿He usado *ist … zu* o *sind … zu* para las normas y algún adjetivo en *-bar*?",
+        "¿Suena amable el cartel, aunque las normas sean claras?"
+      ]
+    },
+    {
+      "id": "de-w42",
+      "level": "B2",
+      "topic": "conversation",
+      "title": "Una escena entre dos",
+      "can": "Puedo escribir un diálogo vivo en el que se note el tono de cada persona.",
+      "task": "Un grupo de teatro aficionado busca escenas cortas y divertidas. Escribe un diálogo de unas 130 palabras entre dos personas que intentan montar algo y no lo consiguen.",
+      "points": [
+        "Di en una o dos frases dónde están y qué pasa.",
+        "Haz que una persona pida ayuda y la otra se defienda.",
+        "Incluye un reproche y un intento de calmar.",
+        "Termina con una solución inesperada."
+      ],
+      "useful": [
+        { "text": "Halt mal bitte … fest!", "translation": "¡Sujeta un momento…, por favor!" },
+        { "text": "Was machst du denn da?", "translation": "Pero ¿qué estás haciendo?" },
+        { "text": "Du hast doch gesagt, …", "translation": "¡Pero si dijiste que…!" },
+        { "text": "So ist das eben.", "translation": "Es lo que hay." }
+      ],
+      "model": "Ein Campingplatz am Abend. Es regnet. Kim und Toni stehen vor einem halb aufgebauten Zelt.\n\nKim: Halt mal bitte diese Stange fest! Was machst du denn da?\nToni: Ich lese die Anleitung. Das hättest du ja auch tun können.\nKim: Du hast doch gesagt, du kennst dieses Zelt!\nToni: Ich kenne es ja auch. Ich habe es nur noch nie aufgebaut.\n\nKim: Na toll. Und warum haben wir drei Stangen übrig?\nToni: Die sind wohl für Notfälle.\nKim: Das hier ist ein Notfall! Mein Schlafsack schwimmt!\nToni: Reg dich doch nicht so auf! Beim Zelten wird man eben manchmal nass.\n\nKim: Schau mal, im Gasthof da drüben brennt noch Licht.\nToni: Die haben bestimmt Suppe. Und trockene Betten.\nKim: Dann komm doch! Worauf wartest du denn noch?\nToni: Auf dich. Du stehst auf meiner Jacke.",
+      "checklist": [
+        "¿Se nota el carácter de cada persona por cómo habla?",
+        "¿He usado al menos cuatro partículas distintas, como *mal*, *denn*, *doch*, *ja* o *eben*?",
+        "¿Aparece la partícula *denn* solo en preguntas y van las partículas en el centro de la frase?",
+        "¿Suena natural el diálogo al leerlo en voz alta?"
+      ]
     }
   ]
 }

@@ -163,6 +163,195 @@
         "¿He usado el *passato prossimo* para lo que pasó una vez?",
         "¿Acaban en *-vo* los verbos que hablan de mí (*passavo*, *nuotavo*)?"
       ]
+    },
+    {
+      "id": "it-w07",
+      "level": "A1",
+      "topic": "food",
+      "title": "Per me un cappuccino",
+      "can": "Puedo pedir algo de comer y de beber por escrito.",
+      "task": "Estás en un bar con más gente. Tu amiga Elisa acaba de llegar, está en la barra y va a pedir para todo el mundo. Escríbele un mensaje con lo que queréis (30-50 palabras).",
+      "points": [
+        "Di en qué mesa estáis.",
+        "Pide algo de comer y de beber para ti.",
+        "Pide algo para otras dos personas.",
+        "Da las gracias."
+      ],
+      "useful": [
+        { "text": "Siamo al tavolo …", "translation": "Estamos en la mesa …" },
+        { "text": "Per me un … e una …", "translation": "Para mí, un … y una …" },
+        { "text": "… prende uno yogurt.", "translation": "… toma un yogur." },
+        { "text": "Va bene l'acqua.", "translation": "El agua está bien." }
+      ],
+      "model": "Ciao Elisa! Siamo al tavolo vicino alla finestra. Per me un cappuccino e una brioche. Lo zio Renato prende uno yogurt con il miele e Carla un'aranciata. Il cane vuole la tua brioche, ma per lui va bene l'acqua. Grazie!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿Queda claro qué quiere cada persona?",
+        "¿He usado *un* o *uno* con los nombres masculinos y *una* o *un'* con los femeninos?",
+        "¿He puesto *lo* o *uno* delante de *z*, *y* o *s* + consonante (*lo zio*, *uno yogurt*)?"
+      ]
+    },
+    {
+      "id": "it-w08",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Il diario di Briciola",
+      "can": "Puedo contar por escrito un día normal.",
+      "task": "¿Qué hace un animal todo el día en casa? Elige uno, real o inventado, y escribe una página de su diario como si fueras ese animal (30-50 palabras).",
+      "points": [
+        "Cuenta qué haces por la mañana.",
+        "Di qué haces por la tarde.",
+        "Cuenta qué hace tu familia.",
+        "Termina con lo que haces por la noche."
+      ],
+      "useful": [
+        { "text": "Caro diario, …", "translation": "Querido diario: …" },
+        { "text": "Dormo fino alle …", "translation": "Duermo hasta las …" },
+        { "text": "Prendo il sole.", "translation": "Tomo el sol." },
+        { "text": "Io preferisco …", "translation": "Yo prefiero …" }
+      ],
+      "model": "Caro diario, la mattina dormo fino alle dieci. Mangio, corro in corridoio e guardo gli uccelli. Il pomeriggio la mia famiglia lavora e io prendo il sole sul divano. La sera tutti guardano la TV, ma io preferisco la loro cena. Di notte canto! Briciola",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿Acaban en *-o* los verbos que hablan de mí (*dormo*, *mangio*, *prendo*)?",
+        "¿He cambiado el final del verbo al hablar de mi familia (*lavora*, *guardano*)?",
+        "¿Se entiende el orden del día?"
+      ]
+    },
+    {
+      "id": "it-w09",
+      "level": "A1",
+      "topic": "education",
+      "title": "Un corso di ceramica",
+      "can": "Puedo pedir información por escrito.",
+      "task": "En tu barrio italiano hay un curso que te interesa, pero el cartel no explica casi nada. Escribe un correo al centro para preguntar (30-50 palabras).",
+      "points": [
+        "Di qué curso quieres hacer.",
+        "Pregunta cuándo empieza, dónde es y cuánto cuesta.",
+        "Di algo que no tienes o que no sabes hacer.",
+        "Di qué día no puedes ir."
+      ],
+      "useful": [
+        { "text": "Vorrei fare il corso di …", "translation": "Me gustaría hacer el curso de …" },
+        { "text": "Quando comincia?", "translation": "¿Cuándo empieza?" },
+        { "text": "Quanto costa?", "translation": "¿Cuánto cuesta?" },
+        { "text": "Non posso venire il …", "translation": "No puedo ir los …" }
+      ],
+      "model": "Buongiorno! Abito qui vicino e vorrei fare il corso di ceramica. Quando comincia? Dov'è l'aula? Quanto costa? Non ho esperienza e a casa non ho più tazze: è un buon motivo? Purtroppo non posso venire il lunedì. Grazie mille e a presto!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He hecho al menos tres preguntas con palabras como *quando*, *dove* o *quanto*?",
+        "¿He puesto *non* delante del verbo para decir que no?",
+        "¿He puesto solo el signo del final en las preguntas?"
+      ]
+    },
+    {
+      "id": "it-w10",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "Mercatino in cortile",
+      "can": "Puedo escribir un anuncio para vender varias cosas.",
+      "task": "En casa ya no cabe nada más y tu familia organiza un mercadillo. Escribe el anuncio para el barrio (30-50 palabras).",
+      "points": [
+        "Di qué día es y dónde.",
+        "Nombra al menos cuatro cosas que vendéis.",
+        "Di cómo son los precios.",
+        "Añade un detalle para animar a la gente."
+      ],
+      "useful": [
+        { "text": "Facciamo un mercatino.", "translation": "Hacemos un mercadillo." },
+        { "text": "Vendiamo …", "translation": "Vendemos …" },
+        { "text": "Ci sono anche …", "translation": "También hay …" },
+        { "text": "I prezzi sono bassi.", "translation": "Los precios son bajos." }
+      ],
+      "model": "Domenica facciamo un mercatino in cortile! Vendiamo libri, giochi, due biciclette rosse e quattro sedie antiche. Ci sono anche le lampade della nonna e gli ombrelli dello zio. I prezzi sono bassi e i biscotti sono gratis. I gatti non sono in vendita!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He formado el plural cambiando la última vocal, sin *-s* (*libri*, *lampade*)?",
+        "¿Están también en plural el artículo y el adjetivo (*i prezzi bassi*, *le sedie antiche*)?",
+        "¿Sabe la gente cuándo y dónde es?"
+      ]
+    },
+    {
+      "id": "it-w11",
+      "level": "A2",
+      "topic": "technology",
+      "title": "Lo consiglio!",
+      "can": "Puedo escribir una opinión sobre algo que he comprado.",
+      "task": "Hace poco compraste un aparato para casa y la tienda te pide una reseña. Cuenta cómo te va con él para ayudar a otras personas (50-80 palabras).",
+      "points": [
+        "Di qué compraste y cuándo.",
+        "Explica cómo es y cuándo lo usas.",
+        "Cuenta qué opina otra persona de tu familia o de tu casa.",
+        "Di un defecto y si lo recomiendas."
+      ],
+      "useful": [
+        { "text": "L'ho comprato / comprata … fa.", "translation": "Lo / La compré hace …" },
+        { "text": "Lo uso / La uso tutti i giorni.", "translation": "Lo uso / La uso todos los días." },
+        { "text": "C'è solo un difetto: …", "translation": "Solo tiene un defecto: …" },
+        { "text": "Lo consiglio / La consiglio a chi …", "translation": "Lo recomiendo / La recomiendo a quien …" }
+      ],
+      "model": "Ho comprato questo robot aspirapolvere un mese fa e lo uso tutti i giorni. È piccolo e silenzioso. L'ho chiamato Gino e ormai gli parlo spesso. All'inizio mia madre aveva paura, ma adesso Gino le piace moltissimo e lei lo saluta quando arriva. C'è solo un difetto: se trova i miei calzini, li mangia! Lo consiglio a chi ha poco tempo e molti calzini.",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *lo*, *la*, *li* o *le* para no repetir el nombre del aparato o de otras cosas?",
+        "¿He distinguido entre *gli* (a él) y *le* (a ella)?",
+        "¿Sirve mi reseña para decidir si comprarlo o no?"
+      ]
+    },
+    {
+      "id": "it-w12",
+      "level": "A2",
+      "topic": "sport",
+      "title": "Nuoto o corsa?",
+      "can": "Puedo comparar dos opciones y dar un consejo por escrito.",
+      "task": "Tu amiga Irene quiere empezar a hacer deporte y duda entre dos. Escríbele un mensaje para ayudarla a elegir (50-80 palabras).",
+      "points": [
+        "Di qué deporte te parece mejor y por qué.",
+        "Reconoce una ventaja del otro.",
+        "Cuenta qué te gusta más hacer a ti.",
+        "Recomienda un lugar y propón un día."
+      ],
+      "useful": [
+        { "text": "Secondo me … è più divertente di …", "translation": "En mi opinión, … es más divertido que …" },
+        { "text": "È vero, … costa meno.", "translation": "Es verdad, … cuesta menos." },
+        { "text": "Mi piace più … che …", "translation": "Me gusta más … que …" },
+        { "text": "Il posto migliore è …", "translation": "El mejor sitio es …" }
+      ],
+      "model": "Ciao Irene! Secondo me il nuoto è più divertente della corsa e fa bene alla schiena. È vero, correre costa meno, ma d'inverno la piscina è molto più calda del parco! Mi piace più nuotare che correre, perché in acqua nessuno vede la mia faccia rossa. Il posto migliore è la piscina del quartiere: ci sono più nonni che campioni. Vieni con me giovedì?",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *di* para comparar dos cosas (*più divertente della corsa*)?",
+        "¿He usado *che* para comparar dos acciones o dos cantidades (*più nuotare che correre*)?",
+        "¿He dado al menos un motivo para mi consejo?"
+      ]
+    },
+    {
+      "id": "it-w13",
+      "level": "A2",
+      "topic": "food",
+      "title": "Troppe zucchine",
+      "can": "Puedo ofrecer algo por escrito y explicar cómo conseguirlo.",
+      "task": "Tienes un huerto pequeño y este año ha dado demasiado de todo. Escribe una nota para la entrada de tu edificio y ofrece una parte (50-80 palabras).",
+      "points": [
+        "Di qué tienes y cuánto.",
+        "Ofrécelo a tus vecinos y vecinas.",
+        "Explica dónde está el huerto, cuándo vas y cuánto se tarda.",
+        "Pide algo a cambio, como una idea o una receta."
+      ],
+      "useful": [
+        { "text": "Ne ho raccolti / raccolte …", "translation": "He recogido …" },
+        { "text": "Ne volete un po'?", "translation": "¿Queréis un poco?" },
+        { "text": "Ci vado ogni …", "translation": "Voy cada …" },
+        { "text": "Ci vogliono … minuti a piedi.", "translation": "Se tarda … minutos a pie." }
+      ],
+      "model": "Cari vicini e care vicine, quest'anno il mio orto è impazzito! Amo le zucchine, ma ieri ne ho raccolte trentadue e in casa siamo in due. Ne volete un po'? L'orto è dietro la scuola: ci vado ogni mattina e ci resto fino alle undici. Ci vogliono solo cinque minuti a piedi. In cambio cerco ricette nuove: ne ho già provate sei. Aiuto!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *ne* al decir una cantidad sin repetir el nombre (*ne ho raccolte trentadue*)?",
+        "¿He usado *ci* para no repetir el lugar (*ci vado ogni mattina*)?",
+        "¿Sabe la gente adónde ir y a qué hora?"
+      ]
     }
   ]
 }
