@@ -1,0 +1,708 @@
+{
+  "audios": [
+    {
+      "id": "pt-l01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Na sala de espera",
+      "situation": "Dos personas esperan en el veterinario con sus animales y empiezan a hablar.",
+      "can": "Puedo entender a dos personas que se presentan.",
+      "lines": [
+        {"speaker": "A", "text": "Boa tarde! Que cão tão bonito!"},
+        {"speaker": "B", "text": "Obrigada! Mas não é um cão, é uma cadela. Chama-se Pipoca."},
+        {"speaker": "A", "text": "Olá, Pipoca! Eu sou o Gonçalo. E a tartaruga é muito tímida."},
+        {"speaker": "B", "text": "Muito prazer! É uma tartaruga velha?"},
+        {"speaker": "A", "text": "É, sim. E é muito teimosa."},
+        {"speaker": "B", "text": "E como se chama?"},
+        {"speaker": "A", "text": "Chama-se Luísa."},
+        {"speaker": "B", "text": "Luísa? Não acredito!"},
+        {"speaker": "A", "text": "Porquê? Não é um nome bonito?"},
+        {"speaker": "B", "text": "É, é muito bonito. Eu também sou a Luísa!"},
+        {"speaker": "A", "text": "Ah, desculpe! Mas a senhora não é teimosa, claro."},
+        {"speaker": "B", "text": "Sou, sou! E de manhã também sou muito lenta."}
+      ],
+      "glossary": [
+        {"word": "o cão, a cadela", "translation": "el perro, la perra"},
+        {"word": "a tartaruga", "translation": "la tortuga"},
+        {"word": "Muito prazer!", "translation": "¡Mucho gusto!"},
+        {"word": "Obrigada!", "translation": "¡Gracias! (lo dice una mujer; un hombre dice *obrigado*)"},
+        {"word": "teimoso, teimosa", "translation": "testarudo, testaruda"},
+        {"word": "Não acredito!", "translation": "¡No me lo creo!"},
+        {"word": "Desculpe!", "translation": "¡Perdone!"},
+        {"word": "de manhã", "translation": "por la mañana"},
+        {"word": "Como se chama?", "translation": "¿Cómo se llama? (con *como*, el pronombre va delante)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué animal es Pipoca?", "options": ["Un perro", "Una perra", "Una gata"], "correct": 1, "why": "La mujer lo aclara: *não é um cão, é uma cadela*."},
+        {"type": "choice", "question": "¿Cómo es la tortuga?", "options": ["Vieja y testaruda", "Joven y tímida", "Vieja y simpática"], "correct": 0, "why": "Gonçalo contesta *É, sim* a la pregunta *É uma tartaruga velha?* y añade: *é muito teimosa*."},
+        {"type": "choice", "question": "¿Por qué se sorprende la mujer?", "options": ["Porque la tortuga es enorme", "Porque Gonçalo es su vecino", "Porque la tortuga se llama como ella"], "correct": 2, "why": "La tortuga se llama Luísa, y ella dice: *Eu também sou a Luísa!*"},
+        {"type": "choice", "question": "¿Qué dice Luísa de sí misma?", "options": ["Que es muy tímida", "Que no es testaruda", "Que por la mañana es lenta"], "correct": 2, "why": "*E de manhã também sou muito lenta.* Y con *Sou, sou!* reconoce que es testaruda."}
+      ],
+      "dictation": [
+        "É uma tartaruga velha?",
+        "Eu também sou a Luísa!",
+        "E de manhã também sou muito lenta."
+      ]
+    },
+    {
+      "id": "pt-l02",
+      "level": "A1",
+      "topic": "family",
+      "title": "Os telemóveis da avó",
+      "situation": "Tomás llama por teléfono a su abuela.",
+      "can": "Puedo entender para qué es cada cosa en una conversación familiar.",
+      "lines": [
+        {"speaker": "A", "text": "Olá, avó! É o Tomás."},
+        {"speaker": "B", "text": "Olá, meu querido! Um momento, tenho três telemóveis na mesa."},
+        {"speaker": "A", "text": "Três? A avó tem três telemóveis?"},
+        {"speaker": "B", "text": "Tenho, claro! O preto é para a família."},
+        {"speaker": "A", "text": "E o vermelho?"},
+        {"speaker": "B", "text": "O vermelho é para as minhas amigas. Elas têm sempre muitas novidades!"},
+        {"speaker": "A", "text": "E o terceiro?"},
+        {"speaker": "B", "text": "O terceiro é muito antigo e não tem bateria."},
+        {"speaker": "A", "text": "Então não é para ninguém!"},
+        {"speaker": "B", "text": "É, é! É para os vendedores. Assim tenho silêncio."},
+        {"speaker": "A", "text": "Que boa ideia! E este é o preto?"},
+        {"speaker": "B", "text": "Não, este é o vermelho. Tu também tens muitas novidades!"}
+      ],
+      "glossary": [
+        {"word": "A avó tem…?", "translation": "¿Tienes…, abuela? (literalmente, «¿la abuela tiene…?»: en muchas familias portuguesas se habla así a las personas mayores, en tercera persona y sin *tu*)"},
+        {"word": "meu querido", "translation": "cariño, querido mío"},
+        {"word": "o telemóvel", "translation": "el (teléfono) móvil"},
+        {"word": "preto, preta", "translation": "negro, negra"},
+        {"word": "vermelho, vermelha", "translation": "rojo, roja"},
+        {"word": "a novidade", "translation": "la noticia, la novedad"},
+        {"word": "ninguém", "translation": "nadie"},
+        {"word": "o vendedor", "translation": "el vendedor"},
+        {"word": "assim", "translation": "así"},
+        {"word": "este", "translation": "este"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Para quién es el teléfono negro?", "options": ["Para la familia", "Para las amigas", "Para los vendedores"], "correct": 0, "why": "La abuela lo explica: *O preto é para a família.*"},
+        {"type": "choice", "question": "¿Qué le pasa al tercer teléfono?", "options": ["Es demasiado moderno", "No tiene batería", "Es de Tomás"], "correct": 1, "why": "*É muito antigo e não tem bateria.*"},
+        {"type": "choice", "question": "¿Por qué ese teléfono es para los vendedores?", "options": ["Porque ellos tienen buenas ofertas", "Porque no tiene otro", "Porque así tiene silencio"], "correct": 2, "why": "Dice: *Assim tenho silêncio.* Ese teléfono no suena nunca."},
+        {"type": "choice", "question": "¿Por qué teléfono hablan ahora?", "options": ["Por el negro", "Por el rojo", "Por el más antiguo"], "correct": 1, "why": "Tomás cree que es el negro, pero ella contesta: *este é o vermelho*."}
+      ],
+      "dictation": [
+        "O preto é para a família.",
+        "O terceiro é muito antigo e não tem bateria.",
+        "Tu também tens muitas novidades!"
+      ]
+    },
+    {
+      "id": "pt-l03",
+      "level": "A1",
+      "topic": "food",
+      "title": "Só um café",
+      "situation": "Una persona entra en una cafetería portuguesa por la mañana. Sabe muy bien lo que quiere.",
+      "can": "Puedo entender qué hay en una cafetería.",
+      "lines": [
+        {"speaker": "A", "text": "Bom dia! Queria um café, se faz favor."},
+        {"speaker": "B", "text": "Com certeza. Curto, cheio ou pingado?"},
+        {"speaker": "A", "text": "Ah! Há muitos cafés diferentes?"},
+        {"speaker": "B", "text": "Há, há! Também há galões, garotos e meias de leite."},
+        {"speaker": "A", "text": "O garoto é um café?"},
+        {"speaker": "B", "text": "É. É um café pequeno com muito leite."},
+        {"speaker": "A", "text": "E o galão?"},
+        {"speaker": "B", "text": "O galão é muito grande, num copo alto."},
+        {"speaker": "A", "text": "Tantos nomes! E sem café, há alguma coisa?"},
+        {"speaker": "B", "text": "Há sumo de laranja."},
+        {"speaker": "A", "text": "Perfeito! Queria um sumo, então."},
+        {"speaker": "B", "text": "Muito bem! Grande ou pequeno? Com gelo ou sem gelo?"}
+      ],
+      "glossary": [
+        {"word": "Com certeza", "translation": "Por supuesto"},
+        {"word": "cheio", "translation": "lleno (un café más largo)"},
+        {"word": "pingado", "translation": "con unas gotas de leche"},
+        {"word": "o galão", "translation": "café con mucha leche, en vaso"},
+        {"word": "o garoto", "translation": "café pequeño con leche"},
+        {"word": "a meia de leite", "translation": "café con leche, en taza"},
+        {"word": "o copo", "translation": "el vaso"},
+        {"word": "alguma coisa", "translation": "algo"},
+        {"word": "o sumo", "translation": "el zumo"},
+        {"word": "o gelo", "translation": "el hielo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué es un *garoto*?", "options": ["Un café pequeño con mucha leche", "Un café grande sin leche", "Un pastel de café"], "correct": 0, "why": "El camarero lo explica: *É um café pequeno com muito leite.*"},
+        {"type": "choice", "question": "¿Cómo se sirve el *galão*?", "options": ["En una taza pequeña", "En un vaso alto", "Con hielo"], "correct": 1, "why": "*O galão é muito grande, num copo alto.*"},
+        {"type": "choice", "question": "¿Qué pide al final?", "options": ["Un café con leche", "Un vaso de agua", "Un zumo de naranja"], "correct": 2, "why": "Después de tantos nombres, dice: *Queria um sumo, então.*"},
+        {"type": "choice", "question": "¿Qué hace entonces el camarero?", "options": ["Trae un café", "Ofrece otra vez varias opciones", "Dice que no hay zumo"], "correct": 1, "why": "Pregunta otra vez: *Grande ou pequeno? Com gelo ou sem gelo?*"}
+      ],
+      "dictation": [
+        "É um café pequeno com muito leite.",
+        "Há sumo de laranja.",
+        "Queria um sumo, então."
+      ]
+    },
+    {
+      "id": "pt-l04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Seis da manhã, dentro de água",
+      "situation": "Una radio local entrevista a Celeste, de Vila do Conde.",
+      "can": "Puedo entender a alguien que cuenta lo que hace cada mañana.",
+      "lines": [
+        {"speaker": "A", "text": "Bom dia, Celeste! A que horas se levanta?"},
+        {"speaker": "B", "text": "Levanto-me às seis e vou a pé para a praia."},
+        {"speaker": "A", "text": "E nada no mar todos os dias?"},
+        {"speaker": "B", "text": "Todos! Ao domingo vou mais tarde, às oito."},
+        {"speaker": "A", "text": "Em janeiro também?"},
+        {"speaker": "B", "text": "Também! Em janeiro a praia é só minha."},
+        {"speaker": "A", "text": "E não tem frio?"},
+        {"speaker": "B", "text": "Tenho, claro! Por isso canto muito alto."},
+        {"speaker": "A", "text": "E o que faz depois?"},
+        {"speaker": "B", "text": "Depois bebo um chá quente com as minhas amigas."},
+        {"speaker": "A", "text": "As suas amigas também nadam?"},
+        {"speaker": "B", "text": "Não! Elas fazem as torradas e tapam os ouvidos."}
+      ],
+      "glossary": [
+        {"word": "A que horas se levanta?", "translation": "¿A qué hora se levanta usted? (tras una palabra de pregunta, el pronombre va delante)"},
+        {"word": "nadar (nada)", "translation": "nadar (nada)"},
+        {"word": "mais tarde", "translation": "más tarde"},
+        {"word": "só minha", "translation": "solo mía"},
+        {"word": "alto", "translation": "alto, fuerte (el volumen)"},
+        {"word": "O que faz?", "translation": "¿Qué hace usted?"},
+        {"word": "por isso", "translation": "por eso"},
+        {"word": "um chá quente", "translation": "un té caliente"},
+        {"word": "a torrada", "translation": "la tostada"},
+        {"word": "tapar os ouvidos", "translation": "taparse los oídos"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo va Celeste a la playa?", "options": ["En bicicleta", "En autobús", "A pie"], "correct": 2, "why": "Dice: *vou a pé para a praia*."},
+        {"type": "choice", "question": "¿Qué cambia los domingos?", "options": ["Va más tarde", "No nada", "Va con sus amigas"], "correct": 0, "why": "*Ao domingo vou mais tarde, às oito.*"},
+        {"type": "choice", "question": "¿Qué hace contra el frío?", "options": ["Bebe té en el agua", "Canta muy alto", "Nada muy poco"], "correct": 1, "why": "*Por isso canto muito alto.* El té lo bebe después."},
+        {"type": "choice", "question": "¿Qué hacen sus amigas?", "options": ["Nadan con ella", "Cantan en la playa", "Preparan tostadas"], "correct": 2, "why": "Ellas no nadan: *fazem as torradas e tapam os ouvidos*."}
+      ],
+      "dictation": [
+        "Levanto-me às seis e vou a pé para a praia.",
+        "Ao domingo vou mais tarde, às oito.",
+        "Depois bebo um chá quente com as minhas amigas."
+      ]
+    },
+    {
+      "id": "pt-l05",
+      "level": "A1",
+      "topic": "culture",
+      "title": "Que instrumento é?",
+      "situation": "Marta sube a casa de un vecino que toca música todas las noches.",
+      "can": "Puedo entender preguntas y respuestas sobre lo que hace y le gusta a alguien.",
+      "lines": [
+        {"speaker": "A", "text": "Boa noite! Sou a Marta, do segundo andar."},
+        {"speaker": "B", "text": "Boa noite! Há algum problema com a música?"},
+        {"speaker": "A", "text": "Não, eu gosto da música! Mas que instrumento é que o senhor toca? Violino?"},
+        {"speaker": "B", "text": "Não. Toco serrote."},
+        {"speaker": "A", "text": "Serrote? Mas o serrote não é para cortar madeira?"},
+        {"speaker": "B", "text": "É. De manhã corto madeira e à noite toco."},
+        {"speaker": "A", "text": "E porque é que toca sempre às nove?"},
+        {"speaker": "B", "text": "Porque às dez a minha mulher já dorme."},
+        {"speaker": "A", "text": "Ela também toca?"},
+        {"speaker": "B", "text": "Não, ela não gosta nada de serrote."},
+        {"speaker": "A", "text": "Então, quem é que canta com o senhor?"},
+        {"speaker": "B", "text": "Ninguém canta! É o meu cão. Ele também não gosta."}
+      ],
+      "glossary": [
+        {"word": "o andar", "translation": "el piso, la planta"},
+        {"word": "tocar", "translation": "tocar (un instrumento)"},
+        {"word": "o serrote", "translation": "el serrucho"},
+        {"word": "cortar madeira", "translation": "cortar madera"},
+        {"word": "já", "translation": "ya"},
+        {"word": "não gosta nada de", "translation": "no le gusta nada"},
+        {"word": "então", "translation": "entonces"},
+        {"word": "ninguém", "translation": "nadie"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Para qué sube Marta?", "options": ["Para quejarse del ruido", "Para saber qué instrumento suena", "Para invitar al vecino a cenar"], "correct": 1, "why": "La música le gusta. Pregunta: *que instrumento é que o senhor toca?*"},
+        {"type": "choice", "question": "¿Qué hace el vecino por la mañana?", "options": ["Toca el violín", "Duerme", "Corta madera"], "correct": 2, "why": "*De manhã corto madeira e à noite toco.* ¡Con la misma herramienta!"},
+        {"type": "choice", "question": "¿Por qué toca a las nueve?", "options": ["Porque una hora después su mujer duerme", "Porque a las diez sale con el perro", "Porque a esa hora Marta no está en casa"], "correct": 0, "why": "*Porque às dez a minha mulher já dorme.*"},
+        {"type": "choice", "question": "¿De quién es la voz que oye Marta?", "options": ["De la mujer del vecino", "Del perro", "Del vecino"], "correct": 1, "why": "*Ninguém canta! É o meu cão.* Y no es que le guste la música."}
+      ],
+      "dictation": [
+        "De manhã corto madeira e à noite toco.",
+        "Porque às dez a minha mulher já dorme.",
+        "Não, ela não gosta nada de serrote."
+      ]
+    },
+    {
+      "id": "pt-l06",
+      "level": "A1",
+      "topic": "home",
+      "title": "O carro não está aqui",
+      "situation": "Nuno busca su coche por el barrio y llama a Inês por teléfono.",
+      "can": "Puedo entender la descripción de una calle.",
+      "lines": [
+        {"speaker": "A", "text": "Olá, Inês! O nosso carro não está aqui."},
+        {"speaker": "B", "text": "Aqui, onde? Em que rua é que estás?"},
+        {"speaker": "A", "text": "Não sei. Numa rua com muitas árvores."},
+        {"speaker": "B", "text": "Há árvores em todo o bairro, Nuno! O que é que vês?"},
+        {"speaker": "A", "text": "Vejo uma padaria. Fica entre um banco e uma farmácia."},
+        {"speaker": "B", "text": "E em frente da padaria?"},
+        {"speaker": "A", "text": "Há um prédio azul com flores nas varandas."},
+        {"speaker": "B", "text": "Há alguém nessas varandas?"},
+        {"speaker": "A", "text": "Há. No segundo andar está uma mulher com um telemóvel."},
+        {"speaker": "B", "text": "Nuno, essa mulher sou eu! Estás na nossa rua!"},
+        {"speaker": "A", "text": "Ah, olá! E onde é que está o carro?"},
+        {"speaker": "B", "text": "Está na oficina, desde segunda-feira!"}
+      ],
+      "glossary": [
+        {"word": "não sei", "translation": "no sé"},
+        {"word": "a árvore", "translation": "el árbol"},
+        {"word": "o bairro", "translation": "el barrio"},
+        {"word": "a padaria", "translation": "la panadería"},
+        {"word": "a varanda", "translation": "el balcón"},
+        {"word": "alguém", "translation": "alguien"},
+        {"word": "o telemóvel", "translation": "el móvil"},
+        {"word": "a oficina", "translation": "el taller"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde está la panadería?", "options": ["Al lado de un edificio azul", "Enfrente de una farmacia", "Entre un banco y una farmacia"], "correct": 2, "why": "*Fica entre um banco e uma farmácia.* El edificio azul está enfrente."},
+        {"type": "choice", "question": "¿Qué hay en los balcones del edificio azul?", "options": ["Flores", "Árboles pequeños", "Bicicletas"], "correct": 0, "why": "Nuno ve *um prédio azul com flores nas varandas*."},
+        {"type": "choice", "question": "¿Quién es la mujer del móvil?", "options": ["Una vecina", "Inês", "La dueña de la panadería"], "correct": 1, "why": "*Essa mulher sou eu!* Nuno está delante de su propia casa."},
+        {"type": "choice", "question": "¿Dónde está el coche?", "options": ["En el garaje de casa", "En otra calle", "En el taller"], "correct": 2, "why": "*Está na oficina.* ¡Cuidado! *A oficina* es el taller; la oficina es *o escritório*."}
+      ],
+      "dictation": [
+        "Fica entre um banco e uma farmácia.",
+        "Há um prédio azul com flores nas varandas.",
+        "Está na oficina, desde segunda-feira!"
+      ]
+    },
+    {
+      "id": "pt-l07",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Estica os braços!",
+      "situation": "Sofia explica por teléfono a su padre un ejercicio de yoga.",
+      "can": "Puedo entender instrucciones sencillas para hacer un ejercicio.",
+      "lines": [
+        {"speaker": "A", "text": "Pai, já tens o vídeo no telemóvel?"},
+        {"speaker": "B", "text": "Tenho. Podes começar!"},
+        {"speaker": "A", "text": "Primeiro, senta-te no chão."},
+        {"speaker": "B", "text": "No chão? A senhora do vídeo está em pé, ao lado da mesa."},
+        {"speaker": "A", "text": "Não faz mal. Agora respira e estica os braços."},
+        {"speaker": "B", "text": "Ela não estica os braços. Estica uma coisa branca e redonda."},
+        {"speaker": "A", "text": "Uma bola? Não precisas de bola. Fica assim dez minutos."},
+        {"speaker": "B", "text": "Dez? Aqui diz vinte minutos, no forno."},
+        {"speaker": "A", "text": "No forno? Pai, que vídeo é esse?"},
+        {"speaker": "B", "text": "Chama-se «Pizza para toda a família»."},
+        {"speaker": "A", "text": "Pai! Tens de procurar o vídeo de ioga!"},
+        {"speaker": "B", "text": "Agora não posso, tenho fome. Queres vir jantar?"}
+      ],
+      "glossary": [
+        {"word": "o chão", "translation": "el suelo"},
+        {"word": "não faz mal", "translation": "no pasa nada"},
+        {"word": "esticar os braços", "translation": "estirar los brazos"},
+        {"word": "precisar de", "translation": "necesitar"},
+        {"word": "ficar assim", "translation": "quedarse así"},
+        {"word": "o forno", "translation": "el horno"},
+        {"word": "procurar", "translation": "buscar"},
+        {"word": "jantar", "translation": "cenar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tiene que hacer primero el padre, según Sofia?", "options": ["Sentarse en el suelo", "Ponerse al lado de la mesa", "Estirar las piernas"], "correct": 0, "why": "*Primeiro, senta-te no chão.*"},
+        {"type": "choice", "question": "¿Cómo está la señora del vídeo?", "options": ["Tumbada", "De pie", "Sentada en una silla"], "correct": 1, "why": "El padre la ve *em pé, ao lado da mesa*."},
+        {"type": "choice", "question": "¿Cuántos minutos dice el vídeo del padre?", "options": ["Diez", "Doce", "Veinte"], "correct": 2, "why": "*Aqui diz vinte minutos, no forno.* Diez son los de Sofia."},
+        {"type": "choice", "question": "¿Qué enseña ese vídeo?", "options": ["A bailar", "A preparar una pizza", "A jugar con una pelota"], "correct": 1, "why": "Se llama *Pizza para toda a família*. La cosa blanca y redonda es la masa."}
+      ],
+      "dictation": [
+        "Primeiro, senta-te no chão.",
+        "Agora respira e estica os braços.",
+        "Agora não posso, tenho fome."
+      ]
+    },
+    {
+      "id": "pt-l08",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Onde é que estamos?",
+      "situation": "Dos personas viajan en un tren nocturno y miran por la ventanilla.",
+      "can": "Puedo entender a alguien que cuenta lo que ve durante un viaje.",
+      "lines": [
+        {"speaker": "A", "text": "Estás a dormir?"},
+        {"speaker": "B", "text": "Não. Estou a olhar pela janela, mas não vejo nada."},
+        {"speaker": "A", "text": "Está muito nevoeiro. Onde é que estamos?"},
+        {"speaker": "B", "text": "Não sei. Talvez perto de Coimbra."},
+        {"speaker": "A", "text": "Olha, há ali uma luz! É um farol?"},
+        {"speaker": "B", "text": "Um farol em Coimbra? Lá não há mar! É a lua."},
+        {"speaker": "A", "text": "E ali? Estão duas pessoas a olhar para nós!"},
+        {"speaker": "B", "text": "Somos nós, no vidro da janela."},
+        {"speaker": "A", "text": "Ah, pois é. Gosto deste comboio. Não faz barulho nenhum."},
+        {"speaker": "B", "text": "É verdade. Espera, estou a ver um relógio e uma placa."},
+        {"speaker": "A", "text": "E o que é que diz a placa?"},
+        {"speaker": "B", "text": "Diz «Faro». Ainda estamos parados na estação!"}
+      ],
+      "glossary": [
+        {"word": "o nevoeiro", "translation": "la niebla"},
+        {"word": "talvez", "translation": "quizás"},
+        {"word": "perto de", "translation": "cerca de"},
+        {"word": "o farol", "translation": "el faro"},
+        {"word": "o vidro", "translation": "el cristal"},
+        {"word": "pois é", "translation": "es verdad, claro"},
+        {"word": "o barulho", "translation": "el ruido"},
+        {"word": "a placa", "translation": "el cartel"},
+        {"word": "ainda", "translation": "todavía"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no ven nada?", "options": ["Porque está lloviendo", "Porque hay mucha niebla", "Porque la ventanilla está rota"], "correct": 1, "why": "*Está muito nevoeiro.*"},
+        {"type": "choice", "question": "¿Qué es la luz que ven?", "options": ["La luna", "Un faro", "Otro tren"], "correct": 0, "why": "A piensa en un faro, pero B contesta: *É a lua.*"},
+        {"type": "choice", "question": "¿Quiénes son las dos personas de la ventanilla?", "options": ["Viajeros de otro tren", "Trabajadores de la estación", "Su propio reflejo"], "correct": 2, "why": "*Somos nós, no vidro da janela.*"},
+        {"type": "choice", "question": "¿Por qué hace tan poco ruido el tren?", "options": ["Porque es muy moderno", "Porque va muy despacio", "Porque todavía no ha salido"], "correct": 2, "why": "*Ainda estamos parados na estação!*"}
+      ],
+      "dictation": [
+        "Estou a olhar pela janela, mas não vejo nada.",
+        "Somos nós, no vidro da janela.",
+        "Ainda estamos parados na estação!"
+      ]
+    },
+    {
+      "id": "pt-l09",
+      "level": "A2",
+      "topic": "travel",
+      "title": "O lugar errado",
+      "situation": "Una amiga le pregunta a un amigo por el partido de fútbol de ayer.",
+      "can": "Puedo entender a alguien que cuenta una anécdota de ayer.",
+      "lines": [
+        {"speaker": "A", "text": "Então, como foi o jogo ontem?"},
+        {"speaker": "B", "text": "O jogo foi bom. O problema foi o meu lugar."},
+        {"speaker": "A", "text": "Porquê? Não viste bem?"},
+        {"speaker": "B", "text": "Vi muito bem, mas no meio dos adeptos da outra equipa!"},
+        {"speaker": "A", "text": "Não acredito! E o que é que fizeste?"},
+        {"speaker": "B", "text": "Meti o cachecol na mochila e não disse nada."},
+        {"speaker": "A", "text": "E quando a tua equipa marcou?"},
+        {"speaker": "B", "text": "Levantei-me e gritei: «Golo!» Toda a gente olhou para mim."},
+        {"speaker": "A", "text": "Ai! E depois?"},
+        {"speaker": "B", "text": "Uma senhora perguntou: «É a primeira vez que vem ao futebol?» E eu disse que sim."},
+        {"speaker": "A", "text": "A sério? E ela?"},
+        {"speaker": "B", "text": "Foi muito simpática. Explicou as regras durante uma hora!"}
+      ],
+      "glossary": [
+        {"word": "errado", "translation": "equivocado"},
+        {"word": "o lugar", "translation": "el sitio, el asiento"},
+        {"word": "o adepto", "translation": "el aficionado"},
+        {"word": "a equipa", "translation": "el equipo"},
+        {"word": "o cachecol", "translation": "la bufanda"},
+        {"word": "marcar", "translation": "marcar"},
+        {"word": "gritar", "translation": "gritar"},
+        {"word": "toda a gente", "translation": "todo el mundo"},
+        {"word": "a regra", "translation": "la regla"},
+        {"word": "A sério?", "translation": "¿En serio?"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué problema tuvo en el estadio?", "options": ["No veía bien el campo", "Llegó con el partido empezado", "Se sentó entre la afición del otro equipo"], "correct": 2, "why": "Lo vio muy bien, *mas no meio dos adeptos da outra equipa*."},
+        {"type": "choice", "question": "¿Qué hizo con la bufanda?", "options": ["La guardó", "La perdió", "Se la regaló a una señora"], "correct": 0, "why": "*Meti o cachecol na mochila*: la metió en la mochila."},
+        {"type": "choice", "question": "¿Qué pasó cuando marcó su equipo?", "options": ["Salió del estadio", "Gritó y todo el mundo le miró", "No dijo nada"], "correct": 1, "why": "*Levantei-me e gritei: «Golo!» Toda a gente olhou para mim.*"},
+        {"type": "choice", "question": "¿Por qué le explicó las reglas la señora?", "options": ["Porque creyó que nunca había ido al fútbol", "Porque él hizo muchas preguntas", "Porque trabajaba en el estadio"], "correct": 0, "why": "Ella le preguntó si era *a primeira vez*, y él dijo que sí para salir del apuro."}
+      ],
+      "dictation": [
+        "O problema foi o meu lugar.",
+        "Meti o cachecol na mochila e não disse nada.",
+        "Toda a gente olhou para mim."
+      ]
+    },
+    {
+      "id": "pt-l10",
+      "level": "A2",
+      "topic": "family",
+      "title": "De barco para a escola",
+      "situation": "Una niña le pregunta a su abuelo por sus años de colegio.",
+      "can": "Puedo entender a una persona mayor que cuenta cómo era su infancia.",
+      "lines": [
+        {"speaker": "A", "text": "Avô, como é que ias para a escola?"},
+        {"speaker": "B", "text": "Ia de barco. A escola ficava do outro lado do rio e não havia ponte."},
+        {"speaker": "A", "text": "De barco, todos os dias? Que sorte!"},
+        {"speaker": "B", "text": "Sorte? No inverno fazia muito frio! Eu punha jornais dentro do casaco."},
+        {"speaker": "A", "text": "Jornais? Para ler no barco?"},
+        {"speaker": "B", "text": "Não, contra o vento!"},
+        {"speaker": "A", "text": "E nunca caíste à água?"},
+        {"speaker": "B", "text": "Caí uma vez. Perdi um sapato e o livro de matemática."},
+        {"speaker": "A", "text": "Coitado! Ficaste triste?"},
+        {"speaker": "B", "text": "Pelo sapato, sim."},
+        {"speaker": "A", "text": "E quando havia nevoeiro? Chegavas tarde?"},
+        {"speaker": "B", "text": "Chegávamos todos tarde, mas não havia problema. O professor vinha no mesmo barco!"}
+      ],
+      "glossary": [
+        {"word": "a ponte", "translation": "el puente"},
+        {"word": "que sorte", "translation": "qué suerte"},
+        {"word": "o jornal, os jornais", "translation": "el periódico, los periódicos"},
+        {"word": "o casaco", "translation": "la chaqueta, el abrigo"},
+        {"word": "cair", "translation": "caerse"},
+        {"word": "o sapato", "translation": "el zapato"},
+        {"word": "coitado", "translation": "pobrecito"},
+        {"word": "o nevoeiro", "translation": "la niebla"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué iba el abuelo en barco?", "options": ["Porque su padre era pescador", "Porque no había puente", "Porque era más barato"], "correct": 1, "why": "La escuela estaba al otro lado del río *e não havia ponte*."},
+        {"type": "choice", "question": "¿Para qué usaba los periódicos?", "options": ["Para leer durante el viaje", "Para tapar los libros", "Para protegerse del viento"], "correct": 2, "why": "Se los ponía *dentro do casaco*, *contra o vento*."},
+        {"type": "choice", "question": "¿Qué le dio pena perder?", "options": ["El zapato", "El libro de matemáticas", "Las dos cosas"], "correct": 0, "why": "A la pregunta *Ficaste triste?* responde *Pelo sapato, sim*. El libro no le importó."},
+        {"type": "choice", "question": "¿Por qué no pasaba nada si llegaban tarde?", "options": ["Porque la escuela abría más tarde", "Porque el profesor iba en el mismo barco", "Porque el profesor vivía en la escuela"], "correct": 1, "why": "*O professor vinha no mesmo barco!* Así que llegaba tarde también."}
+      ],
+      "dictation": [
+        "Eu punha jornais dentro do casaco.",
+        "Perdi um sapato e o livro de matemática.",
+        "O professor vinha no mesmo barco!"
+      ]
+    },
+    {
+      "id": "pt-l11",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Dois pores do sol",
+      "situation": "Una amiga llama por teléfono a un amigo que vive lejos para hacer un plan.",
+      "can": "Puedo entender una invitación y los detalles de un plan.",
+      "lines": [
+        {"speaker": "A", "text": "Olá, Caetano! Vamos ver o pôr do sol no sábado?"},
+        {"speaker": "B", "text": "Que bom! Mas tu estás em Aveiro e eu estou nos Açores!"},
+        {"speaker": "A", "text": "Eu sei. Eu vou à minha praia, tu vais à tua, e falamos ao telefone. Às nove?"},
+        {"speaker": "B", "text": "Às nove ainda há sol aqui! Nos Açores, o sol põe-se uma hora depois."},
+        {"speaker": "A", "text": "Então vamos ver dois! Primeiro o meu e depois o teu."},
+        {"speaker": "B", "text": "Boa ideia! E as nuvens? Aqui há nuvens quase todos os dias."},
+        {"speaker": "A", "text": "Não faz mal. Eu vejo o meu e conto tudo."},
+        {"speaker": "B", "text": "Combinado! A minha irmã quer vir comigo. Pode ser?"},
+        {"speaker": "A", "text": "Claro! Comigo vem o meu cão. Ele adora o pôr do sol."},
+        {"speaker": "B", "text": "A sério? Que cão tão romântico!"},
+        {"speaker": "A", "text": "Não, é um cão com fome. É a hora do jantar dele!"},
+        {"speaker": "B", "text": "Então vamos ser quatro. Até sábado!"}
+      ],
+      "glossary": [
+        {"word": "o pôr do sol", "translation": "la puesta de sol"},
+        {"word": "pôr-se (põe-se)", "translation": "ponerse (se pone)"},
+        {"word": "ainda", "translation": "todavía"},
+        {"word": "a nuvem, as nuvens", "translation": "la nube, las nubes"},
+        {"word": "quase", "translation": "casi"},
+        {"word": "contar", "translation": "contar"},
+        {"word": "combinado", "translation": "de acuerdo, trato hecho"},
+        {"word": "adorar", "translation": "encantar"},
+        {"word": "a sério?", "translation": "¿en serio?"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo van a ver la puesta de sol?", "options": ["En la misma playa", "Cada persona en una playa distinta", "Desde un barco"], "correct": 1, "why": "*Eu vou à minha praia, tu vais à tua, e falamos ao telefone.*"},
+        {"type": "choice", "question": "¿Por qué van a ver dos puestas de sol?", "options": ["Porque en las Azores el sol se pone más tarde", "Porque quedan dos sábados", "Porque el primer día habrá nubes"], "correct": 0, "why": "*Nos Açores, o sol põe-se uma hora depois.* Primero verán una y luego la otra."},
+        {"type": "choice", "question": "¿Quién va a acompañar a Caetano?", "options": ["Su perro", "Su vecina", "Su hermana"], "correct": 2, "why": "*A minha irmã quer vir comigo.* El perro es el de su amiga."},
+        {"type": "choice", "question": "¿Por qué le gusta esa hora al perro?", "options": ["Porque es la hora de su cena", "Porque hace menos calor", "Porque juega con las olas"], "correct": 0, "why": "No es romántico, tiene hambre: *É a hora do jantar dele!*"}
+      ],
+      "dictation": [
+        "Primeiro o meu e depois o teu.",
+        "Eu vejo o meu e conto tudo.",
+        "A minha irmã quer vir comigo."
+      ]
+    },
+    {
+      "id": "pt-l12",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Uma letra conhecida",
+      "situation": "En un mercadillo de segunda mano, una clienta mira los libros de un puesto.",
+      "can": "Puedo entender una conversación en un puesto de un mercadillo.",
+      "lines": [
+        {"speaker": "A", "text": "Bom dia! Procura alguma coisa?"},
+        {"speaker": "B", "text": "Estou só a ver. Quanto custa este livro de poemas?"},
+        {"speaker": "A", "text": "Três euros. Pode abri-lo, está como novo."},
+        {"speaker": "B", "text": "Tem uma dedicatória. Mas… esta letra é minha!"},
+        {"speaker": "A", "text": "A sério? E o que é que diz?"},
+        {"speaker": "B", "text": "Diz: «Para o Gil, que nunca lê nada.»"},
+        {"speaker": "A", "text": "E quem é o Gil?"},
+        {"speaker": "B", "text": "É o meu irmão. Dei-lhe o livro há dez anos. Ele disse-me que o leu três vezes!"},
+        {"speaker": "A", "text": "Três vezes? Que estranho! O marcador está na página quatro."},
+        {"speaker": "B", "text": "Não acredito! Então compro-o."},
+        {"speaker": "A", "text": "Muito bem. Vai oferecê-lo outra vez ao seu irmão?"},
+        {"speaker": "B", "text": "Não. Vou pô-lo em cima da almofada dele, aberto na página cinco!"}
+      ],
+      "glossary": [
+        {"word": "procurar", "translation": "buscar"},
+        {"word": "a dedicatória", "translation": "la dedicatoria"},
+        {"word": "a letra", "translation": "la letra"},
+        {"word": "estranho", "translation": "extraño"},
+        {"word": "o marcador", "translation": "el marcapáginas"},
+        {"word": "oferecer", "translation": "regalar"},
+        {"word": "a almofada", "translation": "la almohada"},
+        {"word": "aberto", "translation": "abierto"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué descubre la clienta en el libro?", "options": ["Una dedicatoria que escribió ella", "Una carta de su hermano", "El nombre de un poeta famoso"], "correct": 0, "why": "Reconoce su letra: *Esta letra é minha!*"},
+        {"type": "choice", "question": "¿Cuándo le dio el libro a su hermano?", "options": ["Hace tres años", "Hace diez años", "Hace cuatro años"], "correct": 1, "why": "*Dei-lhe o livro há dez anos.*"},
+        {"type": "choice", "question": "¿Cómo se sabe que Gil no dijo la verdad?", "options": ["El libro tiene páginas pegadas", "El vendedor conoce a Gil", "El marcapáginas está casi al principio"], "correct": 2, "why": "Gil dijo que lo había leído tres veces, pero *o marcador está na página quatro*."},
+        {"type": "choice", "question": "¿Qué va a hacer ella con el libro?", "options": ["Guardarlo en su casa", "Dejarlo abierto en la almohada de Gil", "Venderlo otra vez"], "correct": 1, "why": "*Vou pô-lo em cima da almofada dele, aberto na página cinco!*"}
+      ],
+      "dictation": [
+        "Pode abri-lo, está como novo.",
+        "Dei-lhe o livro há dez anos.",
+        "O marcador está na página quatro."
+      ]
+    },
+    {
+      "id": "pt-l13",
+      "level": "A2",
+      "topic": "nature",
+      "title": "A minha ilha é melhor",
+      "situation": "Sara y Rui quieren hacer una caminata en las Azores y cada cual propone una isla.",
+      "can": "Puedo entender una conversación que compara lugares para una excursión.",
+      "lines": [
+        {"speaker": "A", "text": "Rui, encontrei a ilha para a nossa caminhada. É a mais verde dos Açores!"},
+        {"speaker": "B", "text": "Eu também encontrei uma, Sara. E é muito mais calma do que a tua, de certeza."},
+        {"speaker": "A", "text": "A minha tem cascatas altíssimas e lagoas azuis."},
+        {"speaker": "B", "text": "A minha tem mais vacas do que pessoas!"},
+        {"speaker": "A", "text": "E o tempo? Eu estive lá três dias, sempre com sol."},
+        {"speaker": "B", "text": "Na minha chove muito. É o melhor lugar do mundo para dormir."},
+        {"speaker": "A", "text": "Rui, nós vamos caminhar! Na minha há um caminho lindíssimo junto ao mar."},
+        {"speaker": "B", "text": "Na minha também. E no fim há um café com um bolo de mel ótimo."},
+        {"speaker": "A", "text": "Espera... Esse café tem uma porta vermelha?"},
+        {"speaker": "B", "text": "Tem. E tem um gato tão gordo como uma almofada."},
+        {"speaker": "A", "text": "É o Barão! Rui, estamos a falar da mesma ilha: as Flores!"},
+        {"speaker": "B", "text": "A sério? Então a tua ilha é tão boa como a minha!"}
+      ],
+      "glossary": [
+        {"word": "a caminhada", "translation": "la caminata"},
+        {"word": "calmo", "translation": "tranquilo"},
+        {"word": "de certeza", "translation": "seguro, con seguridad"},
+        {"word": "a cascata", "translation": "la cascada"},
+        {"word": "a lagoa", "translation": "la laguna, el lago"},
+        {"word": "junto ao mar", "translation": "junto al mar"},
+        {"word": "gordo", "translation": "gordo"},
+        {"word": "a almofada", "translation": "el cojín, la almohada"},
+        {"word": "a sério?", "translation": "¿en serio?"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hay en la isla que describe Sara?", "options": ["Cascadas y lagunas", "Playas con palmeras", "Bosques con caballos"], "correct": 0, "why": "*A minha tem cascatas altíssimas e lagoas azuis.*"},
+        {"type": "choice", "question": "¿Qué tiempo hace en la isla que describe Rui?", "options": ["Siempre hace sol", "Hace mucho viento", "Llueve mucho"], "correct": 2, "why": "*Na minha chove muito.* Los tres días de sol los cuenta Sara."},
+        {"type": "choice", "question": "¿Qué hay al final del camino?", "options": ["Una granja de vacas", "Un café", "Un hotel para dormir"], "correct": 1, "why": "*No fim há um café com um bolo de mel ótimo.*"},
+        {"type": "choice", "question": "¿Qué descubren al hablar del gato?", "options": ["Que el café está cerrado", "Que el gato es de Sara", "Que hablan de la misma isla"], "correct": 2, "why": "Sara reconoce al gato y dice: *Estamos a falar da mesma ilha.*"}
+      ],
+      "dictation": [
+        "A minha tem cascatas altíssimas e lagoas azuis.",
+        "Esse café tem uma porta vermelha?",
+        "E tem um gato tão gordo como uma almofada."
+      ]
+    },
+    {
+      "id": "pt-l14",
+      "level": "A2",
+      "topic": "health",
+      "title": "Um galo às quatro da manhã",
+      "situation": "Una persona va al ayuntamiento de su pueblo para quejarse.",
+      "can": "Puedo entender una queja y los consejos e instrucciones que da alguien.",
+      "lines": [
+        {"speaker": "A", "text": "Bom dia. Queria fazer uma queixa. É por causa de um galo."},
+        {"speaker": "B", "text": "Sente-se, por favor. O que é que ele fez?"},
+        {"speaker": "A", "text": "Canta todos os dias às quatro da manhã! Tenho sempre dores de cabeça."},
+        {"speaker": "B", "text": "Devia ir ao médico."},
+        {"speaker": "A", "text": "Fui na semana passada. A doutora Marta disse: não beba café à noite e durma oito horas."},
+        {"speaker": "B", "text": "É um bom conselho. Escreva aqui o seu nome e a sua rua, por favor."},
+        {"speaker": "A", "text": "Moro na Rua da Fonte. É preciso escrever também o nome do galo?"},
+        {"speaker": "B", "text": "Não é preciso. Esse galo é famoso, chama-se Trovão."},
+        {"speaker": "A", "text": "Então sabe de quem é! Diga-me, por favor."},
+        {"speaker": "B", "text": "Não se zangue... É da doutora Marta."},
+        {"speaker": "A", "text": "Da minha médica? E ela consegue dormir?"},
+        {"speaker": "B", "text": "Consegue. Usa tampões nos ouvidos. Devia pedir-lhe uns!"}
+      ],
+      "glossary": [
+        {"word": "a queixa", "translation": "la queja"},
+        {"word": "por causa de", "translation": "por culpa de, a causa de"},
+        {"word": "o galo", "translation": "el gallo"},
+        {"word": "a dor de cabeça", "translation": "el dolor de cabeza"},
+        {"word": "durma (dormir)", "translation": "duerma (dormir)"},
+        {"word": "o conselho", "translation": "el consejo"},
+        {"word": "o trovão", "translation": "el trueno"},
+        {"word": "zangar-se", "translation": "enfadarse"},
+        {"word": "os tampões", "translation": "los tapones"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿De qué se queja la persona?", "options": ["De un perro que ladra", "De un gallo que canta muy temprano", "De un vecino que pone música"], "correct": 1, "why": "El gallo *canta todos os dias às quatro da manhã*."},
+        {"type": "choice", "question": "¿Qué le aconsejó la doctora?", "options": ["No tomar café por la noche", "Pasear antes de dormir", "Cambiar de casa"], "correct": 0, "why": "*Não beba café à noite e durma oito horas.*"},
+        {"type": "choice", "question": "¿Qué tiene que escribir?", "options": ["El nombre del gallo", "La hora del ruido", "Su nombre y su calle"], "correct": 2, "why": "*Escreva aqui o seu nome e a sua rua.* El nombre del gallo no hace falta."},
+        {"type": "choice", "question": "¿Qué averigua al final?", "options": ["Que el gallo es de su médica", "Que el gallo ya no vive allí", "Que el gallo es del ayuntamiento"], "correct": 0, "why": "*É da doutora Marta*, la misma que le mandó dormir ocho horas."}
+      ],
+      "dictation": [
+        "Queria fazer uma queixa.",
+        "Sente-se, por favor.",
+        "Usa tampões nos ouvidos."
+      ]
+    },
+    {
+      "id": "pt-l15",
+      "level": "A2",
+      "topic": "education",
+      "title": "Um vaso de água",
+      "situation": "Lucía y Diego estudian portugués y hablan de sus errores.",
+      "can": "Puedo entender anécdotas sobre errores al aprender un idioma.",
+      "lines": [
+        {"speaker": "A", "text": "Diego, já alguma vez tiveste problemas com os falsos amigos?"},
+        {"speaker": "B", "text": "Muitas vezes, Lucía! No domingo disse à minha sogra: o seu jantar está esquisito."},
+        {"speaker": "A", "text": "Ai, não! Esquisito quer dizer estranho!"},
+        {"speaker": "B", "text": "Agora já sei. Ela ficou muito séria e levou o prato para a cozinha."},
+        {"speaker": "A", "text": "Eu fiz pior. Num café, pedi um vaso de água."},
+        {"speaker": "B", "text": "E o que é que te trouxeram?"},
+        {"speaker": "A", "text": "Um vaso, claro. Com terra e uma flor!"},
+        {"speaker": "B", "text": "E nunca mais voltaste a esse café?"},
+        {"speaker": "A", "text": "Volto todos os dias. A flor tem crescido muito!"},
+        {"speaker": "B", "text": "Eu tenho escrito os meus erros numa lista. Já são quarenta e dois. A lista é mais larga do que esta mesa!"},
+        {"speaker": "A", "text": "Larga? Queres dizer comprida!"},
+        {"speaker": "B", "text": "Pois é. Quarenta e três..."}
+      ],
+      "glossary": [
+        {"word": "os falsos amigos", "translation": "los falsos amigos (palabras que engañan)"},
+        {"word": "a sogra", "translation": "la suegra"},
+        {"word": "esquisito", "translation": "raro"},
+        {"word": "o vaso", "translation": "la maceta"},
+        {"word": "trazer (trouxeram)", "translation": "traer (trajeron)"},
+        {"word": "a terra", "translation": "la tierra"},
+        {"word": "crescer", "translation": "crecer"},
+        {"word": "largo", "translation": "ancho"},
+        {"word": "comprido", "translation": "largo"},
+        {"word": "pois é", "translation": "pues sí, es verdad"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué entendió la suegra de Diego?", "options": ["Que la cena estaba muy buena", "Que la cena estaba rara", "Que Diego no tenía hambre"], "correct": 1, "why": "*Esquisito quer dizer estranho*, y por eso *ficou muito séria*."},
+        {"type": "choice", "question": "¿Qué le llevaron a Lucía en el café?", "options": ["Una maceta con una flor", "Un vaso de agua muy grande", "Una botella de agua"], "correct": 0, "why": "En portugués, *um vaso* es una maceta: *Com terra e uma flor!* El vaso para beber es *o copo*."},
+        {"type": "choice", "question": "¿Qué ha hecho Diego últimamente?", "options": ["Ir cada día al café", "Practicar con su suegra", "Apuntar sus errores"], "correct": 2, "why": "*Eu tenho escrito os meus erros numa lista.*"},
+        {"type": "choice", "question": "¿Por qué dice Diego «cuarenta y tres» al final?", "options": ["Porque es el precio de la mesa", "Porque acaba de cometer otro error", "Porque Lucía ha contado mal"], "correct": 1, "why": "Ha dicho *larga* (ancha) en lugar de *comprida* (larga): un error más para la lista."}
+      ],
+      "dictation": [
+        "Num café, pedi um vaso de água.",
+        "A flor tem crescido muito!",
+        "Já são quarenta e dois."
+      ]
+    },
+    {
+      "id": "pt-l16",
+      "level": "A2",
+      "topic": "technology",
+      "title": "Últimas instruções",
+      "situation": "Nuno se muda a Faro. Su amiga Teresa lo acompaña y lo ayuda con las maletas.",
+      "can": "Puedo entender consejos y promesas en una despedida.",
+      "lines": [
+        {"speaker": "A", "text": "Nuno, tens o bilhete no telemóvel?"},
+        {"speaker": "B", "text": "Tenho, Teresa. Está tudo no telemóvel."},
+        {"speaker": "A", "text": "E se ficares sem bateria?"},
+        {"speaker": "B", "text": "Se ficar sem bateria, vou falar com as pessoas. Como antigamente!"},
+        {"speaker": "A", "text": "Quando chegares a Faro, manda-me uma mensagem."},
+        {"speaker": "B", "text": "Está bem. E quando tiver internet em casa, vou ligar-te todos os domingos."},
+        {"speaker": "A", "text": "Se precisares de ajuda, liga-me a qualquer hora. Se for muito tarde, liga à minha irmã."},
+        {"speaker": "B", "text": "Obrigado! Agora podes deixar as malas. Eu arrumo tudo."},
+        {"speaker": "A", "text": "Não, esta tem de ficar em cima. E não ponhas a planta ao sol!"},
+        {"speaker": "B", "text": "Teresa... o comboio está a andar."},
+        {"speaker": "A", "text": "O quê? Mas eu não vou para Faro!"},
+        {"speaker": "B", "text": "Agora vais. Quando chegarmos, vou fazer-te um café."}
+      ],
+      "glossary": [
+        {"word": "o bilhete", "translation": "el billete"},
+        {"word": "ficar sem bateria", "translation": "quedarse sin batería"},
+        {"word": "antigamente", "translation": "antes, en otros tiempos"},
+        {"word": "mandar", "translation": "mandar, enviar"},
+        {"word": "ligar a", "translation": "llamar por teléfono a"},
+        {"word": "a qualquer hora", "translation": "a cualquier hora"},
+        {"word": "a mala", "translation": "la maleta"},
+        {"word": "arrumar", "translation": "colocar, ordenar"},
+        {"word": "não ponhas (pôr)", "translation": "no pongas (poner)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué va a hacer Nuno si se queda sin batería?", "options": ["Comprar otro billete", "Leer un libro", "Hablar con la gente"], "correct": 2, "why": "*Se ficar sem bateria, vou falar com as pessoas.*"},
+        {"type": "choice", "question": "¿Qué tiene que hacer Nuno cuando llegue a Faro?", "options": ["Mandar un mensaje", "Buscar una planta", "Comprar un móvil"], "correct": 0, "why": "*Quando chegares a Faro, manda-me uma mensagem.*"},
+        {"type": "choice", "question": "¿A quién tiene que llamar si es muy tarde?", "options": ["A Teresa", "A la hermana de Teresa", "A nadie"], "correct": 1, "why": "*Se for muito tarde, liga à minha irmã.* Teresa contesta a cualquier hora…, pero no tanto."},
+        {"type": "choice", "question": "¿Qué problema hay al final?", "options": ["Nuno ha perdido una maleta", "El tren va a otra ciudad", "El tren ha salido con Teresa dentro"], "correct": 2, "why": "*O comboio está a andar*, y ella no quería ir a Faro."}
+      ],
+      "dictation": [
+        "Quando chegares a Faro, manda-me uma mensagem.",
+        "E não ponhas a planta ao sol!",
+        "Agora podes deixar as malas."
+      ]
+    }
+  ]
+}

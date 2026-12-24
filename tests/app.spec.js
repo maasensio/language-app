@@ -127,7 +127,7 @@ test("a synonym listed in the card is a right answer", async ({ page }) => {
 });
 
 test("opposites can be practised in every language", async ({ page }) => {
-  for (const language of ["de", "fr", "en", "it", "ro"]) {
+  for (const language of ["de", "fr", "en", "it", "pt", "ro"]) {
     await open(page, "#/vocabulario", { language, level: "A2" });
     await page.getByRole("link", { name: /Contrario/ }).click();
     const word = await page.locator(".exercise .sentence").innerText();

@@ -95,6 +95,28 @@
       ]
     },
     {
+      "id": "pt",
+      "past": {"name": "pretérito perfeito", "subjects": ["ele", "ela"]},
+      "speechLocale": "pt-PT",
+      "names": {
+        "es": "Portugués"
+      },
+      "nativeName": "Português",
+      "articles": ["o", "a"],
+      "levels": ["A1", "A2"],
+      "reviewedByNatives": false,
+      "pictures": [
+        { "file": "sardinha", "name": "a sardinha", "es": "la sardina" },
+        { "file": "nata", "name": "o pastel de nata", "es": "el pastelito de crema" },
+        { "file": "galo", "name": "o galo de Barcelos", "es": "el gallo de Barcelos" },
+        { "file": "eletrico", "name": "o elétrico", "es": "el tranvía" },
+        { "file": "belem", "name": "a Torre de Belém", "es": "la Torre de Belém" },
+        { "file": "guitarra", "name": "a guitarra portuguesa", "es": "la guitarra portuguesa" },
+        { "file": "andorinha", "name": "a andorinha", "es": "la golondrina" },
+        { "file": "azulejo", "name": "o azulejo", "es": "el azulejo" }
+      ]
+    },
+    {
       "id": "ro",
       "past": {"name": "perfect compus", "subjects": ["el"]},
       "speechLocale": "ro-RO",

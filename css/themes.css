@@ -11,6 +11,8 @@
 @font-face { font-family: Yeseva; src: url("../fonts/yeseva-latin-ext.woff2") format("woff2"); font-weight: 400; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+0300-036F, U+1E00-1EFF; }
 @font-face { font-family: Besley; src: url("../fonts/besley-latin.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
 @font-face { font-family: Besley; src: url("../fonts/besley-latin-ext.woff2") format("woff2"); font-weight: 400 900; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+0300-036F, U+1E00-1EFF; }
+@font-face { font-family: Corben; src: url("../fonts/corben-latin.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212; }
+@font-face { font-family: Corben; src: url("../fonts/corben-latin-ext.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0100-0130, U+0132-0151, U+0154-02BA, U+0300-036F, U+1E00-1EFF; }
 
 :root[data-language] body::before {
   content: ""; display: block; height: calc(1.5rem + env(safe-area-inset-top));
@@ -74,7 +76,7 @@
 }
 :root[data-language="en"] .panel:not(.pictured), :root[data-language="en"] .inside { box-shadow: inset 0 0 0 3px #0f4a38, inset 0 0 0 5px #e2b04a; }
 
-/* Italy: lemons, terracotta and painted tiles. The titles use a Bodoni, first cut in Parma. */
+/* Italy: lemons, terracotta and the border of a Roman mosaic. The titles use a Bodoni, first cut in Parma. */
 :root[data-language="it"] {
   --paper: #fff9db; --surface: #ffffff; --ink: #10306a; --muted: #46597f; --line: #dcd6ac; --control: #73806f;
   --petrol: #b5471b; --petrol-text: #ffffff; --petrol-soft: #ffe9dc; --sun: #f2b632; --sun-ink: #10306a;
@@ -90,6 +92,25 @@
   --right: #8bd6a0; --right-soft: #16382a; --wrong: #ffa3b1; --wrong-soft: #45202a;
   --masculine: #9cc4ff; --feminine: #ffa3b1; --neuter: #8bd6a0;
 }
+
+/* Portugal: white tiles painted in blue on a pink house front, with the yellow of the old trams. */
+:root[data-language="pt"] {
+  --paper: #fdebe4; --surface: #ffffff; --ink: #17294d; --muted: #505c78; --line: #e6cbc1; --control: #7d7787;
+  --petrol: #f8fbff; --petrol-text: #17294d; --petrol-soft: #47608f; --sun: #f6c12f; --sun-ink: #17294d;
+  --action: #1d4c9e; --action-text: #ffffff; --light: #f6c12f; --light-ink: #17294d;
+  --mark: #d2452f; --dot: #d2452f; --dot-radius: 0; --icon: #1d4c9e;
+  --radius: 0.375rem; --big-radius: 0; --art-radius: 0;
+  --display: Corben, var(--learned); --display-weight: 700;
+  --frieze: url("../themes/pt/frieze.svg");
+}
+:root[data-language="pt"][data-scheme="dark"] {
+  --paper: #111b33; --surface: #1c2947; --ink: #f7efe9; --muted: #b6bfd3; --line: #394a70; --control: #8b99b8;
+  --petrol: #1b4488; --petrol-text: #ffffff; --petrol-soft: #d3e0f6; --dot: #f6c12f;
+  --action: #f6c12f; --action-text: #17294d; --icon: #ffab98; --mark: #f07a62;
+  --right: #8bd6a0; --right-soft: #16382a; --wrong: #ffa3b1; --wrong-soft: #45202a;
+  --masculine: #9cc4ff; --feminine: #ffa3b1; --neuter: #8bd6a0;
+}
+:root[data-language="pt"] .panel { border: 1.25rem solid; border-image: url("../themes/pt/frame.svg") 24 / 1.25rem round; }
 
 /* Romania: the red and black embroidery of the traditional blouse, on linen. */
 :root[data-language="ro"] {

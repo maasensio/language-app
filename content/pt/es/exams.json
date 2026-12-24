@@ -1,0 +1,1638 @@
+{
+  "exams": [
+    {
+      "id": "pt-e01",
+      "level": "A1",
+      "title": "Examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Un equipo busca portero",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Olá, vizinhos! Somos a equipa de futebol do bairro. Temos um problema: o nosso guarda-redes, o Telmo, tem medo da bola. Quando ela chega, ele fecha os olhos!",
+            "Treinamos à quinta-feira, às sete da tarde, no campo ao lado da escola. Depois comemos sempre uma pizza.",
+            "Nunca ganhamos, mas no sábado temos um jogo importante. É contra uma equipa da escola: os jogadores têm oito anos e são muito rápidos. Quem quer entrar na nossa equipa? Ivone"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué problema tiene Telmo?",
+              "options": [
+                "Es demasiado lento",
+                "Le da miedo el balón",
+                "Siempre llega tarde"
+              ],
+              "correct": 1,
+              "why": "Es el portero, pero *tem medo da bola* y cierra los ojos."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo entrena el equipo?",
+              "options": [
+                "Los martes",
+                "Los sábados",
+                "Los jueves"
+              ],
+              "correct": 2,
+              "why": "*Treinamos à quinta-feira.* *Quinta-feira* es el jueves. El sábado es el partido."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hacen después de entrenar?",
+              "options": [
+                "Comen pizza",
+                "Van a la escuela",
+                "Ven un partido"
+              ],
+              "correct": 0,
+              "why": "*Depois comemos sempre uma pizza.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Contra quién juegan el sábado?",
+              "options": [
+                "Contra un equipo que nunca gana",
+                "Contra niños muy rápidos",
+                "Contra gente de otro barrio"
+              ],
+              "correct": 1,
+              "why": "*Os jogadores têm oito anos e são muito rápidos.*"
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Música en el garaje",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "À segunda-feira, às nove da noite, há música na garagem de um prédio em Leiria. É o coro da dona Zulmira: catorze pessoas e duas guitarras. «O som desta garagem é ótimo», diz ela.",
+            "Hoje há um senhor muito sério ao lado de um carro vermelho. «Quer cantar?», pergunta a Zulmira. «Não. Quero sair, mas a senhora está em frente do meu carro!»",
+            "O coro ri e abre caminho. O senhor entra no carro, mas não sai. Abre a janela e pede: «Podem cantar outra?»"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué canta el coro en un garaje?",
+              "options": [
+                "Porque allí suena muy bien",
+                "Porque Zulmira vive al lado",
+                "Porque es gratis"
+              ],
+              "correct": 0,
+              "why": "Lo dice Zulmira: *O som desta garagem é ótimo.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué instrumentos hay?",
+              "options": [
+                "Un piano",
+                "Dos guitarras",
+                "Catorce guitarras"
+              ],
+              "correct": 1,
+              "why": "*Catorze pessoas e duas guitarras.* Catorce son las personas."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué quiere el señor al principio?",
+              "options": [
+                "Cantar con el coro",
+                "Un poco de silencio",
+                "Salir con el coche"
+              ],
+              "correct": 2,
+              "why": "*Quero sair, mas a senhora está em frente do meu carro!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hace el señor al final?",
+              "options": [
+                "Pide otra canción",
+                "Se va sin decir nada",
+                "Cierra la ventanilla"
+              ],
+              "correct": 0,
+              "why": "No sale: abre la ventanilla y pregunta *Podem cantar outra?*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En la floristería",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bom dia! Queria flores para a minha mulher."
+            },
+            {
+              "speaker": "B",
+              "text": "Com certeza. De que cor é que ela gosta?"
+            },
+            {
+              "speaker": "A",
+              "text": "Gosta de amarelo. Quanto custam estas rosas?"
+            },
+            {
+              "speaker": "B",
+              "text": "Dez euros. É o aniversário dela?"
+            },
+            {
+              "speaker": "A",
+              "text": "Não, é o meu! Faço cinquenta anos amanhã."
+            },
+            {
+              "speaker": "B",
+              "text": "E compra flores para ela?"
+            },
+            {
+              "speaker": "A",
+              "text": "Compro. Ela nunca sabe que dia é. Mas quando vê flores, pergunta sempre: porquê?"
+            },
+            {
+              "speaker": "B",
+              "text": "Que boa ideia! Também temos este cartão: «Parabéns para mim!»"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué color le gusta a la mujer del cliente?",
+              "options": [
+                "El rojo",
+                "El amarillo",
+                "El blanco"
+              ],
+              "correct": 1,
+              "why": "*Gosta de amarelo.* El rojo es *vermelho* y el blanco, *branco*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto cuestan las rosas?",
+              "options": [
+                "Diez euros",
+                "Doce euros",
+                "Cincuenta euros"
+              ],
+              "correct": 0,
+              "why": "*Dez euros.* Cincuenta son los años que cumple el cliente."
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién cumple años mañana?",
+              "options": [
+                "La mujer del cliente",
+                "La persona que vende las flores",
+                "El cliente"
+              ],
+              "correct": 2,
+              "why": "*Não, é o meu! Faço cinquenta anos amanhã.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué compra flores el cliente?",
+              "options": [
+                "Porque quiere pedir perdón",
+                "Porque su mujer nunca sabe la fecha",
+                "Porque las flores están baratas"
+              ],
+              "correct": 1,
+              "why": "*Ela nunca sabe que dia é.* Cuando ve flores, pregunta por qué."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En la biblioteca",
+          "instructions": "Escucha los avisos y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Boa tarde! Hoje a biblioteca fecha às sete, não às oito. Ainda podem ler durante vinte minutos."
+            },
+            {
+              "speaker": "A",
+              "text": "De quem é o guarda-chuva verde? Está na mesa da entrada. Lá fora está a chover muito!"
+            },
+            {
+              "speaker": "A",
+              "text": "E há um senhor a dormir no primeiro andar, ao lado das revistas. Podem falar mais baixo, por favor? Em cima da mesa dele há um livro: «Como dormir bem». Parece um livro muito bom!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿A qué hora cierra hoy la biblioteca?",
+              "options": [
+                "A las siete",
+                "A las ocho",
+                "A las siete y veinte"
+              ],
+              "correct": 0,
+              "why": "*Hoje a biblioteca fecha às sete, não às oito.* Veinte son los minutos que quedan."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde está el paraguas?",
+              "options": [
+                "Al lado de las revistas",
+                "En el primer piso",
+                "En la entrada"
+              ],
+              "correct": 2,
+              "why": "*Está na mesa da entrada.* Un *guarda-chuva* es un paraguas."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiempo hace?",
+              "options": [
+                "Hace sol",
+                "Llueve",
+                "Hace viento"
+              ],
+              "correct": 1,
+              "why": "*Lá fora está a chover muito!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué está haciendo el señor del primer piso?",
+              "options": [
+                "Duerme",
+                "Habla muy alto",
+                "Lee una revista"
+              ],
+              "correct": 0,
+              "why": "*Há um senhor a dormir no primeiro andar.* Las revistas están a su lado."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Tu e a Nádia ___ de Faro?",
+              "answers": [
+                "são"
+              ],
+              "hint": "ser",
+              "why": "*Tu e a Nádia* equivale a *vocês*: *são*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *___ viagem é muito longa.*",
+              "options": [
+                "O",
+                "A",
+                "Os",
+                "As"
+              ],
+              "correct": 1,
+              "why": "«El viaje» es femenino en portugués: *a viagem*."
+            },
+            {
+              "type": "gap",
+              "text": "As crianças ___ sopa todos os dias.",
+              "answers": [
+                "comem"
+              ],
+              "hint": "comer",
+              "why": "Con *eles* y *elas*, los verbos en *-er* acaban en *-em*: *comem*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuál es el plural de *o hotel*?",
+              "options": [
+                "os hotels",
+                "os hoteles",
+                "os hotéis",
+                "os hotães"
+              ],
+              "correct": 2,
+              "why": "La *-l* final se cae: *hotel, hotéis*, como *pastel, pastéis*."
+            },
+            {
+              "type": "fix",
+              "text": "A Carla não levanta-se cedo.",
+              "answers": [
+                "A Carla não se levanta cedo.",
+                "Carla não se levanta cedo."
+              ],
+              "why": "Con *não*, el pronombre pasa delante del verbo: *não se levanta*."
+            },
+            {
+              "type": "gap",
+              "text": "No meu bairro ___ duas livrarias.",
+              "answers": [
+                "há"
+              ],
+              "hint": "hay, con el verbo haver",
+              "why": "*Há* es «hay» y no cambia con el plural."
+            },
+            {
+              "type": "order",
+              "answer": "Onde é que mora a tua irmã?",
+              "also": [
+                "Onde é que a tua irmã mora?"
+              ],
+              "translation": "¿Dónde vive tu hermana?",
+              "why": "*É que* va justo detrás de la palabra interrogativa: *Onde é que…?*"
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *— ___ é que vais ao mercado? — Vou a pé.*",
+              "options": [
+                "Como",
+                "Quem",
+                "Quanto"
+              ],
+              "correct": 0,
+              "why": "La respuesta dice de qué manera vas: *como*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Cambia *ela* por *eu*.",
+              "source": "Ela faz o jantar às oito.",
+              "answers": [
+                "Eu faço o jantar às oito.",
+                "Faço o jantar às oito.",
+                "Às oito faço o jantar.",
+                "Às oito eu faço o jantar."
+              ],
+              "why": "*Fazer* es irregular con *eu*: *faço*, con *ç*."
+            },
+            {
+              "type": "fix",
+              "text": "Estou a cozinhando arroz.",
+              "answers": [
+                "Estou a cozinhar arroz.",
+                "Eu estou a cozinhar arroz.",
+                "Estou cozinhando arroz.",
+                "Eu estou cozinhando arroz."
+              ],
+              "why": "En Portugal, lo que pasa ahora se dice con *estar a* + infinitivo: *estou a cozinhar*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Un intercambio de idiomas",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Joaquim, un chico portugués, quiere practicar español y tú quieres practicar portugués. Escríbele un mensaje para empezar.",
+          "points": [
+            "Preséntate.",
+            "Di qué lenguas hablas.",
+            "Cuenta qué te gusta hacer y qué día puedes hablar.",
+            "Hazle una pregunta."
+          ],
+          "model": "Olá, Joaquim! Chamo-me Alex e sou de Burgos. Falo espanhol e um pouco de inglês. Estou a aprender português com receitas e já sei dizer «cebola»! Gosto de cozinhar e de ver filmes. Posso falar na terça-feira às oito. E tu, de que é que gostas? Até breve, Alex",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He puesto *de* después de *gosto*?",
+            "¿Va el pronombre detrás del verbo en *chamo-me*?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-e02",
+      "level": "A2",
+      "title": "Examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Una bicicleta para dos",
+          "instructions": "Lee el anuncio y elige la respuesta correcta.",
+          "text": [
+            "Vendo uma bicicleta para duas pessoas. Comprei-a há quatro anos, para fazer passeios com a minha irmã Catarina. É azul, está em bom estado e é mais confortável do que parece.",
+            "Eu ia à frente e a Catarina ia atrás. Nas subidas, eu ficava sempre muito mais cansada do que ela. Um dia, olhei para trás e descobri porquê: ela não pedalava. Estava a comer um gelado!",
+            "A bicicleta custa noventa euros, com dois capacetes e um espelho. Comprei o espelho no dia seguinte. Se quiser experimentá-la, venha ao sábado de manhã, mas não venha sem companhia. E escolha bem a pessoa que vai atrás! Joana"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para qué compró Joana la bicicleta?",
+              "options": [
+                "Para pasear con su hermana",
+                "Para ir a trabajar",
+                "Para regalársela a su hermana"
+              ],
+              "correct": 0,
+              "why": "La compró *para fazer passeios com a minha irmã Catarina*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué descubrió Joana un día?",
+              "options": [
+                "Que la bicicleta estaba rota",
+                "Que su hermana se había bajado",
+                "Que su hermana no pedaleaba"
+              ],
+              "correct": 2,
+              "why": "*Ela não pedalava. Estava a comer um gelado!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Para qué compró seguramente el espejo?",
+              "options": [
+                "Para decorar la bicicleta",
+                "Para vigilar a su hermana",
+                "Para poder venderla más cara"
+              ],
+              "correct": 1,
+              "why": "Lo compró *no dia seguinte*, después de descubrir lo que hacía Catarina."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiene que hacer quien quiera probar la bicicleta?",
+              "options": [
+                "Ir con otra persona",
+                "Llevar un casco",
+                "Ir el domingo"
+              ],
+              "correct": 0,
+              "why": "*Não venha sem companhia*: hacen falta dos personas. Los cascos van con la bicicleta."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Una postal inesperada",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Na semana passada, a dona Celina recebeu um postal dos Açores. A letra era do marido, o Humberto. Que estranho! O Humberto estava na sala, a ver televisão.",
+            "Ela leu-o em voz alta: «Querida Celina, aqui chove todos os dias, mas as pessoas são muito simpáticas. Chego na quinta-feira, às oito. Faz sopa! Um beijo.»",
+            "O Humberto levantou-se do sofá e começou a rir. Há trinta anos, trabalhou um mês na ilha do Pico e escreveu-lhe aquele postal. Ele voltou para casa, mas o postal não chegou.",
+            "Na quinta-feira, às oito em ponto, a dona Celina pôs a sopa na mesa. O Humberto saiu de casa, tocou à campainha e disse: «Cheguei!» «Finalmente!», respondeu ela. «A sopa está quase fria.»"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué le extrañó la postal a Celina?",
+              "options": [
+                "Porque no conocía la letra",
+                "Porque su marido estaba en casa",
+                "Porque no llevaba sello"
+              ],
+              "correct": 1,
+              "why": "La letra era de Humberto, pero *o Humberto estava na sala, a ver televisão*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo escribió Humberto la postal?",
+              "options": [
+                "La semana pasada",
+                "El jueves",
+                "Hace treinta años"
+              ],
+              "correct": 2,
+              "why": "*Há trinta anos, trabalhou um mês na ilha do Pico e escreveu-lhe aquele postal.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pedía Humberto en la postal?",
+              "options": [
+                "Una sopa",
+                "Un paraguas",
+                "Una carta"
+              ],
+              "correct": 0,
+              "why": "En la postal escribió: *Faz sopa!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hizo Humberto el jueves a las ocho?",
+              "options": [
+                "Preparó la cena",
+                "Hizo como si volviera del viaje",
+                "Llamó a las Azores"
+              ],
+              "correct": 1,
+              "why": "*Saiu de casa, tocou à campainha e disse: «Cheguei!»*, como decía la postal."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Una clase de conducir",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bom dia! Já alguma vez conduziu?"
+            },
+            {
+              "speaker": "B",
+              "text": "Só o trator do meu avô. Era mais lento do que uma pessoa a pé."
+            },
+            {
+              "speaker": "A",
+              "text": "Muito bem. Ponha o cinto e não tenha medo."
+            },
+            {
+              "speaker": "B",
+              "text": "Já o pus. Para onde vamos?"
+            },
+            {
+              "speaker": "A",
+              "text": "Siga em frente. Quando chegar à praça, vire à direita."
+            },
+            {
+              "speaker": "B",
+              "text": "À direita... Ai! Acabei de virar à esquerda! E agora?"
+            },
+            {
+              "speaker": "A",
+              "text": "Não faz mal. Vamos dar outra volta."
+            },
+            {
+              "speaker": "B",
+              "text": "E se eu não passar no exame, o que é que faço?"
+            },
+            {
+              "speaker": "A",
+              "text": "Faz outro. Eu só passei à quinta vez!"
+            },
+            {
+              "speaker": "B",
+              "text": "À quinta vez? Agora é que tenho medo!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué ha conducido antes el alumno?",
+              "options": [
+                "Un coche viejo",
+                "Un tractor",
+                "Nada"
+              ],
+              "correct": 1,
+              "why": "*Só o trator do meu avô.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiene que hacer al llegar a la plaza?",
+              "options": [
+                "Girar a la derecha",
+                "Girar a la izquierda",
+                "Parar el coche"
+              ],
+              "correct": 0,
+              "why": "La orden es *vire à direita*. Girar a la izquierda es lo que hace por error."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué dice el profesor cuando hay un error?",
+              "options": [
+                "Que hay que parar",
+                "Que es peligroso",
+                "Que no pasa nada"
+              ],
+              "correct": 2,
+              "why": "*Não faz mal* significa «no pasa nada»."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo le fue al profesor en su examen?",
+              "options": [
+                "Lo aprobó a la primera",
+                "Lo aprobó al quinto intento",
+                "No lo ha aprobado nunca"
+              ],
+              "correct": 1,
+              "why": "*Eu só passei à quinta vez!*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Una visita al castillo",
+          "instructions": "Escucha a la persona que guía la visita y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bem-vindos ao castelo! A visita dura uma hora e meia. Podem tirar fotografias, mas não toquem nos móveis, por favor: são mais velhos do que eu!"
+            },
+            {
+              "speaker": "A",
+              "text": "Vamos começar pela cozinha, a sala mais quente do castelo. No inverno, a rainha costumava comer ali com os cozinheiros. O rei comia sempre noutra sala, com muito frio."
+            },
+            {
+              "speaker": "A",
+              "text": "O castelo tem quarenta quartos e o rei perdia-se todas as semanas. Por isso, usava um sino ao pescoço, como as ovelhas! Se alguém se perder hoje, não se preocupe: temos sinos à entrada."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuánto dura la visita?",
+              "options": [
+                "Una hora",
+                "Una hora y media",
+                "Dos horas"
+              ],
+              "correct": 1,
+              "why": "*A visita dura uma hora e meia.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no se puede hacer?",
+              "options": [
+                "Tocar los muebles",
+                "Hacer fotos",
+                "Entrar en la cocina"
+              ],
+              "correct": 0,
+              "why": "*Não toquem nos móveis.* Las fotos sí se permiten."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde comía la reina en invierno?",
+              "options": [
+                "En su cuarto",
+                "En una sala con el rey",
+                "En la cocina"
+              ],
+              "correct": 2,
+              "why": "En la cocina, *a sala mais quente do castelo*. El rey comía en otra sala."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué llevaba el rey una campana?",
+              "options": [
+                "Porque le gustaban las ovejas",
+                "Porque se perdía en el castillo",
+                "Porque quería asustar a los cocineros"
+              ],
+              "correct": 1,
+              "why": "*O rei perdia-se todas as semanas. Por isso, usava um sino ao pescoço.*"
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Ontem, a Sandra e o Rui ___ pizza com as mãos.",
+              "answers": [
+                "comeram"
+              ],
+              "hint": "comer, en pasado",
+              "why": "Con *eles*, el pasado de los verbos en *-er* acaba en *-eram*: *comeram*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Estes sapatos são lindos. Vou ___!*",
+              "options": [
+                "comprar-os",
+                "comprá-los",
+                "compram-nos",
+                "comprar-lhes"
+              ],
+              "correct": 1,
+              "why": "Detrás de *-r* cae esa letra y se usa *-los*: *comprar + os = comprá-los*."
+            },
+            {
+              "type": "gap",
+              "text": "Quando era criança, eu ___ medo do escuro.",
+              "answers": [
+                "tinha"
+              ],
+              "hint": "ter, en imperfeito",
+              "why": "Es una descripción del pasado: *tinha*, como «tenía»."
+            },
+            {
+              "type": "fix",
+              "text": "Amanhã vou a visitar o museu.",
+              "answers": [
+                "Amanhã vou visitar o museu.",
+                "Vou visitar o museu amanhã.",
+                "Amanhã eu vou visitar o museu.",
+                "Eu amanhã vou visitar o museu.",
+                "Eu vou visitar o museu amanhã.",
+                "Vou visitar amanhã o museu."
+              ],
+              "why": "El futuro con *ir* no lleva la «a» del español: *vou visitar*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *A tua mala é ___ do que a minha.*",
+              "options": [
+                "mais grande",
+                "maior",
+                "tão grande"
+              ],
+              "correct": 1,
+              "why": "«Más grande» es siempre *maior*. *Tão* va con *como*, no con *do que*."
+            },
+            {
+              "type": "gap",
+              "text": "Dona Célia, não ___ esse chá: está muito quente!",
+              "answers": [
+                "beba"
+              ],
+              "hint": "beber, con trato de usted",
+              "why": "La orden de usted cambia la vocal: *bebe* pasa a *beba*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Sustituye *à Marta* por un pronombre de una sola palabra.",
+              "source": "Ofereci um livro à Marta.",
+              "answers": [
+                "Ofereci-lhe um livro.",
+                "Eu ofereci-lhe um livro.",
+                "Eu lhe ofereci um livro."
+              ],
+              "why": "*À Marta* es «a ella»: *lhe*, detrás del verbo y con guion."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Quando eu ___ dinheiro, vou comprar uma bicicleta nova.*",
+              "options": [
+                "tenho",
+                "tenha",
+                "ter",
+                "tiver"
+              ],
+              "correct": 3,
+              "why": "Se habla del futuro con *quando*: *tiver*. En español decimos «cuando tenga»."
+            },
+            {
+              "type": "order",
+              "answer": "Nunca comi um gelado tão bom.",
+              "also": [
+                "Um gelado tão bom nunca comi."
+              ],
+              "translation": "Nunca he comido un helado tan bueno.",
+              "why": "«He comido» es aquí *comi*, y *nunca* va delante del verbo."
+            },
+            {
+              "type": "fix",
+              "text": "Hoje tenho tomado o pequeno-almoço às seis.",
+              "answers": [
+                "Hoje tomei o pequeno-almoço às seis.",
+                "Hoje eu tomei o pequeno-almoço às seis.",
+                "Eu hoje tomei o pequeno-almoço às seis.",
+                "Tomei o pequeno-almoço às seis hoje.",
+                "Tomei hoje o pequeno-almoço às seis.",
+                "Hoje tomei o café da manhã às seis.",
+                "Hoje tomei café da manhã às seis.",
+                "Tomei o pequeno-almoço hoje às seis.",
+                "Hoje eu tomei o café da manhã às seis.",
+                "Hoje eu tomei café da manhã às seis."
+              ],
+              "why": "Es algo que ha pasado una vez: *tomei*. *Tenho tomado* es para lo que se repite últimamente."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Un domingo de espectáculo",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "El domingo fuiste a un concierto, al teatro o al cine. Cuéntaselo a Filipe, un amigo portugués.",
+          "points": [
+            "Di qué viste y con quién fuiste.",
+            "Describe el lugar o el ambiente.",
+            "Cuenta algo que pasó.",
+            "Propón a Filipe ir en otra ocasión."
+          ],
+          "model": "Olá, Filipe! No domingo fui a um concerto com a minha vizinha. O teatro era pequeno e estava cheio. No meio de uma canção muito triste, alguém começou a comer batatas fritas. Que barulho! O cantor parou, riu e pediu uma. Depois cantou ainda melhor do que antes. No sábado há outro concerto. Queres vir comigo? Eu compro os bilhetes e tu levas as batatas. Um abraço, Cris",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He usado el *imperfeito* para describir (*era*, *estava*) y el *perfeito* para lo que pasó (*fui*, *parou*)?",
+            "¿He usado bien *comigo* o *contigo*?",
+            "¿Se entiende qué día propongo?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-e03",
+      "level": "A1",
+      "title": "Segundo examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Una clínica especial",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "O senhor Abílio tem uma clínica em Tomar, mas não é médico. Os pacientes dele são ursos de peluche, bonecas e outros brinquedos.",
+            "Hoje há três pacientes: uma boneca sem cabelo, um coelho sem orelhas e um urso muito velho. O dono do urso é um polícia alto e sério, de cinquenta anos.",
+            "«O urso pode sair amanhã», diz o senhor Abílio. O polícia olha para o urso e pergunta, muito baixo: «Posso ficar aqui com ele esta noite? Ele tem medo do escuro.»"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Quiénes son los pacientes de Abílio?",
+              "options": [
+                "Animales del bosque",
+                "Niños pequeños",
+                "Juguetes"
+              ],
+              "correct": 2,
+              "why": "Son *ursos de peluche, bonecas e outros brinquedos*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué le falta al conejo?",
+              "options": [
+                "Las orejas",
+                "El pelo",
+                "Los ojos"
+              ],
+              "correct": 0,
+              "why": "Es *um coelho sem orelhas*. Sin pelo está la muñeca."
+            },
+            {
+              "type": "choice",
+              "question": "¿De quién es el oso?",
+              "options": [
+                "De un médico",
+                "De un policía",
+                "De un niño"
+              ],
+              "correct": 1,
+              "why": "*O dono do urso é um polícia alto e sério.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué quiere hacer el dueño del oso?",
+              "options": [
+                "Pasar la noche en la clínica",
+                "Llevarse ya el oso a casa",
+                "Comprar un oso nuevo"
+              ],
+              "correct": 0,
+              "why": "Pregunta: *Posso ficar aqui com ele esta noite?*"
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Tres hermanas y un abrigo",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "A Sara, a Rita e a Luz são irmãs e têm um casaco amarelo. Só um, porque é muito caro! Há um horário no armário.",
+            "À segunda e à terça, é da Sara. À quarta e à quinta, é da Rita. À sexta e ao sábado, é da Luz. Ao domingo, descansa.",
+            "Hoje é domingo e está frio. A Rita abre o armário, mas o casaco não está lá! Olha pela janela e vê uma mulher de casaco amarelo na praça. É a mãe delas!"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué tienen un solo abrigo?",
+              "options": [
+                "Porque nunca hace frío",
+                "Porque cuesta mucho dinero",
+                "Porque es un regalo"
+              ],
+              "correct": 1,
+              "why": "*Só um, porque é muito caro!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hay en el armario, además del abrigo?",
+              "options": [
+                "Un espejo",
+                "Una foto de la madre",
+                "Un horario"
+              ],
+              "correct": 2,
+              "why": "*Há um horário no armário*: cada día le toca a una."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué días es de Rita el abrigo?",
+              "options": [
+                "Miércoles y jueves",
+                "Lunes y martes",
+                "Viernes y sábado"
+              ],
+              "correct": 0,
+              "why": "*À quarta e à quinta, é da Rita.* Son el miércoles y el jueves."
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién lleva hoy el abrigo?",
+              "options": [
+                "Luz",
+                "Una vecina",
+                "La madre"
+              ],
+              "correct": 2,
+              "why": "Rita ve por la ventana a una mujer con el abrigo: *É a mãe delas!*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Una mesa para el sábado",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Restaurante Maré, boa noite!"
+            },
+            {
+              "speaker": "B",
+              "text": "Boa noite! Queria uma mesa para sábado, às nove."
+            },
+            {
+              "speaker": "A",
+              "text": "Muito bem. Para quantas pessoas?"
+            },
+            {
+              "speaker": "B",
+              "text": "Para quatro. E queria uma mesa longe da cozinha, se faz favor."
+            },
+            {
+              "speaker": "A",
+              "text": "Longe da cozinha? Porquê? A nossa cozinha é muito bonita!"
+            },
+            {
+              "speaker": "B",
+              "text": "Eu sei. Mas o cozinheiro é o meu marido."
+            },
+            {
+              "speaker": "A",
+              "text": "Ah! E ele não sabe que a senhora vem?"
+            },
+            {
+              "speaker": "B",
+              "text": "Não! Ele pensa que eu estou a fazer dieta."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para qué día es la mesa?",
+              "options": [
+                "Para el viernes",
+                "Para el sábado",
+                "Para el domingo"
+              ],
+              "correct": 1,
+              "why": "*Queria uma mesa para sábado, às nove.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuántas personas van a cenar?",
+              "options": [
+                "Cuatro",
+                "Nueve",
+                "Dos"
+              ],
+              "correct": 0,
+              "why": "*Para quatro.* Las nueve es la hora."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde quiere sentarse la mujer?",
+              "options": [
+                "Al lado de la ventana",
+                "Cerca de la puerta",
+                "Lejos de la cocina"
+              ],
+              "correct": 2,
+              "why": "Pide *uma mesa longe da cozinha*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué piensa su marido?",
+              "options": [
+                "Que el restaurante cierra ese día",
+                "Que ella está a dieta",
+                "Que ella cocina muy bien"
+              ],
+              "correct": 1,
+              "why": "*Ele pensa que eu estou a fazer dieta.*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "El tiempo en la radio",
+          "instructions": "Escucha el programa de radio y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bom dia! Daqui fala a Rádio Nuvem. No Porto está a chover e há muito vento. É um bom dia para ficar em casa."
+            },
+            {
+              "speaker": "A",
+              "text": "Em Beja está muito calor. As pessoas estão a comer gelados às nove da manhã! Na Serra da Estrela está frio, mas não há neve."
+            },
+            {
+              "speaker": "A",
+              "text": "E aqui, em Aveiro? Não sei! A rádio fica debaixo de um supermercado e não temos janelas. Está sol? Está a chover? Podem telefonar, por favor? Obrigada!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué tiempo hace en Oporto?",
+              "options": [
+                "Llueve y hace viento",
+                "Nieva y hace frío",
+                "Hace mucho calor"
+              ],
+              "correct": 0,
+              "why": "*No Porto está a chover e há muito vento.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hace la gente en Beja?",
+              "options": [
+                "Se queda en casa",
+                "Come helado",
+                "Va a la playa"
+              ],
+              "correct": 1,
+              "why": "*As pessoas estão a comer gelados às nove da manhã!*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no hay en la Serra da Estrela?",
+              "options": [
+                "Frío",
+                "Gente",
+                "Nieve"
+              ],
+              "correct": 2,
+              "why": "*Está frio, mas não há neve.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no saben qué tiempo hace en Aveiro?",
+              "options": [
+                "Porque acaban de llegar",
+                "Porque la radio no tiene ventanas",
+                "Porque el teléfono no funciona"
+              ],
+              "correct": 1,
+              "why": "La radio está debajo de un supermercado: *não temos janelas*."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Nós ___ uma avó muito divertida.",
+              "answers": [
+                "temos"
+              ],
+              "hint": "ter",
+              "why": "Con *nós*, el verbo *ter* es *temos*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *A Joana está ___ cozinha.*",
+              "options": [
+                "em",
+                "na",
+                "no",
+                "ao"
+              ],
+              "correct": 1,
+              "why": "*Em* se une al artículo: *em* + *a* = *na*."
+            },
+            {
+              "type": "gap",
+              "text": "Hoje eu não ___ sair: tenho muito trabalho.",
+              "answers": [
+                "posso"
+              ],
+              "hint": "poder",
+              "why": "Con *eu*, *poder* cambia: *posso*, con dos eses."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuál es el plural de *o avião*?",
+              "options": [
+                "os avions",
+                "os aviães",
+                "os aviões",
+                "os aviãos"
+              ],
+              "correct": 2,
+              "why": "La mayoría de las palabras en *-ão* hacen *-ões*: *aviões*. En español, «aviones»."
+            },
+            {
+              "type": "fix",
+              "text": "As tuas fotografias são muitas bonitas.",
+              "answers": [
+                "As tuas fotografias são muito bonitas.",
+                "Tuas fotografias são muito bonitas."
+              ],
+              "why": "Delante de un adjetivo, *muito* significa «muy» y no cambia: *muito bonitas*."
+            },
+            {
+              "type": "gap",
+              "text": "Gosto muito ___ teu chapéu.",
+              "answers": [
+                "do"
+              ],
+              "hint": "de + artículo",
+              "why": "*Gostar* lleva *de*, que se une a *o*: *do teu chapéu*."
+            },
+            {
+              "type": "order",
+              "answer": "O meu irmão também não come carne.",
+              "also": [
+                "Também não come carne o meu irmão.",
+                "Também o meu irmão não come carne."
+              ],
+              "translation": "Mi hermano tampoco come carne.",
+              "why": "«Tampoco» es *também não*, en ese orden y delante del verbo."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *— ___ é que chegas? — Na sexta-feira.*",
+              "options": [
+                "Onde",
+                "Quando",
+                "Quem"
+              ],
+              "correct": 1,
+              "why": "La respuesta es un día: *quando* (cuándo)."
+            },
+            {
+              "type": "transform",
+              "prompt": "Di que está pasando ahora mismo.",
+              "source": "Eles jogam às cartas.",
+              "answers": [
+                "Eles estão a jogar às cartas.",
+                "Estão a jogar às cartas.",
+                "Eles estão jogando às cartas.",
+                "Eles estão jogando cartas.",
+                "Estão jogando cartas.",
+                "Estão jogando às cartas."
+              ],
+              "why": "Para lo que pasa ahora: *estar a* + infinitivo. Con *eles*, *estão a jogar*."
+            },
+            {
+              "type": "fix",
+              "text": "A leite está no frigorífico.",
+              "answers": [
+                "O leite está no frigorífico.",
+                "No frigorífico está o leite.",
+                "O leite está na geladeira."
+              ],
+              "why": "«La leche» es masculino en portugués: *o leite*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Una semana muy ocupada",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Dulce, una amiga portuguesa, te pregunta qué haces esta semana. Escríbele un mensaje.",
+          "points": [
+            "Di qué haces entre semana.",
+            "Cuenta algo que tienes que hacer.",
+            "Di qué día no puedes salir y por qué.",
+            "Hazle una pregunta sobre su semana."
+          ],
+          "model": "Olá, Dulce! Na segunda-feira trabalho até às oito. Na quarta tenho de ir ao dentista. Na sexta não posso sair: a minha tia vem jantar e fala muito! No sábado quero dormir até ao meio-dia. E tu, o que é que fazes no domingo? Um abraço, Cris",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He usado *na* o *no* con los días (*na sexta*, *no sábado*)?",
+            "¿He dicho *tenho de* para una obligación?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt-e04",
+      "level": "A2",
+      "title": "Segundo examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "La cocina de la abuela",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Olá, Bia! Ontem pintei a cozinha da tua avó. Quer dizer, pintei uma cozinha.",
+            "Toquei à campainha do número sessenta. Uma senhora muito simpática abriu a porta e eu disse-lhe: «Venho pintar a cozinha.» Ela respondeu: «Que surpresa! Entre!» Escolheu um verde lindíssimo e fez-me um bolo de laranja.",
+            "Às cinco, quando estava a lavar as mãos, o telemóvel tocou. Era a tua avó: «Ainda não chegaste?» Ela mora no número dezasseis!",
+            "A dona Palmira, a senhora do sessenta, gostou tanto do verde que também quer pintar o corredor. Amanhã vou mesmo a casa da tua avó. Diz-lhe que a tinta verde acabou, mas que ainda há bolo. Matias"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿En qué se equivocó Matias?",
+              "options": [
+                "En el color",
+                "En la casa",
+                "En el día"
+              ],
+              "correct": 1,
+              "why": "Fue al *número sessenta*, pero la abuela de Bia *mora no número dezasseis*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo reaccionó Palmira al verlo?",
+              "options": [
+                "Se enfadó mucho",
+                "Llamó a la abuela de Bia",
+                "Lo invitó a pasar"
+              ],
+              "correct": 2,
+              "why": "*Ela respondeu: «Que surpresa! Entre!»* Y encima le hizo un bizcocho."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo descubrió Matias el error?",
+              "options": [
+                "Lo llamó la abuela de Bia",
+                "Miró el número de la puerta",
+                "Se lo explicó Palmira"
+              ],
+              "correct": 0,
+              "why": "La abuela le preguntó por teléfono: *Ainda não chegaste?*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué quiere ahora Palmira?",
+              "options": [
+                "Otro color para la cocina",
+                "Pintar también el pasillo",
+                "Conocer a la abuela de Bia"
+              ],
+              "correct": 1,
+              "why": "*Também quer pintar o corredor.* *O corredor* es el pasillo."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Una partida muy larga",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Há nove anos, o senhor Baltazar pôs um tabuleiro de xadrez ao lado da janela. A dona Ofélia, que morava em frente, viu-o e mostrou-lhe uma folha grande: «Quer jogar?»",
+            "Todos os dias, cada um escrevia a sua jogada numa folha e mostrava-a pela janela. Na rua eram muito tímidos e só diziam bom dia.",
+            "Em março, a dona Ofélia esteve dois dias sem aparecer à janela. O senhor Baltazar atravessou a rua com uma panela de sopa. Ela tinha febre, mas ficou muito contente com a visita.",
+            "Então ele olhou para o tabuleiro dela e começou a rir: as peças estavam noutros lugares! Alguém leu mal uma folha e, durante anos, jogaram duas partidas diferentes. E os dois pensavam que estavam a ganhar!",
+            "Agora jogam na mesma mesa. São mais lentos do que antes, porque conversam muito mais."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cómo jugaban al principio?",
+              "options": [
+                "Con mensajes en las ventanas",
+                "Por teléfono",
+                "En un banco de la calle"
+              ],
+              "correct": 0,
+              "why": "*Cada um escrevia a sua jogada numa folha e mostrava-a pela janela.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué cruzó la calle Baltazar?",
+              "options": [
+                "Porque quería terminar la partida",
+                "Porque ella no aparecía en la ventana",
+                "Porque ella le pidió una sopa"
+              ],
+              "correct": 1,
+              "why": "*A dona Ofélia esteve dois dias sem aparecer à janela.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué descubrió Baltazar en casa de Ofélia?",
+              "options": [
+                "Que ella no sabía jugar",
+                "Que faltaba una pieza",
+                "Que jugaban dos partidas distintas"
+              ],
+              "correct": 2,
+              "why": "Las piezas no estaban en los mismos sitios: *jogaram duas partidas diferentes*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué tardan ahora más en jugar?",
+              "options": [
+                "Porque hablan mucho",
+                "Porque piensan más",
+                "Porque ven peor"
+              ],
+              "correct": 0,
+              "why": "*São mais lentos do que antes, porque conversam muito mais.*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En la oficina de correos",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Boa tarde! Queria enviar este pacote para Macau."
+            },
+            {
+              "speaker": "B",
+              "text": "Com certeza. O que é que tem dentro?"
+            },
+            {
+              "speaker": "A",
+              "text": "Um queijo da minha aldeia. É para o meu filho, que mora lá."
+            },
+            {
+              "speaker": "B",
+              "text": "Ah, o cheiro é do queijo! E eu a pensar que era do meu colega!"
+            },
+            {
+              "speaker": "A",
+              "text": "É o mais forte da região. Quanto tempo demora a chegar?"
+            },
+            {
+              "speaker": "B",
+              "text": "Três semanas. Se pagar mais vinte euros, demora só uma."
+            },
+            {
+              "speaker": "A",
+              "text": "Três semanas? Com este calor, o queijo vai chegar a pé!"
+            },
+            {
+              "speaker": "B",
+              "text": "Porque é que não lhe envia outra coisa? Umas meias, por exemplo."
+            },
+            {
+              "speaker": "A",
+              "text": "Boa ideia! E o que é que eu faço com o queijo?"
+            },
+            {
+              "speaker": "B",
+              "text": "Deixe-o aqui comigo. Acabei de comprar pão!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para quién es el paquete?",
+              "options": [
+                "Para una amiga",
+                "Para un hijo",
+                "Para un colega"
+              ],
+              "correct": 1,
+              "why": "*É para o meu filho, que mora lá.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo es el queso?",
+              "options": [
+                "El más fuerte de la región",
+                "El más caro de la tienda",
+                "Más pequeño que otros"
+              ],
+              "correct": 0,
+              "why": "*É o mais forte da região.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto tarda el paquete sin pagar más?",
+              "options": [
+                "Una semana",
+                "Dos semanas",
+                "Tres semanas"
+              ],
+              "correct": 2,
+              "why": "Tarda *três semanas*. En una semana llega si se pagan veinte euros más."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué quiere la persona de correos al final?",
+              "options": [
+                "Quedarse con el queso",
+                "Vender unos calcetines",
+                "Comprar pan para el viaje"
+              ],
+              "correct": 0,
+              "why": "*Deixe-o aqui comigo. Acabei de comprar pão!* Ya se está imaginando el bocadillo."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Antes del ensayo",
+          "instructions": "Escucha el mensaje de voz y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Olá a todos! Daqui fala a Renata, do grupo de teatro. O ensaio de amanhã é às sete e meia, não às seis, porque a sala está ocupada."
+            },
+            {
+              "speaker": "A",
+              "text": "Samuel, ainda não encontrei a tua barba branca. Se não aparecer, vamos fazer uma de algodão. E não comas outra vez a maçã antes da segunda cena! Precisamos dela."
+            },
+            {
+              "speaker": "A",
+              "text": "Outra coisa: o Jorge caiu da bicicleta e não pode andar. Mas não se preocupem, ele vai fazer de árvore. De certeza que vai ser melhor do que a árvore do ano passado, que não parava de rir!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿A qué hora es el ensayo de mañana?",
+              "options": [
+                "A las seis",
+                "A las siete y media",
+                "A las siete"
+              ],
+              "correct": 1,
+              "why": "*O ensaio de amanhã é às sete e meia, não às seis.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué van a hacer si no aparece la barba?",
+              "options": [
+                "Comprar otra",
+                "Dejar a Samuel sin barba",
+                "Hacer una de algodón"
+              ],
+              "correct": 2,
+              "why": "*Se não aparecer, vamos fazer uma de algodão.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no debe hacer Samuel?",
+              "options": [
+                "Comerse la manzana",
+                "Llegar tarde",
+                "Reírse en escena"
+              ],
+              "correct": 0,
+              "why": "*Não comas outra vez a maçã antes da segunda cena!* Quien se reía era el árbol del año pasado."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué va a hacer Jorge de árbol?",
+              "options": [
+                "Porque es muy alto",
+                "Porque no puede andar",
+                "Porque ya lo hizo el año pasado"
+              ],
+              "correct": 1,
+              "why": "Se cayó de la bicicleta *e não pode andar*: un árbol no necesita moverse."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Esta manhã eu ___ a cama antes de sair.",
+              "answers": [
+                "fiz"
+              ],
+              "hint": "fazer, en pasado",
+              "why": "Con *eu*, el pasado de *fazer* es *fiz*. *Fez* es de *ele* y *ela*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Eu e o Rui vamos ao cinema. Queres vir ___?*",
+              "options": [
+                "com nós",
+                "connosco",
+                "conmigo",
+                "com nos"
+              ],
+              "correct": 1,
+              "why": "*Com* + *nós* es una sola palabra: *connosco*."
+            },
+            {
+              "type": "gap",
+              "text": "Esta é a casa mais antiga ___ rua.",
+              "answers": [
+                "da"
+              ],
+              "hint": "de + artículo",
+              "why": "*De* se une al artículo: *a mais antiga da rua*."
+            },
+            {
+              "type": "fix",
+              "text": "O teu primo? Ainda não vi-o hoje.",
+              "answers": [
+                "O teu primo? Ainda não o vi hoje.",
+                "O teu primo? Hoje ainda não o vi.",
+                "O teu primo? Eu ainda não o vi hoje.",
+                "O teu primo? Hoje eu ainda não o vi.",
+                "O teu primo? Ainda hoje não o vi."
+              ],
+              "why": "Con *não*, el pronombre pasa delante del verbo: *não o vi*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Nós ___ a jantar quando a luz se apagou.*",
+              "options": [
+                "estivemos",
+                "estávamos",
+                "estamos"
+              ],
+              "correct": 1,
+              "why": "Lo que estaba pasando va en *imperfeito*: *estávamos a jantar*."
+            },
+            {
+              "type": "gap",
+              "text": "Ultimamente, os meus avós ___ viajado muito.",
+              "answers": [
+                "têm"
+              ],
+              "hint": "el verbo que acompaña al participio",
+              "why": "Es algo que se repite últimamente: *ter* + participio. Con *eles*, *têm*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Cambia *eu* por *nós*.",
+              "source": "Se eu puder, vou à festa.",
+              "answers": [
+                "Se nós pudermos, vamos à festa.",
+                "Se pudermos, vamos à festa.",
+                "Se nós pudermos, nós vamos à festa.",
+                "Se pudermos, nós vamos à festa.",
+                "Vamos à festa se pudermos.",
+                "Vamos à festa se nós pudermos.",
+                "Nós vamos à festa se pudermos.",
+                "Nós vamos à festa se nós pudermos."
+              ],
+              "why": "Con *nós* se añade *-mos*: *pudermos*. También cambia *vou*: *vamos*."
+            },
+            {
+              "type": "choice",
+              "question": "Hablas con una amiga. Completa: *Paula, não ___ tarde! O filme começa às nove.*",
+              "options": [
+                "chega",
+                "chegas",
+                "chegues",
+                "chegar"
+              ],
+              "correct": 2,
+              "why": "La orden negativa a *tu* cambia la vocal y acaba en *-s*: *não chegues*."
+            },
+            {
+              "type": "order",
+              "answer": "Este queijo é melhor do que o outro.",
+              "translation": "Este queso es mejor que el otro.",
+              "why": "El comparativo de *bom* es *melhor*, y «que» se dice *do que*."
+            },
+            {
+              "type": "fix",
+              "text": "É preciso de comprar pão.",
+              "answers": [
+                "É preciso comprar pão.",
+                "Preciso de comprar pão.",
+                "Preciso comprar pão.",
+                "Eu preciso de comprar pão.",
+                "Eu preciso comprar pão."
+              ],
+              "why": "*É preciso* (hay que) va sin *de*. *Precisar* (necesitar) sí lo lleva: *preciso de comprar*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Empezar a hacer deporte",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "Beatriz, una amiga portuguesa, quiere empezar a hacer deporte y te pide consejo. Contéstale.",
+          "points": [
+            "Di qué deportes has probado.",
+            "Compara dos de ellos.",
+            "Dale al menos dos consejos.",
+            "Propón una actividad para hacerla con ella."
+          ],
+          "model": "Olá, Beatriz! Que boa ideia! Já experimentei a natação e o ioga, mas ainda não experimentei a dança. A natação é mais cansativa do que o ioga, mas também é mais divertida. Não compres roupa cara e não comeces com muita força. Devias descansar um dia por semana. Se quiseres, vamos à piscina na quinta-feira. Eu nado muito devagar: até as folhas chegam primeiro! Um beijinho, Alex",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He usado *já* y *ainda não* con el pasado simple (*já experimentei*)?",
+            "¿He comparado con *mais … do que* o *tão … como*?",
+            "¿He dado los consejos con *devias* o con una orden (*não compres*)?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
+    }
+  ]
+}

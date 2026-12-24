@@ -1,0 +1,181 @@
+{
+  "videos": [
+    {
+      "id": "pt-v01",
+      "youtube": "q6UmzdMzSdA",
+      "level": "A1",
+      "kind": "Lección básica",
+      "title": "Hello & Good Day! | Greetings | Learn European Portuguese",
+      "channel": "Practice Portuguese",
+      "channelUrl": "https://www.youtube.com/@PracticePortuguese",
+      "about": "Rui y Joel explican cómo se saluda en Portugal según la hora del día. El título y la descripción están en inglés; hay subtítulos en portugués.",
+      "before": [
+        "¿Qué saludos sabes decir ya en portugués? Escribe tres.",
+        "En español, ¿a qué hora pasas de «buenos días» a «buenas tardes»? Fíjate en si en Portugal es igual."
+      ],
+      "during": [
+        "Apunta los saludos y la parte del día en la que se usa cada uno.",
+        "Para el vídeo después de cada saludo y repítelo en voz alta."
+      ],
+      "after": [
+        "Escribe cómo saludas a alguien a las nueve, a las tres y a las diez de la noche.",
+        "Compara con el español: ¿has dicho *bom dia* y *boa tarde* en singular?"
+      ]
+    },
+    {
+      "id": "pt-v02",
+      "youtube": "iKsnLI0JaNw",
+      "level": "A1",
+      "kind": "Canción explicada",
+      "title": "Your First Conversation in Portuguese in One Catchy Song (Beginner-Friendly)",
+      "channel": "Talk the Streets",
+      "channelUrl": "https://www.youtube.com/@TalktheStreets",
+      "about": "Una canción con frases para empezar a hablar, pedir en una cafetería y decir los días de la semana, explicada línea por línea. La canción se hizo con inteligencia artificial y la explicación es en inglés.",
+      "before": [
+        "Di los días de la semana en portugués. ¿Cuáles no se parecen a los españoles?",
+        "Piensa en dos frases para una cafetería y escríbelas en portugués."
+      ],
+      "during": [
+        "Anota los días de la semana que reconozcas.",
+        "Elige una frase útil y repítela con el ritmo de la canción."
+      ],
+      "after": [
+        "Escribe tres frases sobre tu semana con *na segunda-feira*, *na terça-feira* y otro día.",
+        "Inventa una estrofa de cuatro líneas para pedir algo en una cafetería."
+      ]
+    },
+    {
+      "id": "pt-v03",
+      "youtube": "rY-5GpOw-TI",
+      "level": "A1",
+      "kind": "Frases útiles",
+      "title": "How to Talk to a Waiter at a Portuguese Restaurant | European Portuguese for Beginners",
+      "channel": "Practice Portuguese",
+      "channelUrl": "https://www.youtube.com/@PracticePortuguese",
+      "about": "Frases sencillas para hablar con quien te atiende en un restaurante: de quién es un plato, si quieres otra bebida o si vas a tomar postre. Al final, el canal presenta su plataforma.",
+      "before": [
+        "¿Qué te suelen preguntar en un restaurante? Piensa en tres preguntas.",
+        "Escribe en portugués dos platos y dos bebidas que te gusten."
+      ],
+      "during": [
+        "Apunta las preguntas que reconozcas y una respuesta para cada una.",
+        "Anota una frase para pedir algo más.",
+        "Para el vídeo y contesta tú antes de oír la respuesta."
+      ],
+      "after": [
+        "Escribe un diálogo de seis frases en un restaurante.",
+        "Practica en voz alta cómo pedir algo con *Queria...* y *se faz favor*."
+      ]
+    },
+    {
+      "id": "pt-v04",
+      "youtube": "x8qE0hVrfCA",
+      "level": "A1",
+      "kind": "Gramática",
+      "title": "Ser vs Estar: When to use which? [verb to be] // Quick Portuguese Lesson",
+      "channel": "Portuguese With Leo",
+      "channelUrl": "https://www.youtube.com/@PortugueseWithLeo",
+      "about": "Cuándo se usa *ser* y cuándo *estar*, con sus formas en presente. El canal no indica el nivel: si te cuesta, ponte los subtítulos en portugués y ve por partes.",
+      "before": [
+        "Escribe en portugués dos frases con *ser* y dos con *estar*.",
+        "¿Crees que se usan igual que en español? Piensa en un caso que te haga dudar."
+      ],
+      "during": [
+        "Haz dos columnas, *ser* y *estar*, y apunta un ejemplo de cada uso.",
+        "Fíjate en cómo suenan *está* y *estou* cuando se habla deprisa."
+      ],
+      "after": [
+        "Describe a una persona en tres frases: cómo es, dónde está y cómo está hoy.",
+        "Busca en tus notas un ejemplo que sea igual en español y otro que te sorprenda."
+      ]
+    },
+    {
+      "id": "pt-v05",
+      "youtube": "LQH0MkmM8BA",
+      "level": "A2",
+      "kind": "Reportaje",
+      "title": "You don't have to be fluent to ORDER YOUR BREAKFAST IN PORTUGUESE!",
+      "channel": "Portuguese With Carla",
+      "channelUrl": "https://www.youtube.com/@portuguesewithcarla",
+      "about": "Visita a una panadería y pastelería de Tavira, en el Algarve, para ver qué desayuna la gente y qué panes y dulces hay. El canal no indica el nivel: hablan personas del lugar, así que busca la idea general.",
+      "before": [
+        "¿Qué desayunas cuando sales fuera de casa? Dilo en portugués.",
+        "Haz una lista en portugués de seis cosas que se venden en una panadería."
+      ],
+      "during": [
+        "Anota los panes, los dulces y las bebidas que reconozcas.",
+        "Apunta lo que desayuna una de las personas que aparecen."
+      ],
+      "after": [
+        "Cuenta en cuatro frases qué desayunaste ayer y dónde.",
+        "Escribe cómo pedirías tu desayuno en esa pastelería."
+      ]
+    },
+    {
+      "id": "pt-v06",
+      "youtube": "vAHIEGEvaQQ",
+      "level": "A2",
+      "kind": "Gramática",
+      "title": "Imperfect Past VS Perfect Past in European Portuguese - When to use one or the other?",
+      "channel": "Portuguese With Carla",
+      "channelUrl": "https://www.youtube.com/@portuguesewithcarla",
+      "about": "Cuándo se usa el *pretérito perfeito simples* y cuándo el *imperfeito*. El título y la descripción están en inglés.",
+      "before": [
+        "Escribe en portugués algo que hiciste ayer y algo que hacías en tu infancia.",
+        "Piensa en la diferencia entre «comí» y «comía» en español. Te va a servir."
+      ],
+      "during": [
+        "Haz dos columnas y apunta un ejemplo de cada pasado.",
+        "Anota una palabra que ayude a elegir, como *ontem* o *sempre*."
+      ],
+      "after": [
+        "Cuenta en cinco frases un viaje: cómo era el lugar y qué pasó.",
+        "Cambia una de tus frases de un pasado al otro y explica en qué cambia el sentido."
+      ]
+    },
+    {
+      "id": "pt-v07",
+      "youtube": "QoIme1iVwlA",
+      "level": "A2",
+      "kind": "Vocabulario en contexto",
+      "title": "Ida ao cabeleireiro em Portugal // Aprende português",
+      "channel": "Portuguese With Leo",
+      "channelUrl": "https://www.youtube.com/@PortugueseWithLeo",
+      "about": "Una visita a la peluquería para aprender a hablar del pelo: lavarlo, tipos de corte, flequillo y tinte. El canal no indica el nivel; hay subtítulos en portugués.",
+      "before": [
+        "¿Cómo es tu pelo? Descríbelo en portugués con lo que ya sepas.",
+        "Piensa en tres cosas que se dicen en una peluquería."
+      ],
+      "during": [
+        "Apunta cinco palabras relacionadas con el pelo.",
+        "Anota un tipo de pelo y un tipo de corte."
+      ],
+      "after": [
+        "Escribe un diálogo de seis frases en una peluquería, con un final inesperado.",
+        "Compara en tres frases tu pelo de ahora con el que tenías hace diez años."
+      ]
+    },
+    {
+      "id": "pt-v08",
+      "youtube": "IXmumFzRtR0",
+      "level": "A2",
+      "kind": "Paseo y charla",
+      "title": "Our Hobbies | Practice Portuguese",
+      "channel": "Practice Portuguese",
+      "channelUrl": "https://www.youtube.com/@PracticePortuguese",
+      "about": "Rui y Joel caminan hacia la estación de tren y hablan de sus aficiones. El canal no indica el nivel y los subtítulos son en inglés: ve por partes y escucha primero sin leer.",
+      "before": [
+        "¿Qué haces en tu tiempo libre? Escribe tres frases con *gosto de*.",
+        "Piensa en una afición que tenías antes y que has dejado."
+      ],
+      "during": [
+        "Apunta las aficiones que reconozcas y quién habla de cada una.",
+        "Anota una expresión que sirva para decir que algo te gusta."
+      ],
+      "after": [
+        "Cuenta en cinco frases una afición tuya: desde cuándo la tienes y por qué te gusta.",
+        "Escribe un mensaje a alguien para proponer un plan relacionado con esa afición."
+      ]
+    }
+  ]
+}

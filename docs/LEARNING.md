@@ -97,6 +97,7 @@ Schools order a course in units: a situation, the language it needs, practice an
   - English: *Core Inventory for General English* (British Council and EAQUALS, 2015) and the A2 Key vocabulary list
     (Cambridge English, 2025).
   - Italian: guides of the CILS A1 and A2 exams (Università per Stranieri di Siena).
+  - Portuguese: *Referencial Camões PLE* (Camões Institute) and the programmes of the semester course of NOVA FCSH, Lisbon.
   - Romanian: *Descrierea minimală a limbii române* (Babeș-Bolyai University, Cluj).
 - **Limit:** none of these institutions has reviewed or endorsed the plans. The order of the grammar of German up to B1
   is our own. Where a plan differs from its source, the screen says so.

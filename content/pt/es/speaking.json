@@ -1,0 +1,160 @@
+{
+  "tasks": [
+    {
+      "id": "pt-s01",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Mi día favorito",
+      "can": "Puedo hablar de mi día favorito de la semana.",
+      "task": "En clase de portugués, cada persona habla del día de la semana que más le gusta. Cuenta durante un minuto cómo es el tuyo.",
+      "points": [
+        "Di qué día es.",
+        "Cuenta qué haces ese día y a qué hora.",
+        "Di algo que no haces ese día."
+      ],
+      "useful": [
+        {"text": "O meu dia favorito é …", "translation": "Mi día favorito es …"},
+        {"text": "Levanto-me às …", "translation": "Me levanto a las …"},
+        {"text": "À tarde vou …", "translation": "Por la tarde voy …"},
+        {"text": "Nesse dia não …", "translation": "Ese día no …"}
+      ],
+      "model": "O meu dia favorito é a quinta-feira. Levanto-me às sete e trabalho até às três. À tarde vou ao mercado com a minha prima: compramos sempre flores e nunca compramos pão! À noite faço panquecas para o jantar. Nesse dia não lavo a loiça e não vejo as notícias. Também gosto do sábado, mas toda a gente gosta do sábado. A pobre quinta precisa de amigos!",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿He dicho al menos una hora?",
+        "¿He hablado despacio y con frases cortas?",
+        "¿Va el pronombre detrás del verbo (*levanto-me*) y delante si hay *não* (*não me levanto*)?"
+      ]
+    },
+    {
+      "id": "pt-s02",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Lo que llevo en la mochila",
+      "can": "Puedo decir qué llevo cuando salgo de casa.",
+      "task": "En un juego, cada persona abre su mochila, su bolso o sus bolsillos y enseña lo que hay dentro. Habla de tus cosas durante un minuto; puedes inventarlas.",
+      "points": [
+        "Di cómo es tu mochila, tu bolso o tu chaqueta.",
+        "Nombra al menos tres cosas que llevas.",
+        "Explica para qué es una de ellas y di qué no llevas nunca."
+      ],
+      "useful": [
+        {"text": "Tenho uma mochila …", "translation": "Tengo una mochila …"},
+        {"text": "Lá dentro há …", "translation": "Dentro hay …"},
+        {"text": "É para … / São para …", "translation": "Es para … / Son para …"},
+        {"text": "Nunca tenho …", "translation": "Nunca tengo …"}
+      ],
+      "model": "Tenho uma mochila verde, muito velha. Lá dentro há dois livros, uma maçã, as minhas chaves e quatro canetas. Só uma caneta funciona, mas nunca sei qual é! Também há muitas bolachas. São para mim, claro, mas as pombas da praça têm outra opinião. Nunca tenho água na mochila. Por isso, conheço todos os cafés do bairro.",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿He nombrado al menos tres cosas?",
+        "¿He explicado para qué es una de ellas?",
+        "¿He usado *há* con una cosa y también con varias (*há uma maçã*, *há dois livros*)?"
+      ]
+    },
+    {
+      "id": "pt-s03",
+      "level": "A1",
+      "topic": "city",
+      "title": "Desde mi ventana",
+      "can": "Puedo contar qué está pasando en la calle.",
+      "task": "Hablas por teléfono con una amiga portuguesa y ella quiere saber qué ves por la ventana. Cuéntaselo durante un minuto; puedes mirar de verdad o inventarlo.",
+      "points": [
+        "Di en qué ventana estás y qué tiempo hace.",
+        "Cuenta qué hay fuera.",
+        "Di qué está haciendo la gente ahora mismo."
+      ],
+      "useful": [
+        {"text": "Estou à janela …", "translation": "Estoy en la ventana …"},
+        {"text": "Está sol. / Está a chover.", "translation": "Hace sol. / Está lloviendo."},
+        {"text": "Em frente há …", "translation": "Enfrente hay …"},
+        {"text": "Uma senhora está a …", "translation": "Una señora está …"}
+      ],
+      "model": "Estou à janela da cozinha. Está sol, mas há muito vento. Em frente há uma escola e uma paragem de autocarro. Uma rapariga está a comer uma laranja e um senhor está a correr atrás do chapéu. O senhor está cansado, mas o chapéu não! Num banco, duas senhoras estão a ver tudo, como eu. Agora estão a olhar para mim. Boa tarde, minhas senhoras!",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿Se puede imaginar la calle con lo que he contado?",
+        "¿He hablado de lo que hacen al menos dos personas?",
+        "¿He usado *estar a* + infinitivo para lo que pasa ahora (*está a comer*)?"
+      ]
+    },
+    {
+      "id": "pt-s04",
+      "level": "A2",
+      "topic": "family",
+      "title": "Los veranos de antes",
+      "can": "Puedo contar cómo eran mis veranos en la infancia.",
+      "task": "En una comida, cada persona recuerda los veranos de su infancia. Cuenta durante un minuto cómo eran los tuyos; si no te acuerdas, invéntalos.",
+      "points": [
+        "Di adónde ibas y con quién.",
+        "Cuenta qué hacíais normalmente.",
+        "Cuenta algo que pasó un verano."
+      ],
+      "useful": [
+        {"text": "Quando era criança, …", "translation": "Cuando era pequeño / pequeña, …"},
+        {"text": "Passava os verões em …", "translation": "Pasaba los veranos en …"},
+        {"text": "De manhã íamos …", "translation": "Por la mañana íbamos …"},
+        {"text": "Um verão, …", "translation": "Un verano, …"}
+      ],
+      "model": "Quando era criança, passava os verões em casa dos meus tios, numa aldeia perto de Bragança. Éramos sete primos e dormíamos todos no mesmo quarto. De manhã íamos ao rio e à tarde apanhávamos amoras. Um verão, fizemos um bolo para a festa da aldeia, mas pusemos sal em vez de açúcar. Ninguém disse nada. A minha tia comeu duas fatias e bebeu quatro copos de água! No ano seguinte, ela escondeu o sal.",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿Se entiende dónde y con quién pasaba los veranos?",
+        "¿He contado algo que pasó una sola vez?",
+        "¿He usado el *imperfeito* para las costumbres (*íamos*, *dormíamos*) y el *perfeito* para lo que pasó una vez (*fizemos*, *disse*)?"
+      ]
+    },
+    {
+      "id": "pt-s05",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Gastar menos",
+      "can": "Puedo dar consejos para ahorrar.",
+      "task": "Un amigo portugués dice que nunca llega a fin de mes. Cuéntale durante un minuto qué trucos te funcionan a ti y dale consejos.",
+      "points": [
+        "Cuenta en qué gastabas demasiado antes.",
+        "Dale al menos dos consejos.",
+        "Di qué puede hacer si los trucos no funcionan."
+      ],
+      "useful": [
+        {"text": "Antes, eu gastava muito em …", "translation": "Antes gastaba mucho en …"},
+        {"text": "Se fores …, …", "translation": "Si vas …, …"},
+        {"text": "Não compres …", "translation": "No compres …"},
+        {"text": "É melhor …", "translation": "Es mejor …"}
+      ],
+      "model": "Antes, eu gastava muito dinheiro em coisas pequenas. Uma vez comprei quatro relógios num mês, e cheguei tarde na mesma! Agora faço sempre uma lista. Se fores ao supermercado com fome, vais comprar tudo: é melhor comer primeiro. Também não compres nada à noite, no telemóvel. Espera até ao dia seguinte. Eu queria uma máquina de fazer pão, pensei nela durante uma semana e já não a quero. Se isto não funcionar, devias dar-me o teu cartão. Comigo está seguro!",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿He dado al menos dos consejos claros?",
+        "¿He contado algo de mi propia experiencia?",
+        "¿He usado bien la orden negativa (*não compres*) y la forma del futuro después de *se* (*se fores*)?"
+      ]
+    },
+    {
+      "id": "pt-s06",
+      "level": "A2",
+      "topic": "home",
+      "title": "Dentro de diez años",
+      "can": "Puedo contar cómo imagino mi vida en el futuro.",
+      "task": "Un pódcast portugués pregunta a la gente cómo será su vida dentro de diez años. Contesta durante un minuto; puedes soñar todo lo que quieras.",
+      "points": [
+        "Di dónde vas a vivir y cómo va a ser tu casa.",
+        "Cuenta qué va a cambiar y qué no.",
+        "Di qué has hecho ya para conseguirlo y qué no has hecho todavía."
+      ],
+      "useful": [
+        {"text": "Daqui a dez anos, vou …", "translation": "Dentro de diez años, voy a …"},
+        {"text": "Se tiver …, vou …", "translation": "Si tengo …, voy a …"},
+        {"text": "Já …, mas ainda não …", "translation": "Ya …, pero todavía no …"},
+        {"text": "Há coisas que não vão mudar: …", "translation": "Hay cosas que no van a cambiar: …"}
+      ],
+      "model": "Daqui a dez anos, vou morar numa casa pequena, perto do mar. Se tiver um jardim, vou plantar tomates e uma figueira. Já comprei as sementes, mas ainda não encontrei a casa! Vou trabalhar menos do que agora e andar mais de bicicleta. Mas há coisas que não vão mudar: vou perder as chaves todas as semanas. Quando os meus amigos vierem, vamos jantar na varanda. E se um robô quiser lavar a loiça, não lhe vou dizer que não.",
+      "checklist": [
+        "¿He hablado de los tres puntos?",
+        "¿He dicho algo que va a cambiar y algo que no?",
+        "¿He contado qué he hecho ya y qué me falta?",
+        "¿He usado *vou* + infinitivo sin «a» (*vou morar*) y la forma del futuro después de *se* y *quando* (*se tiver*, *quando vierem*)?"
+      ]
+    }
+  ]
+}

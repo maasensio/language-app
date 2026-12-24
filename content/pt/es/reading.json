@@ -1,0 +1,534 @@
+{
+  "texts": [
+    {
+      "id": "pt-r01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Muito prazer, doutor!",
+      "can": "Puedo entender quién es quién en una fiesta.",
+      "text": [
+        "Hoje é a festa dos vizinhos num largo de Setúbal. Os crachás são uma ideia da dona Amélia, mas ela é muito distraída.",
+        "«Chamo-me Fátima», diz um homem alto, com bigode. Não é verdade: ele é o Ivo, o padeiro. E a Fátima? Hoje ela é o Ivo, com um bigode de papel! E uma menina, a Matilde, é o «doutor Pinto, dentista».",
+        "Às oito, chega um senhor muito sério. «Sou o doutor Pinto.» «Impossível!», diz o Ivo. «O doutor Pinto é aquela menina.» O dentista olha para a Matilde e ri. «Perfeito! Então hoje eu sou a Matilde, e amanhã o dentista é ela.»"
+      ],
+      "glossary": [
+        {"word": "o vizinho, a vizinha", "translation": "el vecino, la vecina"},
+        {"word": "o largo", "translation": "la plaza"},
+        {"word": "o crachá", "translation": "la tarjeta con el nombre, la chapa"},
+        {"word": "hoje", "translation": "hoy"},
+        {"word": "dizer (diz)", "translation": "decir (dice)"},
+        {"word": "o padeiro", "translation": "el panadero"},
+        {"word": "chegar (chega)", "translation": "llegar (llega)"},
+        {"word": "aquela menina", "translation": "aquella niña"},
+        {"word": "olhar para (olha)", "translation": "mirar (mira)"},
+        {"word": "rir (ri)", "translation": "reír (ríe)"},
+        {"word": "então", "translation": "entonces"},
+        {"word": "amanhã", "translation": "mañana"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿De quién es la idea de las tarjetas?", "options": ["De doña Amélia", "De Fátima", "De Matilde"], "correct": 0, "why": "*Os crachás são uma ideia da dona Amélia.*"},
+        {"type": "choice", "question": "¿Quién es de verdad el hombre alto con bigote?", "options": ["El doctor Pinto", "Un vecino nuevo", "El panadero"], "correct": 2, "why": "Dice que se llama *Fátima*, pero *ele é o Ivo, o padeiro*."},
+        {"type": "choice", "question": "¿Cómo es el bigote de Fátima?", "options": ["De verdad", "De papel", "De chocolate"], "correct": 1, "why": "Fátima hace de Ivo *com um bigode de papel*."},
+        {"type": "choice", "question": "¿Verdadero o falso? El señor serio es el dentista de verdad.", "options": ["Verdadero", "Falso"], "correct": 0, "why": "Dice *Sou o doutor Pinto*, y el texto lo llama después *o dentista*."},
+        {"type": "choice", "question": "¿Cómo reacciona el doctor Pinto?", "options": ["Se enfada y se va", "Pide otra tarjeta", "Entra en el juego"], "correct": 2, "why": "Se ríe y dice: *hoje eu sou a Matilde*."}
+      ]
+    },
+    {
+      "id": "pt-r02",
+      "level": "A1",
+      "topic": "family",
+      "title": "O dia dos cinco bolos",
+      "can": "Puedo entender una historia sobre una familia y sus cumpleaños.",
+      "text": [
+        "Na família Tavares, da Covilhã, o dia doze de março é muito complicado. A mãe faz anos. O pai faz anos. Os filhos, a Leonor e o Duarte, também fazem anos. Até o gato faz anos!",
+        "A mesa é pequena e tem cinco bolos. O bolo do pai tem cinquenta velas e o bolo da Leonor tem oito. O bolo do gato é de sardinha.",
+        "«Que sorte!», diz a Nádia, uma amiga da Leonor. «Sorte?», responde ela. «Temos uma festa num dia e depois um ano sem festas!» A Nádia tem uma ideia: «O meu aniversário é em agosto. A minha casa é grande. O meu dia também é vosso!»"
+      ],
+      "glossary": [
+        {"word": "fazer anos (faz, fazem)", "translation": "cumplir años (cumple, cumplen)"},
+        {"word": "até", "translation": "hasta, incluso"},
+        {"word": "o bolo", "translation": "la tarta, el pastel"},
+        {"word": "Que sorte!", "translation": "¡Qué suerte!"},
+        {"word": "depois", "translation": "después"},
+        {"word": "o aniversário", "translation": "el cumpleaños"},
+        {"word": "vosso", "translation": "vuestro"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué pasa el doce de marzo?", "options": ["Llega un gato nuevo a casa", "Toda la familia cumple años", "Es el cumpleaños de Nádia"], "correct": 1, "why": "La madre, el padre, los dos hijos y hasta el gato *fazem anos* ese día."},
+        {"type": "choice", "question": "¿Cuántos años cumple Leonor?", "options": ["Ocho", "Cinco", "Doce"], "correct": 0, "why": "*O bolo da Leonor tem oito* velas."},
+        {"type": "choice", "question": "¿De qué es la tarta del gato?", "options": ["De leche", "De chocolate", "De sardina"], "correct": 2, "why": "*O bolo do gato é de sardinha.*"},
+        {"type": "choice", "question": "¿Qué problema ve Leonor?", "options": ["Que pasan un año sin fiestas", "Que la mesa es pequeña", "Que no tiene tarta"], "correct": 0, "why": "Se queja así: *Temos uma festa num dia e depois um ano sem festas!*"},
+        {"type": "choice", "question": "¿Qué ofrece Nádia?", "options": ["Una tarta para el gato", "Una casa en la Covilhã", "Compartir su cumpleaños"], "correct": 2, "why": "Dice que su cumpleaños, en agosto, *também é vosso*."}
+      ]
+    },
+    {
+      "id": "pt-r03",
+      "level": "A1",
+      "topic": "food",
+      "title": "Um bolo sem nome",
+      "can": "Puedo entender un texto breve sobre una pastelería especial.",
+      "text": [
+        "Na pastelaria da dona Idalina, na Horta, há só uma mesa, quatro cadeiras e um bolo diferente por dia. O bolo de hoje é redondo e muito alto, com limões e amêndoas. Na montra há um preço, mas não há um nome.",
+        "«Como se chama este bolo?», pergunta um cliente. «Boa pergunta!», diz a dona Idalina. «Tenho muitas ideias para bolos, mas poucas ideias para nomes.» Na mesa há um caderno para os clientes, com muitos nomes: «Chuva Doce», «Adeus, Dieta»…",
+        "O cliente come duas fatias e escreve: «O Melhor Bolo do Mundo». A dona Idalina ri. «Muito obrigada! Mas no caderno já há vinte bolos com esse nome.»"
+      ],
+      "glossary": [
+        {"word": "só", "translation": "solo, solamente"},
+        {"word": "a amêndoa", "translation": "la almendra"},
+        {"word": "a montra", "translation": "el escaparate"},
+        {"word": "perguntar (pergunta)", "translation": "preguntar (pregunta)"},
+        {"word": "o caderno", "translation": "el cuaderno"},
+        {"word": "a chuva", "translation": "la lluvia"},
+        {"word": "a fatia", "translation": "el trozo, la porción"},
+        {"word": "escrever (escreve)", "translation": "escribir (escribe)"},
+        {"word": "o melhor … do mundo", "translation": "el mejor … del mundo"},
+        {"word": "a cadeira", "translation": "la silla"},
+        {"word": "a Horta", "translation": "ciudad de la isla de Faial, en las Azores"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hay en la pastelería?", "options": ["Una mesa y cuatro sillas", "Cuatro mesas", "Muchas mesas pequeñas"], "correct": 0, "why": "*Há só uma mesa, quatro cadeiras…*"},
+        {"type": "choice", "question": "¿Qué falta en el escaparate?", "options": ["El precio de la tarta", "La tarta de hoy", "El nombre de la tarta"], "correct": 2, "why": "*Na montra há um preço, mas não há um nome.*"},
+        {"type": "choice", "question": "¿Por qué las tartas no tienen nombre?", "options": ["Porque son un secreto de familia", "Porque a doña Idalina se le ocurren pocos", "Porque todas son iguales"], "correct": 1, "why": "Ella dice que tiene *poucas ideias para nomes*."},
+        {"type": "choice", "question": "¿Para qué es el cuaderno?", "options": ["Para las recetas", "Para las cuentas", "Para los nombres que inventa la clientela"], "correct": 2, "why": "Es *um caderno para os clientes, com muitos nomes*."},
+        {"type": "choice", "question": "¿Qué le pasa al nombre que escribe el cliente?", "options": ["No es nada original", "Es demasiado largo", "A doña Idalina no le gusta"], "correct": 0, "why": "En el cuaderno *já há vinte bolos com esse nome*."}
+      ]
+    },
+    {
+      "id": "pt-r04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Bilhetes no frigorífico",
+      "can": "Puedo entender los horarios y las notas de personas que comparten piso.",
+      "text": [
+        "A Noor e o Davi vivem no mesmo apartamento, em Coimbra, mas nunca se veem. A Noor trabalha numa biblioteca: sai às oito e volta às sete da tarde. O Davi trabalha num hospital, à noite: sai às seis da tarde e volta às nove da manhã. Ao fim de semana, ela visita os pais. Só falam por bilhetes no frigorífico.",
+        "Segunda-feira: «Noor, tu comes o meu queijo? Davi». Terça-feira: «Eu não como queijo. E tu, cantas no duche às onze da noite? Noor». Quarta-feira: «Não! A essa hora trabalho. Temos um fantasma? Davi».",
+        "Na sexta-feira há um bilhete novo, com outra letra: «Não sou um fantasma. Sou o Vasco, do quarto pequeno. Vivo aqui desde janeiro. Muito prazer! O queijo é ótimo.»"
+      ],
+      "glossary": [
+        {"word": "nunca se veem", "translation": "nunca se ven"},
+        {"word": "voltar", "translation": "volver"},
+        {"word": "o fim de semana", "translation": "el fin de semana"},
+        {"word": "só", "translation": "solo, solamente"},
+        {"word": "o bilhete", "translation": "la nota; el billete"},
+        {"word": "o frigorífico", "translation": "la nevera"},
+        {"word": "o queijo", "translation": "el queso"},
+        {"word": "o duche", "translation": "la ducha"},
+        {"word": "a essa hora", "translation": "a esa hora"},
+        {"word": "o quarto", "translation": "la habitación"},
+        {"word": "desde janeiro", "translation": "desde enero"},
+        {"word": "os pais", "translation": "los padres (el padre y la madre)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A qué hora vuelve Davi a casa?", "options": ["A las seis", "A las nueve de la mañana", "A las siete de la tarde"], "correct": 1, "why": "Trabaja de noche y *volta às nove da manhã*. A las seis de la tarde sale."},
+        {"type": "choice", "question": "¿Dónde trabaja Noor?", "options": ["En una biblioteca", "En un hospital", "En una tienda de quesos"], "correct": 0, "why": "*A Noor trabalha numa biblioteca.* En el hospital trabaja Davi."},
+        {"type": "choice", "question": "¿De qué se queja Noor en su primera nota?", "options": ["De que falta queso", "De que la nevera hace ruido", "De que alguien canta en la ducha"], "correct": 2, "why": "Pregunta: *cantas no duche às onze da noite?* El queso es de Davi."},
+        {"type": "choice", "question": "¿Verdadero o falso? Davi está en casa a las once de la noche.", "options": ["Verdadero", "Falso"], "correct": 1, "why": "Contesta: *A essa hora trabalho.*"},
+        {"type": "choice", "question": "¿Quién come el queso?", "options": ["Vasco, que también vive en el piso", "Noor, cuando vuelve de la biblioteca", "Un vecino de otro piso"], "correct": 0, "why": "Vasco vive en el *quarto pequeno* desde enero y escribe: *O queijo é ótimo.*"}
+      ]
+    },
+    {
+      "id": "pt-r05",
+      "level": "A1",
+      "topic": "culture",
+      "title": "A última pergunta",
+      "can": "Puedo entender las preguntas y respuestas de una conversación sencilla.",
+      "text": [
+        "A Helena vai de comboio para Viana do Castelo. Abre um livro, mas não lê: um menino olha para ela.",
+        "«Como é que a senhora se chama?» «Helena.» «Eu sou o Tomé. Gosta de sopa?» «Não gosto.» «Eu também não! E de gelado?» «Gosto muito.» «Eu também! Porque é que tem um chapéu verde?» «Porque tenho sempre frio.»",
+        "«Tomé, são muitas perguntas!», diz o pai dele. Mas a Helena ri. «E o que é que a senhora faz?», pergunta o menino. «Escrevo histórias para crianças.»",
+        "O Tomé não fala durante dois minutos. Depois faz a última pergunta: «E em que página é que eu entro?»",
+        "A Helena fecha o livro, abre um caderno e escreve: «Página um. Um menino viaja de comboio.»"
+      ],
+      "glossary": [
+        {"word": "o comboio", "translation": "el tren"},
+        {"word": "olhar para", "translation": "mirar a"},
+        {"word": "o gelado", "translation": "el helado"},
+        {"word": "o chapéu", "translation": "el sombrero"},
+        {"word": "rir (ri)", "translation": "reír (ríe)"},
+        {"word": "a história", "translation": "la historia, el cuento"},
+        {"word": "a criança", "translation": "el niño, la niña"},
+        {"word": "fechar", "translation": "cerrar"},
+        {"word": "o caderno", "translation": "el cuaderno"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿En qué coinciden Helena y Tomé?", "options": ["Siempre tienen frío", "No les gusta la sopa", "Prefieren la sopa al helado"], "correct": 1, "why": "Helena contesta *Não gosto*, y Tomé dice: *Eu também não!*"},
+        {"type": "choice", "question": "¿Por qué lleva Helena un sombrero?", "options": ["Porque tiene frío", "Porque le gusta el verde", "Porque es un regalo"], "correct": 0, "why": "Lo explica así: *Porque tenho sempre frio.*"},
+        {"type": "choice", "question": "¿A qué se dedica Helena?", "options": ["Da clase a niños", "Trabaja en el tren", "Escribe cuentos"], "correct": 2, "why": "*Escrevo histórias para crianças.*"},
+        {"type": "choice", "question": "¿Verdadero o falso? A Helena le molestan las preguntas.", "options": ["Verdadero", "Falso"], "correct": 1, "why": "El padre se preocupa, *mas a Helena ri*. Y al final empieza un cuento."},
+        {"type": "choice", "question": "¿Qué quiere saber Tomé con la última pregunta?", "options": ["Dónde sale él en el cuento", "Cuántas páginas tiene el libro", "Cuándo termina el viaje"], "correct": 0, "why": "*Em que página é que eu entro?* Ya se imagina dentro de una historia de Helena."}
+      ]
+    },
+    {
+      "id": "pt-r06",
+      "level": "A1",
+      "topic": "home",
+      "title": "O cesto da dona Otília",
+      "can": "Puedo entender dónde vive alguien y cómo es su calle.",
+      "text": [
+        "Na nossa rua não há carros: há cento e vinte degraus. A dona Otília mora no quarto andar, num prédio sem elevador, e não gosta de escadas. Por isso, tem um cesto e uma corda.",
+        "Todos os dias, às dez, o cesto desce pela janela com dinheiro e uma lista. O senhor Rachid, da mercearia em frente, lê a lista e mete as compras no cesto: pão, leite, laranjas.",
+        "Hoje, a lista diz: «Arroz e uma sardinha grande.» O cesto sobe, mas está muito pesado. A dona Otília olha para dentro. O arroz está no cesto. A sardinha não está. Em cima do arroz há um gato, e parece muito contente!"
+      ],
+      "glossary": [
+        {"word": "o degrau", "translation": "el escalón"},
+        {"word": "o prédio", "translation": "el edificio"},
+        {"word": "o elevador", "translation": "el ascensor"},
+        {"word": "o cesto", "translation": "la cesta"},
+        {"word": "a corda", "translation": "la cuerda"},
+        {"word": "descer / subir", "translation": "bajar / subir"},
+        {"word": "a mercearia", "translation": "la tienda de comestibles"},
+        {"word": "pesado", "translation": "pesado, que pesa mucho"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no hay coches en la calle?", "options": ["Porque es una calle con escalones", "Porque hay un mercado", "Porque está en obras"], "correct": 0, "why": "*Não há carros: há cento e vinte degraus.*"},
+        {"type": "choice", "question": "¿Cómo es el edificio de Otília?", "options": ["Tiene ciento veinte pisos", "Tiene una tienda dentro", "No tiene ascensor"], "correct": 2, "why": "Vive *num prédio sem elevador*, y en el cuarto piso."},
+        {"type": "choice", "question": "¿Qué hay en la cesta cuando baja?", "options": ["Pan y leche", "Dinero y una lista", "Naranjas para Rachid"], "correct": 1, "why": "*O cesto desce pela janela com dinheiro e uma lista.* La compra va después, cuando sube."},
+        {"type": "choice", "question": "¿Dónde está la tienda de Rachid?", "options": ["En la planta baja del edificio", "Al final de la calle", "Enfrente"], "correct": 2, "why": "El texto habla de *o senhor Rachid, da mercearia em frente*."},
+        {"type": "choice", "question": "¿Qué sorpresa hay hoy en la cesta?", "options": ["Dos sardinas", "Un gato en lugar de la sardina", "El arroz de otra persona"], "correct": 1, "why": "*A sardinha não está*, pero hay un gato *muito contente*. ¿Dónde estará la sardina?"}
+      ]
+    },
+    {
+      "id": "pt-r07",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Dona Olga e a onda",
+      "can": "Puedo entender una historia corta sobre una clase de deporte.",
+      "text": [
+        "São dez horas e há nove pessoas na praia de Espinho. Têm todas mais de setenta anos e querem aprender a fazer surf.",
+        "O professor, o Duarte, tem vinte e quatro. «Primeiro, têm de ficar deitados na prancha», explica. «Depois levantam-se, muito depressa!» Na areia é fácil. Na água, ninguém consegue.",
+        "«Podemos fazer surf sentados?», pergunta o senhor Anselmo.",
+        "Então, a dona Olga, de oitenta e um anos, apanha uma onda, fica em pé e chega assim à areia. «Como é que consegue?», pergunta o Duarte.",
+        "«É fácil», responde ela. «Vou de autocarro todos os dias e nunca há lugar para mim!»"
+      ],
+      "glossary": [
+        {"word": "a praia", "translation": "la playa"},
+        {"word": "deitado", "translation": "tumbado"},
+        {"word": "a prancha", "translation": "la tabla"},
+        {"word": "ficar em pé", "translation": "quedarse de pie"},
+        {"word": "depressa", "translation": "deprisa"},
+        {"word": "a areia", "translation": "la arena"},
+        {"word": "sentado", "translation": "sentado"},
+        {"word": "apanhar uma onda", "translation": "coger una ola"},
+        {"word": "o lugar", "translation": "el sitio, el asiento"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué quieren hacer las nueve personas?", "options": ["Dar un paseo por la playa", "Aprender a hacer surf", "Nadar hasta otra playa"], "correct": 1, "why": "*Querem aprender a fazer surf.*"},
+        {"type": "choice", "question": "¿Qué tienen que hacer primero?", "options": ["Tumbarse en la tabla", "Entrar en el agua", "Sentarse en la arena"], "correct": 0, "why": "Duarte explica: *Primeiro, têm de ficar deitados na prancha.*"},
+        {"type": "choice", "question": "¿Verdadero o falso? Al principio, en el agua nadie se pone de pie.", "options": ["Verdadero", "Falso"], "correct": 0, "why": "*Na água, ninguém consegue.* En la arena sí es fácil."},
+        {"type": "choice", "question": "¿Qué pregunta Anselmo?", "options": ["Si puede descansar", "Si puede cambiar de tabla", "Si pueden hacer surf sin levantarse"], "correct": 2, "why": "Quiere hacerlo desde un asiento: *Podemos fazer surf sentados?*"},
+        {"type": "choice", "question": "¿Por qué lo hace tan bien Olga?", "options": ["Porque hace surf desde joven", "Porque va a la playa todos los días", "Porque siempre va de pie en el autobús"], "correct": 2, "why": "En el autobús *nunca há lugar para mim*, así que practica el equilibrio cada día."}
+      ]
+    },
+    {
+      "id": "pt-r08",
+      "level": "A1",
+      "topic": "travel",
+      "title": "O anel perdido",
+      "can": "Puedo entender qué está haciendo cada persona en una escena.",
+      "text": [
+        "Está sol e não há vento, mas hoje ninguém está a nadar na praia da Costa Nova. Está toda a gente a olhar para a areia.",
+        "«O que é que estão a fazer?», pergunto a um senhor. «Estamos a procurar um anel», responde ele. «É muito importante!»",
+        "Eu também começo a procurar. Duas raparigas estão a fazer buracos. Um surfista está a procurar debaixo das toalhas. Encontramos três chaves, uns óculos e um sapato velho, mas não encontramos o anel.",
+        "«De quem é o anel?», pergunto. «É meu», diz uma menina de cinco anos. «É azul e de plástico.»",
+        "O avô da menina não está a ajudar. Está a dormir na toalha, com um anel azul no dedo."
+      ],
+      "glossary": [
+        {"word": "toda a gente", "translation": "todo el mundo"},
+        {"word": "procurar", "translation": "buscar"},
+        {"word": "o anel", "translation": "el anillo"},
+        {"word": "a rapariga", "translation": "la chica"},
+        {"word": "o buraco", "translation": "el agujero"},
+        {"word": "a toalha", "translation": "la toalla"},
+        {"word": "os óculos", "translation": "las gafas"},
+        {"word": "o dedo", "translation": "el dedo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tiempo hace?", "options": ["Hace sol y no hay viento", "Hace viento", "Está nublado"], "correct": 0, "why": "*Está sol e não há vento.*"},
+        {"type": "choice", "question": "¿Qué están haciendo las dos chicas?", "options": ["Nadan", "Buscan debajo de las toallas", "Hacen agujeros"], "correct": 2, "why": "*Duas raparigas estão a fazer buracos.* Debajo de las toallas busca el surfista."},
+        {"type": "choice", "question": "¿Qué encuentran?", "options": ["Un anillo de oro", "Unas gafas y otras cosas", "Dos zapatos nuevos"], "correct": 1, "why": "Encuentran *três chaves, uns óculos e um sapato velho*."},
+        {"type": "choice", "question": "¿Cómo es el anillo de la niña?", "options": ["Muy pequeño y caro", "Antiguo, de su abuela", "Azul y de plástico"], "correct": 2, "why": "La niña lo describe así: *É azul e de plástico.*"},
+        {"type": "choice", "question": "¿Dónde está el anillo?", "options": ["En la mano del abuelo", "Dentro de un zapato", "En un agujero de la arena"], "correct": 0, "why": "El abuelo duerme *com um anel azul no dedo*, y nadie se ha dado cuenta."}
+      ]
+    },
+    {
+      "id": "pt-r09",
+      "level": "A2",
+      "topic": "travel",
+      "title": "O último barco",
+      "can": "Puedo entender la historia de un viaje con un imprevisto.",
+      "text": [
+        "No sábado passado, a Vera e o Tiago foram à ilha da Culatra, no Algarve. Nadaram, comeram peixe e fizeram um passeio muito longo. Quando chegaram ao porto, viram o último barco... longe, no meio da água.",
+        "No café do porto, a dona fez uma sopa e encontrou duas mantas. «Aqui ninguém dorme na rua», disse ela. Na mesa ao lado, um homem de barba branca perguntou: «Sabem jogar dominó?»",
+        "Jogaram até à meia-noite. O homem ganhou seis vezes e a Vera ganhou uma. Depois dormiram todos ali, nas cadeiras do café.",
+        "Às seis e meia, o Tiago acordou e olhou para o relógio. «Vera! O primeiro barco sai às sete! Não podemos chegar tarde outra vez!»",
+        "A dona do café começou a rir. «Calma! O barco não sai sem o capitão.» E apontou para o homem de barba branca, a dormir com uma peça de dominó na mão."
+      ],
+      "glossary": [
+        {"word": "a ilha", "translation": "la isla"},
+        {"word": "o passeio", "translation": "el paseo"},
+        {"word": "o barco", "translation": "el barco"},
+        {"word": "a dona", "translation": "la dueña"},
+        {"word": "a manta", "translation": "la manta"},
+        {"word": "ninguém", "translation": "nadie"},
+        {"word": "a barba", "translation": "la barba"},
+        {"word": "ganhar", "translation": "ganar"},
+        {"word": "acordar", "translation": "despertarse"},
+        {"word": "apontar para", "translation": "señalar"},
+        {"word": "a peça", "translation": "la pieza, la ficha"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué se quedaron en la isla Vera y Tiago?", "options": ["Porque hacía mal tiempo", "Porque perdieron el último barco", "Porque les gustó el café"], "correct": 1, "why": "Al llegar al puerto *viram o último barco... longe, no meio da água*."},
+        {"type": "choice", "question": "¿Qué hizo la dueña del café por Vera y Tiago?", "options": ["Les preparó una sopa", "Les buscó un hotel", "Llamó a otro barco"], "correct": 0, "why": "*A dona fez uma sopa e encontrou duas mantas.*"},
+        {"type": "choice", "question": "¿Cómo le fue a Vera con el dominó?", "options": ["Ganó seis veces", "No ganó nunca", "Ganó una vez"], "correct": 2, "why": "*O homem ganhou seis vezes e a Vera ganhou uma.*"},
+        {"type": "choice", "question": "¿Por qué se asustó Tiago por la mañana?", "options": ["Porque no encontraba a Vera", "Porque creía que iban a perder el barco", "Porque oyó un ruido en el puerto"], "correct": 1, "why": "Se despertó a las seis y media y dijo: *O primeiro barco sai às sete! Não podemos chegar tarde outra vez!*"},
+        {"type": "choice", "question": "¿Quién era el hombre de la barba blanca?", "options": ["El capitán del barco", "El marido de la dueña", "Un turista sin hotel"], "correct": 0, "why": "La dueña dice que el barco *não sai sem o capitão* y señala al hombre, que todavía duerme."}
+      ]
+    },
+    {
+      "id": "pt-r10",
+      "level": "A2",
+      "topic": "family",
+      "title": "O telefone da mercearia",
+      "can": "Puedo entender un recuerdo de familia sobre la vida de antes.",
+      "text": [
+        "Quando a minha mãe era pequena, só havia um telefone na aldeia. Estava na mercearia do senhor Adelino, entre o bacalhau e o sabão.",
+        "Quando alguém ligava, o senhor Adelino tocava um sino. Um toque era para a professora, dois eram para o padeiro e três eram para os meus avós. A minha avó largava tudo e corria pela rua, às vezes com a colher da sopa na mão.",
+        "Na mercearia não havia segredos. Enquanto uma pessoa falava, as outras escolhiam batatas muito devagar e ouviam tudo. Foi assim que a aldeia descobriu o namorado da minha tia. O meu avô foi o último a saber!",
+        "Um dia, os telefones chegaram finalmente às casas. Nessa noite, o telefone da mercearia tocou sem parar. Eram os vizinhos, cada um na sua sala, e todos faziam a mesma pergunta: «Senhor Adelino, há novidades?»"
+      ],
+      "glossary": [
+        {"word": "a mercearia", "translation": "la tienda de comestibles"},
+        {"word": "a aldeia", "translation": "el pueblo, la aldea"},
+        {"word": "o sabão", "translation": "el jabón"},
+        {"word": "ligar", "translation": "llamar por teléfono"},
+        {"word": "o sino", "translation": "la campana"},
+        {"word": "o toque", "translation": "el toque"},
+        {"word": "o padeiro", "translation": "el panadero"},
+        {"word": "largar", "translation": "soltar, dejar"},
+        {"word": "a colher", "translation": "la cuchara"},
+        {"word": "devagar", "translation": "despacio"},
+        {"word": "o namorado", "translation": "el novio"},
+        {"word": "a novidade", "translation": "la noticia, la novedad"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo avisaba el señor Adelino de una llamada?", "options": ["Con una campana", "Con un grito en la calle", "Con una nota"], "correct": 0, "why": "*O senhor Adelino tocava um sino.* El número de toques decía para quién era."},
+        {"type": "choice", "question": "¿Para quién eran tres toques?", "options": ["Para la maestra", "Para el panadero", "Para los abuelos"], "correct": 2, "why": "*Três eram para os meus avós.* Uno era para la maestra y dos, para el panadero."},
+        {"type": "choice", "question": "¿Por qué elegía la gente las patatas tan despacio?", "options": ["Porque eran muy caras", "Para escuchar las conversaciones", "Porque esperaba una llamada"], "correct": 1, "why": "*Escolhiam batatas muito devagar e ouviam tudo.*"},
+        {"type": "choice", "question": "¿Verdadero o falso? El abuelo fue el primero en enterarse de que la tía tenía novio.", "options": ["Verdadero", "Falso"], "correct": 1, "why": "Fue al contrario: *O meu avô foi o último a saber!*"},
+        {"type": "choice", "question": "¿Qué hizo la gente cuando tuvo teléfono en casa?", "options": ["Llamó a la tienda para enterarse de las noticias", "Dejó de hablar con el señor Adelino", "Vendió el teléfono de la tienda"], "correct": 0, "why": "Todos preguntaban lo mismo: *Senhor Adelino, há novidades?*"}
+      ]
+    },
+    {
+      "id": "pt-r11",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "O que é que vocês trazem?",
+      "can": "Puedo seguir una conversación de grupo en la que se prepara una cena.",
+      "text": [
+        "Yara: Olá a todos! Na sexta vou fazer um jantar cá em casa. Querem vir? Eu faço peixe no forno. O que é que vocês trazem?",
+        "Duarte: Eu vou, claro! Vou levar arroz-doce. É a receita da minha avó.",
+        "Mei: Também quero ir! E vou levar… arroz-doce. Comprei o leite esta manhã!",
+        "Tomás: Não acredito! Eu também ia levar arroz-doce. Não sei fazer outra coisa.",
+        "Yara: Três sobremesas iguais? Tenho uma ideia! Vamos fazer um concurso. O Ivo não cozinha, por isso vai ser o júri.",
+        "Ivo: Boa ideia! Mas há um problema: eu não gosto de arroz-doce.",
+        "Yara: Não faz mal. Tu comes o peixe connosco e o meu vizinho Artur é o júri. Ele come tudo! Agora só falta o pão. Quem é que traz o pão?",
+        "Duarte: Eu!",
+        "Mei: Eu!",
+        "Tomás: Eu!"
+      ],
+      "glossary": [
+        {"word": "o forno", "translation": "el horno"},
+        {"word": "trazer", "translation": "traer"},
+        {"word": "levar", "translation": "llevar"},
+        {"word": "o arroz-doce", "translation": "el arroz con leche"},
+        {"word": "a receita", "translation": "la receta"},
+        {"word": "a sobremesa", "translation": "el postre"},
+        {"word": "igual, iguais", "translation": "igual, iguales"},
+        {"word": "o concurso", "translation": "el concurso"},
+        {"word": "o júri", "translation": "el jurado"},
+        {"word": "não faz mal", "translation": "no pasa nada"},
+        {"word": "só falta", "translation": "solo falta"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué va a preparar Yara?", "options": ["El postre", "El pescado", "El pan"], "correct": 1, "why": "*Eu faço peixe no forno.*"},
+        {"type": "choice", "question": "¿Por qué no cambia Tomás de plato?", "options": ["Porque ya compró la leche", "Porque es una receta de su abuela", "Porque solo sabe hacer arroz con leche"], "correct": 2, "why": "*Não sei fazer outra coisa.* La leche la compró Mei y la receta de la abuela es la de Duarte."},
+        {"type": "choice", "question": "¿Qué propone Yara para solucionar el problema?", "options": ["Un concurso de postres", "Dejar la cena para otro día", "Comprar el postre"], "correct": 0, "why": "*Vamos fazer um concurso.*"},
+        {"type": "choice", "question": "¿Quién va a ser el jurado al final?", "options": ["Ivo", "El vecino de Yara", "Duarte"], "correct": 1, "why": "A Ivo no le gusta el arroz con leche, así que *o meu vizinho Artur é o júri*."},
+        {"type": "choice", "question": "¿Qué problema puede haber ahora?", "options": ["Que nadie lleve pan", "Que el pescado no llegue para todos", "Que haya demasiado pan"], "correct": 2, "why": "Tres personas responden a la vez *Eu!* cuando Yara pregunta quién trae el pan."}
+      ]
+    },
+    {
+      "id": "pt-r12",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "A jarra dos golfinhos",
+      "can": "Puedo seguir la historia de un objeto que pasa de mano en mano.",
+      "text": [
+        "No Natal, a Graça recebeu da prima uma jarra amarela com três golfinhos e um relógio. Era horrível. «É linda!», disse ela. E guardou-a num armário.",
+        "Em janeiro, deu-a ao dentista, que lhe agradeceu muito. Em março, o dentista ofereceu-a à vizinha do segundo andar. A vizinha queria pô-la na sala, mas o gato tinha medo dos golfinhos. Por isso, levou-a ao casamento de um sobrinho.",
+        "Os noivos abriram o presente e não disseram nada. Em setembro, meteram-na numa caixa bonita e ofereceram-na a uma tia que fazia anos. Essa tia era a Graça!",
+        "A Graça reconheceu-a logo. Desta vez, olhou lá para dentro e encontrou uma nota de cinquenta euros e um papel: «Eu sei que a jarra é feia. O presente é o dinheiro! Um beijinho da tua prima.»"
+      ],
+      "glossary": [
+        {"word": "a jarra", "translation": "el jarrón"},
+        {"word": "o golfinho", "translation": "el delfín"},
+        {"word": "guardar", "translation": "guardar"},
+        {"word": "o armário", "translation": "el armario"},
+        {"word": "agradecer", "translation": "agradecer"},
+        {"word": "oferecer", "translation": "regalar"},
+        {"word": "o andar", "translation": "la planta, el piso"},
+        {"word": "o casamento", "translation": "la boda"},
+        {"word": "os noivos", "translation": "los novios (en una boda)"},
+        {"word": "fazer anos", "translation": "cumplir años"},
+        {"word": "logo", "translation": "enseguida"},
+        {"word": "a nota", "translation": "el billete"},
+        {"word": "feio, feia", "translation": "feo, fea"},
+        {"word": "dar (dei, deu)", "translation": "dar (di, dio)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hizo Graça con el jarrón al principio?", "options": ["Lo puso en la sala", "Lo guardó en un armario", "Lo devolvió a la tienda"], "correct": 1, "why": "Dijo que era precioso, pero *guardou-a num armário*."},
+        {"type": "choice", "question": "¿Por qué no se quedó la vecina con el jarrón?", "options": ["Porque a su gato le daban miedo los delfines", "Porque no cabía en la sala", "Porque el reloj hacía ruido"], "correct": 0, "why": "*O gato tinha medo dos golfinhos.*"},
+        {"type": "choice", "question": "¿Cómo volvió el jarrón a casa de Graça?", "options": ["Lo compró en un mercado", "Se lo devolvió el dentista", "Se lo regalaron por su cumpleaños"], "correct": 2, "why": "Los novios se lo regalaron *a uma tia que fazia anos*, y esa tía era Graça."},
+        {"type": "choice", "question": "¿Qué había dentro del jarrón?", "options": ["Dinero y un papel", "Una foto de la prima", "Una llave"], "correct": 0, "why": "*Uma nota de cinquenta euros e um papel.* *Nota* es aquí «billete»."},
+        {"type": "choice", "question": "¿Qué pensaba la prima del jarrón?", "options": ["Que era muy caro", "Que era precioso", "Que era feo"], "correct": 2, "why": "En el papel lo dice claramente: *Eu sei que a jarra é feia.* El regalo de verdad era el dinero."}
+      ]
+    },
+    {
+      "id": "pt-r13",
+      "level": "A2",
+      "topic": "nature",
+      "title": "A batata mais pequena",
+      "can": "Puedo entender un texto sobre una competición poco corriente.",
+      "text": [
+        "Outeiro de Cima e Outeiro de Baixo são duas aldeias de Trás-os-Montes. Noutras terras há concursos para a maior abóbora. Aqui, todos os anos, em setembro, ganha a aldeia com a batata mais pequena.",
+        "O júri usa uma balança de farmácia e uma lupa. O prémio também é pequeníssimo: uma taça mais baixa do que um dedal.",
+        "No ano passado, Outeiro de Baixo levou uma batata tão leve como uma passa. Mas a presidente do júri aproximou a cara para a ver melhor e... atchim! A batata voou e ninguém a encontrou.",
+        "As duas aldeias procuraram-na durante três horas, de joelhos, na praça. Às oito, com fome, fizeram um jantar na ponte. Comeram batatas enormes, claro. Foi a noite mais divertida do ano.",
+        "E quem ganhou? Outeiro de Baixo: segundo o júri, uma batata que ninguém vê é, sem dúvida, a mais pequena. A aldeia só tem um problema: agora também não encontra a taça."
+      ],
+      "glossary": [
+        {"word": "a aldeia", "translation": "el pueblo, la aldea"},
+        {"word": "o concurso", "translation": "el concurso"},
+        {"word": "a abóbora", "translation": "la calabaza"},
+        {"word": "a balança", "translation": "la balanza, la báscula"},
+        {"word": "a lupa", "translation": "la lupa"},
+        {"word": "a taça", "translation": "la copa (el trofeo)"},
+        {"word": "o dedal", "translation": "el dedal"},
+        {"word": "leve", "translation": "ligero, que pesa poco"},
+        {"word": "a passa", "translation": "la pasa"},
+        {"word": "aproximar", "translation": "acercar"},
+        {"word": "de joelhos", "translation": "de rodillas"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué aldea gana el concurso?", "options": ["La que lleva la patata más redonda", "La que lleva la patata más pequeña", "La que lleva la calabaza más grande"], "correct": 1, "why": "*Ganha a aldeia com a batata mais pequena.* Las calabazas grandes son cosa de otros lugares."},
+        {"type": "choice", "question": "¿Cómo es el premio?", "options": ["Más bajo que un dedal", "Tan grande como una calabaza", "Tan pesado como una balanza"], "correct": 0, "why": "Es *uma taça mais baixa do que um dedal*."},
+        {"type": "choice", "question": "¿Qué pasó con la patata de Outeiro de Baixo?", "options": ["Se la comió alguien del jurado", "Se cayó al río desde el puente", "Salió volando con un estornudo"], "correct": 2, "why": "La presidenta estornudó (*atchim!*) y *a batata voou*."},
+        {"type": "choice", "question": "¿Cómo terminó la búsqueda?", "options": ["Con una cena para las dos aldeas", "Con una discusión en la plaza", "Con otro concurso esa misma noche"], "correct": 0, "why": "*Fizeram um jantar na ponte*, y fue *a noite mais divertida do ano*."},
+        {"type": "choice", "question": "¿Por qué ganó Outeiro de Baixo?", "options": ["Porque alguien encontró la patata", "Porque nadie puede ver su patata", "Porque la otra aldea se fue a casa"], "correct": 1, "why": "Según el jurado, *uma batata que ninguém vê é, sem dúvida, a mais pequena*."}
+      ]
+    },
+    {
+      "id": "pt-r14",
+      "level": "A2",
+      "topic": "health",
+      "title": "A regra número seis",
+      "can": "Puedo entender normas de casa y la historia que esconden.",
+      "text": [
+        "Na cozinha da minha avó Lurdes, em Viseu, há uma folha no frigorífico. São as regras da casa:",
+        "«Um: lava as mãos. Dois: não comas em pé, não és um cavalo. Três: deves comer sopa todos os dias, também em agosto.",
+        "Quatro: depois do almoço, é preciso descansar vinte minutos. Cinco: não tragas o telemóvel para a mesa. Ele não tem fome. Seis: não mexas no armário de cima.»",
+        "Uma vez, o médico da avó comeu um pastel em pé e teve de lavar a loiça. Mas a regra número seis era um mistério.",
+        "No domingo, a avó foi ao mercado e o meu primo Kevin subiu a uma cadeira. No armário havia vinte pacotes de bolachas de chocolate e outra folha: «Regra número sete, só para mim: Lurdes, não comas mais de duas por dia!»",
+        "Por baixo, com a mesma letra, havia mais uma linha: «Kevin, desce da cadeira e fecha o armário. E não te esqueças de lavar as mãos.»"
+      ],
+      "glossary": [
+        {"word": "a folha", "translation": "la hoja (de papel)"},
+        {"word": "em pé", "translation": "de pie"},
+        {"word": "trazer (não tragas)", "translation": "traer (no traigas)"},
+        {"word": "mexer em", "translation": "tocar, andar con (algo)"},
+        {"word": "o armário", "translation": "el armario"},
+        {"word": "lavar a loiça", "translation": "fregar los platos"},
+        {"word": "o pacote", "translation": "el paquete"},
+        {"word": "a bolacha", "translation": "la galleta"},
+        {"word": "por baixo", "translation": "debajo"},
+        {"word": "a letra", "translation": "la letra"},
+        {"word": "descer", "translation": "bajar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no se debe comer de pie, según la hoja?", "options": ["Porque eso lo hacen los caballos", "Porque se ensucia el suelo", "Porque la sopa está caliente"], "correct": 0, "why": "*Não comas em pé, não és um cavalo.*"},
+        {"type": "choice", "question": "¿Qué hay que hacer después de comer al mediodía?", "options": ["Dar un paseo corto", "Fregar los platos", "Descansar un rato"], "correct": 2, "why": "*Depois do almoço, é preciso descansar vinte minutos.*"},
+        {"type": "choice", "question": "¿Qué le pasó al médico?", "options": ["Se cayó de una silla", "Tuvo que fregar", "Se quedó sin sopa"], "correct": 1, "why": "Comió un pastel de pie *e teve de lavar a loiça*."},
+        {"type": "choice", "question": "¿Para quién es la regla número siete?", "options": ["Para el médico", "Para Kevin", "Para la abuela"], "correct": 2, "why": "Pone *só para mim*, y sigue con su nombre: *Lurdes, não comas mais de duas por dia!*"},
+        {"type": "choice", "question": "¿Qué demuestra la última línea?", "options": ["Que la abuela ya sabía lo que Kevin iba a hacer", "Que Kevin había escrito la hoja", "Que las galletas eran para Kevin"], "correct": 0, "why": "La abuela dejó escrito de antemano: *Kevin, desce da cadeira.*"}
+      ]
+    },
+    {
+      "id": "pt-r15",
+      "level": "A2",
+      "topic": "education",
+      "title": "Cinquenta e duas primeiras vezes",
+      "can": "Puedo entender un texto sobre las experiencias de una persona.",
+      "text": [
+        "A Arminda tem cinquenta e oito anos e conduz um autocarro em Setúbal. Há trinta anos que faz o mesmo caminho. Em janeiro teve uma ideia: aprender ou experimentar uma coisa nova todas as semanas, durante um ano.",
+        "Já passaram trinta e nove semanas. A Arminda já tocou gaita de foles, já fez queijo e já andou de patins (caiu quatro vezes). Só não gostou da aula de ópera. O cão do professor também não: saiu da sala.",
+        "— Qual foi o curso mais difícil? — O de silêncio. Expulsaram-me ao fim de dez minutos.",
+        "Ultimamente, os passageiros têm dado muitas ideias. Deixam papéis ao lado do volante: «Já alguma vez dançou tango?», «Ainda não experimentou a apicultura?»",
+        "Esta semana, no dia de folga, a Arminda fez uma coisa muito simples: sentou-se no autocarro como passageira. — Acabei de descobrir uma coisa incrível — disse ela. — A minha linha tem vista para o mar!"
+      ],
+      "glossary": [
+        {"word": "conduzir", "translation": "conducir"},
+        {"word": "experimentar", "translation": "probar"},
+        {"word": "a gaita de foles", "translation": "la gaita"},
+        {"word": "andar de patins", "translation": "patinar"},
+        {"word": "expulsar", "translation": "echar, expulsar"},
+        {"word": "o passageiro, a passageira", "translation": "el pasajero, la pasajera"},
+        {"word": "o volante", "translation": "el volante"},
+        {"word": "a apicultura", "translation": "la apicultura, la cría de abejas"},
+        {"word": "o dia de folga", "translation": "el día libre"},
+        {"word": "a vista", "translation": "la vista"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿En qué trabaja Arminda?", "options": ["Da clases de música", "Hace queso", "Conduce un autobús"], "correct": 2, "why": "*Conduz um autocarro em Setúbal.*"},
+        {"type": "choice", "question": "¿Quién se fue de la clase de ópera?", "options": ["El perro del profesor", "Arminda", "El profesor"], "correct": 0, "why": "Al perro tampoco le gustó la clase: *saiu da sala*."},
+        {"type": "choice", "question": "¿Cómo le fue en el curso de silencio?", "options": ["Se durmió", "La echaron enseguida", "Lo hizo mejor que nadie"], "correct": 1, "why": "*Expulsaram-me ao fim de dez minutos.*"},
+        {"type": "choice", "question": "¿De dónde han salido muchas ideas últimamente?", "options": ["De una revista", "De su familia", "De la gente que viaja con ella"], "correct": 2, "why": "*Os passageiros têm dado muitas ideias*: le dejan papeles junto al volante."},
+        {"type": "choice", "question": "¿Qué ha descubierto esta semana?", "options": ["Que desde su autobús se ve el mar", "Que su línea va a cambiar", "Que no le gusta viajar en autobús"], "correct": 0, "why": "Se sentó como pasajera y vio que *a minha linha tem vista para o mar*."}
+      ]
+    },
+    {
+      "id": "pt-r16",
+      "level": "A2",
+      "topic": "technology",
+      "title": "Procura-se o Alfredo",
+      "can": "Puedo entender notas breves entre vecinos.",
+      "text": [
+        "Na segunda-feira apareceu uma nota no elevador: «O meu robô aspirador fugiu. É redondo, branco e chama-se Alfredo. Se o virem, toquem à minha campainha, por favor. Leonor, segundo andar.»",
+        "Na terça havia mais duas: «Passou pela minha cozinha e limpou tudo. Quando voltar, vou dar-lhe uma medalha. Samir, quarto andar.» «Se ele vier ao primeiro andar, não o deixem sair! Tenho migalhas desde o Natal. Graça.»",
+        "Na quarta: «Leonor, o Alfredo está aqui. Dormiu debaixo do meu sofá. Vou devolvê-lo quando ele acabar o corredor. Bruno, terceiro andar.»",
+        "Na sexta, a Leonor escreveu: «O Alfredo já está em casa. O prédio nunca esteve tão limpo! Se tiverem saudades dele, ele vai passear todos os sábados.»",
+        "Por baixo, alguém deixou a última nota: «Se a tua máquina de lavar loiça também quiser passear, a minha porta está aberta.»"
+      ],
+      "glossary": [
+        {"word": "procura-se", "translation": "se busca"},
+        {"word": "o robô aspirador", "translation": "el robot aspirador"},
+        {"word": "fugir", "translation": "escaparse, huir"},
+        {"word": "tocar à campainha", "translation": "llamar al timbre"},
+        {"word": "o andar", "translation": "el piso, la planta"},
+        {"word": "a migalha", "translation": "la miga"},
+        {"word": "devolver", "translation": "devolver"},
+        {"word": "o corredor", "translation": "el pasillo"},
+        {"word": "o prédio", "translation": "el edificio"},
+        {"word": "ter saudades de", "translation": "echar de menos"},
+        {"word": "a máquina de lavar loiça", "translation": "el lavavajillas"},
+        {"word": "se o virem (ver)", "translation": "si lo ven (de *ver*)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué pide Leonor en la primera nota?", "options": ["Que limpien el ascensor", "Que llamen a su timbre si ven el robot", "Que cierren bien las puertas"], "correct": 1, "why": "*Se o virem, toquem à minha campainha.*"},
+        {"type": "choice", "question": "¿Por qué quiere Graça que el robot se quede en su planta?", "options": ["Porque hay migas desde Navidad", "Porque el suyo se ha roto", "Porque quiere darle una medalla"], "correct": 0, "why": "*Tenho migalhas desde o Natal.* La medalla es idea de Samir."},
+        {"type": "choice", "question": "¿Cuándo va a devolver Bruno el robot?", "options": ["Cuando Leonor vuelva de viaje", "Cuando el robot se despierte", "Cuando el robot termine el pasillo"], "correct": 2, "why": "*Vou devolvê-lo quando ele acabar o corredor.*"},
+        {"type": "choice", "question": "¿Qué va a pasar los sábados?", "options": ["El robot va a salir de paseo", "Leonor va a limpiar la escalera", "El vecindario va a cenar en casa de Leonor"], "correct": 0, "why": "*Ele vai passear todos os sábados.*"},
+        {"type": "choice", "question": "¿Qué quiere en el fondo quien escribe la última nota?", "options": ["Comprar un robot igual", "Que alguien le friegue los platos", "Que Leonor cierre su puerta"], "correct": 1, "why": "Después de ver cómo limpia el robot, invita a su casa a la *máquina de lavar loiça*."}
+      ]
+    }
+  ]
+}

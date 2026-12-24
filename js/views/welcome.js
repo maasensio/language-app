@@ -58,7 +58,7 @@ export function welcome(app) {
         h("button", { type: "button", onclick: () =>
           (language.levels.length > 1 ? chooseLevel(language) : choosePath(language, language.levels[0])) },
         flag(language), target(language.id, language.nativeName, "strong"),
-        h("span", {}, `${language.names[SOURCE]}, ${language.levels.length > 1 ? "niveles" : "nivel"} ${language.levels.join(" y ")}`)))));
+        h("span", {}, `${language.names[SOURCE]}, ${language.levels.length > 1 ? "niveles" : "nivel"} ${new Intl.ListFormat("es").format(language.levels)}`)))));
   };
   chooseLanguage();
   return box;

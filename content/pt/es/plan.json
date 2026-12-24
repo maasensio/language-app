@@ -1,0 +1,33 @@
+{
+  "units": [
+    {"id": "pt-u01", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["pt-g01", "pt-r01", "pt-l01", "pt-w01"]},
+    {"id": "pt-u02", "level": "A1", "title": "Mi familia y mis cosas", "topics": ["family", "technology"], "lessons": ["pt-g02", "pt-r02", "pt-l02", "pt-w02"]},
+    {"id": "pt-u03", "level": "A1", "title": "En la cafetería", "topics": ["food", "shopping"], "lessons": ["pt-g03", "pt-r03", "pt-l03", "pt-w03"]},
+    {"id": "pt-u04", "level": "A1", "title": "Un día cualquiera", "topics": ["leisure", "work"], "lessons": ["pt-g04", "pt-r04", "pt-l04", "pt-w04"]},
+    {"id": "pt-u05", "level": "A1", "title": "Preguntar y contestar", "topics": ["education", "culture"], "lessons": ["pt-g05", "pt-r05", "pt-l05", "pt-w05"]},
+    {"id": "pt-u06", "level": "A1", "title": "La casa y el barrio", "topics": ["home", "city"], "lessons": ["pt-g06", "pt-r06", "pt-l06", "pt-w06"]},
+    {"id": "pt-u07", "level": "A1", "title": "Saber, poder y pedir", "topics": ["sport", "health", "paperwork"], "lessons": ["pt-g07", "pt-r07", "pt-l07", "pt-w07"]},
+    {"id": "pt-u08", "level": "A1", "title": "¿Qué está pasando?", "topics": ["travel", "nature", "society"], "lessons": ["pt-g08", "pt-r08", "pt-l08", "pt-w08"]},
+    {"id": "pt-u09", "level": "A2", "title": "Contar lo que pasó", "topics": ["travel", "leisure"], "lessons": ["pt-g09", "pt-r09", "pt-l09", "pt-w09"]},
+    {"id": "pt-u10", "level": "A2", "title": "Cómo era antes", "topics": ["family", "culture"], "lessons": ["pt-g10", "pt-r10", "pt-l10", "pt-w10"]},
+    {"id": "pt-u11", "level": "A2", "title": "Hacer planes", "topics": ["relationships", "conversation"], "lessons": ["pt-g11", "pt-r11", "pt-l11", "pt-w11"]},
+    {"id": "pt-u12", "level": "A2", "title": "Lo compro, te lo doy", "topics": ["food", "shopping"], "lessons": ["pt-g12", "pt-r12", "pt-l12", "pt-w12"]},
+    {"id": "pt-u13", "level": "A2", "title": "Comparar", "topics": ["city", "nature", "sport"], "lessons": ["pt-g13", "pt-r13", "pt-l13", "pt-w13"]},
+    {"id": "pt-u14", "level": "A2", "title": "Consejos y normas", "topics": ["health", "work", "paperwork"], "lessons": ["pt-g14", "pt-r14", "pt-l14", "pt-w14"]},
+    {"id": "pt-u15", "level": "A2", "title": "¿Alguna vez...?", "topics": ["education", "society"], "lessons": ["pt-g15", "pt-r15", "pt-l15", "pt-w15"]},
+    {"id": "pt-u16", "level": "A2", "title": "Mañana y después", "topics": ["home", "technology", "feelings"], "lessons": ["pt-g16", "pt-r16", "pt-l16", "pt-w16"]}
+  ],
+  "media": [
+    {"level": "A1", "title": "Shorties", "by": "Practice Portuguese", "url": "https://www.practiceportuguese.com/shorties/", "kind": "Audios breves", "use": "Diálogos y textos de uno a tres minutos en portugués de Portugal, con el nivel indicado: busca los de A1. La web está en inglés. Escuchar es gratis; la transcripción completa y las preguntas son de pago.", "start": {"title": "Uma Manhã Difícil", "url": "https://www.practiceportuguese.com/shorties/uma-manha-dificil/"}},
+    {"level": "A1", "title": "Beginner European Portuguese Podcast", "by": "Uca Teaches Portuguese", "url": "https://open.spotify.com/show/7AuQQZ8lkravivzhgVxU7L", "kind": "Pódcast", "use": "Clases desde cero y textos breves con preguntas (A0-A2), en portugués de Portugal. Se presenta en inglés, no en español. Escuchar es gratis; la transcripción de los textos está en Patreon, aparte.", "start": {"title": "Learn European Portuguese from Zero (A0–A1) | Lesson 1: Greetings", "url": "https://open.spotify.com/episode/21WUzobE2nr4JbU5Mghy5d"}},
+    {"level": "A2", "title": "Portuguese Lab Podcast", "by": "Portuguese Lab", "url": "https://www.portugueselab.com/podcast/", "kind": "Pódcast", "use": "Historias y diálogos en portugués de Portugal, clasificados por nivel. La web está en inglés. Este episodio, de A2 a B1, tiene la transcripción gratis en la misma página: escucha primero sin leer.", "start": {"title": "Listening practice - A verdade sobre o João", "url": "https://www.portugueselab.com/podcast/listening-practice-13"}},
+    {"level": "A2", "title": "European Portuguese Listening Practice", "by": "Portuguesepedia", "url": "https://portuguesepedia.com/listen/", "kind": "Audios con transcripción", "use": "Conversaciones cotidianas de alrededor de un minuto, desde A2, en portugués de Portugal. Este episodio tiene gratis la transcripción y la traducción al inglés. Algunas funciones de la web piden registrarse; para escuchar no hace falta.", "start": {"title": "Está uma tempestade lá fora", "url": "https://portuguesepedia.com/listen/254/"}},
+    {"level": "A2", "title": "Beginner Portuguese Podcast", "by": "Portuguese With Leo", "url": "https://www.buzzsprout.com/2414010", "kind": "Pódcast", "use": "Episodios de cinco a ocho minutos sobre cultura, historia y costumbres de Portugal, para A1 y A2. La transcripción, en portugués e inglés, es gratis, pero hay que registrarse; para escuchar no hace falta.", "start": {"title": "Ep. 4 - A Lenda do Galo de Barcelos", "url": "https://www.buzzsprout.com/2414010/episodes/16146073-ep-4-a-lenda-do-galo-de-barcelos"}}
+  ],
+  "sources": [
+    {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
+    {"title": "Referencial Camões PLE (Camões, Instituto da Cooperação e da Língua)", "url": "https://www.instituto-camoes.pt/activity/centro-virtual/referencial-camoes-ple", "use": "Funciones, nociones y gramática del portugués como lengua extranjera, nivel por nivel."},
+    {"title": "Programas del Curso Semestral de Português Língua Estrangeira (NOVA FCSH, Lisboa)", "url": "https://www.fcsh.unl.pt/static/documentos/laboratorio_lp/curso_semestral/Programas.pdf", "use": "Temas y gramática de cada nivel en los cursos de una universidad de Lisboa."}
+  ],
+  "note": "Los dos programas presentan ya en A1 «ir» + infinitivo, y el de la NOVA también el pretérito perfeito simples: aquí empiezan en A2. Los pronombres de complemento y el imperfeito están en A2, igual que aquí. En cambio, dejan «ter» + participio para B1 y el futuro do conjuntivo para B1 o B2: aquí damos los primeros pasos al final de A2."
+}

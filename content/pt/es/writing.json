@@ -1,0 +1,444 @@
+{
+  "tasks": [
+    {
+      "id": "pt-w01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Uma estrela na festa",
+      "can": "Puedo presentar a un personaje: su nombre, su origen y cómo es.",
+      "task": "Vas a una fiesta de disfraces en Aveiro. Cada persona llega con una identidad inventada. Escribe la presentación de tu personaje (30-50 palabras).",
+      "points": [
+        "Saluda y di cómo te llamas.",
+        "Di de dónde eres.",
+        "Cuenta cómo eres y cómo no eres.",
+        "Termina con una pregunta."
+      ],
+      "useful": [
+        {"text": "Chamo-me …", "translation": "Me llamo …"},
+        {"text": "Sou de …", "translation": "Soy de …"},
+        {"text": "Sou uma pessoa …", "translation": "Soy una persona …"},
+        {"text": "Não sou …", "translation": "No soy …"},
+        {"text": "E tu, quem és?", "translation": "Y tú, ¿quién eres?"}
+      ],
+      "model": "Boa noite! Chamo-me Cris Sardinha e sou uma estrela de cinema. Sou de uma ilha muito pequena. Não sou uma pessoa tímida e também não sou pontual. Os óculos são enormes e o chapéu é de papel. O papagaio chama-se Óscar e também é famoso. E tu, quem és?",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿Va el pronombre detrás del verbo y con guion (*chamo-me*)?",
+        "¿Está *não* delante del verbo?",
+        "¿He escrito el saludo en singular (*boa noite*)?"
+      ]
+    },
+    {
+      "id": "pt-w02",
+      "level": "A1",
+      "topic": "family",
+      "title": "Uma família de fantasmas",
+      "can": "Puedo presentar a una familia y decir qué tiene cada persona.",
+      "task": "Una familia de fantasmas vive en un castillo del norte de Portugal y quiere conocer a la gente del pueblo. Eres uno de los fantasmas: escribe una carta para presentar a tu familia (30-50 palabras).",
+      "points": [
+        "Saluda y di quiénes sois.",
+        "Di cuántos años tienen una o dos personas de la familia.",
+        "Cuenta qué tenéis en el castillo.",
+        "Termina con una pregunta para la gente del pueblo."
+      ],
+      "useful": [
+        {"text": "Somos a família …", "translation": "Somos la familia …"},
+        {"text": "A minha mãe tem … anos.", "translation": "Mi madre tiene … años."},
+        {"text": "O meu irmão chama-se …", "translation": "Mi hermano se llama …"},
+        {"text": "Temos …", "translation": "Tenemos …"},
+        {"text": "Vocês têm medo?", "translation": "¿Tenéis miedo?"}
+      ],
+      "model": "Olá, vizinhos! Somos a família Neblina e somos fantasmas. A minha mãe tem quatrocentos anos e tem sempre frio. O meu irmão chama-se Baltasar e o lençol dele é azul. Temos uma árvore velha, uma ponte e um gato transparente. E vocês, têm medo?",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *ter* para la edad, el frío o el miedo?",
+        "¿Llevan artículo los posesivos (*a minha mãe*, *o meu irmão*)?",
+        "¿Van *dele* y *dela* detrás del nombre?"
+      ]
+    },
+    {
+      "id": "pt-w03",
+      "level": "A1",
+      "topic": "food",
+      "title": "O que há no frigorífico?",
+      "can": "Puedo decir qué alimentos hay en casa y en qué cantidad.",
+      "task": "En un programa de radio portugués, la cocinera Benedita inventa recetas con lo que la gente tiene en la nevera. Escríbele un mensaje (30-50 palabras). La nevera puede ser real o inventada.",
+      "points": [
+        "Saluda a Benedita.",
+        "Di qué hay en tu nevera y en qué cantidad.",
+        "Di qué no hay.",
+        "Pide una receta con educación."
+      ],
+      "useful": [
+        {"text": "No meu frigorífico há …", "translation": "En mi nevera hay …"},
+        {"text": "muito queijo / pouco leite", "translation": "mucho queso / poca leche"},
+        {"text": "Não há …", "translation": "No hay …"},
+        {"text": "Queria uma receita …", "translation": "Quería una receta …"}
+      ],
+      "model": "Bom dia, Benedita! No meu frigorífico há dois limões, três ovos e muito queijo. Há pouco leite e poucas cenouras. Também há quatro pastéis de bacalhau, mas são do meu vizinho. Não há pão. Queria uma receita muito fácil, se faz favor. A minha cozinha é pequena!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He revisado los plurales (*limões*, *pães*, *pastéis*)?",
+        "¿Coinciden *muito* y *pouco* con el nombre que llevan detrás?",
+        "¿He usado *há* también para varias cosas?"
+      ]
+    },
+    {
+      "id": "pt-w04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Entrevista à Lua",
+      "can": "Puedo contar una rutina con sus horas.",
+      "task": "Una revista infantil quiere saber cómo es un día normal de la luna. Contesta como si fueras la luna (30-50 palabras).",
+      "points": [
+        "Preséntate.",
+        "Di a qué hora te levantas y a qué hora te acuestas.",
+        "Cuenta qué haces y qué ves por la noche.",
+        "Di qué día no trabajas."
+      ],
+      "useful": [
+        {"text": "Levanto-me às …", "translation": "Me levanto a las …"},
+        {"text": "Deito-me às …", "translation": "Me acuesto a las …"},
+        {"text": "À noite vejo …", "translation": "Por la noche veo …"},
+        {"text": "Ao domingo não …", "translation": "Los domingos no …"}
+      ],
+      "model": "Olá! Sou a Lua. Levanto-me às oito da noite e bebo um café com as estrelas. Depois faço um passeio e vejo o mar, os barcos e muitos gatos. Deito-me às sete da manhã. Ao domingo não trabalho: as nuvens fecham a janela.",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿Va el pronombre detrás del verbo (*levanto-me*), pero delante si hay *não*?",
+        "¿He usado *às* para las horas?",
+        "¿He escrito bien los irregulares (*faço*, *vejo*, *vou*, *saio*)?"
+      ]
+    },
+    {
+      "id": "pt-w05",
+      "level": "A1",
+      "topic": "culture",
+      "title": "Caro dragão",
+      "can": "Puedo escribir preguntas sencillas y decir lo que me gusta.",
+      "task": "Un dragón de la sierra de Montesinho busca amistades por carta. Su anuncio dice: «No como carne, no tengo coche y no duermo bien. Contesto a todas las preguntas». Escríbele (30-50 palabras).",
+      "points": [
+        "Di cómo te llamas y qué te gusta.",
+        "Cuéntale algo que tú tampoco haces o tampoco tienes.",
+        "Hazle tres preguntas sobre su vida.",
+        "Despídete."
+      ],
+      "useful": [
+        {"text": "Caro dragão,", "translation": "Querido dragón:"},
+        {"text": "Gosto muito de …", "translation": "Me gusta mucho …"},
+        {"text": "Eu também não …", "translation": "Yo tampoco …"},
+        {"text": "Onde é que …?", "translation": "¿Dónde …?"},
+        {"text": "Quem é que apaga as velas?", "translation": "¿Quién apaga las velas?"}
+      ],
+      "model": "Caro dragão, chamo-me Alex e gosto muito de livros e de queijo. Eu também não tenho carro: vou a pé. Onde é que compras os sapatos? Gostas de sopa quente? E quem é que apaga as velas do teu bolo? Eu gosto de festas! Um abraço, Alex",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He puesto *de* detrás de *gostar*?",
+        "¿He usado *é que* en alguna pregunta?",
+        "¿He escrito *também não* para decir «tampoco»?"
+      ]
+    },
+    {
+      "id": "pt-w06",
+      "level": "A1",
+      "topic": "home",
+      "title": "Há um tesouro em casa",
+      "can": "Puedo explicar por escrito dónde está algo.",
+      "task": "Has escondido un pequeño tesoro en tu casa, real o inventada, para alguien que vive contigo. Escríbele una nota con pistas (30-50 palabras).",
+      "points": [
+        "Di que hay un tesoro.",
+        "Di en qué lugar no está.",
+        "Da dos pistas sobre dónde está.",
+        "Añade una sorpresa en otro lugar."
+      ],
+      "useful": [
+        {"text": "Há um tesouro …", "translation": "Hay un tesoro …"},
+        {"text": "a primeira pista", "translation": "la primera pista"},
+        {"text": "Está num sítio …", "translation": "Está en un sitio …"},
+        {"text": "ao lado da janela", "translation": "al lado de la ventana"},
+        {"text": "É para ti!", "translation": "¡Es para ti!"}
+      ],
+      "model": "Olá! Há um tesouro na nossa casa. Onde é que está? Primeira pista: não está na cozinha. Segunda pista: está num sítio escuro, entre dois sapatos. Terceira pista: esse sítio fica ao lado da janela do quarto. E em cima da cama há chocolate. É para ti!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He unido *em* y *de* con el artículo (*na cozinha*, *do quarto*)?",
+        "¿He usado *há* para «hay» y *está* para «está»?",
+        "¿Se puede encontrar el tesoro con mis pistas?"
+      ]
+    },
+    {
+      "id": "pt-w07",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Força, caracol!",
+      "can": "Puedo dar instrucciones y ánimos por escrito.",
+      "task": "El sábado hay una carrera de caracoles y tú entrenas a uno de ellos. Escríbele un mensaje para prepararlo (30-50 palabras).",
+      "points": [
+        "Saluda al caracol por su nombre.",
+        "Di qué tiene que hacer antes de la carrera.",
+        "Dale dos o tres órdenes sencillas.",
+        "Dale ánimos."
+      ],
+      "useful": [
+        {"text": "A corrida é no sábado.", "translation": "La carrera es el sábado."},
+        {"text": "Tens de treinar.", "translation": "Tienes que entrenar."},
+        {"text": "Come muita alface!", "translation": "¡Come mucha lechuga!"},
+        {"text": "Tu consegues!", "translation": "¡Tú puedes!"},
+        {"text": "Força!", "translation": "¡Ánimo!"}
+      ],
+      "model": "Olá, Relâmpago! A corrida é no sábado e tens de treinar. Come muita alface, dorme bem e bebe água. Hoje tens de andar dois metros sem parar. Eu sei que é muito, mas tu consegues! Queres ganhar? Então sai já de casa. Força!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *ter de* con un infinitivo?",
+        "¿Están las órdenes en la forma de *tu* (*come*, *bebe*, *faz*)?",
+        "¿He usado *conseguir* o *poder* para dar ánimos?"
+      ]
+    },
+    {
+      "id": "pt-w08",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Mensagem numa garrafa",
+      "can": "Puedo describir por escrito dónde estoy y qué está pasando.",
+      "task": "Estás en una isla diminuta en medio del Atlántico y tienes papel, lápiz y una botella. Escribe un mensaje para quien la encuentre (30-50 palabras).",
+      "points": [
+        "Di dónde estás y cómo es la isla.",
+        "Di qué tiempo hace.",
+        "Cuenta qué estás haciendo y qué hace un animal.",
+        "Haz una pregunta a quien lea el mensaje."
+      ],
+      "useful": [
+        {"text": "Estou numa ilha …", "translation": "Estoy en una isla …"},
+        {"text": "Está sol, mas há vento.", "translation": "Hace sol, pero hay viento."},
+        {"text": "Estou a escrever …", "translation": "Estoy escribiendo …"},
+        {"text": "Um papagaio está a …", "translation": "Un loro está …"},
+        {"text": "E aí, está a chover?", "translation": "Y ahí, ¿está lloviendo?"}
+      ],
+      "model": "Olá! Estou numa ilha muito pequena. Hoje está sol, mas há vento. Estou a escrever debaixo da única árvore e um papagaio está a comer o meu chapéu. A praia é linda e não quero sair daqui, mas não há café. O que é que estás a fazer aí?",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *estar a* con un infinitivo?",
+        "¿He usado *está* o *há*, y no «hace», para el tiempo?",
+        "¿He elegido bien entre *ser* (cómo es la isla) y *estar* (dónde estoy)?"
+      ]
+    },
+    {
+      "id": "pt-w09",
+      "level": "A2",
+      "topic": "travel",
+      "title": "As férias da minha mala",
+      "can": "Puedo contar por escrito un viaje y lo que pasó en él.",
+      "task": "Tu maleta se perdió en un viaje y ha vuelto a casa una semana después, llena de pegatinas. Escribe la postal en la que te cuenta sus aventuras, como si fueras la maleta (50-80 palabras).",
+      "points": [
+        "Di adónde fue primero y cuándo.",
+        "Cuenta dos cosas que hizo o vio.",
+        "Explica un problema que tuvo.",
+        "Di por qué volvió y despídete."
+      ],
+      "useful": [
+        {"text": "Há oito dias fui para …", "translation": "Hace ocho días fui a …"},
+        {"text": "Depois estive em …", "translation": "Después estuve en …"},
+        {"text": "Vi … / Fiz …", "translation": "Vi … / Hice …"},
+        {"text": "Tive um problema: …", "translation": "Tuve un problema: …"},
+        {"text": "Voltei porque …", "translation": "Volví porque …"}
+      ],
+      "model": "Olá! Há oito dias fui para Cabo Verde por engano. Que sorte! Ouvi música muito boa e fiz amizade com uma guitarra. Depois estive dois dias em Paris, mas só vi o aeroporto. Em Madrid tive um problema: um cão dormiu em cima de mim e não disse «bom dia». Ontem voltei para casa porque tive saudades das tuas meias. Quando é que viajamos outra vez? Um abraço, a tua mala",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado las formas de *eu* (*fui*, *estive*, *vi*, *fiz*)?",
+        "¿He dicho cuándo pasó con *há*, *ontem* o *depois*?",
+        "¿He evitado traducir «he ido» o «he visto» con dos palabras?"
+      ]
+    },
+    {
+      "id": "pt-w10",
+      "level": "A2",
+      "topic": "family",
+      "title": "O homem do frigorífico",
+      "can": "Puedo escribir sobre un recuerdo de la infancia.",
+      "task": "Una revista portuguesa reúne las cosas más raras que la gente creía en la infancia: que la luna nos seguía, que en la radio vivían músicos diminutos… Cuenta una tuya, real o inventada (50-80 palabras).",
+      "points": [
+        "Di qué creías y cuántos años tenías.",
+        "Explica qué te decía tu familia.",
+        "Cuenta qué hacías por culpa de esa idea.",
+        "Cuenta cómo descubriste la verdad."
+      ],
+      "useful": [
+        {"text": "Quando eu tinha … anos, pensava que …", "translation": "Cuando tenía … años, pensaba que …"},
+        {"text": "A minha tia dizia que …", "translation": "Mi tía decía que …"},
+        {"text": "Por isso, todas as noites eu …", "translation": "Por eso, todas las noches yo …"},
+        {"text": "Um dia descobri que …", "translation": "Un día descubrí que …"}
+      ],
+      "model": "Quando eu tinha cinco anos, pensava que dentro do frigorífico vivia um homem pequenino. Era ele que acendia a luz! O meu tio dizia que o homem gostava muito de queijo. Por isso, todas as noites eu punha um bocado de queijo ao lado do leite. De manhã, o queijo nunca estava lá. Um dia acordei cedo e descobri a verdade: na cozinha estava o meu tio, de pijama e com a boca cheia.",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado el *imperfeito* para las costumbres (*pensava*, *dizia*, *punha*)?",
+        "¿He usado el *perfeito* para lo que ocurrió un día (*acordei*, *descobri*)?",
+        "¿He escrito *-ava* con *v*?"
+      ]
+    },
+    {
+      "id": "pt-w11",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Duzentos comboios",
+      "can": "Puedo rechazar una invitación con amabilidad y proponer otro plan.",
+      "task": "Tu vecino Anselmo te invita mañana a escuchar su colección de sonidos de trenes: doscientas grabaciones en cinco horas. Es muy simpático, pero no te apetece nada. Escríbele un mensaje (50-80 palabras).",
+      "points": [
+        "Agradece la invitación.",
+        "Di que no puedes ir y qué vas a hacer mañana.",
+        "Proponle otro plan.",
+        "Di cuándo y dónde podéis quedar."
+      ],
+      "useful": [
+        {"text": "Agradeço muito o convite.", "translation": "Te agradezco mucho la invitación."},
+        {"text": "Que pena, mas amanhã não posso.", "translation": "Qué pena, pero mañana no puedo."},
+        {"text": "Vou ajudar …", "translation": "Voy a ayudar a …"},
+        {"text": "E se fôssemos …?", "translation": "¿Y si fuéramos …?"},
+        {"text": "Queres vir comigo?", "translation": "¿Quieres venir conmigo?"}
+      ],
+      "model": "Olá, Anselmo! Agradeço muito o convite. Duzentos comboios, que coleção! Que pena, mas amanhã não posso. Vou ajudar a minha prima com a mudança, e ela tem um piano! Mas tenho uma ideia: e se fôssemos à estação no domingo? Vamos ouvir um comboio a sério e depois bebemos um café. O meu irmão também quer vir connosco. Às onze, à porta do prédio? Até domingo! Nur",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *ir* + infinitivo sin «a» (*vou ajudar*)?",
+        "¿He propuesto algo con *Queres…*, *Vamos…* o *E se fôssemos…*?",
+        "¿Suena amable el «no»?"
+      ]
+    },
+    {
+      "id": "pt-w12",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "No bolso do casaco",
+      "can": "Puedo escribir a una tienda para explicar qué encontré y devolverlo.",
+      "task": "Has comprado un abrigo en una tienda de segunda mano de Oporto y en el bolsillo hay algo que no es tuyo: una llave, una carta, una entrada de circo… Escribe a la tienda (50-80 palabras).",
+      "points": [
+        "Di qué compraste y cuándo.",
+        "Explica qué encontraste y cómo es.",
+        "Di que quieres devolverlo y cuándo puedes ir.",
+        "Pregunta algo sobre la persona que tenía el abrigo."
+      ],
+      "useful": [
+        {"text": "Comprei um casaco na vossa loja.", "translation": "Compré un abrigo en vuestra tienda."},
+        {"text": "Encontrei-o / Encontrei-a no bolso.", "translation": "Lo encontré / La encontré en el bolsillo."},
+        {"text": "Quero devolvê-lo / devolvê-la.", "translation": "Quiero devolverlo / devolverla."},
+        {"text": "Sabem de quem era o casaco?", "translation": "¿Sabéis de quién era el abrigo?"}
+      ],
+      "model": "Boa tarde! Na terça-feira comprei um casaco verde na vossa loja. Ontem encontrei uma carta de amor no bolso. É muito antiga e tem uma flor seca. Eu não a li, claro. Bem… li-a duas vezes! É para uma Leonor. Quero devolvê-la e posso levá-la à loja no sábado de manhã. Sabem de quem era o casaco? E sabem se a Leonor respondeu? Cumprimentos, Noa",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado pronombres para no repetir (*encontrei-o*, *devolvê-la*)?",
+        "¿Va el pronombre delante del verbo después de *não*?",
+        "¿Hay un saludo y una despedida?"
+      ]
+    },
+    {
+      "id": "pt-w13",
+      "level": "A2",
+      "topic": "nature",
+      "title": "A árvore do ano",
+      "can": "Puedo describir algo de la naturaleza y compararlo con otras cosas.",
+      "task": "Tu ciudad o tu pueblo elige el árbol del año. Presenta la candidatura de un árbol, real o inventado, y convence al jurado (50-80 palabras).",
+      "points": [
+        "Di qué árbol es y dónde está.",
+        "Compáralo con una persona o con una cosa.",
+        "Compáralo con otro árbol que también se presenta.",
+        "Explica por qué merece el premio."
+      ],
+      "useful": [
+        {"text": "Não é a árvore mais …, mas …", "translation": "No es el árbol más …, pero …"},
+        {"text": "É muito mais velha do que …", "translation": "Es mucho más viejo que …"},
+        {"text": "Tem tantos / tantas … como …", "translation": "Tiene tantos / tantas … como …"},
+        {"text": "É a melhor árvore para …", "translation": "Es el mejor árbol para …"}
+      ],
+      "model": "A minha candidata é a figueira da minha rua. Não é a árvore mais alta da cidade, mas é a mais generosa. É muito mais velha do que a minha avó e, em agosto, tem tantos figos como folhas. O pinheiro do parque é maior, mas é menos simpático: só dá pinhas, e às vezes na cabeça das pessoas. No verão, a sombra da figueira é melhor do que o ar condicionado. O prémio tem de ser dela!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *mais… do que* y *tão… como* o *tanto… como*?",
+        "¿He escrito *maior* y *melhor*, sin *mais* delante?",
+        "¿He tratado *árvore* como palabra femenina (*a árvore*)?"
+      ]
+    },
+    {
+      "id": "pt-w14",
+      "level": "A2",
+      "topic": "health",
+      "title": "Receita contra as segundas-feiras",
+      "can": "Puedo dar consejos e instrucciones a alguien con trato de usted.",
+      "task": "En una clínica muy especial curan males que no salen en los libros. Hoy pasas consulta: un paciente inventado odia los lunes. Escríbele una receta divertida y trátalo de usted (50-80 palabras).",
+      "points": [
+        "Di cuál es el problema.",
+        "Dale dos órdenes para el lunes por la mañana.",
+        "Dile qué no debe hacer.",
+        "Explica cuántas veces al día hay que seguir el tratamiento."
+      ],
+      "useful": [
+        {"text": "O senhor / A senhora tem de …", "translation": "(Usted) tiene que …"},
+        {"text": "Beba … e coma …", "translation": "Beba … y coma …"},
+        {"text": "Não fale de …", "translation": "No hable de …"},
+        {"text": "É preciso … três vezes por dia.", "translation": "Hay que … tres veces al día."}
+      ],
+      "model": "Senhor Matias, o seu problema é muito comum: não gosta das segundas-feiras. Não se levante com pressa. Primeiro, abra só um olho. Cinco minutos depois, abra o outro. Beba um café e não leia notícias antes das dez. É preciso ouvir uma canção alegre três vezes por dia, depois das refeições. Não fale de trabalho no elevador: devia falar de gelados. E volte cá na terça-feira. À segunda, eu também fico na cama!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado las formas de usted (*abra*, *beba*, *não fale*)?",
+        "¿He escrito *ter de*, y *é preciso* sin *de*?",
+        "¿Va el pronombre delante del verbo después de *não*?"
+      ]
+    },
+    {
+      "id": "pt-w15",
+      "level": "A2",
+      "topic": "education",
+      "title": "A Universidade das Coisas Inúteis",
+      "can": "Puedo escribir una solicitud y contar mi experiencia, seria o divertida.",
+      "task": "La Universidad de las Cosas Inútiles busca estudiantes con talento para lo que no sirve de nada. Escribe tu solicitud (50-80 palabras). Puedes inventarlo todo.",
+      "points": [
+        "Di qué cosas inútiles has hecho ya.",
+        "Cuenta algo que no has hecho nunca o que todavía no has aprendido.",
+        "Explica qué has practicado últimamente.",
+        "Termina con una pregunta a la universidad."
+      ],
+      "useful": [
+        {"text": "Já … muitas vezes.", "translation": "Ya he … muchas veces."},
+        {"text": "Ainda não aprendi a …", "translation": "Todavía no he aprendido a …"},
+        {"text": "Ultimamente, tenho praticado …", "translation": "Últimamente he practicado …"},
+        {"text": "Acabei de …", "translation": "Acabo de …"}
+      ],
+      "model": "Cara universidade:\n\nTenho muita experiência em coisas inúteis. Já contei todas as janelas da minha rua: são duzentas e catorze. Também já ensinei uma planta a ouvir jazz. Ainda não aprendi a dobrar um lençol com elástico, mas acho que ninguém aprendeu. Ultimamente, tenho praticado uma arte difícil: assobiar com a boca cheia de bolachas. Acabei de escrever esta carta com a mão esquerda. As aulas são úteis? Espero que não!\n\nUm abraço,\nAlex",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado el pasado simple con *já*, *nunca* y *ainda não*?",
+        "¿He guardado *tenho* + participio para algo que se repite últimamente?",
+        "¿He escrito *acabei de* para «acabo de»?"
+      ]
+    },
+    {
+      "id": "pt-w16",
+      "level": "A2",
+      "topic": "technology",
+      "title": "Caro telemóvel novo",
+      "can": "Puedo dejar instrucciones para situaciones que todavía no han pasado.",
+      "task": "Un móvil viejo se jubila mañana. Ponte en su lugar y escribe una carta al móvil nuevo para explicarle cómo es la vida con su dueña, Carla (50-80 palabras).",
+      "points": [
+        "Di qué va a pasar mañana.",
+        "Explica qué tiene que hacer cuando suene el despertador.",
+        "Dale dos consejos con *se* para situaciones difíciles.",
+        "Despídete con una promesa o con buenos deseos."
+      ],
+      "useful": [
+        {"text": "Amanhã vais …", "translation": "Mañana vas a …"},
+        {"text": "Quando o despertador tocar, …", "translation": "Cuando suene el despertador, …"},
+        {"text": "Se ela te deixar …", "translation": "Si ella te deja …"},
+        {"text": "Se tiveres pouca bateria, …", "translation": "Si tienes poca batería, …"}
+      ],
+      "model": "Caro telemóvel novo:\n\nAmanhã vais começar a trabalhar e eu vou descansar na gaveta. Quando o despertador tocar, não desistas: a Carla só se levanta à terceira vez. Se ela te deixar cair, não chores. Vai acontecer todas as semanas. Se a mãe dela ligar, toca muito alto! E se encontrares fotografias dela com o cabelo azul, não as mostres a ninguém. Se tiveres problemas, vou estar na gaveta, ao lado das pilhas.\n\nBoa sorte!\nO telemóvel velho",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *quando tocar*, *se tiveres* y otras formas del futuro de subjuntivo?",
+        "¿He escrito *ir* + infinitivo sin «a» (*vais começar*)?",
+        "¿Va el pronombre delante del verbo después de *não* y de *se*?"
+      ]
+    }
+  ]
+}

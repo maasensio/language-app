@@ -11,6 +11,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | French A1-A2 | 410 | 16 | 16 | 16 | 17 | 6 | 4 | 8 |
 | English A1-A2 | 410 | 16 | 16 | 16 | 16 | 6 | 4 | 8 |
 | Italian A1-A2 | 410 | 16 | 16 | 16 | 17 | 6 | 4 | 8 |
+| Portuguese A1-A2 | 410 | 16 | 16 | 16 | 16 | 6 | 4 | 8 |
 | Romanian A1-A2 | 410 | 16 | 16 | 16 | 16 | 6 | 4 | 7 |
 
 ## Next step
@@ -60,6 +61,8 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | A near miss in a typed word counts as unsure, not as right | It repeats the interval without starting again |
 | The English course teaches British English, and the American spelling also counts as right | One model to imitate without punishing the other; the official programme and the videos are British too |
 | Short and full English forms (don't, do not) are the same answer | Both are correct, and phones make the apostrophe hard to type |
+| The Portuguese course teaches the Portuguese of Portugal, and the common Brazilian forms also count as right | It is the nearest one for the first learners; one model to imitate without punishing the other |
+| Portuguese ends A2 with the first steps of the future subjunctive (*se chover*, *quando chegares*) | The official programmes leave it for B1-B2, but it is heard every day and Spanish speakers grasp it quickly; the plan says so |
 | English nouns are learned with *a*, *an* or *some* | They have no gender; what is hard for Spanish speakers is what cannot be counted |
 | Cards can list other valid words (`also`) | A right synonym never counts as a mistake |
 | Writing is assessed by the learner with a checklist | Correcting free text would need paid AI |
@@ -77,7 +80,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Audio uses the voices of the device | Free, with nothing to download or host |
 | No voice for the language means a message, not another accent | It would teach a wrong pronunciation |
 | Literata for the new language, Atkinson Hyperlegible for Spanish; titles use the typeface of the theme | The typeface tells which language one is reading |
-| Each language has the look of its country: Bauhaus, Paris street signs, British pub signs and tartan, Italian lemons and tiles, Romanian embroidery | More personality, and one knows at a glance which course is open |
+| Each language has the look of its country: Bauhaus, Paris street signs, British pub signs and tartan, Italian lemons and Roman mosaics, Portuguese azulejos and trams, Romanian embroidery | More personality, and one knows at a glance which course is open |
 | Themes change colours, titles, shapes and pictures, never the position of anything | Nothing has to be learned again when changing language |
 | Pictures show their name in the language | They teach too |
 | Blue, red and green labels with different shapes for the genders | A habit of German schools; the shape helps those who do not tell colours apart |
@@ -94,5 +97,5 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 
 ## Ideas for later
 
-- Add level B1 to French, English, Italian and Romanian.
+- Add level B1 to French, English, Italian, Portuguese and Romanian.
 - Let learners choose the language they translate from, and translate the interface.

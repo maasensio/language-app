@@ -1,0 +1,484 @@
+{
+  "topics": [
+    {
+      "id": "pt-g01",
+      "level": "A1",
+      "title": "Ser y chamar-se: quién eres y de dónde",
+      "can": "Puedo decir cómo me llamo, quién soy y de dónde soy.",
+      "explanation": [
+        "*Ser* se parece mucho a «ser», pero hay una trampa: *és* es «eres» y *é* es «es». El sujeto se puede omitir, como en español: *Sou de Braga* (soy de Braga).",
+        "Con *chamar-se*, el pronombre va **detrás** del verbo y con guion: *Chamo-me Vera* (me llamo Vera). Si hay un *não*, pasa delante, como en español: *Não me chamo Vera*. *Não* va siempre antes del verbo.",
+        "Los nombres de persona suelen llevar artículo: *o Tiago*, *a Vera*, *Sou a Vera*. No lo llevan con *chamar-se*: *Chamo-me Vera*. El origen se dice con *de*: *Sou de Évora*. Algunas ciudades tienen artículo y entonces se unen: *do Porto*, *da Guarda*.",
+        "*Tu* es para las amistades, la gente joven y casi toda la familia. Para tratar de usted se usa el verbo en tercera persona, con *o senhor* o *a senhora* o sin nada: *A senhora é de Faro?*, *É de Faro?* Para hablar a varias personas se usa *vocês*: *Vocês são de Faro?*"
+      ],
+      "table": {"head": ["Persona", "ser", "chamar-se"], "rows": [["eu", "sou", "chamo-me"], ["tu", "és", "chamas-te"], ["ele, ela; o senhor, a senhora", "é", "chama-se"], ["nós", "somos", "chamamo-nos"], ["eles, elas; vocês", "são", "chamam-se"]]},
+      "examples": [
+        {"text": "Chamo-me Hugo e sou de Beja.", "translation": "Me llamo Hugo y soy de Beja."},
+        {"text": "A Olena não é portuguesa.", "translation": "Olena no es portuguesa."},
+        {"text": "És o irmão da Rita?", "translation": "¿Eres el hermano de Rita?"},
+        {"text": "O senhor é médico?", "translation": "¿Es usted médico?"}
+      ],
+      "tip": "Los saludos van en singular: *bom dia* (buenos días), *boa tarde* (buenas tardes) y *boa noite* (buenas noches). *Dia* es masculino, como en español.",
+      "exercises": [
+        {"type": "gap", "text": "Eu ___ o Nuno e tu és a Carla.", "answers": ["sou"], "hint": "ser", "why": "Con *eu*, el verbo *ser* es *sou*."},
+        {"type": "choice", "question": "¿Qué significa *És de Lisboa?*", "options": ["¿Es de Lisboa?", "¿Sois de Lisboa?", "¿Eres de Lisboa?"], "correct": 2, "why": "*És* es la forma de *tu*: «eres». «Es» se dice *é*, sin *s*."},
+        {"type": "order", "answer": "A Inês e o Karim são de Faro.", "also": ["O Karim e a Inês são de Faro.", "São de Faro a Inês e o Karim.", "São de Faro o Karim e a Inês."], "translation": "Inês y Karim son de Faro.", "why": "Los nombres llevan artículo (*a Inês*, *o Karim*). Son dos personas: *são*."},
+        {"type": "gap", "text": "Olá! ___-me Teresa.", "answers": ["Chamo"], "hint": "chamar-se, eu", "why": "«Me llamo» es *chamo-me*, con el pronombre detrás del verbo."},
+        {"type": "transform", "prompt": "Pasa la frase a negativa.", "source": "Ela chama-se Rita.", "answers": ["Ela não se chama Rita.", "Não se chama Rita."], "why": "Con *não*, el pronombre pasa delante del verbo: *não se chama*."},
+        {"type": "fix", "text": "Eu e a Olga são vizinhos.", "answers": ["Eu e a Olga somos vizinhos.", "A Olga e eu somos vizinhos.", "Ele e a Olga são vizinhos.", "Eu e Olga somos vizinhos.", "Olga e eu somos vizinhos."], "why": "*Eu e a Olga* equivale a *nós*, y con *nós* se dice *somos*."},
+        {"type": "choice", "question": "Son las nueve de la mañana. ¿Cómo saludas?", "options": ["Boa dia!", "Bom dia!", "Bons dia!"], "correct": 1, "why": "*Dia* es masculino y el saludo va en singular: *bom dia*."},
+        {"type": "transform", "prompt": "Habla de usted a una mujer: cambia *tu* por *a senhora*.", "source": "Tu és de Braga?", "answers": ["A senhora é de Braga?", "É de Braga?", "É de Braga, a senhora?"], "why": "*A senhora* lleva el verbo en tercera persona: *é*."}
+      ]
+    },
+    {
+      "id": "pt-g02",
+      "level": "A1",
+      "title": "Ter, los artículos y de quién es: o meu, a tua, dele",
+      "can": "Puedo decir qué tengo y de quién son las cosas.",
+      "explanation": [
+        "*Ter* es «tener», y se usa también para la edad, el hambre, la sed, el frío, el sueño y el miedo: *Tenho vinte anos*, *Tens fome?* Ojo con la escritura: *tem* es «tiene» y *têm*, con acento, es «tienen».",
+        "Los artículos son *o*, *a*, *os*, *as* (el, la, los, las) y *um*, *uma* (un, una). Muchas palabras tienen el mismo género que en español, pero otras no: *o leite* (la leche), *o nariz* (la nariz), *a viagem* (el viaje), *a árvore* (el árbol).",
+        "En Portugal, el posesivo lleva normalmente artículo: *o meu pai* (mi padre), *a minha mãe* (mi madre), *os nossos gatos* (nuestros gatos). El posesivo coincide con la cosa, no con la persona que la tiene.",
+        "Para «su» de él o de ella se usa *dele* o *dela*, **detrás** del nombre: *o carro dele* (su coche, el de él), *o carro dela* (su coche, el de ella). *O seu carro* se entiende sobre todo como «el coche de usted»."
+      ],
+      "table": {"head": ["Persona", "ter", "Mi, tu, su…"], "rows": [["eu", "tenho", "o meu, a minha"], ["tu", "tens", "o teu, a tua"], ["o senhor, a senhora", "tem", "o seu, a sua"], ["ele", "tem", "o …, a … dele"], ["ela", "tem", "o …, a … dela"], ["nós", "temos", "o nosso, a nossa"], ["vocês", "têm", "o vosso, a vossa"], ["eles, elas", "têm", "o …, a … deles, delas"]]},
+      "examples": [
+        {"text": "O meu avô tem noventa anos.", "translation": "Mi abuelo tiene noventa años."},
+        {"text": "Tens as tuas chaves?", "translation": "¿Tienes tus llaves?"},
+        {"text": "A Sofia e o irmão dela têm sono.", "translation": "Sofia y su hermano tienen sueño."},
+        {"text": "O leite é para a minha gata.", "translation": "La leche es para mi gata."}
+      ],
+      "tip": "Un truco: las palabras en *-agem* son femeninas en portugués: *a viagem* (el viaje), *a garagem* (el garaje), *a mensagem* (el mensaje).",
+      "exercises": [
+        {"type": "gap", "text": "A Marta ___ três irmãs.", "answers": ["tem"], "hint": "ter", "why": "*A Marta* es *ela*: *tem*, sin acento. *Têm* es para varias personas."},
+        {"type": "choice", "question": "Es la casa de Pedro. ¿Cómo lo dices?", "options": ["É a casa dela.", "É a dele casa.", "É a casa dele."], "correct": 2, "why": "La casa es de él: *dele*. Va detrás del nombre."},
+        {"type": "gap", "text": "___ leite é para o gato.", "answers": ["O"], "hint": "el, la", "why": "*Leite* es masculino en portugués, aunque «leche» sea femenino: *o leite*."},
+        {"type": "transform", "prompt": "Cambia *irmão* por *irmã*.", "source": "O meu irmão tem frio.", "answers": ["A minha irmã tem frio.", "Minha irmã tem frio."], "why": "*Irmã* es femenino, así que cambian el artículo y el posesivo: *a minha*."},
+        {"type": "choice", "question": "¿Qué palabra es femenina en portugués?", "options": ["viagem", "nariz", "sangue", "leite"], "correct": 0, "why": "Se dice *a viagem* (el viaje). Las otras son masculinas: *o nariz*, *o sangue*, *o leite*."},
+        {"type": "fix", "text": "A minha tia é cinquenta anos.", "answers": ["A minha tia tem cinquenta anos.", "Minha tia tem cinquenta anos.", "A minha tia faz cinquenta anos."], "why": "La edad se dice con *ter*, como en español con «tener»."},
+        {"type": "order", "answer": "Os nossos primos têm uma árvore velha.", "also": ["Os nossos primos têm uma velha árvore.", "Têm uma árvore velha os nossos primos."], "translation": "Nuestros primos tienen un árbol viejo.", "why": "El posesivo lleva artículo (*os nossos*). *Árvore* es femenino, por eso se dice *uma* y *velha*."},
+        {"type": "fix", "text": "É um ponte antiga.", "answers": ["É uma ponte antiga.", "É a ponte antiga."], "why": "*Ponte* es femenino en portugués: *uma ponte* (un puente)."}
+      ]
+    },
+    {
+      "id": "pt-g03",
+      "level": "A1",
+      "title": "Plurales, há y muito: pedir en la cafetería",
+      "can": "Puedo pedir algo y decir cuánto hay.",
+      "explanation": [
+        "Tras una vocal se añade *-s* (*bolo, bolos*), y tras *-r* o *-z*, *-es* (*flor, flores*). La *-m* final pasa a *-ns* (*homem, homens*), y la *-l* se cae: *animal, animais*; *pastel, pastéis*; *lençol, lençóis*.",
+        "Las palabras en *-ão* tienen tres plurales. El más común es *-ões* (*limão, limões*). Unas pocas hacen *-ães* (*pão, pães*; *cão, cães*) y otras, *-ãos* (*mão, mãos*; *irmão, irmãos*). Fíjate en el español: «limones», «panes», «manos» dan una buena pista.",
+        "*Há* significa «hay» y no cambia nunca: *Há um bolo*, *Há dez bolos*. Para pedir con educación se usa *queria* (quería): *Queria um chá, se faz favor*.",
+        "*Muito* y *pouco* cambian delante de un nombre: *muita água*, *muitos bolos*, *poucas mesas*. *Muito* es también «muy», y entonces no cambia: *A sopa é muito boa*, *Os bolos são muito bons*."
+      ],
+      "table": {"head": ["Acaba en", "Singular", "Plural"], "rows": [["vocal", "a mesa", "as mesas"], ["-r, -z", "a colher, o nariz", "as colheres, os narizes"], ["-m", "a viagem", "as viagens"], ["-ão (casi siempre)", "o limão", "os limões"], ["-ão (pocas)", "o pão, a mão", "os pães, as mãos"], ["-al, -el, -ol", "o jornal, o pastel, o lençol", "os jornais, os pastéis, os lençóis"], ["-s (si la última sílaba no es la fuerte)", "o lápis", "os lápis"]]},
+      "examples": [
+        {"text": "Há poucos clientes hoje.", "translation": "Hay pocos clientes hoy."},
+        {"text": "Queria dois pães, se faz favor.", "translation": "Quería dos panes, por favor."},
+        {"text": "As laranjas são muito doces.", "translation": "Las naranjas son muy dulces."},
+        {"text": "Os meus irmãos têm três cães.", "translation": "Mis hermanos tienen tres perros."}
+      ],
+      "tip": "*Muito* suena como si tuviera una *n*: «muinto». Esa *n* no se escribe.",
+      "exercises": [
+        {"type": "gap", "text": "Queria dois ___ de nata, se faz favor.", "answers": ["pastéis"], "hint": "pastel", "why": "Las palabras acentuadas en *-el* hacen el plural en *-éis*: *pastéis*."},
+        {"type": "choice", "question": "Completa: *A sopa é ___ boa.*", "options": ["muita", "muito", "muitas"], "correct": 1, "why": "Delante de un adjetivo, *muito* significa «muy» y no cambia, aunque *sopa* sea femenino."},
+        {"type": "order", "answer": "Há muitas pessoas na pastelaria.", "also": ["Na pastelaria há muitas pessoas."], "translation": "Hay muchas personas en la pastelería.", "why": "*Há* no cambia en plural. Delante de un nombre, *muitas* sí coincide con él."},
+        {"type": "gap", "text": "Há três ___ na mesa.", "answers": ["limões"], "hint": "limão", "why": "Casi todas las palabras en *-ão* hacen el plural en *-ões*: *limões*."},
+        {"type": "transform", "prompt": "Pide cuatro en vez de uno.", "source": "Queria um pão.", "answers": ["Queria quatro pães.", "Eu queria quatro pães."], "why": "*Pão* es de las pocas palabras que hacen el plural en *-ães*: *pães*."},
+        {"type": "fix", "text": "Os bolos são muitos bons.", "answers": ["Os bolos são muito bons."], "why": "Aquí es «muy buenos»: delante de un adjetivo, *muito* no cambia."},
+        {"type": "fix", "text": "Há dois jornals no café.", "answers": ["Há dois jornais no café.", "No café há dois jornais."], "why": "En las palabras en *-al*, la *-l* se cae y aparece una *-i-*: *jornais*."},
+        {"type": "choice", "question": "Quieres un zumo. ¿Cómo lo pides?", "options": ["Queres um sumo, se faz favor.", "Há um sumo, se faz favor.", "Queria um sumo, se faz favor."], "correct": 2, "why": "*Queria* es la forma habitual y educada de pedir. *Queres* es «quieres» y *há*, «hay»."}
+      ]
+    },
+    {
+      "id": "pt-g04",
+      "level": "A1",
+      "title": "El presente y los días: levanto-me às oito",
+      "can": "Puedo contar qué hago un día normal y cuándo.",
+      "explanation": [
+        "Los verbos regulares acaban en *-ar*, *-er* o *-ir*. Se parecen a los españoles, pero fíjate en *nós* y *eles*: *falamos, falam*; *comemos, comem*; *abrimos, abrem*. No hay *-n* final, sino *-m*.",
+        "Hay cuatro irregulares muy útiles. *Ir*: *vou, vais, vai, vamos, vão*. *Fazer* (hacer): *faço, fazes, faz, fazemos, fazem*. *Sair* (salir): *saio, sais, sai, saímos, saem*. *Ver*: *vejo, vês, vê, vemos, veem*.",
+        "En los verbos como *levantar-se*, el pronombre va detrás y con guion: *levanto-me, levantas-te, levanta-se*. Con *não* pasa delante: *não me levanto*. En la forma de *nós* se pierde una *s*: *levantamo-nos*.",
+        "La hora se dice con *às* (*às oito*), menos *à uma*. Las partes del día son *de manhã*, *à tarde* y *à noite*. Para un día concreto se usa *na* o *no*: *na segunda-feira*, *no domingo*. Para lo que se repite, *à* o *ao*: *à segunda-feira*, *ao domingo*."
+      ],
+      "table": {"head": ["Persona", "falar", "comer", "abrir"], "rows": [["eu", "falo", "como", "abro"], ["tu", "falas", "comes", "abres"], ["ele, ela", "fala", "come", "abre"], ["nós", "falamos", "comemos", "abrimos"], ["eles, elas, vocês", "falam", "comem", "abrem"]]},
+      "examples": [
+        {"text": "Levanto-me às sete e faço o pequeno-almoço.", "translation": "Me levanto a las siete y hago el desayuno."},
+        {"text": "O Yusuf sai de casa à uma.", "translation": "Yusuf sale de casa a la una."},
+        {"text": "Na sexta-feira vamos ao teatro.", "translation": "El viernes vamos al teatro."},
+        {"text": "Ao sábado não me levanto cedo.", "translation": "Los sábados no me levanto temprano."}
+      ],
+      "tip": "Los días se cuentan desde el domingo: *segunda-feira* (lunes), *terça-feira* (martes), *quarta-feira* (miércoles), *quinta-feira* (jueves), *sexta-feira* (viernes), *sábado* y *domingo*. Al hablar, *feira* se omite a menudo: *na segunda*.",
+      "exercises": [
+        {"type": "gap", "text": "Eu ___ ginástica de manhã.", "answers": ["faço"], "hint": "fazer", "why": "*Fazer* es irregular con *eu*: *faço*."},
+        {"type": "choice", "question": "¿Qué día es *terça-feira*?", "options": ["Miércoles", "Jueves", "Martes"], "correct": 2, "why": "Se cuenta desde el domingo: *segunda-feira* es lunes y *terça-feira*, martes."},
+        {"type": "transform", "prompt": "Pasa la frase a negativa.", "source": "Deito-me às onze.", "answers": ["Não me deito às onze.", "Eu não me deito às onze.", "Às onze não me deito.", "Às onze eu não me deito."], "why": "Con *não*, el pronombre pasa delante del verbo y sin guion: *não me deito*."},
+        {"type": "choice", "question": "Quieres decir que lo haces todos los domingos. Completa: *___ vemos um filme em casa.*", "options": ["Ao domingo", "Em domingo", "O domingo"], "correct": 0, "why": "Para lo que se repite se usa *ao domingo*. *O domingo* no vale para decir cuándo."},
+        {"type": "gap", "text": "Nós ___ de casa às oito.", "answers": ["saímos"], "hint": "sair", "why": "Con *nós*, *sair* es *saímos*, con acento en la *í*."},
+        {"type": "order", "answer": "À segunda-feira levanto-me muito cedo.", "also": ["Levanto-me muito cedo à segunda-feira.", "Levanto-me à segunda-feira muito cedo."], "translation": "Los lunes me levanto muy temprano.", "why": "El pronombre va detrás del verbo: *levanto-me*. *À segunda-feira* indica que pasa cada lunes."},
+        {"type": "transform", "prompt": "Habla de ellos: cambia *eu* por *eles*.", "source": "Eu vou a pé e vejo o mar.", "answers": ["Eles vão a pé e veem o mar.", "Vão a pé e veem o mar."], "why": "Con *eles*, *ir* es *vão* y *ver* es *veem*, con dos *e*."},
+        {"type": "fix", "text": "Estudo português por a noite.", "answers": ["Estudo português à noite.", "Eu estudo português à noite.", "À noite estudo português.", "Estudo português de noite.", "Eu estudo português de noite.", "De noite estudo português.", "À noite eu estudo português.", "De noite eu estudo português."], "why": "«Por la noche» se dice *à noite*. *Por* no se usa aquí."}
+      ]
+    },
+    {
+      "id": "pt-g05",
+      "level": "A1",
+      "title": "Preguntar y contestar",
+      "can": "Puedo hacer preguntas, contestarlas y decir lo que me gusta.",
+      "explanation": [
+        "Las palabras para preguntar se parecen a las españolas, pero en Portugal se les suele añadir *é que*, que no se traduce: *Onde é que moras?* es «¿Dónde vives?». Sin *é que* también es correcto: *Onde moras?*",
+        "Para decir que sí, lo normal es repetir el verbo de la pregunta: *Gostas? Gosto.* *Tens frio? Tenho.* Un simple *sim* suena un poco seco. Para decir que no: *Não* o *Não, não gosto*.",
+        "*Gostar* no funciona como «gustar»: la persona es el sujeto y siempre hace falta *de*. «Me gusta el té» es *gosto de chá*, y «nos gusta bailar», *gostamos de dançar*. Con artículo, *de* se une a él: *do, da, dos, das*. *Gosto da tua casa.*",
+        "«Yo también» es *eu também* y «yo tampoco», *eu também não*, en ese orden. Con *gostar* se usan también para «a mí también» y «a mí tampoco», porque el sujeto es la persona."
+      ],
+      "table": {"head": ["Español", "Português", "Ejemplo"], "rows": [["qué", "o que", "O que é que fazes?"], ["quién", "quem", "Quem é que canta?"], ["dónde", "onde", "Onde é que moras?"], ["cuándo", "quando", "Quando é que sais?"], ["cómo", "como", "Como é que te chamas?"], ["por qué", "porque", "Porque é que ris?"], ["cuánto, cuántas…", "quanto, quanta, quantos, quantas", "Quantos anos tens?"], ["cuál, cuáles", "qual, quais", "Qual é o teu nome?"]]},
+      "examples": [
+        {"text": "O que é que comes de manhã?", "translation": "¿Qué comes por la mañana?"},
+        {"text": "Gostas de queijo? Gosto muito.", "translation": "¿Te gusta el queso? Sí, mucho."},
+        {"text": "Porque é que nunca vais ao cinema?", "translation": "¿Por qué nunca vas al cine?"},
+        {"text": "Eu também não gosto de café.", "translation": "A mí tampoco me gusta el café."}
+      ],
+      "tip": "En Portugal, *porque* se escribe igual en la pregunta y en la respuesta. Lleva acento cuando va al final o sin nada más: *Porquê?*",
+      "exercises": [
+        {"type": "gap", "text": "O ___ é que fazes ao sábado?", "answers": ["que"], "hint": "qué", "why": "Al empezar una pregunta, «qué» suele ser *o que*, con una *o* delante que en español no existe."},
+        {"type": "choice", "question": "«Tens frio?» ¿Cuál es la respuesta más natural para decir que sí?", "options": ["Tenho.", "Sou.", "Faço.", "Também."], "correct": 0, "why": "Se repite el verbo de la pregunta, en la persona que contesta: *tens*, *tenho*."},
+        {"type": "fix", "text": "Gosto muito os gatos.", "answers": ["Gosto muito dos gatos.", "Gosto muito de gatos.", "Eu gosto muito dos gatos.", "Eu gosto muito de gatos."], "why": "*Gostar* siempre lleva *de*. Con el artículo se une: *de* + *os* = *dos*."},
+        {"type": "transform", "prompt": "Haz la misma pregunta con *é que*.", "source": "Onde trabalhas?", "answers": ["Onde é que trabalhas?", "Onde é que tu trabalhas?"], "why": "*É que* va justo detrás de la palabra que pregunta. El resto no cambia."},
+        {"type": "choice", "question": "«Não gosto de cebola.» A ti te pasa lo mismo. ¿Qué dices?", "options": ["Eu também.", "Eu não também.", "Eu também não."], "correct": 2, "why": "«A mí tampoco» es *eu também não*: primero *também* y después *não*."},
+        {"type": "gap", "text": "«Nunca como queijo.» «___?» «Porque não gosto.»", "answers": ["Porquê", "Por quê"], "hint": "¿por qué?", "why": "Sin nada más detrás, la pregunta lleva acento: *Porquê?* La respuesta empieza por *porque*, sin él. En Brasil se escribe *Por quê?*", "strict": true},
+        {"type": "order", "answer": "Quantas línguas é que a tua avó fala?", "also": ["Quantas línguas é que fala a tua avó?"], "translation": "¿Cuántas lenguas habla tu abuela?", "why": "*Quantas* concuerda con *línguas*, que es femenino plural. Después viene *é que*."},
+        {"type": "transform", "prompt": "Cambia *eu* por *nós*.", "source": "Eu gosto de dançar.", "answers": ["Nós gostamos de dançar.", "Gostamos de dançar."], "why": "«Nos gusta bailar»: la persona es el sujeto, así que cambia el verbo, *gostamos*."}
+      ]
+    },
+    {
+      "id": "pt-g06",
+      "level": "A1",
+      "title": "No, da, ao, pelo: dónde está cada cosa",
+      "can": "Puedo decir qué hay en una casa o en un barrio y dónde está cada cosa.",
+      "explanation": [
+        "El español solo une «al» y «del». El portugués une casi siempre *em, de, a* y *por* con el artículo: *em* + *a* = *na*, *por* + *o* = *pelo*. *A chave está na porta.* También une *em* con *um*: *num prédio*, *numa rua*.",
+        "*Há* es «hay» y no cambia: *há um banco, há dois bancos*. Para lo que se puede mover se usa *estar*: *O gato está na cama.* Para edificios, calles y ciudades, lo normal es *ficar* o *ser*: *O banco fica na praça. O banco é ali.*",
+        "*Este, esse, aquele* funcionan como «este, ese, aquel», y también se unen: *neste, dessa, naquela*. Para algo sin nombre: *isto, isso, aquilo*.",
+        "Para situar: *ao lado de* (al lado de), *em cima de* (encima de), *debaixo de* (debajo de), *em frente de* (enfrente de) y *entre*. Ese *de* también se une: *ao lado do banco*."
+      ],
+      "table": {"head": ["", "o", "a", "os", "as", "um / uma"], "rows": [["em", "no", "na", "nos", "nas", "num / numa"], ["de", "do", "da", "dos", "das", "de um / de uma"], ["a", "ao", "à", "aos", "às", "a um / a uma"], ["por", "pelo", "pela", "pelos", "pelas", "por um / por uma"]]},
+      "examples": [
+        {"text": "As chaves estão na gaveta.", "translation": "Las llaves están en el cajón."},
+        {"text": "A farmácia fica ao lado do mercado.", "translation": "La farmacia está al lado del mercado."},
+        {"text": "Há um pássaro em cima daquele carro.", "translation": "Hay un pájaro encima de aquel coche."},
+        {"text": "Passamos pelo parque todos os dias.", "translation": "Pasamos por el parque todos los días."}
+      ],
+      "tip": "Casi todas las ciudades van sin artículo, pero algunas lo llevan: *em Braga*, *em Lisboa*, pero *no Porto*. Y «en casa» es *em casa*.",
+      "exercises": [
+        {"type": "gap", "text": "Os copos estão ___ armário da cozinha.", "answers": ["no"], "hint": "en el", "why": "*Em* + *o* = *no*. ¡No es una negación! «No» se dice *não*."},
+        {"type": "choice", "question": "Buscas la estación. Completa: *Desculpe, onde ___ a estação?*", "options": ["há", "tem", "fica", "faz"], "correct": 2, "why": "Para saber dónde está un edificio se usa *ficar*. *Há* solo dice que algo existe."},
+        {"type": "gap", "text": "O autocarro passa ___ ponte.", "answers": ["pela"], "hint": "por el (puente)", "why": "*Ponte* es femenino en portugués, *a ponte*, y *por* + *a* = *pela*."},
+        {"type": "transform", "prompt": "Cambia *a mesa* por *o sofá*.", "source": "O telemóvel está debaixo da mesa.", "answers": ["O telemóvel está debaixo do sofá.", "Debaixo do sofá está o telemóvel."], "why": "*Sofá* es masculino: *de* + *o* = *do*."},
+        {"type": "choice", "question": "Señalas algo raro que está lejos de ti y de la otra persona. ¿Qué preguntas?", "options": ["O que é isto?", "O que é aquele?", "O que é isso?", "O que é aquilo?"], "correct": 3, "why": "*Aquilo* es «aquello»: algo lejano y sin nombre. *Isto* es «esto» e *isso*, «eso»."},
+        {"type": "fix", "text": "A Joana mora em o primeiro andar.", "answers": ["A Joana mora no primeiro andar."], "why": "*Em* y *o* no pueden ir separados: *no primeiro andar*."},
+        {"type": "order", "answer": "Há uma padaria em frente da escola.", "also": ["Em frente da escola há uma padaria.", "Há em frente da escola uma padaria."], "translation": "Hay una panadería enfrente de la escuela.", "why": "*Em frente de* se une al artículo de *a escola*: *em frente da escola*."},
+        {"type": "gap", "text": "Os meus avós moram ___ casa amarela, ao fundo da rua.", "answers": ["naquela"], "hint": "em + aquela", "why": "*Em* también se une a *este, esse* y *aquele*: *em* + *aquela* = *naquela*."}
+      ]
+    },
+    {
+      "id": "pt-g07",
+      "level": "A1",
+      "title": "Poder, saber, conseguir y pedir",
+      "can": "Puedo decir lo que puedo, sé o tengo que hacer y pedir algo con cortesía.",
+      "explanation": [
+        "*Poder, saber* y *querer* se usan casi como en español: *Sei nadar*, *Hoje não posso*, *Quero descansar*. En tercera persona, *quer* no lleva *-e*: *ela quer*.",
+        "*Conseguir* se usa mucho más que en español. Dice que algo te sale o no te sale: *Não consigo abrir a porta* es «No puedo abrir la puerta» (lo intento, pero nada).",
+        "«Tener que» es *ter de*: *Tenho de sair.* También oirás *ter que*. Para pedir algo a alguien que no conoces: *Pode ajudar-me?* Y con más cortesía, *Podia ajudar-me?* («¿Podría…?»).",
+        "Para decir a una amiga o a un amigo que haga algo, el verbo es igual que con *ele* y *ela*: *ele come*, *Come!*; *ela faz*, *Faz!*; *ele vem*, *Vem!* El pronombre va detrás, con guion: *Senta-te!*"
+      ],
+      "table": {"head": ["Persona", "poder", "saber", "conseguir", "querer"], "rows": [["eu", "posso", "sei", "consigo", "quero"], ["tu", "podes", "sabes", "consegues", "queres"], ["ele, ela", "pode", "sabe", "consegue", "quer"], ["nós", "podemos", "sabemos", "conseguimos", "queremos"], ["vocês, eles, elas", "podem", "sabem", "conseguem", "querem"]]},
+      "examples": [
+        {"text": "Não consigo correr mais!", "translation": "¡No puedo correr más!"},
+        {"text": "Temos de comprar uma bola nova.", "translation": "Tenemos que comprar un balón nuevo."},
+        {"text": "Podia fechar a janela, por favor?", "translation": "¿Podría cerrar la ventana, por favor?"},
+        {"text": "Abre a porta e vem cá!", "translation": "¡Abre la puerta y ven aquí!"}
+      ],
+      "tip": "«Ven» es *vem*, con *-m*. Se pronuncia con la nariz y sin cerrar los labios al final.",
+      "exercises": [
+        {"type": "gap", "text": "Este frasco é impossível! Eu não ___ abrir a tampa.", "answers": ["consigo"], "hint": "conseguir", "why": "Lo intentas y no te sale: *conseguir*. Con *eu*, la *-e-* cambia a *-i-*: *consigo*."},
+        {"type": "gap", "text": "A minha tia ___ aprender a patinar.", "answers": ["quer"], "hint": "querer", "why": "En tercera persona es *quer*, sin la *-e* del español «quiere»."},
+        {"type": "choice", "question": "Vas en el autobús y quieres que una persona desconocida abra la ventana. ¿Cuál es la forma más cortés?", "options": ["Abre a janela!", "Podia abrir a janela, por favor?", "Tens de abrir a janela."], "correct": 1, "why": "*Podia…?* equivale a «¿Podría…?». Las otras dos usan *tu* y suenan a orden."},
+        {"type": "transform", "prompt": "Di que es una obligación. Usa *ter*.", "source": "Compro um capacete.", "answers": ["Tenho de comprar um capacete.", "Tenho que comprar um capacete.", "Eu tenho de comprar um capacete.", "Eu tenho que comprar um capacete."], "why": "*Ter de* + infinitivo es «tener que». *Ter que* también se usa."},
+        {"type": "fix", "text": "Hoje não podo jogar.", "answers": ["Hoje não posso jogar.", "Hoje eu não posso jogar.", "Eu hoje não posso jogar."], "why": "*Poder* es irregular con *eu*: *posso*. *Podo* existe, ¡pero es de podar árboles!"},
+        {"type": "order", "answer": "Tens de beber mais água.", "also": ["Mais água tens de beber."], "translation": "Tienes que beber más agua.", "why": "*Tens* va con *tu*, y *de* une *ter* con el infinitivo."},
+        {"type": "transform", "prompt": "Dilo como una orden a un amigo, con el imperativo de *tu*.", "source": "Tens de fazer uma pausa.", "answers": ["Faz uma pausa.", "Faz tu uma pausa."], "why": "El imperativo de *tu* es igual que la forma de *ele*: *ele faz*, *faz!*"},
+        {"type": "choice", "question": "¿Qué significa *Não consigo dormir*?", "options": ["No quiero dormir.", "No tengo que dormir.", "No sé dormir.", "No puedo dormir, aunque lo intento."], "correct": 3, "why": "*Conseguir* dice si algo te sale o no. *Não quero dormir* sería «no quiero dormir»."}
+      ]
+    },
+    {
+      "id": "pt-g08",
+      "level": "A1",
+      "title": "Estou a ler: qué está pasando",
+      "can": "Puedo decir qué está pasando ahora y qué tiempo hace.",
+      "explanation": [
+        "Para lo que pasa ahora mismo, en Portugal se dice *estar a* + infinitivo: *Estou a ler* es «Estoy leyendo». En Brasil se usa el gerundio, como en español: *Estou lendo*.",
+        "El presente sirve para las costumbres: *Leio todas as noites.* Para este momento, usa *estar a*. En español «¿Qué haces?» vale para las dos cosas; en portugués, si preguntas por ahora, di *O que é que estás a fazer?*",
+        "*Ser* y *estar* funcionan casi como en español: *ser* dice cómo es algo y *estar*, cómo está ahora. Hay diferencias: «está casada» suele ser *é casada*, y los edificios no «están», sino que *são* o *ficam* en un lugar.",
+        "Con el tiempo, el español usa «hace» y en Portugal lo más normal es *está*: *está calor, está frio, está sol*. Y si hablas de ti, *ter*: *Tenho calor.*"
+      ],
+      "table": {"head": ["Español", "Português"], "rows": [["hace calor", "está calor"], ["hace frío", "está frio"], ["hace sol", "está sol"], ["hace viento", "está vento / há vento"], ["hay niebla", "está nevoeiro / há nevoeiro"], ["está lloviendo", "está a chover"], ["está nevando", "está a nevar"]]},
+      "examples": [
+        {"text": "O que é que estás a fazer?", "translation": "¿Qué estás haciendo?"},
+        {"text": "Estamos a ver um golfinho!", "translation": "¡Estamos viendo un delfín!"},
+        {"text": "Hoje está frio, mas não está a chover.", "translation": "Hoy hace frío, pero no está lloviendo."},
+        {"text": "A sopa é boa, mas está fria.", "translation": "La sopa es buena, pero está fría."}
+      ],
+      "tip": "La *a* de *estar a* no cambia ni se une a nada: *estou a comer, estás a comer, estão a comer*. Solo cambia *estar*.",
+      "exercises": [
+        {"type": "gap", "text": "Mais baixo, por favor! O bebé ___ dormir.", "answers": ["está a"], "hint": "está (durmiendo)", "why": "«Está durmiendo» es *está a dormir*: *estar*, la palabra *a* y el infinitivo."},
+        {"type": "transform", "prompt": "Di que está pasando ahora mismo.", "source": "O vizinho canta no duche.", "answers": ["O vizinho está a cantar no duche.", "O vizinho está cantando no duche.", "No duche, o vizinho está a cantar.", "O vizinho está no duche a cantar.", "No duche, o vizinho está cantando."], "why": "El presente *canta* pasa a *está a cantar*. En Brasil, *está cantando*."},
+        {"type": "choice", "question": "¿Cómo dices «Hoy hace calor»?", "options": ["Hoje tem calor.", "Hoje é calor.", "Hoje está calor."], "correct": 2, "why": "Con el tiempo se usa *estar*. *Tem calor* se dice de una persona: «tiene calor»."},
+        {"type": "fix", "text": "Estamos a esperando o comboio.", "answers": ["Estamos a esperar o comboio.", "Estamos a esperar pelo comboio.", "Estamos esperando o comboio.", "Estamos à espera do comboio.", "Nós estamos a esperar o comboio.", "Nós estamos a esperar pelo comboio.", "Nós estamos esperando o comboio.", "Nós estamos à espera do comboio.", "Estamos esperando pelo comboio.", "Nós estamos esperando pelo comboio."], "why": "Detrás de *estar a* va el infinitivo: *esperar*. El gerundio, sin *a*, es lo habitual en Brasil."},
+        {"type": "choice", "question": "Completa: *Todos os verões ___ uma semana no campo.*", "options": ["passamos", "estamos a passar", "estamos passar", "somos a passar"], "correct": 0, "why": "*Todos os verões* habla de una costumbre, así que va en presente. *Estar a* es para ahora."},
+        {"type": "order", "answer": "O que é que estás a ler?", "translation": "¿Qué estás leyendo?", "why": "Primero *o que é que* y después *estás a* con el infinitivo *ler*."},
+        {"type": "gap", "text": "A Marta ___ casada com um pescador.", "answers": ["é"], "hint": "con el verbo ser", "why": "En español decimos «está casada»; en portugués lo habitual es *ser*: *é casada*."},
+        {"type": "transform", "prompt": "Cambia *ela* por *eu*.", "source": "Ela está a vestir-se.", "answers": ["Eu estou a vestir-me.", "Estou a vestir-me.", "Eu estou me vestindo.", "Estou me vestindo.", "Eu estou-me a vestir.", "Estou-me a vestir."], "why": "Cambian *estar* y el pronombre: *estou* y *me*. El infinitivo sigue igual."}
+      ]
+    },
+    {
+      "id": "pt-g09",
+      "level": "A2",
+      "title": "El pasado: falei, comi, fui",
+      "can": "Puedo contar qué hice ayer o qué he hecho hoy.",
+      "explanation": [
+        "Para contar lo que pasó se usa el *pretérito perfeito*. Se parece a «hablé, comí, abrí», pero fíjate en los finales: *eu falei*, *ele falou*; *eu comi*, *ele comeu*; *eu abri*, *ele abriu*.",
+        "Este tiempo vale a la vez para «comí» y para «he comido»: *Ontem comi peixe* (ayer comí pescado), *Hoje comi peixe* (hoy he comido pescado). No hace falta ningún verbo como «haber».",
+        "*Ir* y *ser* tienen el mismo pasado, igual que en español: *fui, foste, foi, fomos, foram*. En otros verbos irregulares, la vocal distingue a *eu* de *ele*: *eu fiz*, *ele fez*; *eu tive*, *ele teve*; *eu estive*, *ele esteve*.",
+        "Para situar la historia: *ontem* (ayer), *ontem à noite* (anoche), *na semana passada* (la semana pasada, con *em*) y *há dois dias* (hace dos días)."
+      ],
+      "table": {"head": ["Verbo", "eu", "tu", "ele, ela", "nós", "eles, elas"], "rows": [["falar", "falei", "falaste", "falou", "falámos", "falaram"], ["comer", "comi", "comeste", "comeu", "comemos", "comeram"], ["abrir", "abri", "abriste", "abriu", "abrimos", "abriram"], ["ir, ser", "fui", "foste", "foi", "fomos", "foram"], ["estar", "estive", "estiveste", "esteve", "estivemos", "estiveram"], ["dar", "dei", "deste", "deu", "demos", "deram"], ["ter", "tive", "tiveste", "teve", "tivemos", "tiveram"], ["fazer", "fiz", "fizeste", "fez", "fizemos", "fizeram"], ["ver", "vi", "viste", "viu", "vimos", "viram"], ["vir", "vim", "vieste", "veio", "viemos", "vieram"], ["dizer", "disse", "disseste", "disse", "dissemos", "disseram"]]},
+      "examples": [
+        {"text": "Esta manhã perdi o autocarro.", "translation": "Esta mañana he perdido el autobús."},
+        {"text": "Ontem à noite vimos um filme muito esquisito.", "translation": "Anoche vimos una película muy rara."},
+        {"text": "A Joana foi a Braga e não disse nada.", "translation": "Joana ha ido a Braga y no ha dicho nada."},
+        {"text": "O que é que fizeste no domingo?", "translation": "¿Qué hiciste el domingo?"}
+      ],
+      "tip": "No confundas *ver* y *vir*: *eu vi* (vi) y *eu vim* (vine), *ela viu* (vio) y *ela veio* (vino).",
+      "exercises": [
+        {"type": "gap", "text": "Ontem eu ___ a louça e tu não ajudaste nada!", "answers": ["lavei"], "hint": "lavar, en pasado", "why": "En los verbos en *-ar*, la forma de *eu* acaba en *-ei*: *lavei*. *A louça* son los platos."},
+        {"type": "choice", "question": "¿Cómo se dice «Hoy he dormido muy poco»?", "options": ["Hoje hei dormido muito pouco.", "Hoje dormi muito pouco.", "Hoje tenho dormido muito pouco."], "correct": 1, "why": "El *pretérito perfeito* sirve también para «he dormido»: *dormi*, sin otro verbo delante."},
+        {"type": "gap", "text": "Os meus tios ___ a Coimbra na semana passada.", "answers": ["foram"], "hint": "ir, en pasado", "why": "El pasado de *ir* es *fui, foste, foi, fomos, foram*. *Os meus tios* son *eles*: *foram*."},
+        {"type": "transform", "prompt": "Cambia *hoje* por *ontem* y pon el verbo en pasado.", "source": "Hoje faço sopa para todos.", "answers": ["Ontem fiz sopa para todos.", "Ontem eu fiz sopa para todos.", "Eu ontem fiz sopa para todos.", "Fiz sopa para todos ontem.", "Eu fiz sopa para todos ontem.", "Fiz ontem sopa para todos."], "why": "*Fazer* es irregular: *eu fiz*. *Fez* es la forma de *ele* y *ela*."},
+        {"type": "fix", "text": "Eu teve muito frio na praia, por isso voltei para casa.", "answers": ["Eu tive muito frio na praia, por isso voltei para casa.", "Tive muito frio na praia, por isso voltei para casa."], "why": "La vocal cambia con la persona: *eu tive*, pero *ele teve*."},
+        {"type": "choice", "question": "Completa: *Eu vim de bicicleta, mas a minha avó ___ de comboio.*", "options": ["vim", "viu", "veio"], "correct": 2, "why": "Con *ela*, el pasado de *vir* es *veio* (vino). *Viu* es «vio», del verbo *ver*."},
+        {"type": "gap", "text": "___ três anos fomos aos Açores.", "answers": ["Há"], "hint": "«hace», con el verbo haver", "why": "«Hace tres años» se dice *há três anos*. *Há* no cambia, aunque *três anos* sea plural."},
+        {"type": "order", "answer": "O que é que vocês fizeram no sábado à noite?", "also": ["No sábado à noite, o que é que vocês fizeram?", "O que é que fizeram vocês no sábado à noite?"], "translation": "¿Qué hicisteis el sábado por la noche?", "why": "Con *vocês* se usa la misma forma que con *eles*: *fizeram*."}
+      ]
+    },
+    {
+      "id": "pt-g10",
+      "level": "A2",
+      "title": "Cómo era antes: falava, comia, tinha",
+      "can": "Puedo describir cómo eran las cosas y qué se hacía antes.",
+      "explanation": [
+        "El *imperfeito* se usa como «hablaba, comía»: para costumbres y descripciones del pasado. Los verbos en *-ar* acaban en *-ava*, con *v* (*falava*), y los verbos en *-er* e *-ir*, en *-ia*, normalmente sin tilde (*comia*, *abria*; pero *saía*, *caía*).",
+        "Solo hay cuatro verbos irregulares: *ser* (*era*), *ter* (*tinha*), *vir* (*vinha*) y *pôr* (*punha*). Cuidado con *ir*: «iba» es *ia*. «Había» es *havia*, siempre en singular.",
+        "El *imperfeito* pinta el fondo y el *perfeito* cuenta lo que ocurre, igual que en español: *Eram onze horas quando o telefone tocou.*",
+        "«Soler» es *costumar*, con el infinitivo detrás: *A minha tia costumava cantar na cozinha.*"
+      ],
+      "table": {"head": ["Verbo", "eu, ele, ela", "tu", "nós", "eles, elas"], "rows": [["falar", "falava", "falavas", "falávamos", "falavam"], ["comer", "comia", "comias", "comíamos", "comiam"], ["ir", "ia", "ias", "íamos", "iam"], ["ser", "era", "eras", "éramos", "eram"], ["ter", "tinha", "tinhas", "tínhamos", "tinham"], ["vir", "vinha", "vinhas", "vínhamos", "vinham"], ["pôr", "punha", "punhas", "púnhamos", "punham"]]},
+      "examples": [
+        {"text": "A minha avó punha sal em tudo, até na fruta.", "translation": "Mi abuela le ponía sal a todo, hasta a la fruta."},
+        {"text": "Aos domingos íamos sempre à praia.", "translation": "Los domingos íbamos siempre a la playa."},
+        {"text": "Antigamente havia aqui um cinema.", "translation": "Antes había aquí un cine."},
+        {"text": "Tu dormias quando eu cheguei.", "translation": "Tú dormías cuando llegué."}
+      ],
+      "tip": "Ya conocías este tiempo: *Queria um café* y *Podia ajudar?* son formas del *imperfeito*. En Portugal se usa mucho para pedir algo con cortesía.",
+      "exercises": [
+        {"type": "gap", "text": "Quando eu tinha seis anos, ___ todos os dias com o meu primo.", "answers": ["brincava"], "hint": "brincar («jugar»), en imperfeito", "why": "Es una costumbre del pasado. *Brincar* es un verbo en *-ar*: *brincava*, con *v*."},
+        {"type": "choice", "question": "Completa: *Naquela época, o meu tio ___ cá a casa todos os domingos.*", "options": ["vinha", "venia", "vinhava"], "correct": 0, "why": "*Vir* es irregular: «venía» se dice *vinha*."},
+        {"type": "fix", "text": "Nós costumávamos de jantar às oito.", "answers": ["Nós costumávamos jantar às oito.", "Costumávamos jantar às oito."], "why": "*Costumar* va directamente con el infinitivo, sin *de*."},
+        {"type": "transform", "prompt": "Cambia *agora* por *antigamente* y pon el verbo en imperfeito.", "source": "Agora há duas padarias na aldeia.", "answers": ["Antigamente havia duas padarias na aldeia.", "Havia antigamente duas padarias na aldeia.", "Havia duas padarias na aldeia antigamente.", "Antigamente, na aldeia, havia duas padarias.", "Na aldeia havia antigamente duas padarias."], "why": "«Había» es *havia*, en singular aunque sean dos panaderías."},
+        {"type": "choice", "question": "Completa: *Eu estava no duche quando, de repente, o carteiro ___ à porta.*", "options": ["batia", "bateu", "bate"], "correct": 1, "why": "Estar en la ducha es el fondo (*estava*). La llamada ocurre de pronto: *bateu*."},
+        {"type": "gap", "text": "A minha avó ___ a mesa às sete em ponto, todos os dias.", "answers": ["punha"], "hint": "pôr («poner»), en imperfeito", "why": "*Pôr* es irregular: *eu punha*, *ela punha*."},
+        {"type": "transform", "prompt": "Cambia *eu* por *nós*.", "source": "Eu ia à escola a pé.", "answers": ["Nós íamos à escola a pé.", "Íamos à escola a pé."], "why": "De *ir* salen *eu ia* y *nós íamos*. La forma de *nós* siempre lleva tilde en este tiempo."},
+        {"type": "order", "answer": "O meu avô contava sempre a mesma história.", "also": ["O meu avô sempre contava a mesma história.", "O meu avô contava a mesma história sempre."], "translation": "Mi abuelo contaba siempre la misma historia.", "why": "*Contar* acaba en *-ar*: *contava*. *Sempre* suele ir justo detrás del verbo."}
+      ]
+    },
+    {
+      "id": "pt-g11",
+      "level": "A2",
+      "title": "Hacer planes: vou comer, queres vir comigo?",
+      "can": "Puedo hablar de mis planes, invitar a alguien y aceptar o rechazar una invitación.",
+      "explanation": [
+        "Los planes se cuentan con *ir* + infinitivo, **sin** la «a» del español: *Vou comer* (voy a comer), *Vamos sair* (vamos a salir). Con el propio verbo *ir* basta el presente: *Amanhã vou a Faro.*",
+        "Para invitar o proponer algo: *Queres vir jantar?* (¿quieres venir a cenar?), *Vamos dançar?* (¿vamos a bailar?) y *E se fôssemos ao cinema?* (¿y si fuéramos al cine?). Aprende *E se fôssemos…?* como una frase hecha.",
+        "*Com* se une a algunos pronombres: *comigo*, *contigo*, *connosco* (con nosotros, con nosotras). Con *ele*, *ela*, *eles* y *elas* no cambia: *com ele*, *com elas*. Para «con vosotros» se dice *com vocês* y, en Portugal, también *convosco*.",
+        "Para aceptar: *Claro!*, *Boa ideia!*, *Combinado!* O repite el verbo: *— Queres vir? — Quero!* Para decir que no: *Que pena, não posso. Fica para a próxima!*"
+      ],
+      "table": {"head": ["Persona", "Con…", "Ejemplo"], "rows": [["eu", "comigo", "Queres dançar comigo?"], ["tu", "contigo", "Vou contigo."], ["ele, ela", "com ele, com ela", "Vamos falar com ela."], ["nós", "connosco", "Vens connosco?"], ["vocês", "com vocês, convosco", "Hoje janto com vocês."], ["eles, elas", "com eles, com elas", "Vou viajar com eles."]]},
+      "examples": [
+        {"text": "Vou fazer uma festa no terraço.", "translation": "Voy a hacer una fiesta en la terraza."},
+        {"text": "Queres vir connosco?", "translation": "¿Quieres venir con nosotros?"},
+        {"text": "E se fôssemos a pé?", "translation": "¿Y si fuéramos andando?"},
+        {"text": "Hoje não posso. Fica para a próxima!", "translation": "Hoy no puedo. ¡Otra vez será!"}
+      ],
+      "tip": "«Quedar con alguien» es *combinar*: *Combinei com a Rita às oito* (he quedado con Rita a las ocho). *Ficar* es «quedarse»: *Hoje fico em casa.*",
+      "exercises": [
+        {"type": "gap", "text": "Eu e o Paulo ___ jantar fora amanhã.", "answers": ["vamos"], "hint": "ir, en presente", "why": "*Eu e o Paulo* somos *nós*: *vamos jantar*, sin «a» entre los dos verbos."},
+        {"type": "choice", "question": "¿Cómo se dice «Voy a llamar a mi madre»?", "options": ["Vou a ligar à minha mãe.", "Vou ligar à minha mãe.", "Vou de ligar à minha mãe."], "correct": 1, "why": "*Ir* va directamente con el infinitivo: *vou ligar*. La *à* de después es de *ligar a alguém*."},
+        {"type": "gap", "text": "Vou ao mercado. Queres vir ___?", "answers": ["comigo"], "hint": "con + yo", "why": "Igual que «conmigo», es una sola palabra: *comigo*."},
+        {"type": "fix", "text": "A Teresa vem com nós ao concerto.", "answers": ["A Teresa vem connosco ao concerto.", "A Teresa vem conosco ao concerto.", "A Teresa vem com a gente ao concerto."], "why": "*Com* y *nós* se unen en una sola palabra: *connosco*."},
+        {"type": "transform", "prompt": "Cambia *hoje* por *amanhã* y usa *ir* + infinitivo.", "source": "Hoje faço arroz de pato.", "answers": ["Amanhã vou fazer arroz de pato.", "Amanhã eu vou fazer arroz de pato.", "Eu amanhã vou fazer arroz de pato.", "Vou fazer arroz de pato amanhã.", "Eu vou fazer arroz de pato amanhã.", "Vou fazer amanhã arroz de pato."], "why": "El plan se cuenta con *vou* + infinitivo, sin «a»: *vou fazer*."},
+        {"type": "choice", "question": "Completa: *— Queres ir à praia no domingo? — ___ Vou visitar os meus avós.*", "options": ["Combinado, até domingo!", "Claro que quero!", "Que pena, não posso!"], "correct": 2, "why": "Ese día ya hay otro plan, así que la respuesta es no: *Que pena, não posso!*"},
+        {"type": "transform", "prompt": "Sustituye *com a Inês e comigo* por una sola palabra.", "source": "O Samuel vai almoçar com a Inês e comigo.", "answers": ["O Samuel vai almoçar connosco.", "O Samuel vai almoçar conosco."], "why": "*A Inês e eu* somos *nós*, y «con nosotros» se dice *connosco*."},
+        {"type": "order", "answer": "E se fôssemos de bicicleta até ao rio?", "also": ["E se fôssemos até ao rio de bicicleta?"], "translation": "¿Y si fuéramos en bicicleta hasta el río?", "why": "*E se fôssemos…?* sirve para proponer algo. «Hasta el» se dice *até ao*."}
+      ]
+    },
+    {
+      "id": "pt-g12",
+      "level": "A2",
+      "title": "Lo compro, te lo doy: o, a, lhe",
+      "can": "Puedo hablar de una cosa o de una persona sin repetir su nombre.",
+      "explanation": [
+        "*O, a, os, as* son «lo, la, los, las», y *lhe, lhes* son «le, les». Suelen ir **detrás** del verbo, con un guion: *Compro-o* (lo compro), *Dou-te um livro* (te doy un libro), *Escrevo-lhe* (le escribo).",
+        "Pasan **delante** del verbo después de *não*, *nunca*, *já*, *também*, *que* y de palabras interrogativas como *quem* o *onde*: *Não o compro*, *Quem te disse isso?*",
+        "Detrás de *-r, -s, -z* cae esa letra y se usa *-lo, -la, -los, -las*: *comprar + o = comprá-lo*, *fiz + o = fi-lo*. Detrás de un sonido nasal (*-m, -ão, -õe*) se usa *-no, -na, -nos, -nas*: *compraram-no*, *põe-na*.",
+        "En español decimos «**Le** di el libro **a Ana**», con las dos cosas. En portugués se elige una: *Dei o livro à Ana* o *Dei-lhe o livro*."
+      ],
+      "table": {"head": ["Persona", "Directo (lo, la…)", "Indirecto (le, les)"], "rows": [["eu", "me", "me"], ["tu", "te", "te"], ["ele, o senhor", "o", "lhe"], ["ela, a senhora", "a", "lhe"], ["nós", "nos", "nos"], ["eles", "os", "lhes"], ["elas", "as", "lhes"]]},
+      "examples": [
+        {"text": "Este queijo é ótimo. Compro-o todas as semanas.", "translation": "Este queso está buenísimo. Lo compro todas las semanas."},
+        {"text": "As chaves? Não as vejo.", "translation": "¿Las llaves? No las veo."},
+        {"text": "Gosto do casaco, mas quero experimentá-lo.", "translation": "Me gusta la chaqueta, pero quiero probármela."},
+        {"text": "Dei uma planta ao Artur.", "translation": "Le di una planta a Artur."}
+      ],
+      "tip": "«Te lo doy» y «se lo doy» se dicen *dou-to* y *dou-lho*. Basta con reconocerlos: puedes decir *Dou-te o livro* o *Dou-lhe o livro*.",
+      "exercises": [
+        {"type": "gap", "text": "— Conheces a Fátima? — Sim, conheço-___ há muitos anos.", "answers": ["a"], "hint": "la", "why": "*A Fátima* es femenino singular: *conheço-a*. Aquí no se usa «la», como en español."},
+        {"type": "choice", "question": "Completa: *Esta camisola é linda, mas não ___.*", "options": ["compro-a", "a compro", "la compro"], "correct": 1, "why": "*Não* atrae el pronombre: va delante del verbo y sin guion, *não a compro*."},
+        {"type": "transform", "prompt": "Sustituye *o bolo* por un pronombre.", "source": "Vou provar o bolo.", "answers": ["Vou prová-lo.", "Eu vou prová-lo.", "Vou-o provar.", "Eu vou-o provar."], "why": "*Provar* pierde la *-r* y el pronombre pasa a ser *-lo*: *prová-lo*."},
+        {"type": "fix", "text": "Dei-lhe um livro ao Nuno.", "answers": ["Dei um livro ao Nuno.", "Eu dei um livro ao Nuno.", "Dei ao Nuno um livro.", "Eu dei ao Nuno um livro.", "Dei-lhe um livro.", "Eu dei-lhe um livro.", "Dei um livro para o Nuno.", "Eu dei um livro para o Nuno.", "Eu lhe dei um livro.", "Lhe dei um livro."], "why": "No se repite como en español. O dices *ao Nuno* o dices *lhe*, pero no las dos cosas."},
+        {"type": "gap", "text": "Onde estão os copos? As crianças levaram-___ para a varanda.", "answers": ["nos"], "hint": "los", "why": "*Levaram* acaba en un sonido nasal, y por eso *os* se convierte en *nos*: *levaram-nos*."},
+        {"type": "choice", "question": "Completa: *O senhor Abel faz anos amanhã. Vou comprar-___ umas flores.*", "options": ["o", "lo", "lhe"], "correct": 2, "why": "Las flores son **para él**: «le voy a comprar» es *vou comprar-lhe*."},
+        {"type": "transform", "prompt": "Pon la frase en negativo.", "source": "Levo-te ao mercado.", "answers": ["Não te levo ao mercado.", "Eu não te levo ao mercado."], "why": "Con *não*, el pronombre pasa delante del verbo: *não te levo*."},
+        {"type": "order", "answer": "Quem te vendeu esta cadeira partida?", "translation": "¿Quién te ha vendido esta silla rota?", "why": "Después de *quem*, el pronombre va delante del verbo: *quem te vendeu*. *Partida* significa «rota»."}
+      ]
+    },
+    {
+      "id": "pt-g13",
+      "level": "A2",
+      "title": "Comparar: maior do que, tão alto como",
+      "can": "Puedo comparar lugares, personas y cosas, y decir cuál destaca.",
+      "explanation": [
+        "«Más… que» y «menos… que» son *mais… do que* y *menos… do que*: *O comboio é mais rápido do que o autocarro.* También oirás solo *que*: *mais rápido que o autocarro*.",
+        "Cuatro adjetivos tienen forma propia: *bom → melhor*, *mau → pior*, *grande → maior* y *pequeno → menor*. Atención: «más grande» es siempre *maior*, nunca «mais grande». En cambio, *mais pequeno* es lo normal en Portugal; *menor* suena más formal, pero en Brasil es lo habitual.",
+        "«Tan… como» es *tão… como*: *O lago é tão frio como o mar.* Con un sustantivo se usa *tanto*, que concuerda: *tanta água como*, *tantos figos como*. Con un verbo no cambia: *Durmo tanto como o gato.*",
+        "Para decir «el más… de», *de* se une al artículo: *a rua mais estreita da cidade*, *o melhor café do bairro*. Y para exagerar tienes *-íssimo*, como en español: *altíssimo*, *baratíssima*."
+      ],
+      "table": {"head": ["Adjetivo", "Más…", "El más…"], "rows": [["alto", "mais alto", "o mais alto"], ["bom", "melhor", "o melhor"], ["mau", "pior", "o pior"], ["grande", "maior", "o maior"], ["pequeno", "mais pequeno / menor", "o mais pequeno / o menor"]]},
+      "examples": [
+        {"text": "Hoje está mais frio do que ontem.", "translation": "Hoy hace más frío que ayer."},
+        {"text": "O gelado de figo é tão bom como o de limão.", "translation": "El helado de higo está tan bueno como el de limón."},
+        {"text": "Esta é a rua mais estreita da cidade.", "translation": "Esta es la calle más estrecha de la ciudad."},
+        {"text": "A minha irmã mais velha é mais baixa do que eu.", "translation": "Mi hermana mayor es más baja que yo."}
+      ],
+      "tip": "*Maior* habla del tamaño, no de la edad: tu hermano mayor es *o teu irmão mais velho*, y el menor, *o mais novo*.",
+      "exercises": [
+        {"type": "gap", "text": "O teu quintal é ___ do que a minha casa!", "answers": ["maior"], "hint": "grande, en comparativo", "why": "«Más grande» es *maior*. «Mais grande» no se dice."},
+        {"type": "choice", "question": "Completa: *A sopa de hoje está ___ do que a de ontem.*", "options": ["mais boa", "melhor", "mais bem", "a melhor"], "correct": 1, "why": "El comparativo de *bom* y *boa* es *melhor*, sin *mais*. *A melhor* sería «la mejor»."},
+        {"type": "gap", "text": "Esta colina é tão alta ___ a torre da igreja.", "answers": ["como", "quanto"], "hint": "tan… como", "why": "«Tan… como» es *tão… como*. También existe *tão… quanto*, muy frecuente en Brasil."},
+        {"type": "fix", "text": "O meu irmão maior mora em Faro e tem quarenta anos.", "answers": ["O meu irmão mais velho mora em Faro e tem quarenta anos.", "Meu irmão mais velho mora em Faro e tem quarenta anos."], "why": "Para la edad se usa *mais velho*. *Maior* se refiere al tamaño."},
+        {"type": "transform", "prompt": "Di lo mismo con *mais*. Empieza por *A água do rio*.", "source": "A água do mar está menos fria do que a água do rio.", "answers": ["A água do rio está mais fria do que a água do mar.", "A água do rio está mais fria que a água do mar.", "A água do rio está mais fria do que a do mar.", "A água do rio está mais fria que a do mar."], "why": "Si la del mar está menos fría, la del río está *mais fria do que* la del mar."},
+        {"type": "choice", "question": "Completa: *É a praia mais tranquila ___ ilha.*", "options": ["de", "do", "da"], "correct": 2, "why": "*De* se une al artículo, y *ilha* es femenino: *de + a = da*."},
+        {"type": "gap", "text": "Estas ameixas são ___ mais doces do que os figos.", "answers": ["muito", "bem"], "hint": "mucho", "why": "Delante de *mais*, *muito* no cambia, aunque *ameixas* sea femenino plural: *muito mais doces*."},
+        {"type": "order", "answer": "O Pedro não bebe tanta água como tu.", "translation": "Pedro no bebe tanta agua como tú.", "why": "Con un sustantivo se usa *tanto*, que concuerda: *água* es femenino, *tanta água*."}
+      ]
+    },
+    {
+      "id": "pt-g14",
+      "level": "A2",
+      "title": "Consejos y normas: devias, é preciso, não abras",
+      "can": "Puedo dar consejos e instrucciones y decir qué no hay que hacer.",
+      "explanation": [
+        "Para aconsejar se usa *dever*: *Deves descansar* (debes). «Deberías» es *devias*, en imperfecto: *Devias descansar.* La obligación es *ter de*: *Tens de tomar o xarope.*",
+        "«Hay que» es *é preciso* + infinitivo: *É preciso esperar.* *Precisar*, en cambio, lleva *de*: *Preciso de dormir* (necesito dormir). *É melhor* funciona como en español: *É melhor ir a pé.*",
+        "Para tratar de usted, el imperativo cambia la vocal, como en español: *fala → fale*, *come → coma*, *abre → abra*. Los irregulares salen casi siempre de la forma de *eu*: *faço → faça*, *venho → venha*. Para varias personas (*vocês*) se añade *-m*: *abram*.",
+        "La orden negativa a *tu* es esa misma forma con *-s*: *não fales*, *não abras*. El pronombre, que va detrás en la orden afirmativa, pasa delante con *não*: *Senta-te! Não te sentes!*"
+      ],
+      "table": {"head": ["Infinitivo", "tu: sí", "tu: no", "usted: sí / no"], "rows": [["falar", "fala", "não fales", "(não) fale"], ["comer", "come", "não comas", "(não) coma"], ["abrir", "abre", "não abras", "(não) abra"], ["fazer", "faz", "não faças", "(não) faça"], ["vir", "vem", "não venhas", "(não) venha"], ["ir", "vai", "não vás", "(não) vá"]]},
+      "examples": [
+        {"text": "Devias beber mais água.", "translation": "Deberías beber más agua."},
+        {"text": "É preciso marcar consulta.", "translation": "Hay que pedir cita (con el médico)."},
+        {"text": "Entre e sente-se, por favor.", "translation": "Pase y siéntese, por favor."},
+        {"text": "Não feches a janela, está calor.", "translation": "No cierres la ventana, hace calor."}
+      ],
+      "tip": "En muchas puertas verás *Puxe*. Parece «empuje», pero es lo contrario: tira hacia ti. «Empuje» es *Empurre*.",
+      "exercises": [
+        {"type": "choice", "question": "Completa: *Estás com febre. ___ ficar na cama.*", "options": ["Tens", "É melhor de", "Devias"], "correct": 2, "why": "*Devias ficar* es «deberías quedarte». A *tens* le falta *de*, y a *é melhor* le sobra."},
+        {"type": "gap", "text": "Preciso ___ comprar óculos novos.", "answers": ["de"], "hint": "una palabra que en español no hace falta", "why": "«Necesito comprar» es *preciso de comprar*: *precisar* lleva *de*."},
+        {"type": "gap", "text": "Dona Rosa, ___ a janela, por favor.", "answers": ["abra"], "hint": "abrir, con trato de usted", "why": "Con trato de usted, la *-e* de *abre* pasa a *-a*: *abra*."},
+        {"type": "fix", "text": "Tiago, não abre o forno, o teu bolo ainda está cru!", "answers": ["Tiago, não abras o forno, o teu bolo ainda está cru!", "Tiago, não abra o forno, o teu bolo ainda está cru!"], "why": "La orden negativa tiene su propia forma. A *tu* se le dice *não abras*."},
+        {"type": "transform", "prompt": "Da la orden contraria a la misma persona (*tu*), con *não*.", "source": "Levanta-te!", "answers": ["Não te levantes!"], "why": "Con *não*, el verbo cambia a *levantes* y el pronombre pasa delante: *não te levantes*."},
+        {"type": "choice", "question": "En una puerta pone *Puxe*. ¿Qué haces?", "options": ["Empujo", "Tiro", "Llamo al timbre", "Me voy: está cerrado"], "correct": 1, "why": "*Puxar* es «tirar hacia ti». «Empujar» es *empurrar*."},
+        {"type": "order", "answer": "Não é preciso levar toalha para a piscina.", "also": ["Para a piscina não é preciso levar toalha."], "translation": "No hace falta llevar toalla a la piscina.", "why": "*É preciso* es «hay que», y *não é preciso*, «no hace falta»: el infinitivo va directamente detrás, sin *de*."},
+        {"type": "gap", "text": "Senhor Alves, não ___ tão depressa!", "answers": ["vá"], "hint": "ir, con trato de usted", "why": "*Ir* es irregular: *vá*, y a *tu* se le diría *não vás*."}
+      ]
+    },
+    {
+      "id": "pt-g15",
+      "level": "A2",
+      "title": "¿Alguna vez…? Já foste, ainda não fui",
+      "can": "Puedo hablar de lo que he hecho, de lo que me falta y de lo que se repite últimamente.",
+      "explanation": [
+        "Para «he comido» o «has ido», el portugués usa casi siempre el pasado simple que ya conoces: *Já comi* (ya he comido). *Já foste a Braga?* puede ser «¿ya has ido a Braga?» o «¿has ido alguna vez?». Para dejarlo claro se añade *alguma vez*: *Já alguma vez foste a Braga?*",
+        "«Todavía no» es *ainda não*, y va delante del verbo: *Ainda não comi.* Con *já*, *ainda não* y *nunca*, el pronombre también va delante: *Já o li. Nunca me perdi.*",
+        "«Acabo de llegar» es *Acabei de chegar*: lo normal es poner *acabar* en pasado.",
+        "*Ter* + participio existe, pero solo para lo que se repite o continúa últimamente: *Tenho dormido mal* (llevo un tiempo durmiendo mal). El participio acaba en *-ado* o *-ido* y no cambia. Hay irregulares: *feito*, *dito*, *visto*, *escrito*, *aberto*, *posto*."
+      ],
+      "table": {"head": ["En español", "En portugués"], "rows": [["¿Ya has comido?", "Já comeste?"], ["Todavía no he comido.", "Ainda não comi."], ["Nunca he comido caracoles.", "Nunca comi caracóis."], ["Acabo de comer.", "Acabei de comer."], ["Últimamente he comido mal.", "Tenho comido mal."]]},
+      "examples": [
+        {"text": "Já alguma vez andaste de balão?", "translation": "¿Has montado alguna vez en globo?"},
+        {"text": "Ainda não li a tua mensagem.", "translation": "Todavía no he leído tu mensaje."},
+        {"text": "Acabámos de ver um golfinho!", "translation": "¡Acabamos de ver un delfín!"},
+        {"text": "Este mês, a Rita tem feito muitos bolos.", "translation": "Este mes, Rita ha hecho muchos pasteles."}
+      ],
+      "tip": "*Sempre* suele ir detrás del verbo: *Morei sempre aqui* (siempre he vivido aquí). Delante, en Portugal puede significar «al final»: *Sempre vens?* es «¿Al final vienes?».",
+      "exercises": [
+        {"type": "choice", "question": "¿Cómo dices «Todavía no he cenado»?", "options": ["Ainda não tenho jantado.", "Ainda não jantei.", "Já não jantei.", "Ainda não hei jantado."], "correct": 1, "why": "Algo que todavía no ha pasado va en pasado simple: *ainda não jantei*."},
+        {"type": "gap", "text": "Nos últimos meses, o Paulo ___ estudado muito.", "answers": ["tem"], "hint": "el verbo que acompaña al participio", "why": "Se repite últimamente: *ter* + participio. En portugués se usa *ter*, no *haver*."},
+        {"type": "fix", "text": "Ontem tenho visto um filme ótimo.", "answers": ["Ontem vi um filme ótimo.", "Ontem eu vi um filme ótimo.", "Eu ontem vi um filme ótimo.", "Vi ontem um filme ótimo.", "Vi um filme ótimo ontem.", "Eu vi um filme ótimo ontem.", "Eu vi ontem um filme ótimo."], "why": "Pasó una sola vez, ayer: *vi*. *Tenho visto* sería algo que se repite últimamente."},
+        {"type": "gap", "text": "Tu já alguma vez ___ a Macau?", "answers": ["foste"], "hint": "ir", "why": "«¿Has ido alguna vez?» se dice con el pasado simple: *já alguma vez foste*."},
+        {"type": "transform", "prompt": "Contesta con *ainda não* y el mismo verbo.", "source": "Já fizeste os exercícios?", "answers": ["Ainda não fiz os exercícios.", "Não, ainda não fiz os exercícios.", "Ainda não os fiz.", "Não, ainda não os fiz.", "Ainda não fiz.", "Não, ainda não fiz.", "Eu ainda não fiz os exercícios.", "Não, eu ainda não fiz os exercícios.", "Eu ainda não os fiz.", "Não, eu ainda não os fiz.", "Eu ainda não fiz.", "Não, eu ainda não fiz."], "why": "«Todavía no he hecho» es *ainda não fiz*. Si usas un pronombre, va delante: *ainda não os fiz*."},
+        {"type": "order", "answer": "Acabei de encontrar as chaves no frigorífico.", "also": ["Acabei de encontrar no frigorífico as chaves."], "translation": "Acabo de encontrar las llaves en la nevera.", "why": "«Acabo de» es *acabei de*, en pasado, con infinitivo."},
+        {"type": "choice", "question": "¿Qué frase habla de algo que se repite últimamente?", "options": ["Telefonei à minha tia.", "Nunca telefonei à minha tia.", "Acabei de telefonar à minha tia.", "Tenho telefonado à minha tia."], "correct": 3, "why": "*Tenho telefonado* indica varias llamadas en los últimos tiempos."},
+        {"type": "gap", "text": "A minha filha tem ___ muitos amigos na escola nova.", "answers": ["feito"], "hint": "fazer, en participio", "why": "El participio de *fazer* es irregular: *feito*."}
+      ]
+    },
+    {
+      "id": "pt-g16",
+      "level": "A2",
+      "title": "Se chover, quando chegares: hablar del futuro",
+      "can": "Puedo decir qué pasará si se cumple una condición, dar instrucciones y hacer promesas.",
+      "explanation": [
+        "En español decimos «si llueve» y «cuando llegues». El portugués usa en los dos casos la misma forma, el futuro de subjuntivo: *se chover*, *quando chegares*. Está muy viva y la oirás todos los días.",
+        "En los verbos regulares se parte del infinitivo: *eu chegar*, *ele chegar*. Se añade *-es* con *tu* (*chegares*), *-mos* con *nós* (*chegarmos*) y *-em* con *vocês* y *eles* (*chegarem*).",
+        "Los irregulares salen del pasado de *eles*, sin *-am*: *tiveram → tiver*, *puderam → puder*, *fizeram → fizer*, *quiseram → quiser*, *foram → for* (de *ir* y de *ser*).",
+        "La otra parte de la frase va en presente, con *ir* + infinitivo o en imperativo: *Se puder, vou. Quando chegares, vamos jantar. Se tiveres frio, fecha a janela.* Para lo que pasa siempre se usa el presente, como en español: *Quando chove, fico em casa.* Después de *se* y *quando*, el pronombre va delante: *Se o vires, telefona-me.*"
+      ],
+      "table": {"head": ["Persona", "chegar", "ter", "ir / ser", "poder"], "rows": [["eu", "chegar", "tiver", "for", "puder"], ["tu", "chegares", "tiveres", "fores", "puderes"], ["ele, ela", "chegar", "tiver", "for", "puder"], ["nós", "chegarmos", "tivermos", "formos", "pudermos"], ["vocês, eles, elas", "chegarem", "tiverem", "forem", "puderem"]]},
+      "examples": [
+        {"text": "Se chover, ficamos em casa.", "translation": "Si llueve, nos quedamos en casa."},
+        {"text": "Quando chegares, manda-me uma mensagem.", "translation": "Cuando llegues, mándame un mensaje."},
+        {"text": "Se tiverem fome, há sopa no frigorífico.", "translation": "Si tenéis hambre, hay sopa en la nevera."},
+        {"text": "Quando a internet voltar, vou ver o resto do filme.", "translation": "Cuando vuelva internet, voy a ver el resto de la película."}
+      ],
+      "tip": "Dos formas engañosas: *quando vier* es «cuando venga» (*vir*) y *quando vir*, «cuando vea» (*ver*).",
+      "exercises": [
+        {"type": "gap", "text": "Se ___ amanhã, vamos ao museu.", "answers": ["chover"], "hint": "llover", "why": "*Chover* es regular: la forma coincide con el infinitivo. «Se chove amanhã» es un calco del español."},
+        {"type": "choice", "question": "Completa: *Quando ___ a Lisboa, telefona-me.*", "options": ["chegas", "chegues", "chegares"], "correct": 2, "why": "«Cuando llegues» es *quando chegares*: infinitivo más *-es*."},
+        {"type": "gap", "text": "Se tu ___ tempo, vem jantar connosco.", "answers": ["tiveres"], "hint": "ter", "why": "De *tiveram* sale *tiver*, y con *tu*, *tiveres*."},
+        {"type": "fix", "text": "Quando vou ao Brasil no próximo ano, vou visitar a Luana.", "answers": ["Quando for ao Brasil no próximo ano, vou visitar a Luana.", "Quando eu for ao Brasil no próximo ano, vou visitar a Luana.", "Quando for ao Brasil no próximo ano, eu vou visitar a Luana.", "Quando eu for ao Brasil no próximo ano, eu vou visitar a Luana.", "No próximo ano, quando for ao Brasil, vou visitar a Luana."], "why": "Todavía no ha pasado: *quando for*, del verbo *ir*. *Quando vou* sirve para algo que se repite."},
+        {"type": "transform", "prompt": "Habla con varias personas: cambia *tu* por *vocês*.", "source": "Se quiseres, podes usar o meu computador.", "answers": ["Se quiserem, podem usar o meu computador.", "Se vocês quiserem, podem usar o meu computador.", "Se quiserem, vocês podem usar o meu computador.", "Se vocês quiserem, vocês podem usar o meu computador."], "why": "Con *vocês* se añade *-em*: *quiserem*. El otro verbo pasa a *podem*."},
+        {"type": "choice", "question": "¿Cómo dices «Si puedo, te ayudo mañana»?", "options": ["Se puder, ajudo-te amanhã.", "Se poder, ajudo-te amanhã.", "Se possa, ajudo-te amanhã."], "correct": 0, "why": "*Poder* es irregular: de *puderam* sale *puder*, con *u*."},
+        {"type": "order", "answer": "Vou apagar a luz quando o filme acabar.", "also": ["Quando o filme acabar vou apagar a luz.", "Vou apagar a luz quando acabar o filme.", "Quando acabar o filme vou apagar a luz."], "translation": "Voy a apagar la luz cuando acabe la película.", "why": "«Cuando acabe» es *quando acabar*. En la otra parte va *vou* + infinitivo, sin «a»."},
+        {"type": "gap", "text": "Quando nós ___ velhos, vamos morar numa quinta.", "answers": ["formos"], "hint": "ser", "why": "*Ser* e *ir* comparten la forma *for*, y con *nós* es *formos*. *Uma quinta* es una casa de campo con tierras."}
+      ]
+    }
+  ]
+}
