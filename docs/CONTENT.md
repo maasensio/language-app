@@ -31,6 +31,7 @@ saved progress depends on them.
 ```
 
 The sentence contains the noun. `gender` is `m`, `f` or `n`. A noun without a usual plural has `"plural": null`.
+The optional `"also": ["Synonym"]` lists other words accepted when typing the missing word.
 
 ## Exercises
 

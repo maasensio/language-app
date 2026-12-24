@@ -116,6 +116,13 @@ test("known words are written, and the answer decides the next review", async ({
   expect((await saved(page)).cards[first.id].step).toBe(2);
 });
 
+test("a synonym listed in the card is a right answer", async ({ page }) => {
+  await open(page, "#/repaso", { language: "it", level: "A2", progress: { cards: { "it-160": card(1) } } });
+  await page.locator(".exercise input").fill("caricabatterie");
+  await button(page, "Comprobar").click();
+  await expect(page.locator(".feedback.ok")).toBeVisible();
+});
+
 test("free vocabulary practice does not change the reviews", async ({ page }) => {
   await open(page, "#/vocabulario/articulos");
   for (let i = 0; i < 10; i++) {

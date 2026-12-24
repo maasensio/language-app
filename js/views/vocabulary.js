@@ -111,7 +111,7 @@ export function runCards(app, cards, { onEnd, onCard }) {
 }
 
 const writeExercise = (card) => ({
-  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [card.noun.singular],
+  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [card.noun.singular, ...(card.noun.also ?? [])],
   translation: card.translations[SOURCE].sentence,
   // The first letter rules out synonyms that would also fit.
   hint: `${card.translations[SOURCE].noun}, empieza por *${card.noun.singular[0]}*`,

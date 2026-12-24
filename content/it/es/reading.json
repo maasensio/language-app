@@ -237,6 +237,260 @@
           "why": "*Grazie per quel giovedì di pioggia*: alguien agradece la ayuda de un día de lluvia."
         }
       ]
+    },
+    {
+      "id": "it-r05",
+      "level": "A2",
+      "topic": "city",
+      "title": "Una capra sul tram",
+      "can": "Puedo entender una noticia breve y curiosa.",
+      "text": [
+        "Ieri mattina, alle otto e mezza, una capra è salita sul tram numero tre in piazza Cavour. Secondo i passeggeri era tranquillissima: si è messa vicino alla porta e ha guardato fuori per tutto il viaggio.",
+        "«All'inizio pensavo a uno scherzo» racconta l'autista, Ornella Ferri. «Poi una signora le ha dato una mela e la capra è rimasta con noi.»",
+        "Dopo sei fermate è scesa davanti a un vecchio palazzo. Lì l'ha trovata il suo proprietario, il signor Aldo. «Abitavamo qui fino all'anno scorso» ha spiegato. «Adesso abbiamo una casa in campagna, più grande e più verde. Ma a Camilla manca il portiere: le dava sempre un biscotto.»",
+        "Da oggi Aldo e Camilla vanno a trovarlo ogni martedì. In macchina, però."
+      ],
+      "glossary": [
+        { "word": "la capra", "translation": "la cabra" },
+        { "word": "lo scherzo", "translation": "la broma" },
+        { "word": "l'autista", "translation": "el conductor, la conductora" },
+        { "word": "rimanere (è rimasta)", "translation": "quedarse (se quedó)" },
+        { "word": "il palazzo", "translation": "el edificio" },
+        { "word": "il proprietario", "translation": "el dueño" },
+        { "word": "mi manca", "translation": "lo echo de menos" },
+        { "word": "il portiere", "translation": "el portero" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se portó la cabra en el tranvía?",
+          "options": [
+            "Intentó salir varias veces",
+            "Estuvo tranquila y miró hacia fuera",
+            "Molestó a los pasajeros"
+          ],
+          "correct": 1,
+          "why": "*Era tranquillissima* y *ha guardato fuori per tutto il viaggio*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hizo una señora?",
+          "options": [ "Le dio una manzana", "Llamó al dueño", "Abrió la puerta" ],
+          "correct": 0,
+          "why": "La conductora cuenta: *una signora le ha dato una mela*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué conocía Camilla el edificio donde bajó?",
+          "options": [ "Porque allí hay un mercado", "Porque pasa por delante cada martes", "Porque antes vivía allí" ],
+          "correct": 2,
+          "why": "Aldo explica: *Abitavamo qui fino all'anno scorso.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? La casa nueva es más pequeña que la de antes.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "Es al contrario: la casa del campo es *più grande e più verde*."
+        },
+        {
+          "type": "choice",
+          "question": "¿A quién visitan ahora Aldo y Camilla?",
+          "options": [ "Al portero", "A la conductora", "A la señora de la manzana" ],
+          "correct": 0,
+          "why": "Camilla echa de menos al portero, y ahora *vanno a trovarlo ogni martedì*."
+        }
+      ]
+    },
+    {
+      "id": "it-r06",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Una notte al faro",
+      "can": "Puedo entender la opinión de alguien sobre un alojamiento.",
+      "text": [
+        "Ho dormito al faro di Punta Corvina per festeggiare i miei quarant'anni. Voto: nove su dieci.",
+        "Che cosa mi è piaciuto: la camera è piccola, ma il letto è comodissimo e dalla finestra si vede solo il mare. A colazione il pane è ancora caldo. Il guardiano, Elio, conosce tutte le stelle e la sera te le spiega con calma.",
+        "Che cosa devi sapere: ci sono centoventi gradini e non c'è l'ascensore. Internet non funziona quasi mai. E alle sei in punto il pappagallo di Elio grida: «Terra! Terra!».",
+        "Perché non ho dato dieci? Solo perché sono rimasto una notte: era troppo poco. A maggio ci torno con mia madre. Elio mi ha promesso una cosa: quella settimana il pappagallo va in vacanza."
+      ],
+      "glossary": [
+        { "word": "il faro", "translation": "el faro" },
+        { "word": "festeggiare", "translation": "celebrar" },
+        { "word": "il voto", "translation": "la nota, la puntuación" },
+        { "word": "il guardiano", "translation": "el guarda, el farero" },
+        { "word": "il gradino", "translation": "el escalón" },
+        { "word": "in punto", "translation": "en punto" },
+        { "word": "il pappagallo", "translation": "el loro" },
+        { "word": "gridare", "translation": "gritar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Por qué fue al faro?",
+          "options": [ "Para celebrar su cumpleaños", "Para visitar a Elio", "Para estudiar las estrellas" ],
+          "correct": 0,
+          "why": "Fue *per festeggiare i miei quarant'anni*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué se ve desde la ventana?",
+          "options": [ "La playa y el pueblo", "Las luces del puerto", "El mar y nada más" ],
+          "correct": 2,
+          "why": "*Dalla finestra si vede solo il mare.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿De qué avisa el autor?",
+          "options": [ "De que el desayuno es escaso", "De que internet falla casi siempre", "De que la cama es dura" ],
+          "correct": 1,
+          "why": "*Internet non funziona quasi mai.* El pan y la cama, en cambio, le gustaron."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué no le ha dado un diez?",
+          "options": [ "Por el ruido del loro", "Porque se quedó poco tiempo", "Porque hay muchas escaleras" ],
+          "correct": 1,
+          "why": "Lo explica al final: *Solo perché sono rimasto una notte: era troppo poco.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? El autor va a volver con otra persona.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 0,
+          "why": "*A maggio ci torno con mia madre*: volverá en mayo con su madre."
+        }
+      ]
+    },
+    {
+      "id": "it-r07",
+      "level": "A2",
+      "topic": "culture",
+      "title": "Per chi apre questo libro",
+      "can": "Puedo entender una carta que cuenta una historia del pasado.",
+      "text": [
+        "Mi chiamo Wanda e ho ottantadue anni. Ho preso questo romanzo in biblioteca per la prima volta quando ne avevo venti. Quel giorno lo voleva anche un ragazzo con gli occhiali. C'era una sola copia, così abbiamo deciso di leggerla insieme, un capitolo al giorno, su una panchina del parco.",
+        "Il finale non ci è piaciuto per niente. Allora ne abbiamo scritto un altro, più allegro. Un anno dopo ci siamo sposati.",
+        "Se il finale non piace neanche a te, guarda l'ultima pagina: c'è il nostro, scritto a matita. Poi aggiungi il tuo! La bibliotecaria lo sa e sorride.",
+        "Finora ne abbiamo letti undici. Il più bello è di una bambina di otto anni: tutti i personaggi vanno a mangiare un gelato.",
+        "Buona lettura!",
+        "Wanda e Piero"
+      ],
+      "glossary": [
+        { "word": "il romanzo", "translation": "la novela" },
+        { "word": "gli occhiali", "translation": "las gafas" },
+        { "word": "la panchina", "translation": "el banco (para sentarse)" },
+        { "word": "per niente", "translation": "nada, en absoluto" },
+        { "word": "neanche", "translation": "tampoco" },
+        { "word": "a matita", "translation": "a lápiz" },
+        { "word": "aggiungere", "translation": "añadir" },
+        { "word": "finora", "translation": "hasta ahora" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Cómo se conocieron Wanda y el chico?",
+          "options": [
+            "Los dos trabajaban en la biblioteca",
+            "Se sentaron en el mismo banco",
+            "Los dos querían el mismo libro"
+          ],
+          "correct": 2,
+          "why": "*Quel giorno lo voleva anche un ragazzo*, y solo había un ejemplar."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde leían?",
+          "options": [ "En la biblioteca", "En el parque", "En casa de Wanda" ],
+          "correct": 1,
+          "why": "Leían *su una panchina del parco*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hicieron con el final de la novela?",
+          "options": [ "Escribieron uno distinto", "Lo borraron del libro", "Lo leyeron muchas veces" ],
+          "correct": 0,
+          "why": "No les gustó y *ne abbiamo scritto un altro, più allegro*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pide Wanda a la persona que lee?",
+          "options": [ "Que devuelva pronto el libro", "Que le mande una carta", "Que escriba su propio final" ],
+          "correct": 2,
+          "why": "*Poi aggiungi il tuo!* se refiere al final: *il tuo finale*."
+        },
+        {
+          "type": "choice",
+          "question": "¿De quién es el final que más les gusta?",
+          "options": [ "De Piero", "De una niña", "De la bibliotecaria" ],
+          "correct": 1,
+          "why": "*Il più bello è di una bambina di otto anni.*"
+        }
+      ]
+    },
+    {
+      "id": "it-r08",
+      "level": "A2",
+      "topic": "sport",
+      "title": "Sempre ultima, sempre contenta",
+      "can": "Puedo entender una entrevista sencilla.",
+      "text": [
+        "Ivana Sarti ha sessantaquattro anni. Ha corso trentuno maratone ed è arrivata ultima in trenta.",
+        "— Non le dispiace? — Al contrario! Chi corre veloce vede solo la strada. Io ho fatto amicizia con metà del pubblico. Una volta una famiglia mi ha perfino offerto il pranzo.",
+        "— Quando ha cominciato? — A cinquantacinque anni. Prima odiavo lo sport. Poi il mio cane ha imparato ad aprire il cancello e ho dovuto seguirlo per tutto il paese.",
+        "— E la volta che non è arrivata ultima? — È stata la mia gara peggiore: pioveva, avevo freddo e volevo tornare a casa. Non ho parlato con nessuno!",
+        "— Un consiglio per chi comincia? — Scarpe comode e niente orologio. E un panino in tasca: dopo trenta chilometri è meglio di una medaglia."
+      ],
+      "glossary": [
+        { "word": "l'ultima", "translation": "la última" },
+        { "word": "al contrario", "translation": "al contrario" },
+        { "word": "perfino", "translation": "incluso, hasta" },
+        { "word": "offrire (ha offerto)", "translation": "invitar a, ofrecer (invitó a)" },
+        { "word": "il cancello", "translation": "la verja, la puerta del jardín" },
+        { "word": "seguire", "translation": "seguir" },
+        { "word": "la tasca", "translation": "el bolsillo" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué opina Ivana de llegar la última?",
+          "options": [
+            "Está contenta, porque conoce a gente",
+            "Le da un poco de vergüenza",
+            "Quiere cambiarlo el año que viene"
+          ],
+          "correct": 0,
+          "why": "Contesta *Al contrario!* y cuenta que *ho fatto amicizia con metà del pubblico*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo empezó a correr?",
+          "options": [ "Por consejo de su médica", "Detrás de su perro", "Con una amiga del pueblo" ],
+          "correct": 1,
+          "why": "El perro aprendió a abrir la verja, y ella cuenta: *ho dovuto seguirlo per tutto il paese*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? A Ivana le gustaba el deporte desde joven.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "Dice lo contrario: *Prima odiavo lo sport.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pasó en la carrera en la que no quedó última?",
+          "options": [ "Perdió un zapato", "Hizo nuevas amistades", "No habló con nadie" ],
+          "correct": 2,
+          "why": "Fue su peor carrera: llovía, tenía frío y *non ho parlato con nessuno*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué aconseja llevar?",
+          "options": [ "Un reloj", "Un bocadillo", "Un paraguas" ],
+          "correct": 1,
+          "why": "Recomienda *un panino in tasca* y, en cambio, *niente orologio*."
+        }
+      ]
     }
   ]
 }

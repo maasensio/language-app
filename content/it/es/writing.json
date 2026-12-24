@@ -78,6 +78,91 @@
         "¿He hecho al menos una pregunta?",
         "¿He usado *c'è* con singular y *ci sono* con plural?"
       ]
+    },
+    {
+      "id": "it-w04",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "Il mio fine settimana",
+      "can": "Puedo contar por escrito qué hice hace poco.",
+      "task": "Un amigo italiano te pregunta por tu fin de semana. Escríbele un mensaje (50-80 palabras).",
+      "points": [
+        "Di adónde fuiste y con quién.",
+        "Cuenta dos cosas que hiciste.",
+        "Explica algo que no salió como esperabas.",
+        "Pregunta por su fin de semana."
+      ],
+      "useful": [
+        { "text": "Sabato sono andato / andata a …", "translation": "El sábado fui a …" },
+        { "text": "Abbiamo visto …", "translation": "Vimos …" },
+        { "text": "Poi … / Alla fine …", "translation": "Luego … / Al final …" },
+        { "text": "Purtroppo …", "translation": "Por desgracia …" },
+        { "text": "E tu, che cosa hai fatto?", "translation": "Y tú, ¿qué hiciste?" }
+      ],
+      "model": "Ciao Sandro, come stai? Sabato sono andata in montagna con due amiche. Abbiamo camminato per quattro ore e abbiamo visto un'aquila! Purtroppo dopo pranzo è cominciato un temporale e siamo tornate di corsa alla macchina. Domenica sono rimasta a casa: ero stanchissima e mi facevano male i piedi. E tu, che cosa hai fatto? Un abbraccio, Noelia",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *essere* con los verbos de movimiento (*sono andato*, *siamo tornati*)?",
+        "¿Concuerda el participio cuando hay *essere*?",
+        "¿He unido las ideas con palabras como *poi*, *ma* o *perché*?",
+        "¿Hay un saludo y una despedida?"
+      ]
+    },
+    {
+      "id": "it-w05",
+      "level": "A2",
+      "topic": "home",
+      "title": "La lavatrice non funziona",
+      "can": "Puedo explicar un problema por escrito y pedir ayuda con cortesía.",
+      "task": "Vives de alquiler en Italia y algo se ha roto en tu casa. Escribe un mensaje a la dueña, la señora Conti (50-80 palabras).",
+      "points": [
+        "Di quién eres.",
+        "Explica qué pasa y desde cuándo.",
+        "Pide ayuda con cortesía.",
+        "Di cuándo estás en casa."
+      ],
+      "useful": [
+        { "text": "Buongiorno signora …", "translation": "Buenos días, señora …" },
+        { "text": "Le scrivo perché …", "translation": "Le escribo porque …" },
+        { "text": "… non funziona da ieri.", "translation": "… no funciona desde ayer." },
+        { "text": "Potrebbe chiamare …?", "translation": "¿Podría llamar a …?" },
+        { "text": "La ringrazio.", "translation": "Se lo agradezco." }
+      ],
+      "model": "Buongiorno signora Conti, sono Marcos, del secondo piano. Le scrivo perché da ieri la lavatrice non funziona bene: fa un rumore strano e perde acqua. Ho provato tre volte, ma il pavimento è sempre bagnato. Potrebbe chiamare un tecnico, per favore? Io sono a casa tutti i giorni dopo le cinque e il sabato mattina. La ringrazio e Le auguro una buona giornata. Marcos",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He hablado de usted (*Lei*, *Le*, *potrebbe*)?",
+        "¿He usado *da* para decir desde cuándo?",
+        "¿Se entiende bien cuál es el problema?"
+      ]
+    },
+    {
+      "id": "it-w06",
+      "level": "A2",
+      "topic": "family",
+      "title": "Le estati di una volta",
+      "can": "Puedo describir cómo era una época de mi vida.",
+      "task": "Una revista pide recuerdos de los veranos de la infancia. Escribe el tuyo (50-80 palabras).",
+      "points": [
+        "Di dónde pasabas el verano y con quién.",
+        "Describe el lugar.",
+        "Cuenta qué hacías cada día.",
+        "Añade algo que pasó una vez."
+      ],
+      "useful": [
+        { "text": "Quando ero piccolo / piccola …", "translation": "Cuando era pequeño / pequeña …" },
+        { "text": "Passavo l'estate a …", "translation": "Pasaba el verano en …" },
+        { "text": "La casa era …", "translation": "La casa era …" },
+        { "text": "Ogni giorno …", "translation": "Cada día …" },
+        { "text": "Una volta …", "translation": "Una vez …" }
+      ],
+      "model": "Quando ero piccola, passavo l'estate dai miei nonni, in un paese vicino a Soria. La casa era vecchia e aveva un cortile pieno di fiori. La mattina davo da mangiare alle galline e il pomeriggio nuotavo nel fiume con i miei cugini. La sera la nonna ci raccontava storie di fantasmi. Una notte abbiamo sentito un rumore terribile: era il nonno che russava!",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado el *imperfetto* para las costumbres y las descripciones?",
+        "¿He usado el *passato prossimo* para lo que pasó una vez?",
+        "¿Acaban en *-vo* los verbos que hablan de mí (*passavo*, *nuotavo*)?"
+      ]
     }
   ]
 }

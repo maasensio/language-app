@@ -9,7 +9,7 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 |---|---|---|---|---|---|---|---|
 | German B1-B2 | 300 | 20 | 18 | 18 | 10 | 2 | 8 |
 | French A1-A2 | 200 | 12 | 8 | 8 | 6 | 2 | 4 |
-| Italian A1 | 100 | 6 | 4 | 4 | 3 | 1 | 4 |
+| Italian A1-A2 | 200 | 12 | 8 | 8 | 6 | 2 | 4 |
 | Romanian A1-A2 | 200 | 12 | 8 | 8 | 6 | 2 | 4 |
 
 ## Next step
@@ -49,6 +49,7 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 | An activity counts as learned from 80 % | Simple and visible; it can be repeated |
 | Answers accept ä/ae, ß/ss, capitals and punctuation; accents with a note | Typing on a phone should not count as a mistake |
 | A near miss in a typed word counts as unsure, not as right | It repeats the interval without starting again |
+| Cards can list other valid words (`also`) | A right synonym never counts as a mistake |
 | Writing is assessed by the learner with a checklist | Correcting free text would need paid AI |
 | Recordings stay in memory and disappear when leaving | Privacy |
 | Progress has version 2; version 1 is converted and kept in `:v1` | Nobody loses anything |
@@ -69,4 +70,3 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 ## Ideas for later
 
 - Let learners choose the language they translate from, and translate the interface.
-- A2 for Italian (being written).

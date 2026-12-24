@@ -61,6 +61,7 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
         expect.soft(es.sentence, card.id).toMatch(/[.!?…]$/);
         expect.soft(filled(noun.singular) && filled(es.noun), `${card.id}: noun`).toBe(true);
         expect.soft(noun.plural === null || filled(noun.plural), `${card.id}: plural`).toBe(true);
+        expect.soft((noun.also ?? []).every((word) => filled(word) && word !== noun.singular), `${card.id}: also`).toBe(true);
         expect.soft(articles, card.id).toContain(noun.article);
         expect.soft(["m", "f", "n"], card.id).toContain(noun.gender);
       }

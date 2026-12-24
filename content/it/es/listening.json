@@ -245,6 +245,258 @@
         }
       ],
       "dictation": [ "Sì, il martedì e il giovedì, alle sette di sera.", "La prima lezione è gratis.", "Non è un problema." ]
+    },
+    {
+      "id": "it-l05",
+      "level": "A2",
+      "topic": "health",
+      "title": "Mal di gola",
+      "situation": "Una persona entra en una farmacia porque no se encuentra bien.",
+      "can": "Puedo explicar un problema de salud en la farmacia y entender los consejos.",
+      "lines": [
+        { "speaker": "A", "text": "Buonasera, come posso aiutarla?" },
+        { "speaker": "B", "text": "Buonasera. Ho mal di gola e non riesco quasi a parlare." },
+        { "speaker": "A", "text": "Da quanto tempo?" },
+        { "speaker": "B", "text": "Da ieri. Sabato ero a un matrimonio e ho cantato per tre ore." },
+        { "speaker": "A", "text": "Capisco. Ha anche la febbre?" },
+        { "speaker": "B", "text": "No, però mi fa male quando mangio." },
+        { "speaker": "A", "text": "Allora prenda queste pastiglie, una ogni quattro ore." },
+        { "speaker": "B", "text": "Posso prenderle anche prima di dormire?" },
+        { "speaker": "A", "text": "Certo. Ma per due giorni non deve cantare." },
+        { "speaker": "B", "text": "Va bene. I miei vicini saranno contentissimi!" }
+      ],
+      "glossary": [
+        { "word": "non riesco a", "translation": "no consigo" },
+        { "word": "il matrimonio", "translation": "la boda" },
+        { "word": "la febbre", "translation": "la fiebre" },
+        { "word": "la pastiglia", "translation": "la pastilla" },
+        { "word": "ogni quattro ore", "translation": "cada cuatro horas" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Desde cuándo le duele la garganta?",
+          "options": [ "Desde el viernes", "Desde ayer", "Desde hace tres horas" ],
+          "correct": 1,
+          "why": "A la pregunta *Da quanto tempo?* responde *Da ieri*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hizo el sábado?",
+          "options": [ "Cantó durante horas", "Trabajó hasta tarde", "Durmió muy poco" ],
+          "correct": 0,
+          "why": "Estaba en una boda y *ho cantato per tre ore*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cada cuánto debe tomar las pastillas?",
+          "options": [ "Cada dos horas", "Cada tres horas", "Cada cuatro horas" ],
+          "correct": 2,
+          "why": "Le dicen: *una ogni quattro ore*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién se va a alegrar, según dice al final?",
+          "options": [ "Sus vecinos", "Los novios", "Su familia" ],
+          "correct": 0,
+          "why": "Bromea: *I miei vicini saranno contentissimi!* Durante dos días no podrá cantar."
+        }
+      ],
+      "dictation": [
+        "Ho mal di gola e non riesco quasi a parlare.",
+        "No, però mi fa male quando mangio.",
+        "Posso prenderle anche prima di dormire?"
+      ]
+    },
+    {
+      "id": "it-l06",
+      "level": "A2",
+      "topic": "travel",
+      "title": "La camera dodici",
+      "situation": "Una persona llama a la recepción de su hotel.",
+      "can": "Puedo explicar un problema en un hotel y pedir una solución.",
+      "lines": [
+        { "speaker": "A", "text": "Reception, buonasera. Mi dica." },
+        { "speaker": "B", "text": "Buonasera, sono nella camera dodici. L'acqua della doccia è fredda." },
+        { "speaker": "A", "text": "Mi dispiace molto. Vuole cambiare camera?" },
+        { "speaker": "B", "text": "Sì, grazie. È possibile averne una più tranquilla? Qui si sente il traffico." },
+        { "speaker": "A", "text": "Vediamo. La camera venti è libera. È al terzo piano, sul giardino." },
+        { "speaker": "B", "text": "Perfetto. A che ora è la colazione?" },
+        { "speaker": "A", "text": "Dalle sette alle dieci. Ma attenzione, in giardino c'è un gallo." },
+        { "speaker": "B", "text": "Oh no! E a che ora canta?" },
+        { "speaker": "A", "text": "Mai prima delle nove. È molto pigro!" },
+        { "speaker": "B", "text": "Allora la prendo subito." }
+      ],
+      "glossary": [
+        { "word": "la doccia", "translation": "la ducha" },
+        { "word": "mi dispiace", "translation": "lo siento" },
+        { "word": "il traffico", "translation": "el tráfico" },
+        { "word": "libero", "translation": "libre" },
+        { "word": "il gallo", "translation": "el gallo" },
+        { "word": "pigro", "translation": "perezoso" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué problema tiene en la ducha?",
+          "options": [ "No sale agua", "El agua está fría", "No se cierra la puerta" ],
+          "correct": 1,
+          "why": "Dice: *L'acqua della doccia è fredda.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo quiere la nueva habitación?",
+          "options": [ "Más grande", "Más barata", "Más tranquila" ],
+          "correct": 2,
+          "why": "Pregunta: *È possibile averne una più tranquilla?*, porque oye el tráfico."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde está la habitación veinte?",
+          "options": [ "En el tercer piso", "En el segundo piso", "En la planta baja" ],
+          "correct": 0,
+          "why": "*È al terzo piano, sul giardino.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué se dice del gallo?",
+          "options": [ "Que canta a las siete", "Que no canta nunca", "Que no canta antes de las nueve" ],
+          "correct": 2,
+          "why": "*Mai prima delle nove*: nunca antes de las nueve, porque es muy perezoso."
+        }
+      ],
+      "dictation": [ "Vuole cambiare camera?", "A che ora è la colazione?", "Mai prima delle nove." ]
+    },
+    {
+      "id": "it-l07",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Una bicicletta usata",
+      "situation": "Alguien va a ver una bicicleta de segunda mano.",
+      "can": "Puedo hablar del precio y del estado de algo que quiero comprar.",
+      "lines": [
+        { "speaker": "A", "text": "Ciao! Sei qui per la bicicletta?" },
+        { "speaker": "B", "text": "Sì, ho visto l'annuncio. Posso provarla?" },
+        { "speaker": "A", "text": "Certo. È vecchia, ma i freni sono nuovi." },
+        { "speaker": "B", "text": "È comoda, però la sella è troppo alta per me." },
+        { "speaker": "A", "text": "La abbassiamo subito. Ecco fatto!" },
+        { "speaker": "B", "text": "Adesso va benissimo. Quanto costa?" },
+        { "speaker": "A", "text": "Ottanta euro." },
+        { "speaker": "B", "text": "È un po' cara. Posso darti sessanta euro?" },
+        { "speaker": "A", "text": "Facciamo settanta e ti regalo il cestino." },
+        { "speaker": "B", "text": "D'accordo! Ma perché la vendi?" },
+        { "speaker": "A", "text": "Perché ho preso la patente. A settantacinque anni!" },
+        { "speaker": "B", "text": "Complimenti! Allora buon viaggio!" }
+      ],
+      "glossary": [
+        { "word": "l'annuncio", "translation": "el anuncio" },
+        { "word": "il freno", "translation": "el freno" },
+        { "word": "la sella", "translation": "el sillín" },
+        { "word": "abbassare", "translation": "bajar" },
+        { "word": "il cestino", "translation": "la cesta" },
+        { "word": "la patente", "translation": "el carné de conducir" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué tiene de nuevo la bicicleta?",
+          "options": [ "Los frenos", "El sillín", "Las ruedas" ],
+          "correct": 0,
+          "why": "*È vecchia, ma i freni sono nuovi.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué problema encuentra al probarla?",
+          "options": [ "Es demasiado pesada", "Hace ruido", "El sillín está muy alto" ],
+          "correct": 2,
+          "why": "Dice: *la sella è troppo alta per me*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto paga al final?",
+          "options": [ "Sesenta euros", "Setenta euros", "Ochenta euros" ],
+          "correct": 1,
+          "why": "Piden ochenta, ofrece sesenta y acuerdan: *Facciamo settanta*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué vende la bicicleta?",
+          "options": [ "Porque ya puede conducir un coche", "Porque se va de viaje", "Porque le duelen las piernas" ],
+          "correct": 0,
+          "why": "*Ho preso la patente* significa que se ha sacado el carné de conducir."
+        }
+      ],
+      "dictation": [ "Sì, ho visto l'annuncio.", "È un po' cara.", "Ma perché la vendi?" ]
+    },
+    {
+      "id": "it-l08",
+      "level": "A2",
+      "topic": "culture",
+      "title": "Il quadro della cucina",
+      "situation": "Escuchas la audioguía de un museo delante de un cuadro.",
+      "can": "Puedo entender lo principal de una audioguía sencilla.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Benvenuti nella sala quattro. Davanti a voi c'è il quadro più famoso del museo: una donna che ride."
+        },
+        {
+          "speaker": "A",
+          "text": "Per quarant'anni pochissime persone lo hanno visto, perché era nella cucina di un ristorante, sopra il forno. Una cuoca lo ha regalato al museo quando è andata in pensione."
+        },
+        {
+          "speaker": "A",
+          "text": "Adesso guardate bene la mano sinistra. Vedete una piccola macchia rossa? Non è pittura: è salsa di pomodoro! Abbiamo deciso di non pulirla, perché fa parte della storia."
+        },
+        {
+          "speaker": "A",
+          "text": "La prossima sala è a destra, dopo la scala. Buon appetito! Oh, scusate: buona visita!"
+        }
+      ],
+      "glossary": [
+        { "word": "la sala", "translation": "la sala" },
+        { "word": "ridere", "translation": "reír" },
+        { "word": "il forno", "translation": "el horno" },
+        { "word": "la cuoca", "translation": "la cocinera" },
+        { "word": "andare in pensione", "translation": "jubilarse" },
+        { "word": "la macchia", "translation": "la mancha" },
+        { "word": "pulire", "translation": "limpiar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué se ve en el cuadro?",
+          "options": [ "Una cocina antigua", "Una mesa con comida", "Una mujer que ríe" ],
+          "correct": 2,
+          "why": "Es *una donna che ride*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde estuvo el cuadro cuarenta años?",
+          "options": [ "En casa del pintor", "En un restaurante", "En otra sala del museo" ],
+          "correct": 1,
+          "why": "*Era nella cucina di un ristorante, sopra il forno.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién lo dio al museo?",
+          "options": [ "Una cocinera", "Una pintora", "Una visitante" ],
+          "correct": 0,
+          "why": "*Una cuoca lo ha regalato al museo* al jubilarse."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué ha decidido hacer el museo con la mancha?",
+          "options": [ "Limpiarla pronto", "Dejarla como está", "Taparla con pintura" ],
+          "correct": 1,
+          "why": "*Abbiamo deciso di non pulirla, perché fa parte della storia.*"
+        }
+      ],
+      "dictation": [
+        "Non è pittura: è salsa di pomodoro!",
+        "Vedete una piccola macchia rossa?",
+        "La prossima sala è a destra, dopo la scala."
+      ]
     }
   ]
 }

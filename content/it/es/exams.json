@@ -277,6 +277,308 @@
           ]
         }
       ]
+    },
+    {
+      "id": "it-e02",
+      "level": "A2",
+      "title": "Examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: el grupo del edificio",
+          "instructions": "Lee los mensajes del grupo de vecinos y elige la respuesta correcta.",
+          "text": [
+            "Rita (primo piano): Ciao a tutti! Ho trovato un paio di occhiali da sole davanti all'ascensore. Li ho messi sopra le cassette delle lettere.",
+            "Sergio (quarto piano): Domani viene l'idraulico. Dalle nove alle undici non c'è acqua in tutto il palazzo. Mi dispiace, l'ho saputo solo adesso.",
+            "Yasmin (secondo piano): Domenica facciamo una cena in cortile. Ognuno porta un piatto del suo paese. L'anno scorso eravamo in quindici, quest'anno vorrei arrivare a trenta!",
+            "Rita: Che bello! Sergio, gli occhiali sono tuoi? Nella foto della cena dell'anno scorso ne hai un paio uguale."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde están ahora las gafas de sol?",
+              "options": [ "Delante del ascensor", "En casa de Rita", "Encima de los buzones" ],
+              "correct": 2,
+              "why": "Rita las encontró delante del ascensor, pero *li ho messi sopra le cassette delle lettere*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa mañana entre las nueve y las once?",
+              "options": [ "No hay agua", "No funciona el ascensor", "Hay una reunión en el patio" ],
+              "correct": 0,
+              "why": "*Dalle nove alle undici non c'è acqua in tutto il palazzo.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuántas personas fueron a la cena del año pasado?",
+              "options": [ "Treinta", "Quince", "Once" ],
+              "correct": 1,
+              "why": "*L'anno scorso eravamo in quindici.* Treinta es lo que Yasmin desea para este año."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué cree Rita que las gafas son de Sergio?",
+              "options": [
+                "Porque vive cerca del ascensor",
+                "Porque él las está buscando",
+                "Porque lleva unas iguales en una foto"
+              ],
+              "correct": 2,
+              "why": "*Nella foto della cena dell'anno scorso ne hai un paio uguale.*"
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: un cambio de casa",
+          "instructions": "Lee la entrada de un blog y elige la respuesta correcta.",
+          "text": [
+            "A settembre ho scambiato per una settimana la mia casa di Torino con quella di Olga, che vive in un paesino sul mare. Non ci conoscevamo: ci siamo scritte solo tre messaggi.",
+            "La sua casa era più piccola della mia, ma molto più allegra. In cucina c'erano quaranta piante e un foglio con le istruzioni: quanta acqua dare, quale musica mettere e come salutarle la mattina. All'inizio ridevo. Dopo tre giorni parlavo con il basilico.",
+            "Quando sono tornata a Torino, ho trovato una sorpresa sul balcone: un vaso di basilico e un biglietto. «Si chiama Ugo. Gli piace il jazz.»",
+            "Adesso Olga e io ci telefoniamo ogni domenica. Ugo sta benissimo."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué relación tenían Olga y la autora antes de septiembre?",
+              "options": [ "Eran vecinas", "No se conocían", "Eran amigas de la infancia" ],
+              "correct": 1,
+              "why": "*Non ci conoscevamo: ci siamo scritte solo tre messaggi.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo era la casa de Olga?",
+              "options": [
+                "Más pequeña y más alegre que la de la autora",
+                "Más grande y más tranquila que la de la autora",
+                "Tan grande como la de la autora"
+              ],
+              "correct": 0,
+              "why": "*Era più piccola della mia, ma molto più allegra.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hacía la autora después de tres días?",
+              "options": [ "Se reía de las instrucciones", "Escribía mensajes a Olga", "Hablaba con una planta" ],
+              "correct": 2,
+              "why": "*Dopo tre giorni parlavo con il basilico.* Reírse, se reía al principio."
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién es Ugo?",
+              "options": [ "Un gato", "Una planta", "Un músico" ],
+              "correct": 1,
+              "why": "La nota acompaña a *un vaso di basilico* y dice *Si chiama Ugo*."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: en la peluquería",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Buongiorno! Come tagliamo questi capelli?" },
+            { "speaker": "B", "text": "Un po' più corti, per favore. Come in questa foto." },
+            { "speaker": "A", "text": "Bella! Quando l'ha fatta?" },
+            { "speaker": "B", "text": "Dieci anni fa. Domani rivedo i miei compagni di scuola." },
+            { "speaker": "A", "text": "Ah, capisco. Vuole cambiare anche il colore?" },
+            { "speaker": "B", "text": "No, mi piace così. Quanto tempo ci vuole?" },
+            { "speaker": "A", "text": "Circa quaranta minuti." },
+            { "speaker": "B", "text": "Benissimo, perché alle sei devo andare a prendere mia figlia in piscina." },
+            { "speaker": "A", "text": "Allora cominciamo subito. È contento di rivedere i suoi compagni?" },
+            {
+              "speaker": "B",
+              "text": "Molto! L'ultima volta ho sbagliato ristorante e ho cenato con un altro gruppo."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué quiere hacer el cliente?",
+              "options": [ "Cortarse el pelo", "Cambiar de color", "Cortarse el pelo y teñírselo" ],
+              "correct": 0,
+              "why": "Pide el pelo *un po' più corti*. Sobre el color dice: *No, mi piace così.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Con quién se va a ver mañana?",
+              "options": [ "Con colegas de trabajo", "Con su hija", "Con compañeros de la escuela" ],
+              "correct": 2,
+              "why": "*Domani rivedo i miei compagni di scuola.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto se tarda en la peluquería?",
+              "options": [ "Unos quince minutos", "Unos cuarenta minutos", "Una hora" ],
+              "correct": 1,
+              "why": "*Circa quaranta minuti.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué le pasó la última vez?",
+              "options": [ "Llegó muy tarde", "Se equivocó de restaurante", "Olvidó la fecha" ],
+              "correct": 1,
+              "why": "*Ho sbagliato ristorante e ho cenato con un altro gruppo.*"
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: noticias de Radio Collina",
+          "instructions": "Escucha las noticias de una radio local y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Buongiorno da Radio Collina. Oggi c'è il sole, ma stasera arriva un vento molto forte: chiudete bene le finestre."
+            },
+            {
+              "speaker": "A",
+              "text": "La festa delle castagne quest'anno non è in piazza, ma al campo sportivo, da venerdì a domenica. L'ingresso è gratuito. Un piatto di castagne costa tre euro."
+            },
+            {
+              "speaker": "A",
+              "text": "E adesso una notizia curiosa. L'orologio del municipio, che era fermo da sei mesi, funziona di nuovo. Nessuno lo ha riparato! Un piccione ha spostato un pezzo di legno e l'orologio è ripartito. Il piccione, per ora, non ha chiesto soldi."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué hay que hacer esta noche?",
+              "options": [ "Quedarse en la plaza", "Cerrar las ventanas", "Apagar las luces" ],
+              "correct": 1,
+              "why": "Viene viento fuerte: *chiudete bene le finestre*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde es la fiesta de las castañas este año?",
+              "options": [ "En la plaza", "En el ayuntamiento", "En el campo de deportes" ],
+              "correct": 2,
+              "why": "*Quest'anno non è in piazza, ma al campo sportivo.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto cuesta entrar en la fiesta?",
+              "options": [ "Nada", "Tres euros", "Seis euros" ],
+              "correct": 0,
+              "why": "*L'ingresso è gratuito.* Tres euros cuesta un plato de castañas."
+            },
+            {
+              "type": "choice",
+              "question": "¿Gracias a quién funciona otra vez el reloj?",
+              "options": [ "A un relojero", "A una paloma", "A un vecino" ],
+              "correct": 1,
+              "why": "*Un piccione ha spostato un pezzo di legno e l'orologio è ripartito.*"
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Stamattina le ragazze ___ uscite alle sette.",
+              "answers": [ "sono" ],
+              "hint": "essere o avere, en presente",
+              "why": "*Uscire* va con *essere*: *sono uscite*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Mi piacciono questi stivali: ___ compro!*",
+              "options": [ "lo", "gli", "li", "le" ],
+              "correct": 2,
+              "why": "*Stivali* (botas) es masculino plural en italiano: *li*."
+            },
+            {
+              "type": "gap",
+              "text": "Metto i fiori ___ tavolo.",
+              "answers": [ "sul" ],
+              "hint": "su + artículo",
+              "why": "*Su* + *il* se unen en *sul*."
+            },
+            {
+              "type": "fix",
+              "text": "Ieri ho incontrato a Giorgio in biblioteca.",
+              "answers": [ "Ieri ho incontrato Giorgio in biblioteca." ],
+              "why": "Delante de una persona no se pone la *a* del español: *ho incontrato Giorgio*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Quando ___ nove anni, abitavamo a Bari.*",
+              "options": [ "ho avuto", "avevo", "ho" ],
+              "correct": 1,
+              "why": "La edad en el pasado va en *imperfetto*, como «tenía» en español: *avevo*."
+            },
+            {
+              "type": "gap",
+              "text": "— Quanti biglietti hai? — ___ ho due.",
+              "answers": [ "Ne" ],
+              "why": "Dices una cantidad sin repetir *biglietti*: hace falta *ne*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Cambia *Bianca* por *Bianca e Rosa*.",
+              "source": "Bianca si è svegliata presto.",
+              "answers": [ "Bianca e Rosa si sono svegliate presto." ],
+              "why": "Son dos mujeres: cambian el auxiliar (*sono*) y el participio (*svegliate*)."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *Il tè è meno forte ___ caffè.*",
+              "options": [ "del", "che", "di", "come" ],
+              "correct": 0,
+              "why": "Se comparan dos cosas con *di*, que se une a *il*: *del caffè*."
+            },
+            {
+              "type": "order",
+              "answer": "Quest'anno ci andiamo in treno.",
+              "also": [
+                "Ci andiamo in treno quest'anno.",
+                "Ci andiamo quest'anno in treno.",
+                "In treno ci andiamo quest'anno.",
+                "Quest'anno in treno ci andiamo.",
+                "In treno quest'anno ci andiamo."
+              ],
+              "translation": "Este año vamos allí en tren.",
+              "why": "*Ci* es «allí» y va justo delante del verbo: *ci andiamo*."
+            },
+            {
+              "type": "fix",
+              "text": "Abbiamo rimasto a casa tutto il giorno.",
+              "answers": [
+                "Siamo rimasti a casa tutto il giorno.",
+                "Siamo rimaste a casa tutto il giorno.",
+                "Noi siamo rimasti a casa tutto il giorno.",
+                "Noi siamo rimaste a casa tutto il giorno."
+              ],
+              "why": "*Rimanere* (quedarse) va con *essere*: *siamo rimasti* o *siamo rimaste*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "Fabio, un amigo italiano, te ha invitado a pasar este fin de semana en su casa, pero no puedes ir. Contéstale.",
+          "points": [
+            "Dale las gracias.",
+            "Explica por qué no puedes ir.",
+            "Cuenta algo que hiciste la semana pasada.",
+            "Propón otra fecha."
+          ],
+          "model": "Ciao Fabio, grazie mille per l'invito! Purtroppo questo fine settimana non posso venire: mia sorella cambia casa e le ho promesso di aiutarla. La settimana scorsa abbiamo preparato trenta scatole e il suo gatto ne ha già aperte dieci. Possiamo vederci il mese prossimo? Io sono libera il primo fine settimana. Ti porto un dolce spagnolo! A presto, Alba",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿He contado la semana pasada con el *passato prossimo*?",
+            "¿He elegido bien entre *essere* y *avere*?",
+            "¿Se entiende qué fecha propongo?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -859,6 +859,924 @@
       "sentence": "Per il suo compleanno preparo una torta.",
       "noun": { "article": "il", "singular": "compleanno", "plural": "i compleanni", "gender": "m" },
       "translations": { "es": { "sentence": "Para su cumpleaños preparo una tarta.", "noun": "el cumpleaños" } }
+    },
+    {
+      "id": "it-101",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Il viaggio è stato lungo, ma molto divertente.",
+      "noun": { "article": "il", "singular": "viaggio", "plural": "i viaggi", "gender": "m" },
+      "translations": { "es": { "sentence": "El viaje ha sido largo, pero muy divertido.", "noun": "el viaje" } }
+    },
+    {
+      "id": "it-102",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Ti è piaciuta la cena di ieri sera?",
+      "noun": { "article": "la", "singular": "cena", "plural": "le cene", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Te gustó la cena de anoche?", "noun": "la cena" } }
+    },
+    {
+      "id": "it-103",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Ieri abbiamo dipinto la parete della camera.",
+      "noun": { "article": "la", "singular": "parete", "plural": "le pareti", "gender": "f" },
+      "translations": { "es": { "sentence": "Ayer pintamos la pared de la habitación.", "noun": "la pared" } }
+    },
+    {
+      "id": "it-104",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Ieri ho camminato troppo e mi fa male la schiena.",
+      "noun": { "article": "la", "singular": "schiena", "plural": "le schiene", "gender": "f" },
+      "translations": { "es": { "sentence": "Ayer caminé demasiado y me duele la espalda.", "noun": "la espalda" } }
+    },
+    {
+      "id": "it-105",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Non ho ancora risposto al tuo messaggio.",
+      "noun": { "article": "il", "singular": "messaggio", "plural": "i messaggi", "gender": "m" },
+      "translations": { "es": { "sentence": "Todavía no he contestado a tu mensaje.", "noun": "el mensaje" } }
+    },
+    {
+      "id": "it-106",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Mia cugina si è sposata l'estate scorsa.",
+      "noun": { "article": "la", "singular": "cugina", "plural": "le cugine", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi prima se casó el verano pasado.", "noun": "la prima" } }
+    },
+    {
+      "id": "it-107",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Scusi, a quale fermata devo scendere?",
+      "noun": { "article": "la", "singular": "fermata", "plural": "le fermate", "gender": "f" },
+      "translations": { "es": { "sentence": "Perdone, ¿en qué parada tengo que bajar?", "noun": "la parada" } }
+    },
+    {
+      "id": "it-108",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Dopo la pioggia è uscito un arcobaleno enorme.",
+      "noun": { "article": "l'", "singular": "arcobaleno", "plural": "gli arcobaleni", "gender": "m" },
+      "translations": { "es": { "sentence": "Después de la lluvia salió un arcoíris enorme.", "noun": "el arcoíris" } }
+    },
+    {
+      "id": "it-109",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Ho cambiato il maglione perché era troppo stretto.",
+      "noun": { "article": "il", "singular": "maglione", "plural": "i maglioni", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "He cambiado el jersey porque era demasiado estrecho.", "noun": "el jersey" }
+      }
+    },
+    {
+      "id": "it-110",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Potrebbe parlare a voce più bassa, per favore?",
+      "noun": { "article": "la", "singular": "voce", "plural": "le voci", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Podría hablar en voz más baja, por favor?", "noun": "la voz" } }
+    },
+    {
+      "id": "it-111",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Ho appena trovato un lavoro in una libreria.",
+      "noun": { "article": "il", "singular": "lavoro", "plural": "i lavori", "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "Acabo de encontrar trabajo en una librería.",
+          "noun": "el trabajo",
+          "note": "*Ho appena* + participio significa «acabo de»."
+        }
+      }
+    },
+    {
+      "id": "it-112",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "La mostra era interessante, ma un po' affollata.",
+      "noun": { "article": "la", "singular": "mostra", "plural": "le mostre", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "La exposición era interesante, pero estaba un poco llena.", "noun": "la exposición" }
+      }
+    },
+    {
+      "id": "it-113",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Quando viaggio, mi viene nostalgia di casa.",
+      "noun": { "article": "la", "singular": "nostalgia", "plural": "le nostalgie", "gender": "f" },
+      "translations": { "es": { "sentence": "Cuando viajo, me entra nostalgia de casa.", "noun": "la nostalgia" } }
+    },
+    {
+      "id": "it-114",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Abbiamo vinto la gara anche se pioveva.",
+      "noun": { "article": "la", "singular": "gara", "plural": "le gare", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "Ganamos la carrera aunque llovía.", "noun": "la carrera, la competición" }
+      }
+    },
+    {
+      "id": "it-115",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Per ritirare il pacco ci vuole un documento.",
+      "noun": { "article": "il", "singular": "documento", "plural": "i documenti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Para recoger el paquete hace falta un documento.", "noun": "el documento" }
+      }
+    },
+    {
+      "id": "it-116",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Ho superato l'esame e sono molto felice!",
+      "noun": { "article": "l'", "singular": "esame", "plural": "gli esami", "gender": "m" },
+      "translations": { "es": { "sentence": "¡He aprobado el examen y me siento muy feliz!", "noun": "el examen" } }
+    },
+    {
+      "id": "it-117",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Domenica abbiamo fatto volare l'aquilone sulla spiaggia.",
+      "noun": { "article": "l'", "singular": "aquilone", "plural": "gli aquiloni", "gender": "m" },
+      "translations": { "es": { "sentence": "El domingo hicimos volar la cometa en la playa.", "noun": "la cometa" } }
+    },
+    {
+      "id": "it-118",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Hanno aperto una nuova biblioteca nel nostro quartiere.",
+      "noun": { "article": "il", "singular": "quartiere", "plural": "i quartieri", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Han abierto una biblioteca nueva en nuestro barrio.", "noun": "el barrio" }
+      }
+    },
+    {
+      "id": "it-119",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Ho conosciuto mio marito a un corso di ballo.",
+      "noun": { "article": "il", "singular": "marito", "plural": "i mariti", "gender": "m" },
+      "translations": { "es": { "sentence": "Conocí a mi marido en un curso de baile.", "noun": "el marido" } }
+    },
+    {
+      "id": "it-120",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Vorrei assaggiare il formaggio di capra, se possibile.",
+      "noun": { "article": "il", "singular": "formaggio", "plural": "i formaggi", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Me gustaría probar el queso de cabra, si es posible.", "noun": "el queso" }
+      }
+    },
+    {
+      "id": "it-121",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "All'incrocio giri a destra e poi vada sempre dritto.",
+      "noun": { "article": "l'", "singular": "incrocio", "plural": "gli incroci", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "En el cruce gire a la derecha y luego siga todo recto.", "noun": "el cruce" }
+      }
+    },
+    {
+      "id": "it-122",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Vorrei prenotare una camera con vista sul giardino.",
+      "noun": { "article": "la", "singular": "camera", "plural": "le camere", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "Me gustaría reservar una habitación con vistas al jardín.", "noun": "la habitación" }
+      }
+    },
+    {
+      "id": "it-123",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Ieri sono andata dal dentista e non ho sentito niente.",
+      "noun": { "article": "il", "singular": "dentista", "plural": "i dentisti", "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "Ayer fui al dentista y no sentí nada.",
+          "noun": "el dentista",
+          "note": "Para una mujer se dice *la dentista*, plural *le dentiste*."
+        }
+      }
+    },
+    {
+      "id": "it-124",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Puoi abbassare il volume? Il bambino si è addormentato.",
+      "noun": { "article": "il", "singular": "volume", "plural": "i volumi", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "¿Puedes bajar el volumen? El niño se ha dormido.", "noun": "el volumen" }
+      }
+    },
+    {
+      "id": "it-125",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Il bagno è più grande della cucina.",
+      "noun": { "article": "il", "singular": "bagno", "plural": "i bagni", "gender": "m" },
+      "translations": { "es": { "sentence": "El baño es más grande que la cocina.", "noun": "el baño" } }
+    },
+    {
+      "id": "it-126",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Mio nipote sta imparando a leggere.",
+      "noun": { "article": "il", "singular": "nipote", "plural": "i nipoti", "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "Mi nieto está aprendiendo a leer.",
+          "noun": "el nieto; el sobrino",
+          "note": "*Nipote* vale para «nieto» y para «sobrino». En femenino, *la nipote*."
+        }
+      }
+    },
+    {
+      "id": "it-127",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Nel bosco abbiamo visto una volpe con i suoi cuccioli.",
+      "noun": { "article": "il", "singular": "bosco", "plural": "i boschi", "gender": "m" },
+      "translations": { "es": { "sentence": "En el bosque vimos una zorra con sus crías.", "noun": "el bosque" } }
+    },
+    {
+      "id": "it-128",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "C'è uno sconto sulle scarpe fino a sabato.",
+      "noun": { "article": "lo", "singular": "sconto", "plural": "gli sconti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Hay un descuento en los zapatos hasta el sábado.", "noun": "el descuento" }
+      }
+    },
+    {
+      "id": "it-129",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Il mio capo è più giovane di me.",
+      "noun": { "article": "il", "singular": "capo", "plural": "i capi", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi jefe es más joven que yo.", "noun": "el jefe" } }
+    },
+    {
+      "id": "it-130",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Può scrivere qui il suo indirizzo, per favore?",
+      "noun": { "article": "l'", "singular": "indirizzo", "plural": "gli indirizzi", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Puede escribir aquí su dirección, por favor?", "noun": "la dirección" } }
+    },
+    {
+      "id": "it-131",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Il romanzo mi è piaciuto più del film.",
+      "noun": { "article": "il", "singular": "romanzo", "plural": "i romanzi", "gender": "m" },
+      "translations": { "es": { "sentence": "La novela me ha gustado más que la película.", "noun": "la novela" } }
+    },
+    {
+      "id": "it-132",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Mi alleno in palestra tre volte alla settimana.",
+      "noun": { "article": "la", "singular": "palestra", "plural": "le palestre", "gender": "f" },
+      "translations": { "es": { "sentence": "Entreno en el gimnasio tres veces por semana.", "noun": "el gimnasio" } }
+    },
+    {
+      "id": "it-133",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Scusa, ho perso il filo del discorso.",
+      "noun": { "article": "il", "singular": "discorso", "plural": "i discorsi", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Perdona, he perdido el hilo de la conversación.", "noun": "la conversación; el discurso" }
+      }
+    },
+    {
+      "id": "it-134",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Quando ha visto la torta, ha pianto di gioia.",
+      "noun": { "article": "la", "singular": "gioia", "plural": "le gioie", "gender": "f" },
+      "translations": { "es": { "sentence": "Cuando vio la tarta, lloró de alegría.", "noun": "la alegría" } }
+    },
+    {
+      "id": "it-135",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Il maestro ci ha raccontato una storia incredibile.",
+      "noun": { "article": "il", "singular": "maestro", "plural": "i maestri", "gender": "m" },
+      "translations": { "es": { "sentence": "El maestro nos contó una historia increíble.", "noun": "el maestro" } }
+    },
+    {
+      "id": "it-136",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Per le vacanze preferisco il campeggio all'albergo.",
+      "noun": { "article": "il", "singular": "campeggio", "plural": "i campeggi", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Para las vacaciones prefiero el camping al hotel.", "noun": "el camping" }
+      }
+    },
+    {
+      "id": "it-137",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Un volontario ci ha aiutato a trovare la strada.",
+      "noun": { "article": "il", "singular": "volontario", "plural": "i volontari", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Un voluntario nos ayudó a encontrar el camino.", "noun": "el voluntario" }
+      }
+    },
+    {
+      "id": "it-138",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Ho litigato con Marta, ma poi abbiamo fatto pace.",
+      "noun": { "article": "la", "singular": "pace", "plural": null, "gender": "f" },
+      "translations": {
+        "es": {
+          "sentence": "Discutí con Marta, pero luego hicimos las paces.",
+          "noun": "la paz",
+          "note": "*Fare pace* significa «hacer las paces»."
+        }
+      }
+    },
+    {
+      "id": "it-139",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Hai lasciato la luce accesa tutta la notte.",
+      "noun": { "article": "la", "singular": "luce", "plural": "le luci", "gender": "f" },
+      "translations": { "es": { "sentence": "Has dejado la luz encendida toda la noche.", "noun": "la luz" } }
+    },
+    {
+      "id": "it-140",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Per fare la torta mi manca solo il burro.",
+      "noun": { "article": "il", "singular": "burro", "plural": null, "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "Para hacer la tarta solo me falta la mantequilla.",
+          "noun": "la mantequilla",
+          "note": "El animal, en italiano, se llama *asino*."
+        }
+      }
+    },
+    {
+      "id": "it-141",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Siamo arrivati in aeroporto con tre ore di anticipo.",
+      "noun": { "article": "l'", "singular": "aeroporto", "plural": "gli aeroporti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Llegamos al aeropuerto con tres horas de antelación.", "noun": "el aeropuerto" }
+      }
+    },
+    {
+      "id": "it-142",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "D'inverno il lago è quasi sempre ghiacciato.",
+      "noun": { "article": "il", "singular": "lago", "plural": "i laghi", "gender": "m" },
+      "translations": { "es": { "sentence": "En invierno el lago está casi siempre helado.", "noun": "el lago" } }
+    },
+    {
+      "id": "it-143",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Mi fa male la gola: forse ho preso freddo.",
+      "noun": { "article": "la", "singular": "gola", "plural": "le gole", "gender": "f" },
+      "translations": { "es": { "sentence": "Me duele la garganta: quizá he cogido frío.", "noun": "la garganta" } }
+    },
+    {
+      "id": "it-144",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Il mio computer è più vecchio del tuo.",
+      "noun": { "article": "il", "singular": "computer", "plural": "i computer", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi ordenador es más viejo que el tuyo.", "noun": "el ordenador" } }
+    },
+    {
+      "id": "it-145",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Il parcheggio vicino al teatro costa troppo.",
+      "noun": { "article": "il", "singular": "parcheggio", "plural": "i parcheggi", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "El aparcamiento que está cerca del teatro cuesta demasiado.", "noun": "el aparcamiento" }
+      }
+    },
+    {
+      "id": "it-146",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Mia moglie ha imparato a nuotare a cinquant'anni.",
+      "noun": { "article": "la", "singular": "moglie", "plural": "le mogli", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "Mi mujer aprendió a nadar a los cincuenta años.", "noun": "la mujer, la esposa" }
+      }
+    },
+    {
+      "id": "it-147",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "È un segreto: non dirlo a nessuno!",
+      "noun": { "article": "il", "singular": "segreto", "plural": "i segreti", "gender": "m" },
+      "translations": { "es": { "sentence": "Es un secreto: ¡no se lo digas a nadie!", "noun": "el secreto" } }
+    },
+    {
+      "id": "it-148",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Avete questa gonna in una taglia più grande?",
+      "noun": { "article": "la", "singular": "taglia", "plural": "le taglie", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Tenéis esta falda en una talla más grande?", "noun": "la talla" } }
+    },
+    {
+      "id": "it-149",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Il concerto comincia tra poco: dobbiamo correre!",
+      "noun": { "article": "il", "singular": "concerto", "plural": "i concerti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "El concierto empieza dentro de poco: ¡tenemos que correr!", "noun": "el concierto" }
+      }
+    },
+    {
+      "id": "it-150",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Mi hanno offerto uno stipendio più alto.",
+      "noun": { "article": "lo", "singular": "stipendio", "plural": "gli stipendi", "gender": "m" },
+      "translations": { "es": { "sentence": "Me han ofrecido un sueldo más alto.", "noun": "el sueldo" } }
+    },
+    {
+      "id": "it-151",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Dopo l'allenamento avevo una fame da lupo.",
+      "noun": { "article": "l'", "singular": "allenamento", "plural": "gli allenamenti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Después del entrenamiento tenía un hambre de lobo.", "noun": "el entrenamiento" }
+      }
+    },
+    {
+      "id": "it-152",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Ci vuole molta pazienza per insegnare qualcosa a un gatto.",
+      "noun": { "article": "la", "singular": "pazienza", "plural": null, "gender": "f" },
+      "translations": {
+        "es": { "sentence": "Hace falta mucha paciencia para enseñarle algo a un gato.", "noun": "la paciencia" }
+      }
+    },
+    {
+      "id": "it-153",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Ho preso una multa per due minuti di ritardo!",
+      "noun": { "article": "la", "singular": "multa", "plural": "le multe", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "¡Me han puesto una multa por dos minutos de retraso!", "noun": "la multa" }
+      }
+    },
+    {
+      "id": "it-154",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Ho preso un bel voto in matematica.",
+      "noun": { "article": "il", "singular": "voto", "plural": "i voti", "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "He sacado una buena nota en matemáticas.",
+          "noun": "la nota, la calificación",
+          "note": "En unas elecciones, *il voto* también es «el voto»."
+        }
+      }
+    },
+    {
+      "id": "it-155",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "L'anno scorso non siamo andati in vacanza.",
+      "noun": { "article": "la", "singular": "vacanza", "plural": "le vacanze", "gender": "f" },
+      "translations": { "es": { "sentence": "El año pasado no fuimos de vacaciones.", "noun": "las vacaciones" } }
+    },
+    {
+      "id": "it-156",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "La legge è cambiata, ma molti non lo sanno.",
+      "noun": { "article": "la", "singular": "legge", "plural": "le leggi", "gender": "f" },
+      "translations": { "es": { "sentence": "La ley ha cambiado, pero mucha gente no lo sabe.", "noun": "la ley" } }
+    },
+    {
+      "id": "it-157",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Il loro matrimonio è stato semplice ma bellissimo.",
+      "noun": { "article": "il", "singular": "matrimonio", "plural": "i matrimoni", "gender": "m" },
+      "translations": { "es": { "sentence": "Su boda fue sencilla pero preciosa.", "noun": "la boda; el matrimonio" } }
+    },
+    {
+      "id": "it-158",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Ci vediamo davanti alla fontana tra mezz'ora.",
+      "noun": { "article": "la", "singular": "fontana", "plural": "le fontane", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "Nos vemos delante de la fuente dentro de media hora.", "noun": "la fuente (de una plaza)" }
+      }
+    },
+    {
+      "id": "it-159",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Ci può portare il conto, per favore?",
+      "noun": { "article": "il", "singular": "conto", "plural": "i conti", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Nos puede traer la cuenta, por favor?", "noun": "la cuenta" } }
+    },
+    {
+      "id": "it-160",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Puoi prestarmi il caricatore? Ho dimenticato il mio.",
+      "noun": { "article": "il", "singular": "caricatore", "plural": "i caricatori", "gender": "m", "also": ["caricabatterie"] },
+      "translations": {
+        "es": { "sentence": "¿Puedes prestarme el cargador? He olvidado el mío.", "noun": "el cargador", "note": "También se dice *il caricabatterie*." }
+      }
+    },
+    {
+      "id": "it-161",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Ieri notte il cielo era pieno di stelle.",
+      "noun": { "article": "il", "singular": "cielo", "plural": "i cieli", "gender": "m" },
+      "translations": { "es": { "sentence": "Anoche el cielo estaba lleno de estrellas.", "noun": "el cielo" } }
+    },
+    {
+      "id": "it-162",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Ballando mi sono fatta male a un piede.",
+      "noun": { "article": "il", "singular": "piede", "plural": "i piedi", "gender": "m" },
+      "translations": { "es": { "sentence": "Me hice daño en un pie bailando.", "noun": "el pie" } }
+    },
+    {
+      "id": "it-163",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Il divano nuovo non passa dalla porta!",
+      "noun": { "article": "il", "singular": "divano", "plural": "i divani", "gender": "m" },
+      "translations": { "es": { "sentence": "¡El sofá nuevo no pasa por la puerta!", "noun": "el sofá" } }
+    },
+    {
+      "id": "it-164",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "La guida ci ha portato in un posto segreto.",
+      "noun": { "article": "la", "singular": "guida", "plural": "le guide", "gender": "f" },
+      "translations": {
+        "es": {
+          "sentence": "La guía nos llevó a un lugar secreto.",
+          "noun": "la guía",
+          "note": "Es femenino también cuando se habla de un hombre: *la guida*."
+        }
+      }
+    },
+    {
+      "id": "it-165",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Mio suocero è simpatico, ma parla troppo.",
+      "noun": { "article": "il", "singular": "suocero", "plural": "i suoceri", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi suegro es simpático, pero habla demasiado.", "noun": "el suegro" } }
+    },
+    {
+      "id": "it-166",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Al mercato ho comprato una borsa di seconda mano.",
+      "noun": { "article": "la", "singular": "borsa", "plural": "le borse", "gender": "f" },
+      "translations": { "es": { "sentence": "En el mercado compré un bolso de segunda mano.", "noun": "el bolso" } }
+    },
+    {
+      "id": "it-167",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Non ho capito la battuta: me la spieghi?",
+      "noun": { "article": "la", "singular": "battuta", "plural": "le battute", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "No he entendido la broma: ¿me la explicas?", "noun": "la broma, la ocurrencia", "note": "El chiste que se cuenta es *la barzelletta*." }
+      }
+    },
+    {
+      "id": "it-168",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Questo pittore ha dipinto il suo gatto cento volte.",
+      "noun": { "article": "il", "singular": "pittore", "plural": "i pittori", "gender": "m" },
+      "translations": { "es": { "sentence": "Este pintor ha pintado a su gato cien veces.", "noun": "el pintor" } }
+    },
+    {
+      "id": "it-169",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Per me lo sci è più difficile del nuoto.",
+      "noun": { "article": "lo", "singular": "sci", "plural": "gli sci", "gender": "m" },
+      "translations": { "es": { "sentence": "Para mí, el esquí es más difícil que la natación.", "noun": "el esquí" } }
+    },
+    {
+      "id": "it-170",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Domani ho un colloquio e sono un po' nervosa.",
+      "noun": { "article": "il", "singular": "colloquio", "plural": "i colloqui", "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "Mañana tengo una entrevista y estoy un poco nerviosa.",
+          "noun": "la entrevista (de trabajo)"
+        }
+      }
+    },
+    {
+      "id": "it-171",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Dopo un caffè mi è passata la rabbia.",
+      "noun": { "article": "la", "singular": "rabbia", "plural": null, "gender": "f" },
+      "translations": {
+        "es": { "sentence": "Después de un café se me pasó el enfado.", "noun": "la rabia, el enfado" }
+      }
+    },
+    {
+      "id": "it-172",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Per avere il visto bisogna aspettare due mesi.",
+      "noun": { "article": "il", "singular": "visto", "plural": "i visti", "gender": "m" },
+      "translations": { "es": { "sentence": "Para tener el visado hay que esperar dos meses.", "noun": "el visado" } }
+    },
+    {
+      "id": "it-173",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Sto leggendo un fumetto molto divertente.",
+      "noun": { "article": "il", "singular": "fumetto", "plural": "i fumetti", "gender": "m" },
+      "translations": { "es": { "sentence": "Estoy leyendo un cómic muy divertido.", "noun": "el cómic" } }
+    },
+    {
+      "id": "it-174",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Ho dimenticato il quaderno sull'autobus.",
+      "noun": { "article": "il", "singular": "quaderno", "plural": "i quaderni", "gender": "m" },
+      "translations": { "es": { "sentence": "He olvidado el cuaderno en el autobús.", "noun": "el cuaderno" } }
+    },
+    {
+      "id": "it-175",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Quando è arrivata, mi ha dato un abbraccio.",
+      "noun": { "article": "l'", "singular": "abbraccio", "plural": "gli abbracci", "gender": "m" },
+      "translations": { "es": { "sentence": "Cuando llegó, me dio un abrazo.", "noun": "el abrazo" } }
+    },
+    {
+      "id": "it-176",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Il mese scorso ho partecipato a una manifestazione.",
+      "noun": { "article": "la", "singular": "manifestazione", "plural": "le manifestazioni", "gender": "f" },
+      "translations": {
+        "es": { "sentence": "El mes pasado participé en una manifestación.", "noun": "la manifestación" }
+      }
+    },
+    {
+      "id": "it-177",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Il volo dura meno del viaggio in macchina.",
+      "noun": { "article": "il", "singular": "volo", "plural": "i voli", "gender": "m" },
+      "translations": { "es": { "sentence": "El vuelo dura menos que el viaje en coche.", "noun": "el vuelo" } }
+    },
+    {
+      "id": "it-178",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Da bambino odiavo il pesce, adesso lo adoro.",
+      "noun": { "article": "il", "singular": "pesce", "plural": "i pesci", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "De niño odiaba el pescado, ahora me encanta.", "noun": "el pescado; el pez" }
+      }
+    },
+    {
+      "id": "it-179",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "La lavatrice si è rotta proprio oggi!",
+      "noun": { "article": "la", "singular": "lavatrice", "plural": "le lavatrici", "gender": "f" },
+      "translations": { "es": { "sentence": "¡La lavadora se ha roto justo hoy!", "noun": "la lavadora" } }
+    },
+    {
+      "id": "it-180",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Durante il temporale il cane si è nascosto.",
+      "noun": { "article": "il", "singular": "temporale", "plural": "i temporali", "gender": "m" },
+      "translations": { "es": { "sentence": "Durante la tormenta el perro se escondió.", "noun": "la tormenta" } }
+    },
+    {
+      "id": "it-181",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Quell'edificio era una fabbrica di cioccolato.",
+      "noun": { "article": "l'", "singular": "edificio", "plural": "gli edifici", "gender": "m" },
+      "translations": { "es": { "sentence": "Aquel edificio era una fábrica de chocolate.", "noun": "el edificio" } }
+    },
+    {
+      "id": "it-182",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Prenda una pillola la mattina e una la sera.",
+      "noun": { "article": "la", "singular": "pillola", "plural": "le pillole", "gender": "f", "also": ["pastiglia"] },
+      "translations": {
+        "es": { "sentence": "Tome una píldora por la mañana y otra por la noche.", "noun": "la píldora", "note": "También se dice *la pastiglia*, «la pastilla»." }
+      }
+    },
+    {
+      "id": "it-183",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Ho trovato questa ricetta su un sito francese.",
+      "noun": { "article": "il", "singular": "sito", "plural": "i siti", "gender": "m" },
+      "translations": {
+        "es": {
+          "sentence": "He encontrado esta receta en una página web francesa.",
+          "noun": "el sitio web, la página web"
+        }
+      }
+    },
+    {
+      "id": "it-184",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "A Natale è venuto a trovarci un parente lontano.",
+      "noun": { "article": "il", "singular": "parente", "plural": "i parenti", "gender": "m" },
+      "translations": { "es": { "sentence": "En Navidad vino a vernos un pariente lejano.", "noun": "el pariente" } }
+    },
+    {
+      "id": "it-185",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Grazie dell'aiuto, sei stato molto gentile!",
+      "noun": { "article": "l'", "singular": "aiuto", "plural": "gli aiuti", "gender": "m" },
+      "translations": { "es": { "sentence": "¡Gracias por la ayuda, has sido muy amable!", "noun": "la ayuda" } }
+    },
+    {
+      "id": "it-186",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "L'ombrello che ho comprato ieri si è già rotto.",
+      "noun": { "article": "l'", "singular": "ombrello", "plural": "gli ombrelli", "gender": "m" },
+      "translations": { "es": { "sentence": "El paraguas que compré ayer ya se ha roto.", "noun": "el paraguas" } }
+    },
+    {
+      "id": "it-187",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Non andavo a teatro da dieci anni.",
+      "noun": { "article": "il", "singular": "teatro", "plural": "i teatri", "gender": "m" },
+      "translations": { "es": { "sentence": "Hacía diez años que no iba al teatro.", "noun": "el teatro" } }
+    },
+    {
+      "id": "it-188",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Ha segnato un gol all'ultimo minuto!",
+      "noun": { "article": "il", "singular": "gol", "plural": "i gol", "gender": "m" },
+      "translations": { "es": { "sentence": "¡Ha marcado un gol en el último minuto!", "noun": "el gol" } }
+    },
+    {
+      "id": "it-189",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Sono diventato rosso per la vergogna.",
+      "noun": { "article": "la", "singular": "vergogna", "plural": "le vergogne", "gender": "f" },
+      "translations": { "es": { "sentence": "Me puse rojo de vergüenza.", "noun": "la vergüenza" } }
+    },
+    {
+      "id": "it-190",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Seguo un corso perché voglio cambiare mestiere.",
+      "noun": { "article": "il", "singular": "mestiere", "plural": "i mestieri", "gender": "m" },
+      "translations": { "es": { "sentence": "Hago un curso porque quiero cambiar de oficio.", "noun": "el oficio" } }
+    },
+    {
+      "id": "it-191",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Stamattina abbiamo firmato il contratto d'affitto.",
+      "noun": { "article": "il", "singular": "contratto", "plural": "i contratti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Esta mañana hemos firmado el contrato de alquiler.", "noun": "el contrato" }
+      }
+    },
+    {
+      "id": "it-192",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Da piccoli andavamo a scuola a piedi.",
+      "noun": { "article": "la", "singular": "scuola", "plural": "le scuole", "gender": "f" },
+      "translations": { "es": { "sentence": "De pequeños íbamos a la escuela a pie.", "noun": "la escuela" } }
+    },
+    {
+      "id": "it-193",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Se vuoi, domani andiamo in spiaggia.",
+      "noun": { "article": "la", "singular": "spiaggia", "plural": "le spiagge", "gender": "f" },
+      "translations": { "es": { "sentence": "Si quieres, mañana vamos a la playa.", "noun": "la playa" } }
+    },
+    {
+      "id": "it-194",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Il mio paese ha più pecore che abitanti.",
+      "noun": { "article": "il", "singular": "paese", "plural": "i paesi", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "Mi pueblo tiene más ovejas que habitantes.", "noun": "el pueblo; el país" }
+      }
+    },
+    {
+      "id": "it-195",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Le ho scritto una lettera, ma non ha risposto.",
+      "noun": { "article": "la", "singular": "lettera", "plural": "le lettere", "gender": "f" },
+      "translations": {
+        "es": {
+          "sentence": "Le escribí una carta, pero no ha contestado.",
+          "noun": "la carta",
+          "note": "*Le* quiere decir «a ella». «A él» se dice *gli*."
+        }
+      }
+    },
+    {
+      "id": "it-196",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Dal tetto si vede tutta la città.",
+      "noun": { "article": "la", "singular": "città", "plural": "le città", "gender": "f" },
+      "translations": { "es": { "sentence": "Desde el tejado se ve toda la ciudad.", "noun": "la ciudad" } }
+    },
+    {
+      "id": "it-197",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "In quel ristorante si mangia bene e si spende poco.",
+      "noun": { "article": "il", "singular": "ristorante", "plural": "i ristoranti", "gender": "m" },
+      "translations": {
+        "es": { "sentence": "En ese restaurante se come bien y se gasta poco.", "noun": "el restaurante" }
+      }
+    },
+    {
+      "id": "it-198",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Il vento ha portato via il mio cappello.",
+      "noun": { "article": "il", "singular": "vento", "plural": "i venti", "gender": "m" },
+      "translations": { "es": { "sentence": "El viento se ha llevado mi sombrero.", "noun": "el viento" } }
+    },
+    {
+      "id": "it-199",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Per arrivare all'isola ci vogliono due ore.",
+      "noun": { "article": "l'", "singular": "isola", "plural": "le isole", "gender": "f" },
+      "translations": { "es": { "sentence": "Para llegar a la isla hacen falta dos horas.", "noun": "la isla" } }
+    },
+    {
+      "id": "it-200",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Non perdere la speranza: andrà tutto bene!",
+      "noun": { "article": "la", "singular": "speranza", "plural": "le speranze", "gender": "f" },
+      "translations": { "es": { "sentence": "No pierdas la esperanza: ¡todo irá bien!", "noun": "la esperanza" } }
     }
   ]
 }

@@ -508,6 +508,569 @@
           "why": "*Molte persone* es plural: *ci sono*. En español, «hay» no cambia; en italiano, sí."
         }
       ]
+    },
+    {
+      "id": "it-g07",
+      "level": "A2",
+      "title": "El pasado: ho mangiato, sono andato",
+      "can": "Puedo contar qué hice ayer o qué he hecho hoy.",
+      "explanation": [
+        "El *passato prossimo* se forma con dos piezas: *avere* o *essere* en presente y el participio. Los participios regulares acaban en *-ato*, *-uto* e *-ito*: *parlato*, *venduto*, *dormito*.",
+        "En español siempre usamos «haber». En italiano, la mayoría de los verbos van con *avere*, pero los de ir y venir, quedarse o nacer van con *essere*: *Sono andato*, *Sono rimasto*, *È nata*. También todos los reflexivos (*Mi sono alzato*) y *piacere*.",
+        "Con *essere*, el participio cambia como un adjetivo: *Luca è uscito*, *Anna è uscita*, *Luca e Anna sono usciti*.",
+        "Este tiempo vale a la vez para «he comido» y para «comí»: *Ieri ho mangiato tardi.*"
+      ],
+      "table": {
+        "head": [ "Infinitivo", "Participio", "Ejemplo" ],
+        "rows": [
+          [ "fare", "fatto", "Ho fatto una torta." ],
+          [ "dire", "detto", "Che cosa hai detto?" ],
+          [ "scrivere", "scritto", "Ha scritto una lettera." ],
+          [ "vedere", "visto", "Abbiamo visto il mare." ],
+          [ "prendere", "preso", "Ho preso il treno." ],
+          [ "aprire", "aperto", "Hanno aperto la porta." ],
+          [ "venire", "venuto", "È venuta Anna." ],
+          [ "essere", "stato", "Sono stato a Pisa." ]
+        ]
+      },
+      "examples": [
+        { "text": "Ieri ho dormito poco.", "translation": "Ayer dormí poco." },
+        { "text": "Siamo arrivati tardi.", "translation": "Hemos llegado tarde." },
+        { "text": "Mia sorella è nata a maggio.", "translation": "Mi hermana nació en mayo." },
+        { "text": "Vi siete divertiti?", "translation": "¿Os habéis divertido?" }
+      ],
+      "tip": "«He estado» se dice *sono stato* o *sono stata*. Y atención: *camminare* y *viaggiare* van con *avere*, *ho camminato*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ieri Marta e Lucia ___ al cinema.",
+          "answers": [ "sono andate" ],
+          "hint": "andare, en passato prossimo",
+          "why": "*Andare* lleva *essere* y el participio concuerda: son dos mujeres, *andate*."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *Luca ___ tornato a mezzanotte.*",
+          "options": [ "ha", "sta", "è" ],
+          "correct": 2,
+          "why": "*Tornare* es un verbo de movimiento: va con *essere*, *è tornato*."
+        },
+        {
+          "type": "gap",
+          "text": "Stamattina ho ___ un messaggio a Carla.",
+          "answers": [ "scritto" ],
+          "hint": "scrivere",
+          "why": "El participio de *scrivere* es irregular: *scritto*."
+        },
+        {
+          "type": "fix",
+          "text": "Abbiamo andato al mare con gli zii.",
+          "answers": [
+            "Siamo andati al mare con gli zii.",
+            "Siamo andate al mare con gli zii.",
+            "Noi siamo andati al mare con gli zii.",
+            "Noi siamo andate al mare con gli zii."
+          ],
+          "why": "*Andare* no va con *avere*, sino con *essere*: *siamo andati* o, si todas son mujeres, *siamo andate*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *Paolo* por *Paola*.",
+          "source": "Paolo è partito presto.",
+          "answers": [ "Paola è partita presto." ],
+          "why": "Con *essere*, el participio concuerda con la persona: *partito*, *partita*."
+        },
+        {
+          "type": "order",
+          "answer": "Non ho ancora visto quel film.",
+          "also": [
+            "Non ho visto ancora quel film.",
+            "Ancora non ho visto quel film.",
+            "Non ho visto quel film ancora."
+          ],
+          "translation": "Todavía no he visto esa película.",
+          "why": "*Vedere* va con *avere*. *Ancora* suele ponerse entre *ho* y el participio, algo que en español no hacemos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué frase significa «Mi hermana se ha levantado tarde»?",
+          "options": [
+            "Mia sorella si è alzata tardi.",
+            "Mia sorella si ha alzato tardi.",
+            "Mia sorella si è alzato tardi."
+          ],
+          "correct": 0,
+          "why": "Los verbos reflexivos van con *essere* y el participio concuerda: *si è alzata*."
+        },
+        {
+          "type": "fix",
+          "text": "Chi ha aprito la finestra?",
+          "answers": [ "Chi ha aperto la finestra?" ],
+          "why": "El participio de *aprire* es irregular, como «abierto» en español: *aperto*."
+        }
+      ]
+    },
+    {
+      "id": "it-g08",
+      "level": "A2",
+      "title": "Lo, la, gli, le: los pronombres",
+      "can": "Puedo hablar de algo o de alguien sin repetir su nombre.",
+      "explanation": [
+        "*Lo*, *la*, *li* y *le* sustituyen a la cosa o a la persona de la que hablas, igual que «lo, la, los, las»: *Il pane? Lo compro io.*",
+        "Para «le» (a alguien), el italiano distingue: *gli* es «a él» y *le* es «a ella». *Gli scrivo* (le escribo a él), *Le scrivo* (le escribo a ella). Para «a ellos» y «a ellas» se usa también *gli*.",
+        "Con verbos como *vedere* o *aspettare* no se pone la *a* del español delante de la persona: *Vedo Marta* (veo **a** Marta), y por eso *La vedo*.",
+        "Van delante del verbo. Con *volere*, *potere* o *dovere* y un infinitivo hay dos opciones: *Lo voglio vedere* o *Voglio vederlo* (el infinitivo pierde la *-e*)."
+      ],
+      "table": {
+        "head": [ "Persona", "Directo (lo, la…)", "Indirecto (le, les)" ],
+        "rows": [
+          [ "io", "mi", "mi" ],
+          [ "tu", "ti", "ti" ],
+          [ "lui", "lo", "gli" ],
+          [ "lei", "la", "le" ],
+          [ "noi", "ci", "ci" ],
+          [ "voi", "vi", "vi" ],
+          [ "loro", "li, le", "gli" ]
+        ]
+      },
+      "examples": [
+        { "text": "Le chiavi? Le ho in tasca.", "translation": "¿Las llaves? Las tengo en el bolsillo." },
+        { "text": "Aspetto mio fratello.", "translation": "Espero a mi hermano." },
+        { "text": "Se vedi Paolo, gli dici ciao?", "translation": "Si ves a Paolo, ¿le dices hola?" },
+        { "text": "Posso aiutarti?", "translation": "¿Puedo ayudarte?" }
+      ],
+      "tip": "Delante de *ho*, *hai*, *ha*…, *lo* y *la* se acortan y el participio concuerda: *Il film? L'ho visto. La mostra? L'ho vista.*",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "— Conosci Bianca? — Sì, ___ conosco da anni.",
+          "answers": [ "la" ],
+          "why": "*Conoscere* se construye sin *a*: *conosco Bianca*, *la conosco*."
+        },
+        {
+          "type": "gap",
+          "text": "Domani è il compleanno di Paolo: ___ regalo un libro.",
+          "answers": [ "gli" ],
+          "hint": "le, a Paolo",
+          "why": "Le regalas algo **a él**: *gli*. *Le* sería «a ella»."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *Quando vedo Carla, ___ do il tuo indirizzo.*",
+          "options": [ "la", "gli", "lo", "le" ],
+          "correct": 3,
+          "why": "Se lo das **a ella**: *le do*. *Gli* sería «a él»."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *la torta* por un pronombre.",
+          "source": "Mangio la torta.",
+          "answers": [ "La mangio.", "Io la mangio." ],
+          "why": "*La torta* es femenino singular: *la*, delante del verbo."
+        },
+        {
+          "type": "fix",
+          "text": "Stasera aspetto a mia madre alla stazione.",
+          "answers": [ "Stasera aspetto mia madre alla stazione.", "Stasera io aspetto mia madre alla stazione." ],
+          "why": "En italiano no se pone *a* delante de la persona: *aspetto mia madre*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *Luca* por un pronombre.",
+          "source": "Voglio invitare Luca.",
+          "answers": [ "Voglio invitarlo.", "Lo voglio invitare.", "Io voglio invitarlo.", "Io lo voglio invitare." ],
+          "why": "El pronombre se une al infinitivo (*invitarlo*) o va delante de *voglio*."
+        },
+        {
+          "type": "gap",
+          "text": "Questi biscotti sono buonissimi. ___ hai fatti tu?",
+          "answers": [ "Li" ],
+          "hint": "los",
+          "why": "*Biscotti* es masculino plural: *li*. Por eso también se dice *fatti*."
+        },
+        {
+          "type": "order",
+          "answer": "Non lo vedo da due settimane.",
+          "also": [ "Da due settimane non lo vedo." ],
+          "translation": "No lo veo desde hace dos semanas.",
+          "why": "El pronombre va entre *non* y el verbo: *non lo vedo*."
+        }
+      ]
+    },
+    {
+      "id": "it-g09",
+      "level": "A2",
+      "title": "Al, della, nel, sul: preposición + artículo",
+      "can": "Puedo decir dónde están las cosas y adónde voy.",
+      "explanation": [
+        "En español solo se unen dos: «al» y «del». En italiano se unen siempre cinco preposiciones con todos los artículos: *a*, *da*, *di*, *in* y *su*. Fíjate en que *di* pasa a *de-* e *in* pasa a *ne-*.",
+        "Con ciudades se usa *a* y con países o regiones, *in*, también para ir: *Vado a Roma*, *Vado in Italia*. Muchos lugares y transportes van con *in* sin artículo: *in treno*, *in centro*, *in montagna*.",
+        "Para ir a ver a una persona, o estar en su casa, se usa *da*: *Vado dal medico*, *Sono da Marta*."
+      ],
+      "table": {
+        "head": [ "Artículo", "a", "da", "di", "in", "su" ],
+        "rows": [
+          [ "il", "al", "dal", "del", "nel", "sul" ],
+          [ "lo", "allo", "dallo", "dello", "nello", "sullo" ],
+          [ "la", "alla", "dalla", "della", "nella", "sulla" ],
+          [ "l'", "all'", "dall'", "dell'", "nell'", "sull'" ],
+          [ "i", "ai", "dai", "dei", "nei", "sui" ],
+          [ "gli", "agli", "dagli", "degli", "negli", "sugli" ],
+          [ "le", "alle", "dalle", "delle", "nelle", "sulle" ]
+        ]
+      },
+      "examples": [
+        { "text": "Il latte è nel frigo.", "translation": "La leche está en la nevera." },
+        { "text": "È il libro della professoressa.", "translation": "Es el libro de la profesora." },
+        { "text": "Vado in Francia in macchina.", "translation": "Voy a Francia en coche." },
+        { "text": "Domani andiamo dai nonni.", "translation": "Mañana vamos a casa de los abuelos." }
+      ],
+      "tip": "*Da* también cuenta el tiempo: *Studio italiano da un anno* (estudio italiano desde hace un año).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Le chiavi sono ___ zaino di Giulia.",
+          "answers": [ "nello" ],
+          "hint": "in + artículo",
+          "why": "*Lo zaino* con *in* da *nello zaino*."
+        },
+        {
+          "type": "gap",
+          "text": "Il treno arriva ___ otto.",
+          "answers": [ "alle" ],
+          "hint": "a + artículo",
+          "why": "Las horas llevan artículo: *le otto*. Con *a* se unen en *alle otto*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo dices «Voy a Italia en tren»?",
+          "options": [
+            "Vado a Italia in treno.",
+            "Vado in Italia in treno.",
+            "Vado all'Italia in treno.",
+            "Vado in Italia nel treno."
+          ],
+          "correct": 1,
+          "why": "Con los países se usa *in*, y el medio de transporte va con *in* sin artículo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *il tavolo* por *la sedia*.",
+          "source": "Il gatto dorme sul tavolo.",
+          "answers": [ "Il gatto dorme sulla sedia." ],
+          "why": "*Su* + *la* se unen en *sulla*."
+        },
+        {
+          "type": "fix",
+          "text": "La borsa di la nonna è rossa.",
+          "answers": [ "La borsa della nonna è rossa.", "La borsa di nonna è rossa." ],
+          "why": "*Di* + *la* se unen siempre: *della*."
+        },
+        {
+          "type": "gap",
+          "text": "Stasera ceniamo ___ miei nonni.",
+          "answers": [ "dai" ],
+          "hint": "en casa de + los",
+          "why": "«En casa de» una persona se dice con *da*: *da* + *i* = *dai*."
+        },
+        {
+          "type": "fix",
+          "text": "Domani devo andare al medico.",
+          "answers": [
+            "Domani devo andare dal medico.",
+            "Domani devo andare da un medico.",
+            "Domani io devo andare dal medico."
+          ],
+          "why": "Para ir a ver a una persona se usa *da*, no *a*: *dal medico*."
+        },
+        {
+          "type": "order",
+          "answer": "Il telefono è sotto i libri degli studenti.",
+          "also": [ "È sotto i libri degli studenti il telefono." ],
+          "translation": "El teléfono está debajo de los libros de los estudiantes.",
+          "why": "*Di* + *gli* se unen en *degli*. *Sotto*, en cambio, no se une al artículo."
+        }
+      ]
+    },
+    {
+      "id": "it-g10",
+      "level": "A2",
+      "title": "Antes y ayer: parlavo, ho parlato",
+      "can": "Puedo describir cómo era algo y contar qué pasó.",
+      "explanation": [
+        "El *imperfetto* se usa casi como en español: costumbres, descripciones, la edad y lo que estaba pasando. *Da piccola abitavo in campagna.*",
+        "Es muy regular: quita *-re* y añade *-vo*, *-vi*, *-va*, *-vamo*, *-vate*, *-vano*. Atención: «yo hablaba» y «ella hablaba» son iguales en español, pero en italiano no: *io parlavo*, *lei parlava*.",
+        "Para un hecho terminado se usa el *passato prossimo*. A menudo van juntos: *Dormivo quando è arrivata Anna* (dormía cuando llegó Anna).",
+        "Hay pocos irregulares: *essere* (*ero*), *fare* (*facevo*), *dire* (*dicevo*) y *bere* (*bevevo*)."
+      ],
+      "table": {
+        "head": [ "Persona", "parlare", "avere", "essere" ],
+        "rows": [
+          [ "io", "parlavo", "avevo", "ero" ],
+          [ "tu", "parlavi", "avevi", "eri" ],
+          [ "lui, lei", "parlava", "aveva", "era" ],
+          [ "noi", "parlavamo", "avevamo", "eravamo" ],
+          [ "voi", "parlavate", "avevate", "eravate" ],
+          [ "loro", "parlavano", "avevano", "erano" ]
+        ]
+      },
+      "examples": [
+        { "text": "Da bambino avevo un coniglio.", "translation": "De niño tenía un conejo." },
+        { "text": "La casa era fredda e buia.", "translation": "La casa era fría y oscura." },
+        { "text": "Mentre cucinavo, è andata via la luce.", "translation": "Mientras cocinaba, se fue la luz." },
+        { "text": "Nel 2010 abbiamo cambiato casa.", "translation": "En 2010 nos mudamos." }
+      ],
+      "tip": "En los cuentos y novelas verás otro pasado: *andò* (fue), *disse* (dijo). Por ahora basta con reconocerlo.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Da bambino io ___ sempre in giardino.",
+          "answers": [ "giocavo" ],
+          "hint": "giocare",
+          "why": "Es una costumbre del pasado: *imperfetto*. Con *io* acaba en *-vo*: *giocavo*."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *Dormivo, quando all'improvviso ___ un rumore.*",
+          "options": [ "sentivo", "ho sentito", "sento" ],
+          "correct": 1,
+          "why": "*All'improvviso* (de repente) presenta un hecho puntual: *ho sentito*."
+        },
+        {
+          "type": "fix",
+          "text": "Prima io beveva solo acqua.",
+          "answers": [
+            "Prima io bevevo solo acqua.",
+            "Prima bevevo solo acqua.",
+            "Prima lui beveva solo acqua.",
+            "Prima lei beveva solo acqua."
+          ],
+          "why": "Con *io*, el imperfecto acaba en *-vo*: *bevevo*. *Beveva* es la forma de *lui* y *lei*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa los dos verbos al *imperfetto*.",
+          "source": "Siamo stanchi e abbiamo fame.",
+          "answers": [ "Eravamo stanchi e avevamo fame.", "Noi eravamo stanchi e avevamo fame." ],
+          "why": "Se describe un estado del pasado: *eravamo* (*essere*) y *avevamo* (*avere*)."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué frase habla de una costumbre?",
+          "options": [
+            "Sabato sono andata al mare.",
+            "Sono andata al mare una volta.",
+            "Ieri sono andata al mare.",
+            "Andavo al mare ogni estate."
+          ],
+          "correct": 3,
+          "why": "*Andavo* y *ogni estate* cuentan algo que se repetía. Las otras frases hablan de una vez concreta."
+        },
+        {
+          "type": "gap",
+          "text": "Da piccoli noi ___ molto latte.",
+          "answers": [ "bevevamo" ],
+          "hint": "bere",
+          "why": "*Bere* es irregular: se forma desde *beve-*, *bevevamo*."
+        },
+        {
+          "type": "fix",
+          "text": "Quando ho avuto sei anni, abitavo in campagna.",
+          "answers": [
+            "Quando avevo sei anni, abitavo in campagna.",
+            "Quando io avevo sei anni, abitavo in campagna."
+          ],
+          "why": "La edad en el pasado va en *imperfetto*, como en español: «cuando tenía»."
+        },
+        {
+          "type": "order",
+          "answer": "Pioveva quando siamo usciti di casa.",
+          "also": [ "Quando siamo usciti di casa pioveva." ],
+          "translation": "Llovía cuando salimos de casa.",
+          "why": "*Pioveva* describe la situación y *siamo usciti* es el hecho que ocurre."
+        }
+      ]
+    },
+    {
+      "id": "it-g11",
+      "level": "A2",
+      "title": "Comparar: più di, più che",
+      "can": "Puedo comparar personas, lugares y cosas.",
+      "explanation": [
+        "«Más» es *più* y «menos» es *meno*. Lo difícil es el «que»: en italiano puede ser *di* o *che*.",
+        "Se usa *di* delante de un nombre o un pronombre cuando comparas dos personas o cosas: *Anna è più alta di Luca*, *Sei più veloce di me*. *Di* se une al artículo: *più caro del treno*.",
+        "Se usa *che* cuando comparas dos cantidades, dos cualidades o dos acciones: *più gatti che cani*, *più bello che utile*, *Mi piace più leggere che scrivere*.",
+        "«Tan… como» es solo *come*: *Sono alto come te*. «Muy» puede ser *molto* o el final *-issimo*: *molto bello*, *bellissimo*."
+      ],
+      "table": {
+        "head": [ "Español", "Italiano", "Ejemplo" ],
+        "rows": [
+          [ "más… que (cosas, personas)", "più… di", "Roma è più grande di Pisa." ],
+          [ "más… que (cantidades)", "più… che", "Bevo più tè che caffè." ],
+          [ "tan… como", "come", "È dolce come il miele." ],
+          [ "el más… de", "il più… di", "È il più bravo della classe." ],
+          [ "mejor", "migliore", "È un'idea migliore." ],
+          [ "peor", "peggiore", "È il film peggiore dell'anno." ]
+        ]
+      },
+      "examples": [
+        { "text": "La bici è meno cara della macchina.", "translation": "La bici es menos cara que el coche." },
+        { "text": "Mangio più frutta che carne.", "translation": "Como más fruta que carne." },
+        { "text": "Il tuo cane è bravissimo.", "translation": "Tu perro es buenísimo." },
+        { "text": "È il giorno più lungo dell'anno.", "translation": "Es el día más largo del año." }
+      ],
+      "tip": "*Migliore* acompaña a un nombre y *meglio*, a un verbo: *un vino migliore*, pero *Oggi sto meglio*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Il treno è più comodo ___ autobus.",
+          "answers": [ "dell'" ],
+          "hint": "que el",
+          "why": "Se comparan dos cosas: *di*. Con *l'autobus* se une en *dell'autobus*."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *Mia sorella è più alta ___ me.*",
+          "options": [ "di", "che", "come" ],
+          "correct": 0,
+          "why": "Delante de un pronombre se usa *di*: *di me*, *di te*."
+        },
+        {
+          "type": "gap",
+          "text": "Nel mio paese ci sono più gatti ___ persone.",
+          "answers": [ "che" ],
+          "hint": "que",
+          "why": "Se comparan dos cantidades, gatos y personas: *che*."
+        },
+        {
+          "type": "fix",
+          "text": "Roma è più grande che Firenze.",
+          "answers": [ "Roma è più grande di Firenze." ],
+          "why": "Al comparar dos ciudades por una cualidad se usa *di*."
+        },
+        {
+          "type": "gap",
+          "text": "Conosco un ristorante ___ di questo.",
+          "answers": [ "migliore", "più buono" ],
+          "hint": "mejor",
+          "why": "Acompaña a un nombre (*ristorante*), así que es *migliore*. También se oye *più buono*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di lo mismo sin *molto*, con el final *-issimo*.",
+          "source": "La zuppa è molto calda.",
+          "answers": [ "La zuppa è caldissima." ],
+          "why": "El final *-issimo* concuerda con el nombre: *zuppa* es femenino, *caldissima*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué significa *Canta benissimo*?",
+          "options": [ "Canta mejor.", "Canta muchísimo.", "Canta muy bien.", "Canta demasiado." ],
+          "correct": 2,
+          "why": "*Benissimo* viene de *bene*: «muy bien». «Mejor» sería *meglio*."
+        },
+        {
+          "type": "order",
+          "answer": "È il ragazzo più simpatico della classe.",
+          "also": [
+            "Della classe è il ragazzo più simpatico.",
+            "È il più simpatico ragazzo della classe.",
+            "È della classe il ragazzo più simpatico."
+          ],
+          "translation": "Es el chico más simpático de la clase.",
+          "why": "No se repite el artículo: *il ragazzo più simpatico*. «De la clase» es *della classe*."
+        }
+      ]
+    },
+    {
+      "id": "it-g12",
+      "level": "A2",
+      "title": "Ci y ne: dos palabras muy útiles",
+      "can": "Puedo responder sin repetir un lugar o una cantidad.",
+      "explanation": [
+        "En español no hay palabras iguales, y por eso se nos olvidan. Van delante del verbo, como los pronombres.",
+        "*Ci* sustituye a un lugar ya mencionado: *Vai a Roma? Sì, ci vado domani.* En español decimos «voy mañana», sin más; en italiano hace falta *ci*. También puede ser «en eso»: *Ci penso.*",
+        "*Ne* sustituye a algo de lo que dices una cantidad: *Quante mele vuoi? Ne voglio due.* También significa «de eso»: *Ne parliamo domani.*",
+        "Con un infinitivo pueden ir unidas al final: *Voglio andarci*, *Posso prenderne uno?*"
+      ],
+      "table": {
+        "head": [ "Palabra", "Sustituye a", "Ejemplo" ],
+        "rows": [
+          [ "ci", "un lugar", "In piscina? Ci vado il lunedì." ],
+          [ "ci", "«en eso»", "È un problema: ci penso ogni giorno." ],
+          [ "ne", "una cantidad de algo", "Le uova? Ne prendo sei." ],
+          [ "ne", "«de eso»", "Ne parliamo a cena." ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "— Sei mai stata in Sicilia? — Sì, ci sono stata due volte.",
+          "translation": "— ¿Has estado alguna vez en Sicilia? — Sí, he estado dos veces."
+        },
+        { "text": "Che buoni! Ne vuoi uno?", "translation": "¡Qué ricos! ¿Quieres uno?" },
+        { "text": "Non ne so niente.", "translation": "No sé nada de eso." },
+        { "text": "Ci vuole un'ora.", "translation": "Hace falta una hora." }
+      ],
+      "tip": "*Ci vuole* significa «hace falta» o «se tarda». Con un plural se dice *ci vogliono*: *Ci vogliono due ore.*",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "— Quante uova prendi? — ___ prendo sei.",
+          "answers": [ "Ne" ],
+          "why": "Dices una cantidad (*sei*) sin repetir *uova*: hace falta *ne*."
+        },
+        {
+          "type": "gap",
+          "text": "— Vai spesso in montagna? — Sì, ___ vado ogni mese.",
+          "answers": [ "ci", "vi" ],
+          "why": "*Ci* sustituye al lugar, *in montagna*. *Vi* también es posible, pero muy formal."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *— Hai fratelli? — Sì, ___ due.*",
+          "options": [ "ho", "ne ho", "li ho", "ci ho" ],
+          "correct": 1,
+          "why": "Con una cantidad (*due*) que no repite el nombre hace falta *ne*: *ne ho due*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Usa *ci* en lugar de *a Napoli*.",
+          "source": "Domani vado a Napoli.",
+          "answers": [ "Domani ci vado.", "Ci vado domani.", "Domani io ci vado.", "Io ci vado domani." ],
+          "why": "*Ci* sustituye al lugar y va delante del verbo."
+        },
+        {
+          "type": "gap",
+          "text": "Per arrivare al lago ci ___ due ore.",
+          "answers": [ "vogliono" ],
+          "hint": "volere, en presente",
+          "why": "*Due ore* es plural, por eso se dice *ci vogliono*. Con *un'ora* sería *ci vuole*."
+        },
+        {
+          "type": "fix",
+          "text": "Quanti caffè bevi al giorno? Io bevo tre.",
+          "answers": [
+            "Quanti caffè bevi al giorno? Io ne bevo tre.",
+            "Quanti caffè bevi al giorno? Ne bevo tre.",
+            "Quanti caffè bevi al giorno? Io bevo tre caffè."
+          ],
+          "why": "Si no repites *caffè*, la cantidad necesita *ne*: *ne bevo tre*."
+        },
+        {
+          "type": "choice",
+          "question": "Alguien pregunta quién hace la cena y Elsa contesta: *Ci penso io.* ¿Qué quiere decir?",
+          "options": [ "Que ella se encarga.", "Que lo está dudando.", "Que piensa en sí misma." ],
+          "correct": 0,
+          "why": "*Ci penso io* significa «yo me encargo». *Ci* se refiere a la tarea."
+        },
+        {
+          "type": "order",
+          "answer": "Non ne ho mai parlato con nessuno.",
+          "also": [ "Non ne ho parlato mai con nessuno.", "Non ne ho parlato con nessuno mai." ],
+          "translation": "Nunca he hablado de eso con nadie.",
+          "why": "*Ne* es «de eso» y va entre *non* y el verbo. *Mai* suele ir detrás de *ho*."
+        }
+      ]
     }
   ]
 }
