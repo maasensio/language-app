@@ -2,7 +2,7 @@
 
 ## Estado
 
-Etapa 1 (tarjetas) terminada y revisada en el PC. Falta probarla en el móvil.
+Etapa 1 (tarjetas) terminada, con frases de contextos generales. Etapa 2 (publicación) en curso.
 
 ## Siguiente paso
 
@@ -32,7 +32,8 @@ El segundo idioma vendrá después de la etapa 7.
 | Intervalos de 1, 3, 7, 14, 30, 60 y 120 días | Método fácil de entender y comprobar |
 | Acertar avanza, dudar repite intervalo, fallar vuelve al principio | Tres respuestas claras |
 | 5 tarjetas nuevas al día | Sesiones de 5 a 10 minutos |
-| Contenido de nivel B1-B2: vida diaria, oficina, ingeniería e informática | Temas elegidos para la primera versión |
+| Contenido general de nivel B1-B2 y contextos variados; el trabajo es un tema más, en minoría | Aprender el idioma para cualquier situación |
+| Temas mezclados en el orden de las tarjetas | Cada sesión de 5 toca contextos distintos |
 | Alemán estándar, con notas sobre diferencias suizas | Sirve en cualquier región de habla alemana |
 | Progreso en cada dispositivo, con copia manual | Evita cuentas y servidores |
 | Importar una copia sustituye el progreso, no lo mezcla | Comportamiento sencillo y previsible |
