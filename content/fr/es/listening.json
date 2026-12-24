@@ -517,6 +517,177 @@
         "Ce matin, un boulanger l'a vu sur son toit.",
         "Demandez-lui simplement son numéro !"
       ]
+    },
+    {
+      "id": "fr-l09",
+      "level": "A1",
+      "topic": "work",
+      "title": "Bonjour ou bonsoir ?",
+      "situation": "Dos personas que viven en el mismo edificio hablan en el portal por la mañana.",
+      "can": "Puedo entender a qué hora trabaja y qué hace una persona.",
+      "lines": [
+        {"speaker": "A", "text": "Bonjour ! Vous commencez tôt ce matin !"},
+        {"speaker": "B", "text": "Ah non, moi, je rentre. Je travaille la nuit."},
+        {"speaker": "A", "text": "Vraiment ? Et vous travaillez où ?"},
+        {"speaker": "B", "text": "Dans une boulangerie. Je prépare le pain et les croissants."},
+        {"speaker": "A", "text": "Et le matin, vous mangez quoi ?"},
+        {"speaker": "B", "text": "Une soupe. Après, je dors."},
+        {"speaker": "A", "text": "Une soupe, le matin ?"},
+        {"speaker": "B", "text": "Oui. Pour moi, c'est le soir !"},
+        {"speaker": "A", "text": "Moi, le matin, je mange un croissant de la boulangerie de la place."},
+        {"speaker": "B", "text": "La boulangerie de la place ? C'est ma boulangerie !"},
+        {"speaker": "A", "text": "Alors, merci pour les croissants. Ils sont très bons !"},
+        {"speaker": "B", "text": "Merci à vous. Et bonne nuit !"}
+      ],
+      "glossary": [
+        {"word": "tôt", "translation": "temprano"},
+        {"word": "rentrer", "translation": "volver a casa"},
+        {"word": "la boulangerie", "translation": "la panadería"},
+        {"word": "après", "translation": "después"},
+        {"word": "la place", "translation": "la plaza"},
+        {"word": "bonne nuit", "translation": "buenas noches (al irse a dormir)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hace B a esa hora?", "options": ["Sale hacia el trabajo", "Vuelve a casa", "Va a comprar pan"], "correct": 1, "why": "Dice *moi, je rentre*: trabaja por la noche y vuelve por la mañana."},
+        {"type": "choice", "question": "¿Dónde trabaja B?", "options": ["En un hospital", "En un restaurante", "En una panadería"], "correct": 2, "why": "*Dans une boulangerie. Je prépare le pain et les croissants.*"},
+        {"type": "choice", "question": "¿Qué come B por la mañana?", "options": ["Una sopa", "Un cruasán", "Nada"], "correct": 0, "why": "Come *une soupe*, porque para B es la cena."},
+        {"type": "choice", "question": "¿Qué descubren al final?", "options": ["Que trabajan juntos", "Que A come los cruasanes que prepara B", "Que la panadería está cerrada"], "correct": 1, "why": "A compra en la panadería de la plaza y B responde: *C'est ma boulangerie !*"}
+      ],
+      "dictation": [
+        "Je travaille la nuit.",
+        "Pour moi, c'est le soir !",
+        "Ils sont très bons !"
+      ]
+    },
+    {
+      "id": "fr-l10",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "Une surprise au marché",
+      "situation": "Una persona hace la compra en un puesto del mercado.",
+      "can": "Puedo entender una compra sencilla de comida.",
+      "lines": [
+        {"speaker": "A", "text": "Bonjour ! Je voudrais des tomates, s'il vous plaît."},
+        {"speaker": "B", "text": "Combien de tomates ?"},
+        {"speaker": "A", "text": "Six. Et du fromage, aussi."},
+        {"speaker": "B", "text": "Vous préparez une pizza ?"},
+        {"speaker": "A", "text": "Non, je prépare un repas surprise pour ma sœur. Elle déteste cuisiner !"},
+        {"speaker": "B", "text": "Alors, prenez aussi de la salade et du pain."},
+        {"speaker": "A", "text": "Bonne idée. Vous avez du chocolat ? Elle adore le chocolat."},
+        {"speaker": "B", "text": "Non, je n'ai pas de chocolat. Mais j'ai des fraises."},
+        {"speaker": "A", "text": "Parfait ! Ça fait combien ?"},
+        {"speaker": "B", "text": "Douze euros. Et la salade, c'est un cadeau."},
+        {"speaker": "A", "text": "Un cadeau ? Pourquoi ?"},
+        {"speaker": "B", "text": "Pour vous. Moi aussi, j'ai une sœur !"}
+      ],
+      "glossary": [
+        {"word": "combien", "translation": "cuánto, cuántos"},
+        {"word": "le fromage", "translation": "el queso"},
+        {"word": "un repas", "translation": "una comida"},
+        {"word": "détester", "translation": "odiar"},
+        {"word": "prenez", "translation": "llévese"},
+        {"word": "des fraises", "translation": "fresas"},
+        {"word": "ça fait combien ?", "translation": "¿cuánto es?"},
+        {"word": "un cadeau", "translation": "un regalo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Para quién es la comida?", "options": ["Para la hermana de A", "Para quien vende", "Para una fiesta del barrio"], "correct": 0, "why": "A prepara *un repas surprise pour ma sœur*."},
+        {"type": "choice", "question": "¿Qué no hay en el puesto?", "options": ["Fresas", "Queso", "Chocolate"], "correct": 2, "why": "B contesta: *je n'ai pas de chocolat*. Ofrece fresas en su lugar."},
+        {"type": "choice", "question": "¿Cuánto cuesta la compra?", "options": ["Dos euros", "Doce euros", "Diez euros"], "correct": 1, "why": "*Douze euros.* No confundas *douze* (12) con *deux* (2) o *dix* (10)."},
+        {"type": "choice", "question": "¿Qué regala B?", "options": ["La ensalada", "El pan", "Las fresas"], "correct": 0, "why": "*Et la salade, c'est un cadeau.*"}
+      ],
+      "dictation": [
+        "Combien de tomates ?",
+        "Mais j'ai des fraises.",
+        "Ça fait combien ?"
+      ]
+    },
+    {
+      "id": "fr-l11",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "La mauvaise porte",
+      "situation": "Dos amistades hablan de lo que pasó la noche anterior.",
+      "can": "Puedo entender a alguien que cuenta qué hizo ayer.",
+      "lines": [
+        {"speaker": "A", "text": "Alors, ce concert, hier soir ?"},
+        {"speaker": "B", "text": "Je n'ai pas vu le concert !"},
+        {"speaker": "A", "text": "Comment ça ? Tu n'as pas trouvé la salle ?"},
+        {"speaker": "B", "text": "Si, mais je suis entré par la mauvaise porte."},
+        {"speaker": "A", "text": "Et tu es arrivé où ?"},
+        {"speaker": "B", "text": "Dans un cours de danse, avec vingt personnes en chaussettes !"},
+        {"speaker": "A", "text": "Et tu es reparti tout de suite ?"},
+        {"speaker": "B", "text": "Non. La professeure m'a pris par la main et j'ai dansé pendant une heure."},
+        {"speaker": "A", "text": "Toi ? Mais tu détestes danser !"},
+        {"speaker": "B", "text": "Eh bien, j'ai adoré. Je me suis inscrit pour toute l'année."},
+        {"speaker": "A", "text": "Et ton billet de concert ?"},
+        {"speaker": "B", "text": "Je l'ai donné au gardien. Il a beaucoup aimé la musique."}
+      ],
+      "glossary": [
+        {"word": "la salle", "translation": "la sala"},
+        {"word": "si", "translation": "sí (para contradecir una negación)"},
+        {"word": "mauvais, mauvaise", "translation": "equivocado, equivocada (aquí)"},
+        {"word": "en chaussettes", "translation": "en calcetines"},
+        {"word": "tout de suite", "translation": "enseguida"},
+        {"word": "s'inscrire", "translation": "apuntarse"},
+        {"word": "le billet", "translation": "la entrada"},
+        {"word": "le gardien", "translation": "el vigilante"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no vio B el concierto?", "options": ["Porque llegó tarde", "Porque entró por otra puerta", "Porque perdió la entrada"], "correct": 1, "why": "*Je suis entré par la mauvaise porte.*"},
+        {"type": "choice", "question": "¿Qué encontró allí?", "options": ["Otro concierto", "Una sala vacía", "Una clase de baile"], "correct": 2, "why": "Llegó a *un cours de danse, avec vingt personnes en chaussettes*."},
+        {"type": "choice", "question": "¿Qué hizo B entonces?", "options": ["Bailó una hora", "Se fue enseguida", "Se sentó a mirar"], "correct": 0, "why": "*J'ai dansé pendant une heure.*"},
+        {"type": "choice", "question": "¿Quién fue al concierto?", "options": ["La profesora de baile", "El vigilante", "Nadie"], "correct": 1, "why": "B le dio la entrada: *Je l'ai donné au gardien*."}
+      ],
+      "dictation": [
+        "Je n'ai pas vu le concert !",
+        "Mais tu détestes danser !",
+        "Je l'ai donné au gardien."
+      ]
+    },
+    {
+      "id": "fr-l12",
+      "level": "A2",
+      "topic": "family",
+      "title": "La maison bleue",
+      "situation": "Una persona mira fotos antiguas con su abuela.",
+      "can": "Puedo entender recuerdos de infancia.",
+      "lines": [
+        {"speaker": "A", "text": "Mamie, c'est quoi, cette photo ?"},
+        {"speaker": "B", "text": "C'est la maison de mes parents. Elle était bleue, au bord de la rivière."},
+        {"speaker": "A", "text": "Tu avais quel âge ?"},
+        {"speaker": "B", "text": "J'avais neuf ans. Nous étions cinq enfants dans la même chambre."},
+        {"speaker": "A", "text": "Ce n'était pas trop difficile ?"},
+        {"speaker": "B", "text": "Non, on riait tout le temps. Et l'hiver, le chien dormait avec nous."},
+        {"speaker": "A", "text": "Et pourquoi vous êtes partis ?"},
+        {"speaker": "B", "text": "Un jour, l'eau est montée jusqu'aux fenêtres. Nous sommes sortis en bateau."},
+        {"speaker": "A", "text": "Tu avais peur ?"},
+        {"speaker": "B", "text": "Pas du tout ! Je tenais le chien, et le chien tenait mon chapeau."},
+        {"speaker": "A", "text": "Et la maison, elle existe encore ?"},
+        {"speaker": "B", "text": "Oui, maintenant c'est un restaurant. On y mange très bien !"}
+      ],
+      "glossary": [
+        {"word": "au bord de", "translation": "a la orilla de"},
+        {"word": "la rivière", "translation": "el río"},
+        {"word": "rire", "translation": "reír"},
+        {"word": "l'hiver", "translation": "en invierno"},
+        {"word": "jusqu'à", "translation": "hasta"},
+        {"word": "le bateau", "translation": "el barco, la barca"},
+        {"word": "tenir", "translation": "sujetar"},
+        {"word": "le chapeau", "translation": "el sombrero"},
+        {"word": "on y mange", "translation": "allí se come"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde estaba la casa?", "options": ["Junto a un río", "Junto al mar", "En la montaña"], "correct": 0, "why": "*Elle était bleue, au bord de la rivière.*"},
+        {"type": "choice", "question": "¿Cómo recuerda la abuela la vida en aquella casa?", "options": ["Difícil", "Aburrida", "Alegre"], "correct": 2, "why": "*On riait tout le temps*: se reían todo el rato."},
+        {"type": "choice", "question": "¿Por qué se fueron?", "options": ["Porque la casa era pequeña", "Por una inundación", "Por el trabajo del padre"], "correct": 1, "why": "*L'eau est montée jusqu'aux fenêtres.* El agua llegó hasta las ventanas."},
+        {"type": "choice", "question": "¿Qué es hoy la casa?", "options": ["Un restaurante", "Un museo", "Ya no existe"], "correct": 0, "why": "*Maintenant c'est un restaurant.*"}
+      ],
+      "dictation": [
+        "J'avais neuf ans.",
+        "Non, on riait tout le temps.",
+        "Nous sommes sortis en bateau."
+      ]
     }
   ]
 }

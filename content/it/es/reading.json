@@ -491,6 +491,135 @@
           "why": "Recomienda *un panino in tasca* y, en cambio, *niente orologio*."
         }
       ]
+    },
+    {
+      "id": "it-r09",
+      "level": "A1",
+      "topic": "culture",
+      "title": "Il museo delle chiavi",
+      "can": "Puedo entender la descripción de un lugar curioso.",
+      "text": [
+        "Olga ha un museo piccolo e un po' strano: il museo delle chiavi. Ha una chiave d'oro, la chiave di una casa di bambole e una chiave grande come un ombrello.",
+        "Ogni chiave ha una storia. La chiave rossa apre un teatro. La chiave nera apre l'armadio di un mago. L'ultima chiave è piccola e non ha nome.",
+        "Un giorno arriva un bambino con una scatola chiusa. È un regalo della nonna, ma il bambino non ha la chiave. Olga prende la chiave senza nome e… la scatola si apre! Dentro c'è un biglietto: «Bravo! Adesso cerca l'altra scatola»."
+      ],
+      "glossary": [
+        {"word": "la chiave", "translation": "la llave"},
+        {"word": "d'oro", "translation": "de oro"},
+        {"word": "la bambola", "translation": "la muñeca"},
+        {"word": "un ombrello", "translation": "un paraguas"},
+        {"word": "aprire", "translation": "abrir"},
+        {"word": "l'armadio", "translation": "el armario"},
+        {"word": "un mago", "translation": "un mago"},
+        {"word": "la scatola", "translation": "la caja"},
+        {"word": "un biglietto", "translation": "una nota"},
+        {"word": "cercare", "translation": "buscar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hay en el museo de Olga?", "options": ["Muñecas", "Llaves", "Paraguas"], "correct": 1, "why": "Es *il museo delle chiavi*. La casa de muñecas y el paraguas solo describen dos llaves."},
+        {"type": "choice", "question": "¿Qué abre la llave negra?", "options": ["El armario de un mago", "Un teatro", "Una casa de muñecas"], "correct": 0, "why": "*La chiave nera apre l'armadio di un mago.* La del teatro es la roja."},
+        {"type": "choice", "question": "¿Qué tiene de especial la última llave?", "options": ["Es de oro", "Es muy grande", "No tiene nombre"], "correct": 2, "why": "*È piccola e non ha nome.*"},
+        {"type": "choice", "question": "¿Qué trae el niño?", "options": ["Una llave", "Una caja cerrada", "Una carta para Olga"], "correct": 1, "why": "Llega *con una scatola chiusa*, un regalo de su abuela."},
+        {"type": "choice", "question": "¿Qué hay dentro de la caja?", "options": ["Un mensaje", "Otra llave", "Nada"], "correct": 0, "why": "*Dentro c'è un biglietto*, y le pide que busque otra caja."}
+      ]
+    },
+    {
+      "id": "it-r10",
+      "level": "A1",
+      "topic": "home",
+      "title": "La casa sull'albero",
+      "can": "Puedo entender qué hay en un lugar y quién lo usa.",
+      "text": [
+        "Nel giardino di Bruno c'è un albero molto alto. Sull'albero c'è una casa di legno. Dentro ci sono due sedie, un tavolo e molti libri. Non c'è la televisione.",
+        "Bruno ha settantadue anni. Ogni pomeriggio sale con un tè caldo e legge. I vicini dicono: «Bruno, quella casa è per i bambini!»",
+        "Lui ride e risponde: «I bambini sono a scuola. La casa è libera fino alle quattro».",
+        "Alle quattro arrivano i nipoti. Bruno scende, ma sul tavolo ci sono sempre tre biscotti."
+      ],
+      "glossary": [
+        {"word": "l'albero", "translation": "el árbol"},
+        {"word": "il legno", "translation": "la madera"},
+        {"word": "il tavolo", "translation": "la mesa"},
+        {"word": "salire", "translation": "subir"},
+        {"word": "caldo", "translation": "caliente"},
+        {"word": "i vicini", "translation": "los vecinos"},
+        {"word": "libero, libera", "translation": "libre"},
+        {"word": "i nipoti", "translation": "los nietos (también «los sobrinos»)"},
+        {"word": "scendere", "translation": "bajar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde está la casa de madera?", "options": ["En un árbol", "Junto a la escuela", "En el jardín de un vecino"], "correct": 0, "why": "*Sull'albero c'è una casa di legno.* El árbol está en el jardín de Bruno."},
+        {"type": "choice", "question": "¿Qué no hay en la casa?", "options": ["Libros", "Sillas", "Televisión"], "correct": 2, "why": "*Non c'è la televisione.*"},
+        {"type": "choice", "question": "¿Qué hace Bruno allí?", "options": ["Duerme", "Lee", "Trabaja la madera"], "correct": 1, "why": "*Sale con un tè caldo e legge.*"},
+        {"type": "choice", "question": "¿Por qué puede usar la casa hasta las cuatro?", "options": ["Porque a esa hora los niños están en la escuela", "Porque los niños prefieren el jardín", "Porque la casa es solo para él"], "correct": 0, "why": "Lo explica él: *I bambini sono a scuola*."},
+        {"type": "choice", "question": "¿Qué deja Bruno en la mesa?", "options": ["Un té", "Un libro", "Galletas"], "correct": 2, "why": "*Sul tavolo ci sono sempre tre biscotti.* *Biscotto* es «galleta»."}
+      ]
+    },
+    {
+      "id": "it-r11",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Il cappotto verde",
+      "can": "Puedo seguir una historia breve sobre un objeto.",
+      "text": [
+        "Al mercato dell'usato Marta ha visto un cappotto verde. L'ha provato e l'ha comprato subito, per venti euro.",
+        "A casa ha trovato una lettera in una tasca. L'ha letta due volte: «Cara Irene, non ci conosciamo ancora. Ti aspetto sabato al bar della stazione. Porta il cappotto verde, così ti riconosco. Ugo». La lettera è del 1994 e sulla busta c'è il nome completo: Irene Valli.",
+        "Marta ha cercato Irene su internet e l'ha trovata: abita ancora in città. L'ha chiamata. «Il mio vecchio cappotto!», ha detto Irene. «Ma questa lettera non l'ho mai vista».",
+        "«E Ugo? Lo conosce?», ha chiesto Marta. Irene ha riso: «Certo che lo conosco: è mio marito! L'ho incontrato un anno dopo, sull'autobus. Mi porti la lettera, per favore. Stasera la leggiamo insieme»."
+      ],
+      "glossary": [
+        {"word": "l'usato", "translation": "las cosas de segunda mano"},
+        {"word": "il cappotto", "translation": "el abrigo"},
+        {"word": "la tasca", "translation": "el bolsillo"},
+        {"word": "la busta", "translation": "el sobre"},
+        {"word": "riconoscere", "translation": "reconocer"},
+        {"word": "vecchio", "translation": "viejo, antiguo"},
+        {"word": "ha chiesto", "translation": "preguntó"},
+        {"word": "ha riso", "translation": "se rio"},
+        {"word": "incontrare", "translation": "encontrarse con, conocer"},
+        {"word": "mi porti", "translation": "tráigame"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué encontró Marta en el abrigo?", "options": ["Dinero", "Una foto", "Una carta"], "correct": 2, "why": "*Ha trovato una lettera in una tasca.*"},
+        {"type": "choice", "question": "¿Para qué debía llevar Irene el abrigo?", "options": ["Para venderlo", "Para que Ugo supiera quién era", "Para no pasar frío"], "correct": 1, "why": "*Porta il cappotto verde, così ti riconosco.* Aún no se conocían."},
+        {"type": "choice", "question": "¿Por qué no fue Irene a la cita?", "options": ["Porque nunca leyó la carta", "Porque estaba enferma", "Porque perdió el autobús"], "correct": 0, "why": "Ella dice: *questa lettera non l'ho mai vista*."},
+        {"type": "choice", "question": "¿Cómo encontró Marta a Irene?", "options": ["En el bar de la estación", "Por internet", "En el mercado"], "correct": 1, "why": "*Marta ha cercato Irene su internet e l'ha trovata.*"},
+        {"type": "choice", "question": "¿Quién es Ugo hoy para Irene?", "options": ["Un desconocido", "Un compañero de trabajo", "Su marido"], "correct": 2, "why": "*È mio marito! L'ho incontrato un anno dopo, sull'autobus.*"}
+      ]
+    },
+    {
+      "id": "it-r12",
+      "level": "A2",
+      "topic": "home",
+      "title": "Una pianta nell'ascensore",
+      "can": "Puedo entender un aviso para el vecindario y lo que propone.",
+      "text": [
+        "Cari vicini,",
+        "dalla settimana scorsa nell'ascensore c'è una pianta. Qualcuno l'ha messa lì di notte e non sappiamo chi è stato.",
+        "La pianta sta benissimo. Il signor Neri del secondo piano le dà l'acqua, i bambini del quarto piano le raccontano barzellette e la dottoressa Sala le ha portato una lampada.",
+        "C'è però un problema: le foglie arrivano fino ai pulsanti. Per andare al quinto piano bisogna cercare il numero tra i rami. Ieri il postino è finito tre volte in cantina.",
+        "Propongo di mettere la pianta all'ingresso, vicino alle cassette della posta, dove c'è più luce. Ne parliamo giovedì alle sette, sulle scale. Carla, primo piano"
+      ],
+      "glossary": [
+        {"word": "qualcuno", "translation": "alguien"},
+        {"word": "la barzelletta", "translation": "el chiste"},
+        {"word": "la foglia", "translation": "la hoja"},
+        {"word": "il pulsante", "translation": "el botón"},
+        {"word": "bisogna", "translation": "hay que"},
+        {"word": "il ramo", "translation": "la rama"},
+        {"word": "il postino", "translation": "el cartero"},
+        {"word": "è finito in", "translation": "acabó en"},
+        {"word": "la cantina", "translation": "el sótano"},
+        {"word": "l'ingresso", "translation": "el portal"},
+        {"word": "la cassetta della posta", "translation": "el buzón"},
+        {"word": "ne parliamo", "translation": "lo hablamos"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Quién puso la planta en el ascensor?", "options": ["El señor Neri", "Carla", "No se sabe"], "correct": 2, "why": "*Non sappiamo chi è stato.* El señor Neri solo la riega."},
+        {"type": "choice", "question": "¿Qué hacen los niños del cuarto?", "options": ["Le cuentan chistes", "La riegan", "Le quitan hojas"], "correct": 0, "why": "*I bambini del quarto piano le raccontano barzellette.*"},
+        {"type": "choice", "question": "¿Qué problema causa la planta?", "options": ["Huele mal", "Tapa los botones", "Se está secando"], "correct": 1, "why": "*Le foglie arrivano fino ai pulsanti*, así que cuesta encontrar el número."},
+        {"type": "choice", "question": "¿Qué le pasó al cartero?", "options": ["Se cayó por las escaleras", "Perdió unas cartas", "Bajó al sótano por error"], "correct": 2, "why": "*È finito tre volte in cantina.* *Cantina* es «sótano» o «bodega», no «bar»."},
+        {"type": "choice", "question": "¿Qué propone Carla?", "options": ["Llevar la planta al portal", "Regalar la planta", "Cambiar el ascensor"], "correct": 0, "why": "*Propongo di mettere la pianta all'ingresso*, donde hay más luz."}
+      ]
     }
   ]
 }

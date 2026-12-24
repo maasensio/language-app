@@ -487,6 +487,139 @@
           "why": "*Nepoata lui Toma urcă în turn și îl mută din nou.* *Nepoată* es «nieta» o «sobrina»."
         }
       ]
+    },
+    {
+      "id": "ro-r09",
+      "level": "A1",
+      "topic": "food",
+      "title": "Un pepene pentru tot blocul",
+      "can": "Puedo entender una historia corta sobre una comida en común.",
+      "text": [
+        "Domnul Vasile are un pepene verde foarte mare. Are douăzeci de kilograme! Domnul Vasile locuiește singur și are un frigider mic.",
+        "El pune un bilet în lift: „Am un pepene și nu am loc. Aveți o farfurie?”",
+        "La ora șase vine o doctoriță cu o farfurie. Apoi vin un student, o familie cu un copil și un muzician. Studentul are o pâine. Muzicianul are o chitară.",
+        "Acum, în fiecare joi, tot blocul mănâncă împreună. Cine aduce un desert alege o melodie."
+      ],
+      "glossary": [
+        {"word": "un pepene (verde)", "translation": "una sandía"},
+        {"word": "tot blocul", "translation": "todo el edificio"},
+        {"word": "singur", "translation": "solo"},
+        {"word": "un frigider", "translation": "una nevera"},
+        {"word": "un bilet", "translation": "una nota"},
+        {"word": "un loc", "translation": "un sitio"},
+        {"word": "o farfurie", "translation": "un plato"},
+        {"word": "în fiecare joi", "translation": "todos los jueves"},
+        {"word": "cine", "translation": "quien"},
+        {"word": "alege", "translation": "elige"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué problema tiene el señor Vasile?", "options": ["La sandía no cabe en su nevera", "No le gusta la sandía", "No tiene platos"], "correct": 0, "why": "Tiene una sandía enorme, *un frigider mic* y escribe *nu am loc*."},
+        {"type": "choice", "question": "¿Dónde deja el mensaje?", "options": ["En la puerta", "En el ascensor", "En el buzón"], "correct": 1, "why": "*El pune un bilet în lift.*"},
+        {"type": "choice", "question": "¿Quién llega primero?", "options": ["El estudiante", "Una familia", "Una médica"], "correct": 2, "why": "*La ora șase vine o doctoriță.* *Doctoriță* es una médica."},
+        {"type": "choice", "question": "¿Qué lleva el estudiante?", "options": ["Una guitarra", "Pan", "Un plato"], "correct": 1, "why": "*Studentul are o pâine.* La guitarra es del músico."},
+        {"type": "choice", "question": "¿Qué ocurre ahora los jueves?", "options": ["Los vecinos comen juntos", "Hay un concierto en el ascensor", "El señor Vasile vende sandías"], "correct": 0, "why": "*În fiecare joi, tot blocul mănâncă împreună.*"}
+      ]
+    },
+    {
+      "id": "ro-r10",
+      "level": "A1",
+      "topic": "nature",
+      "title": "Vecinele de pe acoperiș",
+      "can": "Puedo entender un texto sencillo sobre animales en la ciudad.",
+      "text": [
+        "Pe un bloc din București este o grădină. Acolo sunt flori, roșii, doi meri mici și cinci mii de albine.",
+        "Doamna Ilinca are grijă de albine. Ea are șaizeci de ani și nu îi este frică de ele. „Albinele sunt vecine bune”, spune ea. „Sunt foarte ocupate și nu ascultă muzică noaptea.”",
+        "Dimineața, albinele zboară la flori, în parcuri și în grădini. Seara vin acasă.",
+        "În septembrie, fiecare familie din bloc primește două borcane de miere. Trei copii de la etajul întâi primesc patru borcane, pentru că ei fac etichete frumoase."
+      ],
+      "glossary": [
+        {"word": "acoperiș", "translation": "tejado"},
+        {"word": "o grădină", "translation": "un jardín, un huerto"},
+        {"word": "roșii", "translation": "tomates"},
+        {"word": "un măr, doi meri", "translation": "un manzano, dos manzanos"},
+        {"word": "albine", "translation": "abejas"},
+        {"word": "are grijă de", "translation": "cuida de"},
+        {"word": "nu îi este frică", "translation": "no tiene miedo"},
+        {"word": "ocupate", "translation": "ocupadas"},
+        {"word": "zboară", "translation": "vuelan"},
+        {"word": "un borcan, două borcane", "translation": "un tarro, dos tarros"},
+        {"word": "miere", "translation": "miel"},
+        {"word": "etichete", "translation": "etiquetas"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde está el jardín?", "options": ["En un parque", "Encima de un edificio", "Detrás de una casa"], "correct": 1, "why": "*Pe un bloc din București este o grădină*, y el título habla del tejado: *acoperiș*."},
+        {"type": "choice", "question": "¿Qué piensa Ilinca de las abejas?", "options": ["Que son peligrosas", "Que son ruidosas", "Que son buenas vecinas"], "correct": 2, "why": "*Albinele sunt vecine bune.* Dice con humor que no ponen música por la noche."},
+        {"type": "choice", "question": "¿Qué hacen las abejas por la mañana?", "options": ["Vuelan a las flores", "Duermen", "Vuelven a casa"], "correct": 0, "why": "*Dimineața, albinele zboară la flori.* A casa vuelven por la tarde."},
+        {"type": "choice", "question": "¿Qué recibe cada familia en septiembre?", "options": ["Tomates", "Miel", "Flores"], "correct": 1, "why": "*Fiecare familie din bloc primește două borcane de miere.*"},
+        {"type": "choice", "question": "¿Por qué reciben más tarros los niños del primer piso?", "options": ["Porque son una familia grande", "Porque cuidan las abejas", "Porque hacen las etiquetas"], "correct": 2, "why": "*Pentru că ei fac etichete frumoase.*"}
+      ]
+    },
+    {
+      "id": "ro-r11",
+      "level": "A2",
+      "topic": "sport",
+      "title": "Caut un adversar",
+      "can": "Puedo entender una historia breve sobre alguien que aprende algo.",
+      "text": [
+        "În parc, lângă lac, un domn în vârstă stătea singur la o masă de șah. Pe masă avea un bilet: „Vreau să pierd. Cine poate să mă ajute?”",
+        "Oamenii râdeau și mergeau mai departe. Într-o zi, Daria, o fată de unsprezece ani, s-a așezat la masă. A pierdut șapte partide. „Trebuie să te gândești și la planul meu, nu numai la planul tău”, i-a spus domnul.",
+        "Daria a venit în fiecare sâmbătă. În octombrie a câștigat prima partidă. Domnul s-a ridicat și i-a strâns mâna: „În sfârșit! Am fost antrenor patruzeci de ani. Pot să joc singur, dar prefer să am elevi buni.”",
+        "Acum la masă stau doi oameni, iar pe bilet scrie: „Vrem să pierdem. Cine poate să ne ajute?”"
+      ],
+      "glossary": [
+        {"word": "în vârstă", "translation": "mayor, de edad avanzada"},
+        {"word": "stătea", "translation": "estaba sentado"},
+        {"word": "șah", "translation": "ajedrez"},
+        {"word": "să pierd", "translation": "perder"},
+        {"word": "râdeau", "translation": "se reían"},
+        {"word": "mai departe", "translation": "adelante, de largo"},
+        {"word": "s-a așezat", "translation": "se sentó"},
+        {"word": "o partidă", "translation": "una partida"},
+        {"word": "a câștigat", "translation": "ganó"},
+        {"word": "în sfârșit", "translation": "por fin"},
+        {"word": "antrenor", "translation": "entrenador"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué pedía el señor en su nota?", "options": ["Un lugar para sentarse", "Alguien que le ganara", "Dinero para un torneo"], "correct": 1, "why": "*Vreau să pierd. Cine poate să mă ajute?* Quería perder, es decir, encontrar a alguien mejor."},
+        {"type": "choice", "question": "¿Qué consejo le dio a Daria?", "options": ["Jugar más rápido", "Venir todos los días", "Pensar también en el plan del otro"], "correct": 2, "why": "*Trebuie să te gândești și la planul meu.*"},
+        {"type": "choice", "question": "¿Cuándo ganó Daria por primera vez?", "options": ["En octubre", "El primer día", "Después de siete partidas"], "correct": 0, "why": "*În octombrie a câștigat prima partidă.* Las siete primeras las perdió."},
+        {"type": "choice", "question": "¿En qué trabajó el señor?", "options": ["Como profesor de natación", "Como entrenador", "Como jardinero del parque"], "correct": 1, "why": "*Am fost antrenor patruzeci de ani.*"},
+        {"type": "choice", "question": "¿Qué ha cambiado al final?", "options": ["El señor ya no va al parque", "Daria juega sola", "Ahora esperan los dos a otra persona"], "correct": 2, "why": "Hay dos personas en la mesa y la nota dice *Vrem*: «queremos»."}
+      ]
+    },
+    {
+      "id": "ro-r12",
+      "level": "A2",
+      "topic": "technology",
+      "title": "Cutia din curtea școlii",
+      "can": "Puedo entender planes y predicciones sobre el futuro.",
+      "text": [
+        "Mâine, o clasă de la școala noastră va îngropa o cutie în curte. Cutia va rămâne acolo douăzeci și cinci de ani.",
+        "În cutie, elevii vor pune un telefon vechi, o listă de cântece, un bilet de autobuz și o scrisoare de la fiecare. „Eu cred că mașinile vor zbura”, spune Matei, „dar autobuzul 14 tot o să întârzie.” Colega lui, Sonia, nu este de acord: „Eu cred că o să mergem mai mult pe jos și că orașul va avea mai mulți copaci.”",
+        "Profesoara va păstra o hartă, pentru că oamenii uită repede. Are și o regulă: cine va deschide cutia va pune în ea un obiect nou și o va îngropa din nou."
+      ],
+      "glossary": [
+        {"word": "va îngropa", "translation": "enterrará"},
+        {"word": "o cutie", "translation": "una caja"},
+        {"word": "curte", "translation": "patio"},
+        {"word": "cântece", "translation": "canciones"},
+        {"word": "o scrisoare", "translation": "una carta"},
+        {"word": "vor zbura", "translation": "volarán"},
+        {"word": "tot", "translation": "aun así"},
+        {"word": "o să întârzie", "translation": "llegará tarde"},
+        {"word": "pe jos", "translation": "a pie"},
+        {"word": "copaci", "translation": "árboles"},
+        {"word": "va păstra", "translation": "guardará"},
+        {"word": "o hartă", "translation": "un mapa, un plano"},
+        {"word": "din nou", "translation": "de nuevo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuánto tiempo estará enterrada la caja?", "options": ["Catorce años", "Veinticinco años", "Hasta el curso que viene"], "correct": 1, "why": "*Cutia va rămâne acolo douăzeci și cinci de ani.* El 14 es el número del autobús."},
+        {"type": "choice", "question": "¿Qué escribe cada estudiante?", "options": ["Una carta", "Una canción", "Una lista de reglas"], "correct": 0, "why": "En la caja habrá *o scrisoare de la fiecare*: una carta de cada estudiante."},
+        {"type": "choice", "question": "¿Qué cree Matei que no cambiará?", "options": ["Los teléfonos", "La escuela", "Los retrasos del autobús"], "correct": 2, "why": "*Autobuzul 14 tot o să întârzie*: seguirá llegando tarde."},
+        {"type": "choice", "question": "¿Cómo imagina Sonia la ciudad?", "options": ["Con coches que vuelan", "Con más árboles", "Con más autobuses"], "correct": 1, "why": "*Orașul va avea mai mulți copaci.* Lo de los coches lo dice Matei."},
+        {"type": "choice", "question": "¿Qué deberá hacer quien abra la caja?", "options": ["Llevarla a un museo", "Buscar a la profesora", "Añadir algo y volver a enterrarla"], "correct": 2, "why": "*Va pune în ea un obiect nou și o va îngropa din nou.*"}
+      ]
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "units": [
     {"id": "ro-u01", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["ro-g01", "ro-r04", "ro-w01"]},
-    {"id": "ro-u02", "level": "A1", "title": "En el mercado", "topics": ["shopping", "food"], "lessons": ["ro-g02", "ro-l01"]},
-    {"id": "ro-u03", "level": "A1", "title": "Un día cualquiera", "topics": ["family", "technology", "work", "education"], "lessons": ["ro-g03", "ro-r01"]},
+    {"id": "ro-u02", "level": "A1", "title": "En el mercado", "topics": ["shopping", "food"], "lessons": ["ro-g02", "ro-r09", "ro-l01"]},
+    {"id": "ro-u03", "level": "A1", "title": "Un día cualquiera", "topics": ["family", "technology", "work", "education"], "lessons": ["ro-g03", "ro-r01", "ro-l09"]},
     {"id": "ro-u04", "level": "A1", "title": "Preguntar por la ciudad", "topics": ["city", "leisure", "paperwork"], "lessons": ["ro-g04", "ro-l02", "ro-l03", "ro-w02"]},
-    {"id": "ro-u05", "level": "A1", "title": "Cuerpo, salud y naturaleza", "topics": ["health", "sport", "nature"], "lessons": ["ro-g05", "ro-l04"]},
-    {"id": "ro-u06", "level": "A1", "title": "La casa y los viajes", "topics": ["home", "travel", "culture"], "lessons": ["ro-g06", "ro-r02", "ro-r03", "ro-w03"]},
+    {"id": "ro-u05", "level": "A1", "title": "Cuerpo, salud y naturaleza", "topics": ["health", "sport", "nature"], "lessons": ["ro-g05", "ro-r10", "ro-l04"]},
+    {"id": "ro-u06", "level": "A1", "title": "La casa y los viajes", "topics": ["home", "travel", "culture"], "lessons": ["ro-g06", "ro-r02", "ro-r03", "ro-l10", "ro-w03"]},
     {"id": "ro-u07", "level": "A2", "title": "Contar lo que ha pasado", "topics": ["travel", "leisure"], "lessons": ["ro-g07", "ro-r05", "ro-l06", "ro-w04"]},
-    {"id": "ro-u08", "level": "A2", "title": "Querer, poder y necesitar", "topics": ["education", "nature", "work", "sport"], "lessons": ["ro-g08", "ro-w05"]},
-    {"id": "ro-u09", "level": "A2", "title": "Hacer planes", "topics": ["city", "culture", "technology"], "lessons": ["ro-g09", "ro-l07", "ro-w06"]},
+    {"id": "ro-u08", "level": "A2", "title": "Querer, poder y necesitar", "topics": ["education", "nature", "work", "sport"], "lessons": ["ro-g08", "ro-r11", "ro-l11", "ro-w05"]},
+    {"id": "ro-u09", "level": "A2", "title": "Hacer planes", "topics": ["city", "culture", "technology"], "lessons": ["ro-g09", "ro-r12", "ro-l07", "ro-w06"]},
     {"id": "ro-u10", "level": "A2", "title": "Las cosas de casa", "topics": ["society", "home"], "lessons": ["ro-g10", "ro-r06", "ro-l05"]},
     {"id": "ro-u11", "level": "A2", "title": "Gustos y regalos", "topics": ["shopping", "food", "health"], "lessons": ["ro-g11", "ro-r07", "ro-l08"]},
-    {"id": "ro-u12", "level": "A2", "title": "¿De quién es?", "topics": ["relationships", "family", "feelings", "conversation", "paperwork"], "lessons": ["ro-g12", "ro-r08"]}
+    {"id": "ro-u12", "level": "A2", "title": "¿De quién es?", "topics": ["relationships", "family", "feelings", "conversation", "paperwork"], "lessons": ["ro-g12", "ro-r08", "ro-l12"]}
   ],
   "sources": [
     {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},

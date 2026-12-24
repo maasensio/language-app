@@ -497,6 +497,179 @@
         "Vedete una piccola macchia rossa?",
         "La prossima sala è a destra, dopo la scala."
       ]
+    },
+    {
+      "id": "it-l09",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "Piacere, Andrea!",
+      "situation": "Dos personas se conocen en una comida en el parque.",
+      "can": "Puedo entender una presentación entre dos personas.",
+      "lines": [
+        {"speaker": "A", "text": "Ciao! Tu sei Andrea?"},
+        {"speaker": "B", "text": "Sì, sono Andrea. E tu?"},
+        {"speaker": "A", "text": "Anch'io sono Andrea!"},
+        {"speaker": "B", "text": "Davvero? Piacere! Di dove sei?"},
+        {"speaker": "A", "text": "Sono di Bari. E tu?"},
+        {"speaker": "B", "text": "Io sono di Torino, ma abito qui."},
+        {"speaker": "A", "text": "Hai fame?"},
+        {"speaker": "B", "text": "Sì, ho molta fame. E ho anche sete."},
+        {"speaker": "A", "text": "Io ho una pizza molto grande."},
+        {"speaker": "B", "text": "E io ho due bicchieri e una bottiglia d'acqua."},
+        {"speaker": "A", "text": "Perfetto! Siamo una bella squadra."},
+        {"speaker": "B", "text": "Sì, la squadra Andrea!"}
+      ],
+      "glossary": [
+        {"word": "anch'io", "translation": "yo también"},
+        {"word": "davvero?", "translation": "¿de verdad?"},
+        {"word": "piacere!", "translation": "¡mucho gusto!"},
+        {"word": "abito qui", "translation": "vivo aquí"},
+        {"word": "avere fame", "translation": "tener hambre"},
+        {"word": "avere sete", "translation": "tener sed"},
+        {"word": "il bicchiere", "translation": "el vaso"},
+        {"word": "la squadra", "translation": "el equipo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tienen en común las dos personas?", "options": ["La ciudad", "El nombre", "El trabajo"], "correct": 1, "why": "*Anch'io sono Andrea!* Las dos se llaman igual."},
+        {"type": "choice", "question": "¿De dónde es A?", "options": ["De Bari", "De Turín", "De la ciudad donde están"], "correct": 0, "why": "A dice: *Sono di Bari*. Quien viene de Turín es B."},
+        {"type": "choice", "question": "¿Cómo está B?", "options": ["Tiene sueño", "Tiene frío", "Tiene hambre y sed"], "correct": 2, "why": "*Ho molta fame. E ho anche sete.*"},
+        {"type": "choice", "question": "¿Qué lleva B?", "options": ["Una pizza", "Agua y vasos", "Un balón"], "correct": 1, "why": "*Io ho due bicchieri e una bottiglia d'acqua.* La pizza es de A."}
+      ],
+      "dictation": [
+        "Di dove sei?",
+        "Sì, ho molta fame.",
+        "Siamo una bella squadra."
+      ]
+    },
+    {
+      "id": "it-l10",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Una camera con sorpresa",
+      "situation": "Una persona pide una habitación en un hotel pequeño.",
+      "can": "Puedo preguntar qué hay en un alojamiento y entender la respuesta.",
+      "lines": [
+        {"speaker": "A", "text": "Buongiorno! C'è una camera libera per due notti?"},
+        {"speaker": "B", "text": "Sì, c'è una camera al terzo piano."},
+        {"speaker": "A", "text": "C'è l'ascensore?"},
+        {"speaker": "B", "text": "No, ci sono le scale."},
+        {"speaker": "A", "text": "E c'è un balcone?"},
+        {"speaker": "B", "text": "Sì, e davanti al balcone c'è il mare."},
+        {"speaker": "A", "text": "Che bello! Il bagno è in camera?"},
+        {"speaker": "B", "text": "Certo. Ma c'è un piccolo problema."},
+        {"speaker": "A", "text": "Che problema?"},
+        {"speaker": "B", "text": "Sul balcone ci sono i gabbiani. Alle sei gridano."},
+        {"speaker": "A", "text": "Non è un problema. Io alle cinque sono già in spiaggia!"},
+        {"speaker": "B", "text": "Allora la camera è perfetta per Lei."}
+      ],
+      "glossary": [
+        {"word": "una camera libera", "translation": "una habitación libre"},
+        {"word": "il terzo piano", "translation": "la tercera planta"},
+        {"word": "l'ascensore", "translation": "el ascensor"},
+        {"word": "le scale", "translation": "las escaleras"},
+        {"word": "davanti a", "translation": "delante de"},
+        {"word": "i gabbiani", "translation": "las gaviotas"},
+        {"word": "gridare", "translation": "gritar"},
+        {"word": "già", "translation": "ya"},
+        {"word": "la spiaggia", "translation": "la playa"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo se sube a la habitación?", "options": ["En ascensor", "Por las escaleras", "No hay que subir"], "correct": 1, "why": "No hay ascensor: *ci sono le scale*."},
+        {"type": "choice", "question": "¿Qué hay delante del balcón?", "options": ["Un jardín", "La plaza", "El mar"], "correct": 2, "why": "*Davanti al balcone c'è il mare.*"},
+        {"type": "choice", "question": "¿Cuál es el pequeño problema?", "options": ["El ruido de las gaviotas", "Que el baño está fuera", "Que solo hay una noche libre"], "correct": 0, "why": "*Sul balcone ci sono i gabbiani. Alle sei gridano.*"},
+        {"type": "choice", "question": "¿Por qué no le importa a A?", "options": ["Porque duerme muy bien", "Porque a esa hora ya no está en la habitación", "Porque le encantan los pájaros"], "correct": 1, "why": "*Io alle cinque sono già in spiaggia!* Sale antes de las seis."}
+      ],
+      "dictation": [
+        "C'è l'ascensore?",
+        "Il bagno è in camera?",
+        "Ma c'è un piccolo problema."
+      ]
+    },
+    {
+      "id": "it-l11",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "La torta dell'autobus",
+      "situation": "Dos personas hablan el lunes de su fin de semana.",
+      "can": "Puedo entender cómo fue el fin de semana de alguien.",
+      "lines": [
+        {"speaker": "A", "text": "Com'è andato il fine settimana?"},
+        {"speaker": "B", "text": "Benissimo! Sono andata a una gara di torte."},
+        {"speaker": "A", "text": "E hai preparato una torta?"},
+        {"speaker": "B", "text": "Sì, al cioccolato. Ma in autobus mi è caduta."},
+        {"speaker": "A", "text": "Oh no! E che cosa hai fatto?"},
+        {"speaker": "B", "text": "L'ho messa in dodici bicchieri, con un po' di panna."},
+        {"speaker": "A", "text": "E che cosa ha detto la giuria?"},
+        {"speaker": "B", "text": "Ha mangiato tutto e mi ha dato il secondo premio!"},
+        {"speaker": "A", "text": "Complimenti! E chi ha vinto?"},
+        {"speaker": "B", "text": "Un bambino di dieci anni. Ha fatto una torta con pane e cipolle."},
+        {"speaker": "A", "text": "E la tua torta come si chiama?"},
+        {"speaker": "B", "text": "Adesso si chiama torta dell'autobus!"}
+      ],
+      "glossary": [
+        {"word": "com'è andato?", "translation": "¿qué tal fue?"},
+        {"word": "la gara", "translation": "el concurso"},
+        {"word": "la torta", "translation": "la tarta"},
+        {"word": "mi è caduta", "translation": "se me cayó"},
+        {"word": "la panna", "translation": "la nata"},
+        {"word": "la giuria", "translation": "el jurado"},
+        {"word": "il premio", "translation": "el premio"},
+        {"word": "ha vinto", "translation": "ganó"},
+        {"word": "la cipolla", "translation": "la cebolla"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué pasó en el autobús?", "options": ["B perdió la receta", "La tarta se cayó", "B se equivocó de parada"], "correct": 1, "why": "*In autobus mi è caduta.*"},
+        {"type": "choice", "question": "¿Cómo presentó B la tarta?", "options": ["En vasos, con nata", "En un plato grande", "En trozos, con fruta"], "correct": 0, "why": "*L'ho messa in dodici bicchieri, con un po' di panna.*"},
+        {"type": "choice", "question": "¿Qué resultado tuvo B?", "options": ["Ganó el primer premio", "No ganó nada", "Quedó en segundo lugar"], "correct": 2, "why": "*Mi ha dato il secondo premio!* Ganó un niño de diez años."},
+        {"type": "choice", "question": "¿De qué era la tarta ganadora?", "options": ["De chocolate", "De pan y cebolla", "De nata"], "correct": 1, "why": "*Ha fatto una torta con pane e cipolle.*"}
+      ],
+      "dictation": [
+        "Ma in autobus mi è caduta.",
+        "E che cosa hai fatto?",
+        "E chi ha vinto?"
+      ]
+    },
+    {
+      "id": "it-l12",
+      "level": "A2",
+      "topic": "food",
+      "title": "Venti arance",
+      "situation": "Dos personas hablan en la cocina después de la compra.",
+      "can": "Puedo entender una conversación sobre cantidades y planes.",
+      "lines": [
+        {"speaker": "A", "text": "Hai comprato le arance?"},
+        {"speaker": "B", "text": "Sì, ne ho prese venti."},
+        {"speaker": "A", "text": "Venti? Ma ne servono solo tre!"},
+        {"speaker": "B", "text": "Il signore del mercato me ne ha regalate dieci."},
+        {"speaker": "A", "text": "E adesso che cosa facciamo?"},
+        {"speaker": "B", "text": "La marmellata! Ne ho già parlato con la zia."},
+        {"speaker": "A", "text": "Con la zia? E quando viene?"},
+        {"speaker": "B", "text": "Domani alle otto. Ci aiuta lei."},
+        {"speaker": "A", "text": "E lo zucchero? Ne abbiamo ancora?"},
+        {"speaker": "B", "text": "No, non ne abbiamo più."},
+        {"speaker": "A", "text": "Va bene, vado io al supermercato."},
+        {"speaker": "B", "text": "Ci vai adesso? Allora prendi anche i vasetti. Ne servono quindici!"}
+      ],
+      "glossary": [
+        {"word": "ne servono tre", "translation": "hacen falta tres"},
+        {"word": "regalare", "translation": "regalar"},
+        {"word": "la marmellata", "translation": "la mermelada"},
+        {"word": "la zia", "translation": "la tía"},
+        {"word": "lo zucchero", "translation": "el azúcar"},
+        {"word": "non… più", "translation": "ya no"},
+        {"word": "il vasetto", "translation": "el tarro"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué hay tantas naranjas?", "options": ["Porque estaban muy baratas", "Porque las trajo la tía", "Porque a B le regalaron una parte"], "correct": 2, "why": "*Il signore del mercato me ne ha regalate dieci.*"},
+        {"type": "choice", "question": "¿Qué van a hacer con ellas?", "options": ["Zumo", "Mermelada", "Una tarta"], "correct": 1, "why": "B propone *la marmellata*."},
+        {"type": "choice", "question": "¿Quién va a ayudar?", "options": ["La tía", "El señor del mercado", "Nadie"], "correct": 0, "why": "La tía viene al día siguiente a las ocho: *Ci aiuta lei*."},
+        {"type": "choice", "question": "¿Qué falta en casa?", "options": ["Naranjas y agua", "Azúcar y pan", "Azúcar y tarros"], "correct": 2, "why": "De azúcar, *non ne abbiamo più*, y hay que comprar *anche i vasetti*."}
+      ],
+      "dictation": [
+        "Hai comprato le arance?",
+        "No, non ne abbiamo più.",
+        "Ci vai adesso?"
+      ]
     }
   ]
 }

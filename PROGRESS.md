@@ -8,9 +8,9 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
 |---|---|---|---|---|---|---|---|
 | German B1-B2 | 300 | 20 | 18 | 18 | 10 | 2 | 8 |
-| French A1-A2 | 200 | 12 | 8 | 8 | 6 | 2 | 4 |
-| Italian A1-A2 | 200 | 12 | 8 | 8 | 6 | 2 | 4 |
-| Romanian A1-A2 | 200 | 12 | 8 | 8 | 6 | 2 | 4 |
+| French A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
+| Italian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
+| Romanian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
 
 ## Next step
 

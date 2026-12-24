@@ -513,6 +513,189 @@
         "Când ridic mâna, se aude un cântec de Crăciun.",
         "Eu l-am cumpărat pentru un interviu!"
       ]
+    },
+    {
+      "id": "ro-l09",
+      "level": "A1",
+      "topic": "work",
+      "title": "Prânzul lui Mircea",
+      "situation": "Dos personas se encuentran por la calle y hablan del trabajo.",
+      "can": "Puedo entender qué hace una persona en su trabajo.",
+      "lines": [
+        {"speaker": "A", "text": "Bună, Mircea! Unde lucrezi acum?"},
+        {"speaker": "B", "text": "Lucrez la grădina zoologică."},
+        {"speaker": "A", "text": "Ce frumos! La ce oră începi?"},
+        {"speaker": "B", "text": "Încep la șase dimineața."},
+        {"speaker": "A", "text": "Și ce faci acolo?"},
+        {"speaker": "B", "text": "Pregătesc mâncarea. Tai mere și banane pentru maimuțe."},
+        {"speaker": "A", "text": "Și la prânz, ce mănânci?"},
+        {"speaker": "B", "text": "Mănânc un sandviș. Dar o maimuță vrea mereu sandvișul meu!"},
+        {"speaker": "A", "text": "Și tu ce faci?"},
+        {"speaker": "B", "text": "Eu mănânc în mașină."},
+        {"speaker": "A", "text": "Și maimuța?"},
+        {"speaker": "B", "text": "Stă la fereastră și se uită la mine!"}
+      ],
+      "glossary": [
+        {"word": "grădina zoologică", "translation": "el zoo"},
+        {"word": "la ce oră?", "translation": "¿a qué hora?"},
+        {"word": "pregătesc", "translation": "preparo"},
+        {"word": "tai", "translation": "corto"},
+        {"word": "maimuță", "translation": "mono, mona"},
+        {"word": "la prânz", "translation": "a mediodía"},
+        {"word": "mereu", "translation": "siempre"},
+        {"word": "mașină", "translation": "coche"},
+        {"word": "fereastră", "translation": "ventana"},
+        {"word": "se uită la mine", "translation": "me mira"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde trabaja Mircea?", "options": ["En un restaurante", "En un zoo", "En una frutería"], "correct": 1, "why": "*Lucrez la grădina zoologică.*"},
+        {"type": "choice", "question": "¿Qué hace en su trabajo?", "options": ["Prepara comida para los animales", "Limpia ventanas", "Conduce un coche"], "correct": 0, "why": "*Pregătesc mâncarea. Tai mere și banane pentru maimuțe.*"},
+        {"type": "choice", "question": "¿Qué quiere la mona?", "options": ["Las manzanas", "El coche", "El sándwich de Mircea"], "correct": 2, "why": "*O maimuță vrea mereu sandvișul meu!*"},
+        {"type": "choice", "question": "¿Dónde come Mircea?", "options": ["En casa", "En el coche", "En la cocina del zoo"], "correct": 1, "why": "*Eu mănânc în mașină.* Y la mona lo mira por la ventana."}
+      ],
+      "dictation": [
+        "Unde lucrezi acum?",
+        "Încep la șase dimineața.",
+        "Eu mănânc în mașină."
+      ]
+    },
+    {
+      "id": "ro-l10",
+      "level": "A1",
+      "topic": "home",
+      "title": "Unde sunt cheile?",
+      "situation": "Una persona llama por teléfono porque no encuentra algo.",
+      "can": "Puedo entender dónde están las cosas en una casa.",
+      "lines": [
+        {"speaker": "A", "text": "Alo, Dana? Nu găsesc cheile!"},
+        {"speaker": "B", "text": "Sunt pe masa din bucătărie?"},
+        {"speaker": "A", "text": "Nu. Pe masă este doar cafeaua."},
+        {"speaker": "B", "text": "Atunci sunt în geanta neagră."},
+        {"speaker": "A", "text": "În geantă sunt telefonul și portofelul. Cheile nu sunt acolo."},
+        {"speaker": "B", "text": "Dar în baie, lângă oglindă?"},
+        {"speaker": "A", "text": "Nu, în baie este pisica."},
+        {"speaker": "B", "text": "Și ce face pisica?"},
+        {"speaker": "A", "text": "Doarme. Stai puțin, aud ceva!"},
+        {"speaker": "B", "text": "Ce auzi?"},
+        {"speaker": "A", "text": "Cheile! Sunt sub pisică!"},
+        {"speaker": "B", "text": "Pisica este deșteaptă. Fără chei, rămâi acasă cu ea!"}
+      ],
+      "glossary": [
+        {"word": "nu găsesc", "translation": "no encuentro"},
+        {"word": "cheile", "translation": "las llaves"},
+        {"word": "doar", "translation": "solo"},
+        {"word": "geanta", "translation": "el bolso"},
+        {"word": "portofelul", "translation": "la cartera"},
+        {"word": "oglindă", "translation": "espejo"},
+        {"word": "stai puțin", "translation": "espera un poco"},
+        {"word": "aud", "translation": "oigo"},
+        {"word": "sub", "translation": "debajo de"},
+        {"word": "deșteaptă", "translation": "lista"},
+        {"word": "rămâi", "translation": "te quedas"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué hay en la mesa de la cocina?", "options": ["Las llaves", "La cartera", "El café"], "correct": 2, "why": "*Pe masă este doar cafeaua*: solo está el café."},
+        {"type": "choice", "question": "¿Qué hay en el bolso negro?", "options": ["El teléfono y la cartera", "Las llaves y el teléfono", "Nada"], "correct": 0, "why": "*În geantă sunt telefonul și portofelul.*"},
+        {"type": "choice", "question": "¿Qué está haciendo la gata?", "options": ["Come", "Duerme", "Juega con las llaves"], "correct": 1, "why": "A contesta: *Doarme*."},
+        {"type": "choice", "question": "¿Dónde están las llaves?", "options": ["Junto al espejo", "En la puerta", "Debajo de la gata"], "correct": 2, "why": "*Sunt sub pisică!*"}
+      ],
+      "dictation": [
+        "Nu găsesc cheile!",
+        "Pe masă este doar cafeaua.",
+        "Sunt sub pisică!"
+      ]
+    },
+    {
+      "id": "ro-l11",
+      "level": "A2",
+      "topic": "education",
+      "title": "Cursul de înot",
+      "situation": "Una persona pregunta por un curso en la piscina.",
+      "can": "Puedo pedir información sobre un curso y entender qué necesito.",
+      "lines": [
+        {"speaker": "A", "text": "Bună ziua! Vreau să mă înscriu la un curs de înot."},
+        {"speaker": "B", "text": "Bună ziua! Știți să înotați puțin?"},
+        {"speaker": "A", "text": "Deloc. Și mi-e puțin frică de apă."},
+        {"speaker": "B", "text": "Nu este nicio problemă. Începem în bazinul mic."},
+        {"speaker": "A", "text": "Foarte bine. Când pot să vin?"},
+        {"speaker": "B", "text": "Marțea și joia, la șapte seara."},
+        {"speaker": "A", "text": "Și ce trebuie să aduc?"},
+        {"speaker": "B", "text": "Un prosop, papuci și o cască de înot."},
+        {"speaker": "A", "text": "Pot să vin cu nepotul meu?"},
+        {"speaker": "B", "text": "Desigur. Și el vrea să învețe?"},
+        {"speaker": "A", "text": "Nu, el știe deja. Are șase ani și vrea să mă ajute."},
+        {"speaker": "B", "text": "Atunci aveți doi profesori!"}
+      ],
+      "glossary": [
+        {"word": "să mă înscriu", "translation": "apuntarme"},
+        {"word": "înot", "translation": "natación"},
+        {"word": "deloc", "translation": "en absoluto"},
+        {"word": "mi-e frică de", "translation": "me da miedo"},
+        {"word": "bazinul", "translation": "la piscina"},
+        {"word": "să aduc", "translation": "traer"},
+        {"word": "un prosop", "translation": "una toalla"},
+        {"word": "papuci", "translation": "chanclas (aquí)"},
+        {"word": "o cască de înot", "translation": "un gorro de baño"},
+        {"word": "nepotul", "translation": "el nieto, el sobrino"},
+        {"word": "deja", "translation": "ya"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuánto sabe nadar A?", "options": ["Nada", "Un poco", "Bastante"], "correct": 0, "why": "A la pregunta contesta *Deloc*: en absoluto."},
+        {"type": "choice", "question": "¿Cuándo son las clases?", "options": ["Los lunes y miércoles", "Los sábados por la mañana", "Los martes y jueves por la tarde"], "correct": 2, "why": "*Marțea și joia, la șapte seara.*"},
+        {"type": "choice", "question": "¿Qué tiene que llevar A?", "options": ["Solo un bañador", "Una toalla, chanclas y un gorro", "Un certificado médico"], "correct": 1, "why": "*Un prosop, papuci și o cască de înot.*"},
+        {"type": "choice", "question": "¿Para qué quiere ir el niño?", "options": ["Para ayudar", "Para aprender", "Para jugar en la piscina grande"], "correct": 0, "why": "*El știe deja*: ya sabe nadar, y *vrea să mă ajute*."}
+      ],
+      "dictation": [
+        "Când pot să vin?",
+        "Și ce trebuie să aduc?",
+        "Atunci aveți doi profesori!"
+      ]
+    },
+    {
+      "id": "ro-l12",
+      "level": "A2",
+      "topic": "family",
+      "title": "A cui este umbrela?",
+      "situation": "Dos personas de una familia encuentran un paraguas en casa.",
+      "can": "Puedo entender de quién es una cosa.",
+      "lines": [
+        {"speaker": "A", "text": "A cui este umbrela asta galbenă?"},
+        {"speaker": "B", "text": "Cred că este a Mariei."},
+        {"speaker": "A", "text": "Nu, umbrela Mariei este roșie."},
+        {"speaker": "B", "text": "Atunci este a bunicului."},
+        {"speaker": "A", "text": "Bunicul nu are umbrelă. El poartă mereu pălărie."},
+        {"speaker": "B", "text": "Poate este a vecinei de la etajul doi."},
+        {"speaker": "A", "text": "Nu, am întrebat-o deja."},
+        {"speaker": "B", "text": "Uite, este un nume pe ea! Ce scrie?"},
+        {"speaker": "A", "text": "Scrie Radu."},
+        {"speaker": "B", "text": "Radu? Dar Radu ești tu!"},
+        {"speaker": "A", "text": "Ai dreptate! Este cadoul mătușii mele, de anul trecut."},
+        {"speaker": "B", "text": "Și nu ai folosit-o niciodată?"}
+      ],
+      "glossary": [
+        {"word": "a cui este…?", "translation": "¿de quién es…?"},
+        {"word": "galbenă", "translation": "amarilla"},
+        {"word": "poartă", "translation": "lleva puesto"},
+        {"word": "pălărie", "translation": "sombrero"},
+        {"word": "poate", "translation": "quizá"},
+        {"word": "vecinei", "translation": "de la vecina"},
+        {"word": "uite", "translation": "mira"},
+        {"word": "ai dreptate", "translation": "tienes razón"},
+        {"word": "cadoul", "translation": "el regalo"},
+        {"word": "mătușii mele", "translation": "de mi tía"},
+        {"word": "ai folosit-o", "translation": "lo has usado"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿De qué color es el paraguas de Maria?", "options": ["Amarillo", "Rojo", "Negro"], "correct": 1, "why": "*Umbrela Mariei este roșie.* El amarillo es el que han encontrado."},
+        {"type": "choice", "question": "¿Por qué no puede ser del abuelo?", "options": ["Porque no usa paraguas", "Porque no vive allí", "Porque el suyo es negro"], "correct": 0, "why": "*Bunicul nu are umbrelă. El poartă mereu pălărie.*"},
+        {"type": "choice", "question": "¿Cómo descubren de quién es?", "options": ["Preguntan a la vecina", "Llaman a Maria", "Leen el nombre que lleva"], "correct": 2, "why": "*Este un nume pe ea!* La vecina ya había dicho que no era suyo."},
+        {"type": "choice", "question": "¿Quién le regaló el paraguas a Radu?", "options": ["Su abuelo", "Su tía", "Maria"], "correct": 1, "why": "*Este cadoul mătușii mele, de anul trecut.*"}
+      ],
+      "dictation": [
+        "Nu, umbrela Mariei este roșie.",
+        "Bunicul nu are umbrelă.",
+        "Dar Radu ești tu!"
+      ]
     }
   ]
 }

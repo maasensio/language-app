@@ -490,6 +490,125 @@
           "why": "*La chèvre porte ma médaille*, y él le da una manzana."
         }
       ]
+    },
+    {
+      "id": "fr-r09",
+      "level": "A1",
+      "topic": "city",
+      "title": "Le bus sans numéro",
+      "can": "Puedo entender un texto sobre un servicio poco habitual.",
+      "text": [
+        "À l'arrêt de la rue Verte, il y a un bus orange. Il n'a pas de numéro. Sur la porte, il y a une question : « Où est-ce que vous allez ? »",
+        "Une dame monte. Elle dit : « Je vais à la piscine, mais je n'ai pas de ticket. » Le chauffeur répond : « Ici, il n'y a pas de tickets. Est-ce que vous avez une histoire ? »",
+        "La dame raconte une histoire drôle. Tout le monde rit. Le bus arrive à la piscine, mais elle ne descend pas : elle veut écouter l'histoire de son voisin."
+      ],
+      "glossary": [
+        {"word": "l'arrêt", "translation": "la parada"},
+        {"word": "monter", "translation": "subir"},
+        {"word": "le chauffeur", "translation": "el conductor"},
+        {"word": "raconter", "translation": "contar"},
+        {"word": "drôle", "translation": "divertido, divertida"},
+        {"word": "descendre", "translation": "bajar"},
+        {"word": "son voisin", "translation": "su vecino (aquí, de asiento)"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué tiene de especial el autobús?", "options": ["No tiene puertas", "No tiene número", "Es muy pequeño"], "correct": 1, "why": "*Il n'a pas de numéro.* Es naranja y en la puerta hay una pregunta."},
+        {"type": "choice", "question": "¿Adónde quiere ir la señora?", "options": ["A la piscina", "Al mercado", "A la calle Verde"], "correct": 0, "why": "Lo dice ella: *Je vais à la piscine*. La calle Verde es donde está la parada."},
+        {"type": "choice", "question": "¿Con qué se paga el viaje?", "options": ["Con un billete", "Con dinero", "Con una historia"], "correct": 2, "why": "El conductor dice que no hay billetes y pregunta: *Est-ce que vous avez une histoire ?*"},
+        {"type": "choice", "question": "¿Cómo reacciona la gente a la historia de la señora?", "options": ["Se duerme", "Se ríe", "Se enfada"], "correct": 1, "why": "*Tout le monde rit*: todo el mundo se ríe."},
+        {"type": "choice", "question": "¿Por qué no baja la señora en su parada?", "options": ["Porque se equivoca de parada", "Porque la piscina está cerrada", "Porque quiere oír otra historia"], "correct": 2, "why": "*Elle veut écouter l'histoire de son voisin.*"}
+      ]
+    },
+    {
+      "id": "fr-r10",
+      "level": "A1",
+      "topic": "food",
+      "title": "La table numéro quatre",
+      "can": "Puedo entender la descripción sencilla de un café.",
+      "text": [
+        "Dans le café de Nadia, la table numéro quatre est petite et un peu cassée. Mais c'est la table préférée de tout le monde.",
+        "Pourquoi ? Sous la table, il y a un cahier. Dans le cahier, il y a une recette de gâteau, un dessin et un plan du quartier. Une personne commence un poème. Une autre personne écrit la fin.",
+        "Nadia a aussi une table neuve. Elle est belle et solide. Mais elle reste dans la cave : tout le monde préfère la table numéro quatre !"
+      ],
+      "glossary": [
+        {"word": "cassé, cassée", "translation": "roto, rota"},
+        {"word": "le cahier", "translation": "el cuaderno"},
+        {"word": "le gâteau", "translation": "el pastel"},
+        {"word": "le dessin", "translation": "el dibujo"},
+        {"word": "le quartier", "translation": "el barrio"},
+        {"word": "neuf, neuve", "translation": "nuevo, nueva"},
+        {"word": "la cave", "translation": "el sótano"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo es la mesa número cuatro?", "options": ["Pequeña y un poco rota", "Bonita y nueva", "Grande y antigua"], "correct": 0, "why": "*La table numéro quatre est petite et un peu cassée.*"},
+        {"type": "choice", "question": "¿Qué hay debajo de la mesa?", "options": ["Una carta", "Un gato", "Un cuaderno"], "correct": 2, "why": "*Sous la table, il y a un cahier.*"},
+        {"type": "choice", "question": "¿Qué se puede encontrar en el cuaderno?", "options": ["Los precios del café", "Una receta", "Fotos de Nadia"], "correct": 1, "why": "Hay *une recette de gâteau*, además de un dibujo y un plano del barrio."},
+        {"type": "choice", "question": "¿Qué ocurre con el poema?", "options": ["Lo escriben entre dos personas", "Lo escribe Nadia", "No tiene final"], "correct": 0, "why": "Una persona lo empieza y *une autre personne écrit la fin*."},
+        {"type": "choice", "question": "¿Dónde está la mesa nueva?", "options": ["En la calle", "En casa de Nadia", "En el sótano"], "correct": 2, "why": "*Elle reste dans la cave.* *La cave* es el sótano, no una cueva."}
+      ]
+    },
+    {
+      "id": "fr-r11",
+      "level": "A2",
+      "topic": "technology",
+      "title": "Le téléphone a froid",
+      "can": "Puedo entender una anécdota sobre un objeto perdido.",
+      "text": [
+        "Dimanche matin, Samir a perdu son téléphone. Il l'a cherché dans son sac, sous le lit et même dans la poubelle. Rien.",
+        "Il est allé voir sa voisine Odile et lui a demandé de l'appeler. Odile a quatre-vingt-deux ans, mais elle connaît bien les téléphones : elle en a réparé pendant trente ans.",
+        "Ils ont écouté en silence. Une musique venait du frigo ! Le téléphone était là, entre le beurre et la confiture. Et le fromage ? Samir l'a trouvé dans la poche de son manteau.",
+        "Odile lui a donné un conseil : « Le soir, mettez votre téléphone dans une boîte, et laissez-la toujours au même endroit. » Pour la remercier, Samir lui a offert le fromage. Elle a souri : « Merci, mais gardez-le. Je préfère un café. »"
+      ],
+      "glossary": [
+        {"word": "la poubelle", "translation": "la basura"},
+        {"word": "même", "translation": "incluso"},
+        {"word": "le même", "translation": "el mismo"},
+        {"word": "réparer", "translation": "reparar"},
+        {"word": "venait de", "translation": "venía de"},
+        {"word": "le frigo", "translation": "la nevera"},
+        {"word": "la confiture", "translation": "la mermelada"},
+        {"word": "la poche", "translation": "el bolsillo"},
+        {"word": "un conseil", "translation": "un consejo"},
+        {"word": "garder", "translation": "guardar, quedarse con"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A quién pide ayuda Samir?", "options": ["A su madre", "A una vecina", "A una tienda de teléfonos"], "correct": 1, "why": "*Il est allé voir sa voisine Odile.*"},
+        {"type": "choice", "question": "¿Por qué sabe Odile de teléfonos?", "options": ["Porque los vende", "Porque los colecciona", "Porque los reparó durante muchos años"], "correct": 2, "why": "*Elle en a réparé pendant trente ans.* *En* se refiere a los teléfonos."},
+        {"type": "choice", "question": "¿Cómo encontraron el teléfono?", "options": ["Por el sonido", "Al buscar el desayuno", "Con la ayuda de una foto"], "correct": 0, "why": "Escucharon en silencio y *une musique venait du frigo*."},
+        {"type": "choice", "question": "¿Dónde estaba el queso?", "options": ["En la nevera", "En una caja", "En un bolsillo"], "correct": 2, "why": "*Samir l'a trouvé dans la poche de son manteau.* Había cambiado una cosa por otra."},
+        {"type": "choice", "question": "¿Qué hace Odile con el queso?", "options": ["Lo guarda en la nevera", "No lo acepta", "Se lo come con Samir"], "correct": 1, "why": "Dice *gardez-le*: que se lo quede. Prefiere un café."}
+      ]
+    },
+    {
+      "id": "fr-r12",
+      "level": "A2",
+      "topic": "education",
+      "title": "Des professeurs de douze ans",
+      "can": "Puedo entender la presentación de una actividad que va a empezar.",
+      "text": [
+        "Samedi prochain, une école un peu spéciale va ouvrir dans notre quartier. Les professeurs ont entre dix et quinze ans. Les élèves, eux, ont tous plus de soixante-cinq ans.",
+        "« Nous allons montrer à nos élèves comment envoyer des photos, utiliser une carte sur le téléphone et jouer en ligne », explique Inès, douze ans. « Mais nous n'allons pas aller trop vite. Mon grand-père vient de m'apprendre à nager. Il a été très patient avec moi, alors je vais être patiente avec lui. »",
+        "Les cours sont gratuits et vont durer une heure. Après chaque cours, les élèves vont préparer le goûter pour leurs professeurs.",
+        "Attention : il y a seulement vingt places, et dix-sept personnes viennent de s'inscrire."
+      ],
+      "glossary": [
+        {"word": "ouvrir", "translation": "abrir"},
+        {"word": "montrer", "translation": "enseñar, mostrar"},
+        {"word": "envoyer", "translation": "enviar"},
+        {"word": "en ligne", "translation": "en línea"},
+        {"word": "nager", "translation": "nadar"},
+        {"word": "durer", "translation": "durar"},
+        {"word": "gratuit", "translation": "gratis"},
+        {"word": "le goûter", "translation": "la merienda"},
+        {"word": "s'inscrire", "translation": "apuntarse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Quién da las clases?", "options": ["Personas jubiladas", "Niñas, niños y adolescentes", "Estudiantes de universidad"], "correct": 1, "why": "*Les professeurs ont entre dix et quinze ans.*"},
+        {"type": "choice", "question": "¿Qué se va a aprender?", "options": ["A usar el teléfono para varias cosas", "A nadar", "A preparar meriendas"], "correct": 0, "why": "Van a enseñar a enviar fotos, usar un mapa y jugar en línea."},
+        {"type": "choice", "question": "¿Qué acaba de aprender Inès?", "options": ["A jugar en línea", "A cocinar", "A nadar"], "correct": 2, "why": "*Mon grand-père vient de m'apprendre à nager.* *Venir de* + infinitivo expresa algo muy reciente."},
+        {"type": "choice", "question": "¿Qué reciben los profesores a cambio?", "options": ["Dinero", "La merienda", "Libros"], "correct": 1, "why": "Después de cada clase, *les élèves vont préparer le goûter*."},
+        {"type": "choice", "question": "¿Cuántas plazas quedan libres?", "options": ["Veinte", "Diecisiete", "Tres"], "correct": 2, "why": "Hay veinte plazas y ya se han apuntado diecisiete personas."}
+      ]
     }
   ]
 }
