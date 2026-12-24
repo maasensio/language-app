@@ -1,0 +1,247 @@
+{
+  "texts": [
+    {
+      "id": "ro-r01",
+      "level": "A1",
+      "topic": "home",
+      "title": "Pisica de la etajul trei",
+      "can": "Puedo entender una historia corta sobre un edificio y sus vecinos.",
+      "text": [
+        "Ana locuiește la etajul trei. În fiecare dimineață, o pisică albă stă la ușa ei. Ana îi dă puțin lapte și pisica pleacă.",
+        "Azi, pisica are un bilet la gât. Pe bilet scrie: „Bună! Eu sunt Nuca. Locuiesc la etajul cinci. Mănânc acasă, la tine și la etajul unu. De aceea sunt așa de mare!”",
+        "Ana râde. Ia un creion și scrie: „Bună, Nuca! Mâine este sâmbătă. Vino cu familia ta la o cafea!”"
+      ],
+      "glossary": [
+        { "word": "etajul", "translation": "el piso, la planta" },
+        { "word": "lapte", "translation": "leche" },
+        { "word": "un bilet", "translation": "una nota; también, un billete" },
+        { "word": "gât", "translation": "cuello" },
+        { "word": "de aceea", "translation": "por eso" },
+        { "word": "vino", "translation": "ven" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿En qué piso vive Ana?",
+          "options": [ "En el primero", "En el tercero", "En el quinto" ],
+          "correct": 1,
+          "why": "La primera frase dice *la etajul trei*. En el quinto vive la gata."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde está la gata cada mañana?",
+          "options": [ "En la puerta de Ana", "En la cama de Ana", "En la calle" ],
+          "correct": 0,
+          "why": "El texto dice *stă la ușa ei*: está en su puerta."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué lleva hoy la gata?",
+          "options": [ "Una flor", "Una llave", "Una nota" ],
+          "correct": 2,
+          "why": "*Are un bilet la gât*: lleva una nota en el cuello. Aquí *bilet* no es un billete de viaje."
+        },
+        {
+          "type": "choice",
+          "question": "¿En cuántos pisos come la gata?",
+          "options": [ "En uno", "En dos", "En tres" ],
+          "correct": 2,
+          "why": "Come en su casa (quinto), en la de Ana (tercero) y en el primero: tres pisos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué propone Ana al final?",
+          "options": [
+            "Dar más leche a la gata",
+            "Tomar un café con la familia de la gata",
+            "Buscar otra casa para la gata"
+          ],
+          "correct": 1,
+          "why": "Escribe: *Vino cu familia ta la o cafea!*, es decir, «Ven con tu familia a tomar un café»."
+        }
+      ]
+    },
+    {
+      "id": "ro-r02",
+      "level": "A1",
+      "topic": "technology",
+      "title": "Bunicul și telefonul",
+      "can": "Puedo entender un texto sencillo sobre la familia y los días de la semana.",
+      "text": [
+        "Bunicul meu are optzeci de ani și un telefon nou. Nu vorbește mult la telefon, dar face fotografii. În fiecare zi trimite familiei o fotografie.",
+        "Luni: un măr roșu. Marți: pantofii lui. Miercuri: un deget foarte mare.",
+        "Azi este duminică și toată familia este acasă la bunicul. Pe perete sunt șapte fotografii mari: mărul, pantofii, degetul...",
+        "„Este prima mea expoziție”, spune bunicul. „Biletul costă o prăjitură.”",
+        "Noi avem trei prăjituri. Intrăm toți!"
+      ],
+      "glossary": [
+        { "word": "trimite", "translation": "envía" },
+        { "word": "deget", "translation": "dedo" },
+        { "word": "perete", "translation": "pared" },
+        { "word": "prima mea expoziție", "translation": "mi primera exposición" },
+        { "word": "prăjitură", "translation": "pastel" },
+        { "word": "intrăm", "translation": "entramos" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué cosa nueva tiene el abuelo?",
+          "options": [ "Un teléfono", "Una casa", "Un cuadro" ],
+          "correct": 0,
+          "why": "La primera frase dice que tiene *un telefon nou*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Para qué lo usa sobre todo?",
+          "options": [ "Para hablar con la familia", "Para hacer fotos", "Para escuchar música" ],
+          "correct": 1,
+          "why": "*Nu vorbește mult la telefon, dar face fotografii*: habla poco, pero hace fotos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué se ve en la foto del miércoles?",
+          "options": [ "Una manzana", "Unos zapatos", "Un dedo" ],
+          "correct": 2,
+          "why": "*Miercuri: un deget foarte mare.* La manzana es del lunes y los zapatos, del martes."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde están las fotos el domingo?",
+          "options": [ "En un museo", "En una pared de su casa", "En un libro" ],
+          "correct": 1,
+          "why": "La familia está *acasă la bunicul* y las fotos, *pe perete*: en la pared."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo se paga la entrada?",
+          "options": [ "Con un pastel", "Con una foto", "Con dinero" ],
+          "correct": 0,
+          "why": "El abuelo dice: *Biletul costă o prăjitură.*"
+        }
+      ]
+    },
+    {
+      "id": "ro-r03",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Locul 24",
+      "can": "Puedo entender qué pasa en un viaje en tren.",
+      "text": [
+        "Sunt în tren și merg la Cluj. Am locul douăzeci și patru, lângă fereastră. Dar pe locul meu este o plantă mare. Lângă ea stă o doamnă cu ochelari.",
+        "„Bună ziua”, spun eu. „Este locul meu.”",
+        "„Știu”, spune doamna, „dar planta iubește soarele. Merge la fiica mea. Este un cadou pentru casa ei nouă.”",
+        "Eu râd și stau pe alt loc. La Cluj, doamna îmi dă o frunză mică: „Pune frunza în apă. Acum ai și tu o plantă!”"
+      ],
+      "glossary": [
+        { "word": "locul", "translation": "el asiento, el sitio" },
+        { "word": "ochelari", "translation": "gafas" },
+        { "word": "soarele", "translation": "el sol" },
+        { "word": "alt loc", "translation": "otro asiento" },
+        { "word": "îmi dă", "translation": "me da" },
+        { "word": "frunză", "translation": "hoja" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Adónde viaja la persona que cuenta la historia?",
+          "options": [ "A Brașov", "A București", "A Cluj" ],
+          "correct": 2,
+          "why": "Dice al principio: *merg la Cluj*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hay en su asiento?",
+          "options": [ "Una maleta", "Una planta", "Unas gafas" ],
+          "correct": 1,
+          "why": "*Pe locul meu este o plantă mare.* Las gafas las lleva la señora."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué está ahí?",
+          "options": [
+            "Porque a la planta le gusta el sol",
+            "Porque la señora no tiene billete",
+            "Porque el tren está lleno"
+          ],
+          "correct": 0,
+          "why": "La señora explica que *planta iubește soarele*: a la planta le encanta el sol."
+        },
+        {
+          "type": "choice",
+          "question": "¿Para quién es el regalo?",
+          "options": [ "Para una amiga de la señora", "Para un vecino", "Para la hija de la señora" ],
+          "correct": 2,
+          "why": "*Merge la fiica mea*: es para la casa nueva de su hija."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué recibe la persona que cuenta la historia en Cluj?",
+          "options": [ "Una hoja", "Un vaso de agua", "Una flor" ],
+          "correct": 0,
+          "why": "*Doamna îmi dă o frunză mică.* El agua es para cuidar la hoja."
+        }
+      ]
+    },
+    {
+      "id": "ro-r04",
+      "level": "A1",
+      "topic": "city",
+      "title": "Cafeneaua fără meniu",
+      "can": "Puedo entender la descripción de un lugar especial.",
+      "text": [
+        "Pe strada mea este o cafenea mică. Nu are nume și nu are meniu. Domnul Radu te întreabă doar: „Cum ești azi?”",
+        "Dacă ești obosit, primești o cafea tare. Dacă ești trist, primești o ciocolată caldă. Dacă ești vesel, primești un ceai cu lămâie.",
+        "Azi intră un băiat. „Cum ești azi?”, întreabă domnul Radu.",
+        "„Mi-e foame”, spune băiatul.",
+        "Domnul Radu se gândește puțin. Apoi merge în bucătărie și face o omletă mare. Acum, cafeneaua are și mâncare."
+      ],
+      "glossary": [
+        { "word": "fără", "translation": "sin" },
+        { "word": "întreabă", "translation": "pregunta" },
+        { "word": "dacă", "translation": "si" },
+        { "word": "obosit", "translation": "cansado" },
+        { "word": "primești", "translation": "recibes" },
+        { "word": "tare", "translation": "fuerte" },
+        { "word": "băiat", "translation": "chico" },
+        { "word": "se gândește", "translation": "piensa" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué no tiene la cafetería?",
+          "options": [ "Cocina", "Carta", "Té" ],
+          "correct": 1,
+          "why": "El texto dice *nu are meniu*. En cambio, sí hay té y cocina."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué recibe una persona triste?",
+          "options": [ "Un café fuerte", "Un té con limón", "Un chocolate caliente" ],
+          "correct": 2,
+          "why": "*Dacă ești trist, primești o ciocolată caldă.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pregunta siempre Radu?",
+          "options": [ "Cómo estás", "Qué quieres beber", "Cómo te llamas" ],
+          "correct": 0,
+          "why": "Solo hace una pregunta: *Cum ești azi?*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué le pasa al chico?",
+          "options": [ "Está cansado", "Tiene hambre", "Está triste" ],
+          "correct": 1,
+          "why": "El chico contesta *Mi-e foame*, que significa «tengo hambre»."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace Radu al final?",
+          "options": [ "Prepara una tortilla", "Cierra la cafetería", "Compra comida en otra tienda" ],
+          "correct": 0,
+          "why": "Va a la cocina y *face o omletă mare*."
+        }
+      ]
+    }
+  ]
+}

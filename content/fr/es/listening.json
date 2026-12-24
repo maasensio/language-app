@@ -1,0 +1,251 @@
+{
+  "audios": [
+    {
+      "id": "fr-l01",
+      "level": "A1",
+      "topic": "food",
+      "title": "Au café",
+      "situation": "Una persona pide algo en una cafetería.",
+      "can": "Puedo entender un pedido en una cafetería.",
+      "lines": [
+        { "speaker": "A", "text": "Bonjour ! Vous désirez ?" },
+        { "speaker": "B", "text": "Bonjour ! Un thé au citron, s'il vous plaît." },
+        { "speaker": "A", "text": "Et avec ça ? Nous avons un gâteau au chocolat." },
+        { "speaker": "B", "text": "Non, merci. Je n'aime pas le chocolat." },
+        { "speaker": "A", "text": "Alors, une tarte aux pommes ?" },
+        { "speaker": "B", "text": "Oui, très bien ! Elle est froide ?" },
+        { "speaker": "A", "text": "Non, elle sort du four. Elle est bien chaude." },
+        { "speaker": "B", "text": "Parfait ! C'est combien ?" },
+        { "speaker": "A", "text": "C'est sept euros. Et la musique est gratuite !" }
+      ],
+      "glossary": [
+        { "word": "Vous désirez ?", "translation": "¿Qué desea?" },
+        { "word": "le citron", "translation": "el limón" },
+        { "word": "la tarte aux pommes", "translation": "la tarta de manzana" },
+        { "word": "le four", "translation": "el horno" },
+        { "word": "gratuit, gratuite", "translation": "gratis" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué bebe la persona que pide?",
+          "options": [ "Un café", "Un té con limón", "Un chocolate caliente" ],
+          "correct": 1,
+          "why": "Pide *un thé au citron*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué no quiere el pastel?",
+          "options": [ "No tiene hambre", "Es muy caro", "No le gusta el chocolate" ],
+          "correct": 2,
+          "why": "Lo explica así: *Je n'aime pas le chocolat.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo está la tarta?",
+          "options": [ "Caliente", "Fría", "Un poco quemada" ],
+          "correct": 0,
+          "why": "Acaba de salir del horno: *Elle est bien chaude.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto paga?",
+          "options": [ "Seis euros", "Siete euros", "Dieciséis euros" ],
+          "correct": 1,
+          "why": "Se oye *C'est sept euros*. *Sept* se pronuncia «set»."
+        }
+      ],
+      "dictation": [ "Nous avons un gâteau au chocolat.", "Je n'aime pas le chocolat.", "C'est sept euros." ]
+    },
+    {
+      "id": "fr-l02",
+      "level": "A1",
+      "topic": "city",
+      "title": "Où est la bibliothèque ?",
+      "situation": "Alguien pregunta el camino en la calle.",
+      "can": "Puedo entender indicaciones sencillas para llegar a un sitio.",
+      "lines": [
+        { "speaker": "A", "text": "Pardon, madame, où est la bibliothèque ?" },
+        {
+          "speaker": "B",
+          "text": "C'est facile. Vous allez tout droit, puis vous tournez à gauche après la boulangerie."
+        },
+        { "speaker": "A", "text": "C'est loin ?" },
+        { "speaker": "B", "text": "Non, cinq minutes à pied. Mais la bibliothèque est fermée le lundi." },
+        { "speaker": "A", "text": "Oh non ! Et aujourd'hui, c'est lundi." },
+        {
+          "speaker": "B",
+          "text": "Oui, mais moi, j'ai la clé. Je travaille là-bas. Vous cherchez un livre ?"
+        },
+        { "speaker": "A", "text": "Non, je cherche mon parapluie. Il est rouge." },
+        { "speaker": "B", "text": "Ah ! Alors, venez avec moi !" }
+      ],
+      "glossary": [
+        { "word": "tout droit", "translation": "todo recto" },
+        { "word": "à gauche", "translation": "a la izquierda" },
+        { "word": "la boulangerie", "translation": "la panadería" },
+        { "word": "loin", "translation": "lejos" },
+        { "word": "à pied", "translation": "a pie" },
+        { "word": "là-bas", "translation": "allí" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Dónde hay que girar?",
+          "options": [
+            "A la izquierda, después de la panadería",
+            "A la derecha, después de la panadería",
+            "A la izquierda, antes de la panadería"
+          ],
+          "correct": 0,
+          "why": "La indicación es *vous tournez à gauche après la boulangerie*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto se tarda a pie?",
+          "options": [ "Quince minutos", "Cincuenta minutos", "Cinco minutos" ],
+          "correct": 2,
+          "why": "Se oye *cinq minutes à pied*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué puede abrir hoy la mujer?",
+          "options": [ "Porque hoy es martes", "Porque trabaja en la biblioteca", "Porque vive al lado" ],
+          "correct": 1,
+          "why": "Dice *j'ai la clé* y *Je travaille là-bas*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué busca la otra persona?",
+          "options": [ "Un libro", "Una llave", "Un paraguas" ],
+          "correct": 2,
+          "why": "No busca un libro: *je cherche mon parapluie*."
+        }
+      ],
+      "dictation": [ "Je travaille là-bas.", "Vous cherchez un livre ?", "Non, je cherche mon parapluie." ]
+    },
+    {
+      "id": "fr-l03",
+      "level": "A1",
+      "topic": "family",
+      "title": "Un message de papi",
+      "situation": "Chloé escucha un mensaje de voz de su abuelo.",
+      "can": "Puedo entender una invitación familiar en un mensaje de voz.",
+      "lines": [
+        { "speaker": "A", "text": "Bonjour Chloé, c'est papi ! Merci pour ta carte. Elle est très belle." },
+        {
+          "speaker": "A",
+          "text": "Samedi, c'est l'anniversaire de ta grand-mère. Elle a quatre-vingts ans ! Nous mangeons dans le jardin à midi."
+        },
+        {
+          "speaker": "A",
+          "text": "Ne dis rien à mamie, c'est une surprise. Tu peux apporter des fleurs ? Moi, je fais le gâteau."
+        },
+        {
+          "speaker": "A",
+          "text": "Oui, moi ! J'ai une recette et beaucoup de courage. Achète aussi une pizza, on ne sait jamais. Bisous !"
+        }
+      ],
+      "glossary": [
+        { "word": "papi", "translation": "el abuelo (cariñoso)" },
+        { "word": "mamie", "translation": "la abuela (cariñoso)" },
+        { "word": "l'anniversaire (m.)", "translation": "el cumpleaños" },
+        { "word": "apporter", "translation": "traer, llevar" },
+        { "word": "la recette", "translation": "la receta" },
+        { "word": "on ne sait jamais", "translation": "nunca se sabe" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Cuándo es la comida?",
+          "options": [ "El sábado a mediodía", "El sábado por la noche", "El domingo a mediodía" ],
+          "correct": 0,
+          "why": "Dice *samedi* y *à midi*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuántos años cumple la abuela?",
+          "options": [ "Setenta", "Ochenta", "Noventa" ],
+          "correct": 1,
+          "why": "*Quatre-vingts* es ochenta: literalmente, «cuatro veintes»."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué va a preparar el abuelo?",
+          "options": [ "Una pizza", "Una ensalada", "El pastel" ],
+          "correct": 2,
+          "why": "Lo dice con orgullo: *Moi, je fais le gâteau.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué pide también una pizza?",
+          "options": [
+            "Porque es la comida favorita de la abuela",
+            "Por si su receta sale mal",
+            "Porque no hay nada más de comer"
+          ],
+          "correct": 1,
+          "why": "Tiene *beaucoup de courage*, pero no mucha seguridad: *on ne sait jamais* («nunca se sabe»)."
+        }
+      ],
+      "dictation": [ "Elle est très belle.", "Nous mangeons dans le jardin à midi.", "Moi, je fais le gâteau." ]
+    },
+    {
+      "id": "fr-l04",
+      "level": "A1",
+      "topic": "home",
+      "title": "Le voisin du deuxième",
+      "situation": "Un vecino llama a la puerta por la noche.",
+      "can": "Puedo entender una conversación entre personas que se conocen por primera vez.",
+      "lines": [
+        { "speaker": "A", "text": "Bonsoir ! Je suis Karim, votre voisin. J'habite au deuxième étage." },
+        { "speaker": "B", "text": "Bonsoir ! Oh, pardon ! Ma musique est trop forte ?" },
+        { "speaker": "A", "text": "Non, non ! J'aime beaucoup cette chanson. C'est votre guitare ?" },
+        { "speaker": "B", "text": "Oui, je joue tous les soirs après le travail." },
+        { "speaker": "A", "text": "Moi, je chante, mais seulement sous la douche." },
+        { "speaker": "B", "text": "Ah, c'est vous ! Je vous entends tous les matins." },
+        { "speaker": "A", "text": "Oh non ! Je suis désolé." },
+        { "speaker": "B", "text": "Mais non, vous chantez bien. Entrez, nous allons faire un concert !" }
+      ],
+      "glossary": [
+        { "word": "le deuxième étage", "translation": "el segundo piso" },
+        { "word": "trop fort, trop forte", "translation": "demasiado alto, alta" },
+        { "word": "la chanson", "translation": "la canción" },
+        { "word": "seulement", "translation": "solo, solamente" },
+        { "word": "la douche", "translation": "la ducha" },
+        { "word": "désolé, désolée", "translation": "lo siento" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿En qué piso vive Karim?",
+          "options": [ "En el primero", "En el décimo", "En el segundo" ],
+          "correct": 2,
+          "why": "Se presenta así: *J'habite au deuxième étage.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué piensa Karim de la música?",
+          "options": [ "Le gusta", "Está demasiado alta", "Es triste" ],
+          "correct": 0,
+          "why": "No viene a quejarse: *J'aime beaucoup cette chanson.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuándo toca la guitarra la otra persona?",
+          "options": [ "Por la mañana, antes del trabajo", "Los fines de semana", "Por la noche, después del trabajo" ],
+          "correct": 2,
+          "why": "Dice: *je joue tous les soirs après le travail*. Por las mañanas oye cantar a Karim."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué proponen al final?",
+          "options": [ "Tocar y cantar juntos", "Ir a un concierto", "Escuchar un disco" ],
+          "correct": 0,
+          "why": "La invitación es *Entrez, nous allons faire un concert !*"
+        }
+      ],
+      "dictation": [ "J'habite au deuxième étage.", "J'aime beaucoup cette chanson.", "Mais non, vous chantez bien." ]
+    }
+  ]
+}

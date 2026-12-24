@@ -1,0 +1,83 @@
+{
+  "tasks": [
+    {
+      "id": "it-w01",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "Mi presento",
+      "can": "Puedo presentarme por escrito.",
+      "task": "Quieres practicar italiano por internet con otra persona. Escribe un mensaje para presentarte (30-50 palabras).",
+      "points": [
+        "Di tu nombre y tu edad.",
+        "Di dónde vives.",
+        "Cuenta qué haces en tu tiempo libre.",
+        "Explica por qué estudias italiano."
+      ],
+      "useful": [
+        { "text": "Mi chiamo …", "translation": "Me llamo …" },
+        { "text": "Ho … anni.", "translation": "Tengo … años." },
+        { "text": "Abito a …", "translation": "Vivo en …" },
+        { "text": "Nel tempo libero …", "translation": "En mi tiempo libre …" },
+        { "text": "Mi piace … / Mi piacciono …", "translation": "Me gusta … / Me gustan …" }
+      ],
+      "model": "Ciao! Mi chiamo Daniel e ho trentadue anni. Sono di Cadice, ma abito a Valencia. Ho un cane e due sorelle. Nel tempo libero suono la chitarra e cucino. Studio l'italiano perché mi piacciono le canzoni italiane. E tu?",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿He usado *ho* para la edad?",
+        "¿Acaban en *-o* los verbos que hablan de mí (*abito*, *studio*)?",
+        "¿He saludado al principio?"
+      ]
+    },
+    {
+      "id": "it-w02",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Una cartolina",
+      "can": "Puedo escribir una postal corta desde un viaje.",
+      "task": "Estás de viaje en una ciudad italiana. Escribe una postal a una amiga (30-50 palabras).",
+      "points": [
+        "Di dónde estás y con quién.",
+        "Describe el hotel o la ciudad.",
+        "Di qué tiempo hace.",
+        "Cuenta un plan para mañana."
+      ],
+      "useful": [
+        { "text": "Cara … / Caro …", "translation": "Querida … / Querido …" },
+        { "text": "C'è il sole. / Piove.", "translation": "Hace sol. / Llueve." },
+        { "text": "L'albergo è …", "translation": "El hotel es …" },
+        { "text": "Domani visitiamo …", "translation": "Mañana visitamos …" },
+        { "text": "Un abbraccio", "translation": "Un abrazo" }
+      ],
+      "model": "Cara Giulia, sono a Siena con mia sorella. L'albergo è piccolo, ma molto bello. Oggi c'è il sole. La mattina visitiamo la città e il pomeriggio mangiamo un gelato in piazza. Domani prendiamo il treno per Firenze. Un abbraccio, Marina",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿Tienen los nombres el artículo adecuado (*il*, *lo*, *la*, *l'*)?",
+        "¿Coinciden los adjetivos con su nombre (*la città bella*)?",
+        "¿Hay un saludo y una despedida?"
+      ]
+    },
+    {
+      "id": "it-w03",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Vieni a cena?",
+      "can": "Puedo invitar a alguien por escrito.",
+      "task": "Organizas una cena en casa. Escribe un mensaje a un amigo para invitarlo (30-50 palabras).",
+      "points": [ "Di el día y la hora.", "Di dónde vives.", "Cuenta qué hay para comer.", "Pide que traiga algo." ],
+      "useful": [
+        { "text": "Vieni a cena?", "translation": "¿Vienes a cenar?" },
+        { "text": "Cominciamo alle otto.", "translation": "Empezamos a las ocho." },
+        { "text": "Abito in via …", "translation": "Vivo en la calle …" },
+        { "text": "Puoi portare …?", "translation": "¿Puedes traer …?" },
+        { "text": "A presto!", "translation": "¡Hasta pronto!" }
+      ],
+      "model": "Ciao Pietro! Sabato sera faccio una cena a casa mia. Vieni? Cominciamo alle otto. Io preparo la pasta al forno. Puoi portare la frutta? Abito in via Dante, al numero dodici. C'è anche mia cugina Rosa. A presto, Nuria",
+      "checklist": [
+        "¿He escrito sobre los cuatro puntos?",
+        "¿Está claro cuándo y dónde es la cena?",
+        "¿He hecho al menos una pregunta?",
+        "¿He usado *c'è* con singular y *ci sono* con plural?"
+      ]
+    }
+  ]
+}

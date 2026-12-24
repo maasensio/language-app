@@ -1,0 +1,513 @@
+{
+  "topics": [
+    {
+      "id": "it-g01",
+      "level": "A1",
+      "title": "Essere y avere: ser, estar y tener",
+      "can": "Puedo decir quién soy, cómo estoy y qué tengo.",
+      "explanation": [
+        "*Essere* sirve casi siempre para «ser» y para «estar»: *Sono Marta* (soy Marta), *Sono a casa* (estoy en casa). Una excepción muy común: para decir cómo te encuentras se usa *stare*, *Sto bene* (estoy bien). *Avere* significa «tener».",
+        "La persona se nota en el verbo, así que *io*, *tu*, *noi*… se suelen omitir, igual que en español. Ojo: *sono* vale para «yo» y para «ellos» o «ellas».",
+        "La edad, el hambre, la sed, el frío y el sueño van con *avere*: *Ho vent'anni*, *Ho fame*. La *h* de *ho*, *hai*, *ha* y *hanno* no suena."
+      ],
+      "table": {
+        "head": [ "Persona", "essere", "avere" ],
+        "rows": [
+          [ "io", "sono", "ho" ],
+          [ "tu", "sei", "hai" ],
+          [ "lui, lei", "è", "ha" ],
+          [ "noi", "siamo", "abbiamo" ],
+          [ "voi", "siete", "avete" ],
+          [ "loro", "sono", "hanno" ]
+        ]
+      },
+      "examples": [
+        { "text": "Sono di Granada.", "translation": "Soy de Granada." },
+        { "text": "Sei a casa?", "translation": "¿Estás en casa?" },
+        { "text": "Abbiamo un cane.", "translation": "Tenemos un perro." },
+        { "text": "Mia zia ha ottant'anni.", "translation": "Mi tía tiene ochenta años." }
+      ],
+      "tip": "Para hablar de usted se usa *Lei* con la forma de «ella»: *Lei è di Roma?* (¿es usted de Roma?).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Io ___ Elena e vengo da Siviglia.",
+          "answers": [ "sono" ],
+          "hint": "essere",
+          "why": "Con *io*, el verbo *essere* es *sono*."
+        },
+        {
+          "type": "gap",
+          "text": "Noi ___ due gatti molto pigri.",
+          "answers": [ "abbiamo" ],
+          "hint": "avere",
+          "why": "«Tenemos» se dice *abbiamo*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo respondes a *Quanti anni hai?*",
+          "options": [ "Sono trent'anni.", "Ho trent'anni.", "Sto trent'anni." ],
+          "correct": 1,
+          "why": "La edad se dice con *avere*, como en español con «tener»: *Ho trent'anni.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué frase significa «Estamos en casa»?",
+          "options": [ "Abbiamo una casa.", "Siete a casa.", "Siamo a casa.", "Sono a casa." ],
+          "correct": 2,
+          "why": "«Estamos» es *siamo*. *Siete* es «estáis» y *sono*, «estoy» o «están»."
+        },
+        {
+          "type": "order",
+          "answer": "Siamo amici da molti anni.",
+          "also": [ "Da molti anni siamo amici.", "Siamo da molti anni amici." ],
+          "translation": "Somos amigos desde hace muchos años.",
+          "why": "*Siamo* es la forma de *noi*, que no hace falta decir. *Da* indica desde cuándo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia de *tu* a *voi*.",
+          "source": "Sei in ritardo.",
+          "answers": [ "Siete in ritardo.", "Voi siete in ritardo." ],
+          "why": "*Tu sei*, *voi siete*. La expresión *in ritardo* (con retraso) no cambia."
+        },
+        {
+          "type": "fix",
+          "text": "Sono fame: mangiamo qualcosa?",
+          "answers": [ "Ho fame: mangiamo qualcosa?", "Io ho fame: mangiamo qualcosa?" ],
+          "why": "El hambre se «tiene» también en italiano: *ho fame*."
+        },
+        {
+          "type": "fix",
+          "text": "Paolo e Lucia ha una casa al mare.",
+          "answers": [ "Paolo e Lucia hanno una casa al mare." ],
+          "why": "Son dos personas (*loro*), por eso el verbo es *hanno*."
+        }
+      ]
+    },
+    {
+      "id": "it-g02",
+      "level": "A1",
+      "title": "Il, lo, la: los artículos y el género",
+      "can": "Puedo elegir el artículo adecuado para una cosa o una persona.",
+      "explanation": [
+        "Casi todas las palabras en *-o* son masculinas y casi todas las palabras en *-a* son femeninas. Las palabras en *-e* pueden ser de los dos géneros: apréndelas con su artículo.",
+        "El artículo depende también de **cómo empieza** la palabra siguiente. Las masculinas que empiezan por *s* + consonante, *z*, *gn* o *ps* llevan *lo* y *uno*.",
+        "Delante de vocal, *lo* y *la* se convierten en *l'*. El femenino *una* pasa a *un'* (*un'amica*), pero el masculino *un* no lleva apóstrofo (*un amico*)."
+      ],
+      "table": {
+        "head": [ "Empieza por", "Masculino", "Femenino" ],
+        "rows": [
+          [ "consonante", "il libro, un libro", "la casa, una casa" ],
+          [ "s + consonante, z, gn, ps", "lo studente, uno studente", "la strada, una strada" ],
+          [ "vocal", "l'amico, un amico", "l'amica, un'amica" ]
+        ]
+      },
+      "examples": [
+        { "text": "Il treno è in ritardo.", "translation": "El tren lleva retraso." },
+        { "text": "Lo zio di Anna è simpatico.", "translation": "El tío de Anna es simpático." },
+        { "text": "L'acqua è fredda.", "translation": "El agua está fría." },
+        { "text": "C'è una lettera per te.", "translation": "Hay una carta para ti." }
+      ],
+      "tip": "Algunas palabras cambian de género respecto al español: *il latte* (la leche), *il sale* (la sal), *il fiore* (la flor), *il naso* (la nariz).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "___ zaino di Giulia è rosso.",
+          "answers": [ "Lo" ],
+          "hint": "el, la",
+          "why": "*Zaino* es masculino y empieza por *z*: lleva *lo*."
+        },
+        {
+          "type": "gap",
+          "text": "Compro il pane e ___ latte.",
+          "answers": [ "il" ],
+          "hint": "el, la",
+          "why": "*Latte* es masculino en italiano, aunque «leche» sea femenino: *il latte*."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *Ho ___ amica a Bologna.*",
+          "options": [ "un", "un'", "uno" ],
+          "correct": 1,
+          "why": "*Amica* es femenino y empieza por vocal: *una* se acorta en *un'*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué palabra lleva el artículo *lo*?",
+          "options": [ "specchio", "sole", "libro", "amico" ],
+          "correct": 0,
+          "why": "*Specchio* empieza por *s* + consonante. En *sole*, detrás de la *s* hay una vocal: *il sole*."
+        },
+        {
+          "type": "order",
+          "answer": "Il fiore giallo è per la nonna.",
+          "hint": "Empieza por *Il fiore giallo*.",
+          "translation": "La flor amarilla es para la abuela.",
+          "why": "*Fiore* es masculino, por eso se dice *il fiore giallo*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia «un, una» por «el, la».",
+          "source": "Vedo uno scoiattolo.",
+          "answers": [ "Vedo lo scoiattolo.", "Io vedo lo scoiattolo." ],
+          "why": "*Scoiattolo* (ardilla) empieza por *s* + consonante: *uno scoiattolo*, *lo scoiattolo*."
+        },
+        {
+          "type": "fix",
+          "text": "Il studente è in biblioteca.",
+          "answers": [ "Lo studente è in biblioteca.", "Uno studente è in biblioteca." ],
+          "why": "Delante de *s* + consonante no se usa *il*, sino *lo*."
+        },
+        {
+          "type": "fix",
+          "text": "La sale è sul tavolo.",
+          "answers": [ "Il sale è sul tavolo." ],
+          "why": "«La sal» es masculino en italiano: *il sale*."
+        }
+      ]
+    },
+    {
+      "id": "it-g03",
+      "level": "A1",
+      "title": "El presente: parlo, prendo, dormo",
+      "can": "Puedo contar lo que hago cada día.",
+      "explanation": [
+        "Hay tres grupos de verbos: *-are* (*parlare*), *-ere* (*prendere*) e *-ire* (*dormire*). Quita el final y añade el de cada persona.",
+        "Las formas de *io*, *tu* y *noi* acaban igual en los tres grupos: *-o*, *-i*, *-iamo*.",
+        "Muchos verbos en *-ire*, como *capire* (entender), *preferire* y *finire*, añaden *-isc-* en todas las personas menos *noi* y *voi*: *capisco*, pero *capiamo*."
+      ],
+      "table": {
+        "head": [ "Persona", "parlare", "prendere", "dormire", "capire" ],
+        "rows": [
+          [ "io", "parlo", "prendo", "dormo", "capisco" ],
+          [ "tu", "parli", "prendi", "dormi", "capisci" ],
+          [ "lui, lei", "parla", "prende", "dorme", "capisce" ],
+          [ "noi", "parliamo", "prendiamo", "dormiamo", "capiamo" ],
+          [ "voi", "parlate", "prendete", "dormite", "capite" ],
+          [ "loro", "parlano", "prendono", "dormono", "capiscono" ]
+        ]
+      },
+      "examples": [
+        { "text": "Parli molto bene.", "translation": "Hablas muy bien." },
+        { "text": "La mattina prendo il treno.", "translation": "Por la mañana tomo el tren." },
+        { "text": "I bambini dormono.", "translation": "Los niños duermen." },
+        { "text": "Non capisco.", "translation": "No entiendo." }
+      ],
+      "tip": "En la forma de *loro*, la voz no carga en *-ano* ni en *-ono*: se dice **par**-la-no, **dor**-mo-no.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Noi ___ italiano con i vicini.",
+          "answers": [ "parliamo" ],
+          "hint": "parlare",
+          "why": "Con *noi*, todos los verbos acaban en *-iamo*: *parliamo*."
+        },
+        {
+          "type": "gap",
+          "text": "Voi ___ l'autobus o il treno?",
+          "answers": [ "prendete" ],
+          "hint": "prendere",
+          "why": "Los verbos en *-ere* acaban en *-ete* con *voi*: *prendete*."
+        },
+        {
+          "type": "gap",
+          "text": "Tu ___ tutto quando parlo veloce?",
+          "answers": [ "capisci" ],
+          "hint": "capire",
+          "why": "*Capire* añade *-isc-*: *io capisco*, *tu capisci*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué significa *Lavorano di notte*?",
+          "options": [ "Trabajan de noche.", "Trabajo de noche.", "Trabajamos de noche.", "Trabajáis de noche." ],
+          "correct": 0,
+          "why": "El final *-ano* corresponde a *loro*: «ellos» o «ellas»."
+        },
+        {
+          "type": "order",
+          "answer": "I miei nonni abitano in montagna.",
+          "also": [ "In montagna abitano i miei nonni.", "Abitano in montagna i miei nonni." ],
+          "translation": "Mis abuelos viven en la montaña.",
+          "why": "*I miei nonni* son *loro*, por eso el verbo acaba en *-ano*: *abitano*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia de *io* a *loro*.",
+          "source": "Leggo un libro in treno.",
+          "answers": [ "Leggono un libro in treno.", "Loro leggono un libro in treno." ],
+          "why": "*Leggere* es un verbo en *-ere*: *io leggo*, *loro leggono*."
+        },
+        {
+          "type": "fix",
+          "text": "Anna e Marco dormeno fino a tardi.",
+          "answers": [ "Anna e Marco dormono fino a tardi." ],
+          "why": "Los verbos en *-ire* acaban en *-ono* con *loro*: *dormono*."
+        },
+        {
+          "type": "fix",
+          "text": "Io preferio il tè.",
+          "answers": [ "Io preferisco il tè.", "Preferisco il tè." ],
+          "why": "*Preferire* funciona como *capire*: *io preferisco*."
+        }
+      ]
+    },
+    {
+      "id": "it-g04",
+      "level": "A1",
+      "title": "Decir que no y hacer preguntas",
+      "can": "Puedo negar algo y hacer preguntas sencillas.",
+      "explanation": [
+        "Para negar, pon *non* justo delante del verbo: *Non lavoro oggi.* Para contestar «no», se dice *no*: *No, grazie.*",
+        "Igual que en español, puede haber dos negaciones: *Non mangio niente* (no como nada), *Non viene nessuno* (no viene nadie).",
+        "Una pregunta de sí o no lleva el mismo orden que una frase normal. Cambia la entonación: *Abiti qui?* Al escribir, solo se pone el signo del final."
+      ],
+      "table": {
+        "head": [ "Italiano", "Español", "Ejemplo" ],
+        "rows": [
+          [ "chi", "quién", "Chi è?" ],
+          [ "che cosa", "qué", "Che cosa mangi?" ],
+          [ "dove", "dónde", "Dove abiti?" ],
+          [ "quando", "cuándo", "Quando arrivi?" ],
+          [ "come", "cómo", "Come stai?" ],
+          [ "perché", "por qué / porque", "Perché ridi?" ],
+          [ "quanto", "cuánto", "Quanto costa?" ]
+        ]
+      },
+      "examples": [
+        { "text": "Non ho tempo.", "translation": "No tengo tiempo." },
+        { "text": "Non c'è nessuno.", "translation": "No hay nadie." },
+        { "text": "Parli spagnolo?", "translation": "¿Hablas español?" },
+        { "text": "Quanti fratelli hai?", "translation": "¿Cuántos hermanos tienes?" }
+      ],
+      "tip": "*Perché* sirve para preguntar y para responder: *Perché ridi? Perché sono felice.*",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "— ___ abiti? — A Torino.",
+          "answers": [ "Dove" ],
+          "hint": "dónde",
+          "why": "La respuesta es un lugar, por eso se pregunta con *dove*."
+        },
+        {
+          "type": "gap",
+          "text": "— ___ non vieni? — Perché ho sonno.",
+          "answers": [ "Perché", "Come mai" ],
+          "hint": "por qué",
+          "why": "*Perché* significa «por qué» y también «porque». *Come mai* es otra forma de preguntar la causa."
+        },
+        {
+          "type": "gap",
+          "text": "Non mangio ___: non ho fame.",
+          "answers": [ "niente", "nulla" ],
+          "hint": "nada",
+          "why": "«Nada» es *niente* o *nulla*, y el verbo lleva *non* delante."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo dices «No tengo coche»?",
+          "options": [ "No ho la macchina.", "Ho non la macchina.", "Non ho la macchina." ],
+          "correct": 2,
+          "why": "Delante del verbo se usa *non*. *No* se queda para responder."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pregunta corresponde a la respuesta *Siamo in cinque*?",
+          "options": [ "Dove siete?", "Quanti siete?", "Chi siete?", "Quando arrivate?" ],
+          "correct": 1,
+          "why": "*Siamo in cinque* (somos cinco) es una cantidad: *Quanti siete?*"
+        },
+        {
+          "type": "order",
+          "answer": "Quando comincia il film?",
+          "also": [ "Il film quando comincia?" ],
+          "translation": "¿Cuándo empieza la película?",
+          "why": "La palabra interrogativa va delante del verbo y *il film* suele ir detrás."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pon la frase en negativo con *non*.",
+          "source": "Il bar è aperto.",
+          "answers": [ "Il bar non è aperto.", "Non è aperto il bar." ],
+          "why": "*Non* va justo delante del verbo: *non è*."
+        },
+        {
+          "type": "fix",
+          "text": "Io no capisco questa parola.",
+          "answers": [ "Io non capisco questa parola.", "Non capisco questa parola." ],
+          "why": "Delante de un verbo, la negación es *non*, con *n* final."
+        }
+      ]
+    },
+    {
+      "id": "it-g05",
+      "level": "A1",
+      "title": "El plural: sin -s",
+      "can": "Puedo hablar de varias cosas o personas.",
+      "explanation": [
+        "En italiano el plural no lleva *-s*: cambia la última vocal. Las palabras en *-o* y en *-e* pasan a *-i*; las femeninas en *-a* pasan a *-e*.",
+        "Las palabras que acaban en vocal con acento o en consonante no cambian: *due caffè*, *due città*, *due film*.",
+        "También cambia el artículo: *il* pasa a *i*; *lo* y *l'* masculino pasan a *gli*; *la* y *l'* femenino pasan a *le*. El adjetivo sigue las mismas reglas: *le case piccole*."
+      ],
+      "table": {
+        "head": [ "Singular", "Plural" ],
+        "rows": [
+          [ "il libro", "i libri" ],
+          [ "lo studente", "gli studenti" ],
+          [ "l'albero", "gli alberi" ],
+          [ "la casa", "le case" ],
+          [ "la chiave", "le chiavi" ],
+          [ "l'amica", "le amiche" ],
+          [ "la città", "le città" ]
+        ]
+      },
+      "examples": [
+        { "text": "I negozi sono chiusi.", "translation": "Las tiendas están cerradas." },
+        { "text": "Gli zii arrivano domani.", "translation": "Los tíos llegan mañana." },
+        { "text": "Le finestre sono aperte.", "translation": "Las ventanas están abiertas." },
+        { "text": "Compro due biglietti.", "translation": "Compro dos billetes." }
+      ],
+      "tip": "Las femeninas en *-ca* y *-ga* añaden una *h* para conservar el sonido: *amica*, *amiche*. Y hay plurales especiales: *uomo*, *uomini*; *uovo*, *uova*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "In cucina ci sono quattro ___.",
+          "answers": [ "sedie" ],
+          "hint": "sedia",
+          "why": "*Sedia* es femenino en *-a*: el plural acaba en *-e*, *sedie*."
+        },
+        {
+          "type": "gap",
+          "text": "___ studenti arrivano alle otto.",
+          "answers": [ "Gli" ],
+          "hint": "los",
+          "why": "El plural de *lo* es *gli*: *lo studente*, *gli studenti*."
+        },
+        {
+          "type": "gap",
+          "text": "Prendiamo due ___, per favore.",
+          "answers": [ "caffè" ],
+          "hint": "caffè",
+          "why": "Las palabras que acaban en vocal con acento no cambian en plural."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es el plural de *l'amica*?",
+          "options": [ "le amice", "gli amici", "gli amiche", "le amiche" ],
+          "correct": 3,
+          "why": "Es femenino: artículo *le* y una *h* para conservar el sonido, *le amiche*. *Gli amici* es el plural de *l'amico*."
+        },
+        {
+          "type": "order",
+          "answer": "Le chiavi sono sotto il giornale.",
+          "also": [ "Sono sotto il giornale le chiavi." ],
+          "translation": "Las llaves están debajo del periódico.",
+          "why": "*La chiave* pasa a *le chiavi*: las palabras en *-e* hacen el plural en *-i*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pon toda la frase en plural.",
+          "source": "Il gatto è nero.",
+          "answers": [ "I gatti sono neri." ],
+          "why": "Cambian el artículo, el nombre, el verbo y el adjetivo: *i gatti sono neri*."
+        },
+        {
+          "type": "fix",
+          "text": "Compro tre libros in italiano.",
+          "answers": [ "Compro tre libri in italiano.", "Io compro tre libri in italiano." ],
+          "why": "El plural italiano no lleva *-s*: *libro*, *libri*."
+        },
+        {
+          "type": "fix",
+          "text": "Queste case sono molto bella.",
+          "answers": [ "Queste case sono molto belle." ],
+          "why": "El adjetivo también va en plural: *case belle*."
+        }
+      ]
+    },
+    {
+      "id": "it-g06",
+      "level": "A1",
+      "title": "C'è, ci sono, è: hay y está",
+      "can": "Puedo decir qué hay en un lugar y dónde está algo.",
+      "explanation": [
+        "El español usa «hay» para una cosa y para muchas. El italiano distingue: *c'è* con singular y *ci sono* con plural. *C'è un bar. Ci sono due bar.*",
+        "Para decir dónde está algo que ya conocemos, se usa *essere* sin *ci*: *Il bar è in piazza.*",
+        "En negativo, *non* va delante: *Non c'è latte*, *Non ci sono sedie*. Para preguntar por un lugar concreto: *Dov'è il bagno?*"
+      ],
+      "table": {
+        "head": [ "Español", "Italiano", "Ejemplo" ],
+        "rows": [
+          [ "hay (uno)", "c'è", "C'è un parco." ],
+          [ "hay (varios)", "ci sono", "Ci sono due parchi." ],
+          [ "está", "è", "Il parco è qui." ],
+          [ "están", "sono", "Le chiavi sono qui." ]
+        ]
+      },
+      "examples": [
+        { "text": "C'è un gatto sul tetto.", "translation": "Hay un gato en el tejado." },
+        { "text": "Ci sono molte biciclette.", "translation": "Hay muchas bicicletas." },
+        { "text": "Non c'è pane.", "translation": "No hay pan." },
+        { "text": "La banca è in via Roma.", "translation": "El banco está en la calle Roma." }
+      ],
+      "tip": "Por teléfono o en la puerta, *C'è Marco?* significa «¿Está Marco?».",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "In frigo ___ due limoni.",
+          "answers": [ "ci sono" ],
+          "hint": "hay",
+          "why": "*Due limoni* es plural, por eso se dice *ci sono*."
+        },
+        {
+          "type": "gap",
+          "text": "Scusi, ___ una farmacia qui vicino?",
+          "answers": [ "c'è" ],
+          "hint": "hay",
+          "why": "Preguntas si existe una farmacia: *c'è*, porque es singular."
+        },
+        {
+          "type": "gap",
+          "text": "Il museo ___ in piazza Verdi.",
+          "answers": [ "è", "si trova" ],
+          "hint": "está",
+          "why": "Se dice dónde está algo concreto: *il museo è…* También vale *si trova* (se encuentra)."
+        },
+        {
+          "type": "choice",
+          "question": "Completa: *Nel mio quartiere ___ molti alberi.*",
+          "options": [ "c'è", "sono", "ci sono" ],
+          "correct": 2,
+          "why": "«Hay» con un plural (*molti alberi*) es *ci sono*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué significa *Non c'è nessuno*?",
+          "options": [ "No hay nadie.", "No es nadie.", "No falta nadie." ],
+          "correct": 0,
+          "why": "*C'è* es «hay» y *nessuno* es «nadie»."
+        },
+        {
+          "type": "order",
+          "answer": "Non c'è latte in frigo.",
+          "also": [ "In frigo non c'è latte.", "Latte in frigo non c'è.", "In frigo latte non c'è.", "Latte non c'è in frigo." ],
+          "translation": "No hay leche en la nevera.",
+          "why": "La negación *non* va delante de *c'è*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *un gatto* por *tre gatti*.",
+          "source": "C'è un gatto sul tetto.",
+          "answers": [ "Ci sono tre gatti sul tetto.", "Sul tetto ci sono tre gatti." ],
+          "why": "Con un plural, *c'è* pasa a *ci sono*."
+        },
+        {
+          "type": "fix",
+          "text": "Oggi c'è molte persone in piazza.",
+          "answers": [ "Oggi ci sono molte persone in piazza." ],
+          "why": "*Molte persone* es plural: *ci sono*. En español, «hay» no cambia; en italiano, sí."
+        }
+      ]
+    }
+  ]
+}

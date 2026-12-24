@@ -1,0 +1,281 @@
+{
+  "exams": [
+    {
+      "id": "fr-e01",
+      "level": "A1",
+      "title": "Examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Un mensaje para Nina",
+          "instructions": "Lee la nota y elige la respuesta correcta.",
+          "text": [
+            "Salut Nina ! Merci de garder ma maison cette semaine. La clé est chez la voisine, Madame Blanc.",
+            "Donne de l'eau aux plantes le mardi et le vendredi. Le poisson s'appelle Napoléon. Il mange une fois par jour, le matin. Attention, la porte du jardin ne ferme pas bien.",
+            "Dans le frigo, il y a une tarte pour toi. Je rentre dimanche soir. Bises, Marc"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde está la llave?",
+              "options": [ "En el jardín", "Dentro de la nevera", "En casa de la vecina" ],
+              "correct": 2,
+              "why": "*La clé est chez la voisine.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuántas veces por semana hay que regar las plantas?",
+              "options": [ "Dos", "Una", "Siete" ],
+              "correct": 0,
+              "why": "Hay que regarlas *le mardi et le vendredi*: dos días. Lo que se hace cada día es dar de comer al pez."
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién es Napoléon?",
+              "options": [ "El vecino", "El pez", "El perro" ],
+              "correct": 1,
+              "why": "*Le poisson s'appelle Napoléon.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué problema hay en la casa?",
+              "options": [ "La nevera no enfría", "Una puerta no cierra bien", "No hay agua" ],
+              "correct": 1,
+              "why": "*La porte du jardin ne ferme pas bien.*"
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Un museo diferente",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Dans notre village, il y a un très petit musée. Il est dans une ancienne boulangerie. Il n'y a pas de tableaux, mais il y a des objets perdus : un gant, un parapluie, une clé, une lettre.",
+            "Le musée est ouvert le samedi et le dimanche, de dix heures à seize heures. L'entrée est gratuite.",
+            "C'est votre parapluie ? Vous pouvez prendre l'objet, mais il y a une règle : vous devez raconter son histoire."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué había antes en el edificio del museo?",
+              "options": [ "Una panadería", "Una escuela", "Una tienda de paraguas" ],
+              "correct": 0,
+              "why": "Está en *une ancienne boulangerie*, es decir, una antigua panadería."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué se puede ver en el museo?",
+              "options": [ "Cuadros antiguos", "Pan de otros países", "Cosas que alguien perdió" ],
+              "correct": 2,
+              "why": "No hay cuadros, sino *des objets perdus*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto cuesta la entrada?",
+              "options": [ "Diez euros", "Nada", "Dieciséis euros" ],
+              "correct": 1,
+              "why": "*L'entrée est gratuite.* El diez y el dieciséis son las horas de apertura y cierre."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiene que hacer quien encuentra su objeto y quiere llevárselo?",
+              "options": [ "Pagar", "Escribir una carta", "Contar la historia del objeto" ],
+              "correct": 2,
+              "why": "La regla es *vous devez raconter son histoire*."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En la consulta",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Bonjour, docteur. J'ai mal au dos." },
+            { "speaker": "B", "text": "Bonjour. Depuis quand ?" },
+            { "speaker": "A", "text": "Depuis trois jours." },
+            { "speaker": "B", "text": "Vous faites du sport ?" },
+            { "speaker": "A", "text": "Non, mais j'ai une nouvelle chaise au bureau." },
+            { "speaker": "B", "text": "Et elle est confortable ?" },
+            { "speaker": "A", "text": "Non. Elle est très belle, mais elle est trop petite." },
+            {
+              "speaker": "B",
+              "text": "Alors, pas de médicament. Changez de chaise et marchez trente minutes par jour !"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué le duele a la persona?",
+              "options": [ "La cabeza", "La espalda", "El pie" ],
+              "correct": 1,
+              "why": "Dice *J'ai mal au dos*. *Le dos* es la espalda."
+            },
+            {
+              "type": "choice",
+              "question": "¿Desde cuándo le duele?",
+              "options": [ "Desde hace tres días", "Desde hace trece días", "Desde hace tres semanas" ],
+              "correct": 0,
+              "why": "Responde *Depuis trois jours.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo es la silla nueva?",
+              "options": [ "Bonita y cómoda", "Fea, pero cómoda", "Bonita, pero pequeña" ],
+              "correct": 2,
+              "why": "*Elle est très belle, mais elle est trop petite.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué le recomiendan, además de cambiar de silla?",
+              "options": [ "Tomar un medicamento", "Caminar cada día", "Dormir más" ],
+              "correct": 1,
+              "why": "El consejo es *marchez trente minutes par jour*. Medicamentos, ninguno."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "En el cine",
+          "instructions": "Escucha el mensaje y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bonjour et bienvenue au cinéma du Parc. Ce soir, nous montrons un film italien à vingt heures."
+            },
+            {
+              "speaker": "A",
+              "text": "Les billets coûtent six euros. Pour les enfants, c'est quatre euros."
+            },
+            { "speaker": "A", "text": "Après le film, l'actrice principale répond à vos questions." },
+            { "speaker": "A", "text": "Attention, le café du cinéma est fermé aujourd'hui. Bonne soirée !" }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿A qué hora empieza la película?",
+              "options": [ "A las seis de la tarde", "A las ocho de la tarde", "A las diez de la noche" ],
+              "correct": 1,
+              "why": "*À vingt heures* son las veinte horas, es decir, las ocho de la tarde."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto cuesta la entrada infantil?",
+              "options": [ "Cuatro euros", "Seis euros", "Catorce euros" ],
+              "correct": 0,
+              "why": "*Pour les enfants, c'est quatre euros.* Seis es el precio normal."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa después de la película?",
+              "options": [ "Hay otra película", "Se puede tomar un café", "Se puede hablar con la actriz" ],
+              "correct": 2,
+              "why": "*L'actrice principale répond à vos questions.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué está cerrado hoy?",
+              "options": [ "La cafetería", "El parque", "La taquilla" ],
+              "correct": 0,
+              "why": "*Le café du cinéma est fermé aujourd'hui.*"
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Nous ___ en retard.",
+              "options": [ "avons", "sommes", "êtes" ],
+              "correct": 1,
+              "why": "«Llegar tarde» es *être en retard*. Con *nous* se dice *sommes*."
+            },
+            {
+              "type": "gap",
+              "text": "Elle ___ soif.",
+              "answers": [ "a" ],
+              "hint": "tener",
+              "why": "La sed se dice con *avoir*: *elle a soif*."
+            },
+            {
+              "type": "choice",
+              "question": "C'est ___ amie de Paul.",
+              "options": [ "l'", "le", "la" ],
+              "correct": 0,
+              "why": "*Amie* empieza por vocal: *la* se convierte en *l'*."
+            },
+            {
+              "type": "gap",
+              "text": "Les enfants ___ une chanson.",
+              "answers": [ "chantent" ],
+              "hint": "chanter",
+              "why": "*Les enfants* equivale a *ils*: la terminación es *-ent*."
+            },
+            {
+              "type": "choice",
+              "question": "Je ___ de voiture.",
+              "options": [ "ne ai pas", "n'ai pas", "ai ne pas" ],
+              "correct": 1,
+              "why": "*Ne* pasa a *n'* delante de vocal, y las dos partes rodean el verbo."
+            },
+            {
+              "type": "transform",
+              "prompt": "Convierte la frase en pregunta con *est-ce que*.",
+              "source": "Tu habites ici.",
+              "answers": [ "Est-ce que tu habites ici ?" ],
+              "why": "*Est-ce que* va delante y el resto no cambia."
+            },
+            {
+              "type": "gap",
+              "text": "Je voudrais deux ___, s'il vous plaît.",
+              "answers": [ "gâteaux" ],
+              "hint": "gâteau",
+              "why": "Las palabras en *-eau* forman el plural con *-x*."
+            },
+            {
+              "type": "fix",
+              "text": "Je voudrais de la pain.",
+              "answers": [ "Je voudrais du pain.", "Je voudrais un pain.", "Je voudrais le pain." ],
+              "why": "*Pain* es masculino: el partitivo es *du*."
+            },
+            {
+              "type": "order",
+              "answer": "Je ne mange pas de viande.",
+              "translation": "No como carne.",
+              "why": "*Ne* y *pas* rodean el verbo, y después de *pas* se usa *de*."
+            },
+            {
+              "type": "choice",
+              "question": "— ___ coûte ce livre ? — Dix euros.",
+              "options": [ "Comment", "Quand", "Combien" ],
+              "correct": 2,
+              "why": "Para preguntar el precio se usa *combien*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Una visita",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Tu amiga francesa Lucie va a visitarte el viernes. Escríbele un mensaje.",
+          "points": [
+            "Di cómo te sientes.",
+            "Explica dónde vives.",
+            "Propón algo para el sábado.",
+            "Hazle una pregunta."
+          ],
+          "model": "Salut Lucie ! Tu arrives vendredi et je suis très content ! J'habite près de la gare, dans une petite rue calme. Samedi, nous visitons le château et le soir, nous mangeons chez ma mère. Elle cuisine très bien ! Est-ce que tu aimes le poisson ? À vendredi ! Dani",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Cada verbo tiene la terminación de su persona?",
+            "¿Has revisado el género de los artículos?",
+            "¿Has escrito la pregunta con *est-ce que* o con el orden normal?"
+          ]
+        }
+      ]
+    }
+  ]
+}

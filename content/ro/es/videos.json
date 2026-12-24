@@ -1,0 +1,94 @@
+{
+  "videos": [
+    {
+      "id": "ro-v01",
+      "youtube": "yhFsqUx2T-g",
+      "level": "A1",
+      "kind": "Entrevista en la calle",
+      "title": "Your favourite place in Romania",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "Entrevistas en rumano sobre los lugares favoritos de Rumanía, con subtítulos en rumano y en inglés. Es habla real: basta con captar palabras sueltas.",
+      "before": [
+        "Mira un mapa de Rumanía y elige tres lugares que te llamen la atención.",
+        "¿Qué tipo de lugar suele gustar a la gente: montaña, mar, ciudad...? Haz una apuesta."
+      ],
+      "during": [
+        "Apunta los nombres de lugares que reconozcas.",
+        "Busca en los subtítulos cinco palabras rumanas que se parezcan al español."
+      ],
+      "after": [
+        "Busca en el mapa uno de los lugares que has anotado.",
+        "Di en rumano cuál es tu lugar favorito con una frase muy corta."
+      ]
+    },
+    {
+      "id": "ro-v02",
+      "youtube": "iBy9mWJIl88",
+      "level": "A1",
+      "kind": "Entrevista en la calle",
+      "title": "What is your favourite holiday?",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "La gente cuenta en rumano cuál es su fiesta favorita. Tiene subtítulos en rumano y en inglés.",
+      "before": [
+        "¿Cuál es tu fiesta favorita y por qué? Piensa en tres palabras que la describan.",
+        "¿Qué fiestas crees que se nombrarán? Escribe dos."
+      ],
+      "during": [
+        "Haz una marca cada vez que alguien nombre una fiesta que reconozcas.",
+        "Anota un saludo, una despedida o una palabra de cortesía.",
+        "Elige una respuesta corta y repítela en voz alta."
+      ],
+      "after": [
+        "Compara las fiestas que has oído con las que tú celebras.",
+        "Aprende cómo se felicita una fiesta en rumano y escribe una tarjeta de una línea."
+      ]
+    },
+    {
+      "id": "ro-v03",
+      "youtube": "k8dA2RmQ3hY",
+      "level": "A1",
+      "kind": "Entrevista en la calle",
+      "title": "Which cartoons did you watch as a child?",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "Una pregunta para viajar a la infancia: ¿qué dibujos animados veías? Las respuestas son en rumano, con subtítulos en rumano y en inglés.",
+      "before": [
+        "Haz una lista de tres dibujos animados de tu infancia.",
+        "¿Crees que coincidirás con alguien? Señala tu mejor candidato."
+      ],
+      "during": [
+        "Apunta los títulos o personajes que reconozcas, aunque suenen distintos.",
+        "Observa los gestos y el tono: ¿quién parece recordar su infancia con más ilusión?"
+      ],
+      "after": [
+        "¿Ha aparecido alguno de tu lista? Escribe cuáles tenéis en común.",
+        "Escribe en rumano tres palabras sobre tu infancia, con ayuda de los subtítulos o de un diccionario."
+      ]
+    },
+    {
+      "id": "ro-v04",
+      "youtube": "r9zSfRxRmAs",
+      "level": "A1",
+      "kind": "Clase breve",
+      "title": "How to describe pets in Romanian",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "Una clase corta para aprender a describir mascotas en rumano.",
+      "before": [
+        "Piensa en un animal que conozcas y elige tres adjetivos para describirlo.",
+        "¿Sabes ya el nombre de algún animal en rumano? Escríbelo."
+      ],
+      "during": [
+        "Anota los animales y los adjetivos que reconozcas.",
+        "Repite cada palabra nueva justo después de oírla.",
+        "Fíjate en si algún adjetivo cambia de forma y copia un ejemplo."
+      ],
+      "after": [
+        "Describe en rumano a un animal real o inventado con dos frases.",
+        "Dibuja una mascota y ponle tres etiquetas en rumano."
+      ]
+    }
+  ]
+}

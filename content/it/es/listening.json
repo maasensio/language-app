@@ -1,0 +1,250 @@
+{
+  "audios": [
+    {
+      "id": "it-l01",
+      "level": "A1",
+      "topic": "food",
+      "title": "Al bar",
+      "situation": "Una persona entra en un bar por la mañana y pide algo.",
+      "can": "Puedo entender un pedido en un bar.",
+      "lines": [
+        { "speaker": "B", "text": "Buongiorno! Che cosa prende?" },
+        { "speaker": "A", "text": "Buongiorno. Vorrei un cappuccino e un cornetto, per favore." },
+        { "speaker": "B", "text": "Il cornetto con la marmellata o con il cioccolato?" },
+        { "speaker": "A", "text": "Con la marmellata. E anche un bicchiere d'acqua." },
+        { "speaker": "B", "text": "Mangia qui o porta via?" },
+        { "speaker": "A", "text": "Mangio qui, al tavolo vicino alla finestra." },
+        { "speaker": "B", "text": "Attenzione, lì dorme il gatto." },
+        { "speaker": "A", "text": "Non c'è problema. Quanto pago?" },
+        { "speaker": "B", "text": "Quattro euro. Il gatto è gratis!" }
+      ],
+      "glossary": [
+        { "word": "il cornetto", "translation": "el cruasán" },
+        { "word": "la marmellata", "translation": "la mermelada" },
+        { "word": "portare via", "translation": "llevar (la comida)" },
+        { "word": "vicino a", "translation": "cerca de, junto a" },
+        { "word": "pagare", "translation": "pagar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿De qué quiere el cruasán?",
+          "options": [ "De chocolate", "De mermelada", "Sin nada" ],
+          "correct": 1,
+          "why": "Le ofrecen dos opciones y responde: *Con la marmellata.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde quiere desayunar?",
+          "options": [ "Junto a la ventana", "En la calle", "En la barra" ],
+          "correct": 0,
+          "why": "Dice: *Mangio qui, al tavolo vicino alla finestra.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pasa en esa mesa?",
+          "options": [ "Falta una silla", "Está reservada", "Hay un gato" ],
+          "correct": 2,
+          "why": "Le avisan: *lì dorme il gatto*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto paga?",
+          "options": [ "Cuatro euros", "Cinco euros", "Nada" ],
+          "correct": 0,
+          "why": "*Quattro euro.* Lo que es gratis es el gato."
+        }
+      ],
+      "dictation": [
+        "E anche un bicchiere d'acqua.",
+        "Mangio qui, al tavolo vicino alla finestra.",
+        "Attenzione, lì dorme il gatto."
+      ]
+    },
+    {
+      "id": "it-l02",
+      "level": "A1",
+      "topic": "city",
+      "title": "Il museo del giocattolo",
+      "situation": "Alguien pregunta en la calle cómo llegar a un museo.",
+      "can": "Puedo entender indicaciones sencillas en la calle.",
+      "lines": [
+        { "speaker": "A", "text": "Scusi, dov'è il museo del giocattolo?" },
+        { "speaker": "B", "text": "È facile. Lei va sempre dritto fino alla fontana, poi gira a destra." },
+        { "speaker": "A", "text": "È lontano?" },
+        {
+          "speaker": "B",
+          "text": "No, sono cinque minuti a piedi. Il museo è accanto alla posta e ha una porta rossa."
+        },
+        { "speaker": "A", "text": "Perfetto. È aperto adesso?" },
+        { "speaker": "B", "text": "Sì, ma chiude all'una." },
+        { "speaker": "A", "text": "Grazie mille! Lei conosce bene il museo?" },
+        { "speaker": "B", "text": "Certo. Il trenino nella prima sala è un mio regalo!" }
+      ],
+      "glossary": [
+        { "word": "il giocattolo", "translation": "el juguete" },
+        { "word": "sempre dritto", "translation": "todo recto" },
+        { "word": "girare a destra", "translation": "girar a la derecha" },
+        { "word": "accanto a", "translation": "al lado de" },
+        { "word": "la posta", "translation": "(la oficina de) correos" },
+        { "word": "il trenino", "translation": "el trenecito" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué hay que hacer en la fuente?",
+          "options": [ "Seguir recto", "Girar a la izquierda", "Girar a la derecha" ],
+          "correct": 2,
+          "why": "Hay que ir recto *fino alla fontana* y después girar *a destra*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto se tarda en llegar?",
+          "options": [ "Cinco minutos a pie", "Quince minutos a pie", "Cinco minutos en autobús" ],
+          "correct": 0,
+          "why": "*Sono cinque minuti a piedi.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo es la puerta del museo?",
+          "options": [ "Verde", "Roja", "Amarilla" ],
+          "correct": 1,
+          "why": "El museo *ha una porta rossa*."
+        },
+        {
+          "type": "choice",
+          "question": "¿A qué hora cierra el museo?",
+          "options": [ "A la una", "A las dos", "A las once" ],
+          "correct": 0,
+          "why": "*Chiude all'una.*"
+        }
+      ],
+      "dictation": [
+        "No, sono cinque minuti a piedi.",
+        "Il museo è accanto alla posta e ha una porta rossa.",
+        "Sì, ma chiude all'una."
+      ]
+    },
+    {
+      "id": "it-l03",
+      "level": "A1",
+      "topic": "family",
+      "title": "Una festa per il nonno",
+      "situation": "Matteo escucha un mensaje de voz de su tía Carla.",
+      "can": "Puedo entender los detalles principales de una invitación.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ciao Matteo, sono la zia Carla. Domenica è il compleanno del nonno. Facciamo una festa a casa mia, all'una."
+        },
+        {
+          "speaker": "A",
+          "text": "Siamo in dodici. Io preparo le lasagne. Tu porti quattro sedie, per favore? Io ho solo otto sedie."
+        },
+        {
+          "speaker": "A",
+          "text": "E il regalo? È una bicicletta rossa! Il nonno compie ottant'anni, ma vuole andare al mercato in bicicletta."
+        },
+        { "speaker": "A", "text": "Lui non sa niente: è un segreto. Un bacio!" }
+      ],
+      "glossary": [
+        { "word": "il compleanno", "translation": "el cumpleaños" },
+        { "word": "portare", "translation": "llevar, traer" },
+        { "word": "la sedia", "translation": "la silla" },
+        { "word": "compiere … anni", "translation": "cumplir … años" },
+        { "word": "il segreto", "translation": "el secreto" },
+        { "word": "il bacio", "translation": "el beso" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Dónde es la fiesta?",
+          "options": [ "En casa del abuelo", "En casa de Carla", "En casa de Matteo" ],
+          "correct": 1,
+          "why": "Carla dice: *Facciamo una festa a casa mia.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuántas personas van a ser?",
+          "options": [ "Ocho", "Cuatro", "Doce" ],
+          "correct": 2,
+          "why": "*Siamo in dodici* significa «somos doce». Ocho son las sillas de Carla."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué tiene que llevar Matteo?",
+          "options": [ "Sillas", "Lasaña", "Un regalo" ],
+          "correct": 0,
+          "why": "Le pide *quattro sedie*. La lasaña la prepara ella."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué quiere hacer el abuelo?",
+          "options": [ "Vender su bicicleta", "Ir en bicicleta al mercado", "Cocinar para la familia" ],
+          "correct": 1,
+          "why": "*Vuole andare al mercato in bicicletta.*"
+        }
+      ],
+      "dictation": [ "Domenica è il compleanno del nonno.", "Io ho solo otto sedie.", "Lui non sa niente: è un segreto." ]
+    },
+    {
+      "id": "it-l04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Un corso di ballo",
+      "situation": "Una persona llama a una escuela de baile para pedir información.",
+      "can": "Puedo entender los días, el precio y otros datos de un curso.",
+      "lines": [
+        { "speaker": "A", "text": "Buonasera. Avete un corso di ballo per principianti?" },
+        { "speaker": "B", "text": "Sì, il martedì e il giovedì, alle sette di sera." },
+        { "speaker": "A", "text": "Quanto costa?" },
+        { "speaker": "B", "text": "Quaranta euro al mese. La prima lezione è gratis." },
+        { "speaker": "A", "text": "Bene! Devo venire con un'altra persona?" },
+        { "speaker": "B", "text": "No, non è necessario." },
+        { "speaker": "A", "text": "Ma io ballo molto male!" },
+        { "speaker": "B", "text": "Non è un problema. Anch'io ballo male." },
+        { "speaker": "A", "text": "Davvero? E Lei insegna?" },
+        { "speaker": "B", "text": "No, io suono il pianoforte!" }
+      ],
+      "glossary": [
+        { "word": "il ballo", "translation": "el baile" },
+        { "word": "il principiante", "translation": "principiante" },
+        { "word": "al mese", "translation": "al mes" },
+        { "word": "devo", "translation": "tengo que" },
+        { "word": "davvero?", "translation": "¿de verdad?" },
+        { "word": "insegnare", "translation": "enseñar, dar clase" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué días es el curso?",
+          "options": [ "Lunes y miércoles", "Sábados y domingos", "Martes y jueves" ],
+          "correct": 2,
+          "why": "*Il martedì e il giovedì*: martes y jueves."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto cuesta la primera clase?",
+          "options": [ "Cuarenta euros", "Nada", "Siete euros" ],
+          "correct": 1,
+          "why": "*La prima lezione è gratis.* Cuarenta euros es el precio de un mes."
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? Hay que ir con otra persona.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "La respuesta es *No, non è necessario*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace en la escuela la persona que contesta?",
+          "options": [ "Toca el piano", "Enseña a bailar", "Aprende a bailar" ],
+          "correct": 0,
+          "why": "Al final dice: *No, io suono il pianoforte!*"
+        }
+      ],
+      "dictation": [ "Sì, il martedì e il giovedì, alle sette di sera.", "La prima lezione è gratis.", "Non è un problema." ]
+    }
+  ]
+}

@@ -15,11 +15,17 @@ const progress = {
 };
 const TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
 
+// The dark theme only changes colours, so there only the contrast has to be checked again.
+function problems(page, theme) {
+  const axe = new AxeBuilder({ page }).setLegacyMode(true);
+  return (theme === "dark" ? axe.withRules(["color-contrast"]) : axe.withTags(TAGS)).analyze();
+}
+
 for (const screen of SCREENS) {
   test(`accessible and fits: ${screen}`, async ({ page }) => {
     for (const theme of ["light", "dark"]) {
       await open(page, `#/${screen}`, { progress, theme });
-      const { violations } = await new AxeBuilder({ page }).withTags(TAGS).setLegacyMode(true).analyze();
+      const { violations } = await problems(page, theme);
       expect.soft(violations.map(({ id, nodes }) => `${id}: ${nodes[0].html}`), `${screen}, ${theme}`).toEqual([]);
       const { wide, width } = await page.evaluate(() => ({ wide: document.documentElement.scrollWidth, width: innerWidth }));
       expect.soft(wide, `${screen} is too wide`).toBeLessThanOrEqual(width);
@@ -31,7 +37,7 @@ test("answers and corrections are accessible, light and dark", async ({ page }) 
   for (const theme of ["light", "dark"]) {
     await open(page, "#/vocabulario/articulos", { theme });
     await page.getByRole("button", { name: "No lo sé" }).click();
-    const { violations } = await new AxeBuilder({ page }).withTags(TAGS).setLegacyMode(true).analyze();
+    const { violations } = await problems(page, theme);
     expect.soft(violations.map(({ id, nodes }) => `${id}: ${nodes[0].html}`)).toEqual([]);
   }
 });

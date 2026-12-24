@@ -1,0 +1,553 @@
+{
+  "topics": [
+    {
+      "id": "ro-g01",
+      "level": "A1",
+      "title": "Ser y tener: a fi, a avea",
+      "can": "Puedo decir quién soy, de dónde soy y qué tengo.",
+      "explanation": [
+        "*A fi* reúne «ser» y «estar»: *Sunt Ana* (soy Ana), *Sunt acasă* (estoy en casa). ¡Un verbo menos que elegir!",
+        "*A avea* significa «tener» y también sirve para la edad: *Am treizeci de ani* (tengo treinta años).",
+        "Como en español, el verbo ya indica la persona, así que *eu*, *tu*, *noi*… se pueden omitir: *Sunt din Spania*."
+      ],
+      "table": {
+        "head": [ "Persona", "a fi", "a avea" ],
+        "rows": [
+          [ "eu", "sunt", "am" ],
+          [ "tu", "ești", "ai" ],
+          [ "el / ea", "este (e)", "are" ],
+          [ "noi", "suntem", "avem" ],
+          [ "voi", "sunteți", "aveți" ],
+          [ "ei / ele", "sunt", "au" ]
+        ]
+      },
+      "examples": [
+        { "text": "Eu sunt Ana și el este Radu.", "translation": "Yo soy Ana y él es Radu." },
+        { "text": "Suntem acasă.", "translation": "Estamos en casa." },
+        { "text": "Ai o soră?", "translation": "¿Tienes una hermana?" },
+        { "text": "Copilul are cinci ani.", "translation": "El niño tiene cinco años." }
+      ],
+      "tip": "Para el hambre y la sed no se usa «tener»: se dice *Mi-e foame* (tengo hambre) y *Mi-e sete* (tengo sed).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Eu ___ din Spania.",
+          "answers": [ "sunt" ],
+          "hint": "a fi",
+          "why": "Con *eu*, el verbo *a fi* es *sunt*: «yo soy de España»."
+        },
+        {
+          "type": "gap",
+          "text": "Noi ___ doi copii.",
+          "answers": [ "avem" ],
+          "hint": "a avea",
+          "why": "Con *noi*, el verbo *a avea* es *avem*: «tenemos dos hijos»."
+        },
+        {
+          "type": "choice",
+          "question": "Maria … obosită.",
+          "options": [ "este", "are", "sunt" ],
+          "correct": 0,
+          "why": "«María está cansada»: se usa *a fi* y, con *ea*, la forma es *este*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice «Tengo veinte años»?",
+          "options": [ "Sunt douăzeci de ani.", "Este douăzeci de ani.", "Am douăzeci de ani." ],
+          "correct": 2,
+          "why": "La edad se dice con *a avea*, igual que en español con «tener»."
+        },
+        {
+          "type": "order",
+          "answer": "Fratele meu are o casă mare.",
+          "also": [ "O casă mare are fratele meu." ],
+          "hint": "Empieza por *Fratele*.",
+          "translation": "Mi hermano tiene una casa grande.",
+          "why": "*Fratele meu* es «él», por eso el verbo es *are*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *eu* por *noi*.",
+          "source": "Eu sunt în parc.",
+          "answers": [ "Noi suntem în parc.", "Suntem în parc." ],
+          "why": "Con *noi*, *sunt* cambia a *suntem*. El pronombre se puede omitir."
+        },
+        {
+          "type": "fix",
+          "text": "Radu, tu are o soră?",
+          "answers": [ "Radu, tu ai o soră?", "Radu, ai o soră?", "Radu, ai tu o soră?" ],
+          "why": "Con *tu* se dice *ai*; *are* es para *el* y *ea*."
+        },
+        {
+          "type": "gap",
+          "text": "Voi ___ studenți?",
+          "answers": [ "sunteți" ],
+          "hint": "a fi",
+          "why": "Con *voi*, el verbo *a fi* es *sunteți*: «¿sois estudiantes?»."
+        }
+      ]
+    },
+    {
+      "id": "ro-g02",
+      "level": "A1",
+      "title": "Un, o, niște: los tres géneros",
+      "can": "Puedo usar el artículo adecuado con palabras frecuentes.",
+      "explanation": [
+        "El rumano tiene tres géneros. Los masculinos llevan *un* y los femeninos llevan *o*: *un prieten* (un amigo), *o casă* (una casa).",
+        "El neutro es mitad y mitad: en singular se comporta como masculino (*un tren*) y en plural como femenino (*două trenuri*).",
+        "Pistas: las palabras acabadas en consonante suelen llevar *un*; las acabadas en *-ă* o *-ea*, casi siempre *o*. Con *-e* hay de todo: *un frate*, *o carte*.",
+        "En plural, «unos» y «unas» se dicen igual: *niște*."
+      ],
+      "table": {
+        "head": [ "Género", "Singular", "Plural" ],
+        "rows": [
+          [ "masculino", "un prieten", "doi prieteni" ],
+          [ "femenino", "o casă", "două case" ],
+          [ "neutro", "un tren", "două trenuri" ]
+        ]
+      },
+      "examples": [
+        { "text": "Am un frate și o soră.", "translation": "Tengo un hermano y una hermana." },
+        { "text": "Este un oraș frumos.", "translation": "Es una ciudad bonita." },
+        { "text": "Cumpăr niște mere.", "translation": "Compro unas manzanas." }
+      ],
+      "tip": "Aprende cada palabra con su artículo y su plural: *un tren, două trenuri*. Así ya sabes su género.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Am ___ pisică neagră.",
+          "answers": [ "o" ],
+          "hint": "una",
+          "why": "*Pisică* es femenino y acaba en *-ă*, así que lleva *o*."
+        },
+        {
+          "type": "gap",
+          "text": "Este ___ oraș mic.",
+          "answers": [ "un" ],
+          "hint": "una",
+          "why": "Aunque «ciudad» es femenino en español, *oraș* es neutro y en singular lleva *un*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué palabra lleva *o*?",
+          "options": [ "tren", "copil", "carte", "telefon" ],
+          "correct": 2,
+          "why": "Se dice *o carte* (un libro). Las demás acaban en consonante y llevan *un*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué palabra es neutra?",
+          "options": [ "frate", "scaun", "floare" ],
+          "correct": 1,
+          "why": "Se dice *un scaun*, pero *două scaune*. *Frate* es masculino y *floare*, femenino."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *frate* por *soră*.",
+          "source": "Am un frate în Spania.",
+          "answers": [ "Am o soră în Spania." ],
+          "why": "*Soră* es femenino, así que *un* cambia a *o*."
+        },
+        {
+          "type": "fix",
+          "text": "Vreau un cafea, vă rog.",
+          "answers": [ "Vreau o cafea, vă rog.", "Vreau cafea, vă rog." ],
+          "why": "*Cafea* acaba en *-ea* y es femenino: *o cafea*."
+        },
+        {
+          "type": "order",
+          "answer": "Avem o profesoară foarte bună.",
+          "also": [ "O profesoară foarte bună avem.", "Avem o foarte bună profesoară." ],
+          "translation": "Tenemos una profesora muy buena.",
+          "why": "El artículo va delante del nombre y el adjetivo suele ir detrás, como en español."
+        },
+        {
+          "type": "gap",
+          "text": "Cumpăr ___ mere și o pâine.",
+          "answers": [ "niște" ],
+          "hint": "unas",
+          "why": "*Niște* sirve para «unos» y «unas»: no cambia con el género."
+        }
+      ]
+    },
+    {
+      "id": "ro-g03",
+      "level": "A1",
+      "title": "El presente de los verbos regulares",
+      "can": "Puedo contar qué hago cada día.",
+      "explanation": [
+        "Los verbos rumanos cambian la terminación, como los españoles. El infinitivo lleva *a* delante: *a cânta* (cantar), *a merge* (ir).",
+        "Algunos verbos añaden un trocito entre la raíz y la terminación: *-ez-* en *a lucra* (*lucrez*) y *-esc-* en *a vorbi* (*vorbesc*). Desaparece con *noi* y *voi*.",
+        "Fíjate en *ei*: en los verbos en *-a* coincide con *el* (*el cântă, ei cântă*). En muchos de los demás coincide con *eu* (*eu merg, ei merg*)."
+      ],
+      "table": {
+        "head": [ "Persona", "a cânta", "a lucra", "a merge", "a vorbi" ],
+        "rows": [
+          [ "eu", "cânt", "lucrez", "merg", "vorbesc" ],
+          [ "tu", "cânți", "lucrezi", "mergi", "vorbești" ],
+          [ "el / ea", "cântă", "lucrează", "merge", "vorbește" ],
+          [ "noi", "cântăm", "lucrăm", "mergem", "vorbim" ],
+          [ "voi", "cântați", "lucrați", "mergeți", "vorbiți" ],
+          [ "ei / ele", "cântă", "lucrează", "merg", "vorbesc" ]
+        ]
+      },
+      "examples": [
+        { "text": "Vorbesc puțin română.", "translation": "Hablo un poco de rumano." },
+        { "text": "Ana lucrează la spital.", "translation": "Ana trabaja en el hospital." },
+        { "text": "Mergem la piață sâmbăta.", "translation": "Vamos al mercado los sábados." },
+        { "text": "Vecinii mei cântă foarte bine.", "translation": "Mis vecinos cantan muy bien." }
+      ],
+      "tip": "Con *tu*, casi todos los verbos acaban en *-i*: *cânți, mergi, vorbești*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Eu ___ la o farmacie.",
+          "answers": [ "lucrez" ],
+          "hint": "a lucra",
+          "why": "*A lucra* añade *-ez* con *eu*: *lucrez*."
+        },
+        {
+          "type": "gap",
+          "text": "Noi ___ română cu vecinii.",
+          "answers": [ "vorbim" ],
+          "hint": "a vorbi",
+          "why": "Con *noi* no aparece *-esc-*: se dice *vorbim*."
+        },
+        {
+          "type": "choice",
+          "question": "Tu … cu trenul?",
+          "options": [ "merg", "mergi", "merge" ],
+          "correct": 1,
+          "why": "Con *tu*, el verbo acaba en *-i*: *mergi*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *eu* por *ei*.",
+          "source": "Eu vorbesc cu Ana.",
+          "answers": [ "Ei vorbesc cu Ana.", "Vorbesc cu Ana." ],
+          "why": "En *a vorbi*, la forma de *eu* y la de *ei* son iguales: *vorbesc*."
+        },
+        {
+          "type": "fix",
+          "text": "Sora mea lucrez la spital.",
+          "answers": [ "Sora mea lucrează la spital." ],
+          "why": "*Sora mea* es *ea*, así que la forma correcta es *lucrează*. *Lucrez* es para *eu*."
+        },
+        {
+          "type": "gap",
+          "text": "Voi ___ foarte frumos!",
+          "answers": [ "cântați" ],
+          "hint": "a cânta",
+          "why": "Con *voi*, los verbos en *-a* acaban en *-ați*: *cântați*."
+        },
+        {
+          "type": "order",
+          "answer": "Copiii cântă în grădină.",
+          "also": [
+            "În grădină cântă copiii.",
+            "Cântă copiii în grădină.",
+            "În grădină copiii cântă.",
+            "Copiii în grădină cântă.",
+            "Cântă în grădină copiii."
+          ],
+          "translation": "Los niños cantan en el jardín.",
+          "why": "En los verbos en *-a*, *ei* y *el* comparten forma: *cântă*."
+        },
+        {
+          "type": "choice",
+          "question": "Ei … la muzeu.",
+          "options": [ "mergem", "merge", "merg" ],
+          "correct": 2,
+          "why": "En *a merge*, la forma de *ei* es igual que la de *eu*: *merg*."
+        }
+      ]
+    },
+    {
+      "id": "ro-g04",
+      "level": "A1",
+      "title": "Decir que no y preguntar",
+      "can": "Puedo negar una frase y hacer preguntas sencillas.",
+      "explanation": [
+        "Para negar, pon *nu* delante del verbo: *Nu vorbesc franceză.* Con las formas de *a avea* es frecuente la contracción: *n-am, n-ai, n-are*.",
+        "Como en español, la doble negación es correcta: *Nu văd nimic* (no veo nada). Pero *nu* se mantiene siempre, incluso si *nimeni* va delante: *Nimeni nu știe* (nadie sabe).",
+        "Para preguntar basta con la entonación: *Ai timp?* Con una palabra interrogativa, esta suele ir al principio y el verbo justo detrás: *Unde locuiești?*"
+      ],
+      "table": {
+        "head": [ "Rumano", "Español", "Ejemplo" ],
+        "rows": [
+          [ "ce", "qué", "Ce faci?" ],
+          [ "cine", "quién", "Cine este?" ],
+          [ "unde", "dónde", "Unde ești?" ],
+          [ "când", "cuándo", "Când vii?" ],
+          [ "cum", "cómo", "Cum ești?" ],
+          [ "cât", "cuánto", "Cât costă?" ],
+          [ "de ce", "por qué", "De ce râzi?" ]
+        ]
+      },
+      "examples": [
+        { "text": "Nu am timp azi.", "translation": "Hoy no tengo tiempo." },
+        { "text": "Nimeni nu este acasă.", "translation": "No hay nadie en casa." },
+        { "text": "Unde este gara?", "translation": "¿Dónde está la estación?" },
+        { "text": "De ce nu mănânci?", "translation": "¿Por qué no comes?" }
+      ],
+      "tip": "*Nu* sirve tanto para «no» como respuesta como para negar el verbo: *Nu, nu vreau.*",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "— ___ locuiești? — În București.",
+          "answers": [ "Unde" ],
+          "hint": "dónde",
+          "why": "La respuesta es un lugar, así que se pregunta con *unde*."
+        },
+        {
+          "type": "gap",
+          "text": "Nu văd ___.",
+          "answers": [ "nimic" ],
+          "hint": "nada",
+          "why": "«Nada» es *nimic* y acompaña a *nu*: la doble negación es correcta."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di lo contrario: pon la frase en negativo.",
+          "source": "Ana vorbește franceză.",
+          "answers": [ "Ana nu vorbește franceză." ],
+          "why": "*Nu* va justo delante del verbo."
+        },
+        {
+          "type": "choice",
+          "question": "— … ești? — Bine, mulțumesc.",
+          "options": [ "Cum", "Cine", "Când" ],
+          "correct": 0,
+          "why": "La respuesta es «bien», así que se pregunta «cómo»: *cum*."
+        },
+        {
+          "type": "fix",
+          "text": "Eu am nu timp azi.",
+          "answers": [
+            "Eu nu am timp azi.",
+            "Eu n-am timp azi.",
+            "Nu am timp azi.",
+            "N-am timp azi.",
+            "Azi nu am timp.",
+            "Azi n-am timp.",
+            "Azi eu nu am timp.",
+            "Azi eu n-am timp.",
+            "Eu azi nu am timp.",
+            "Eu azi n-am timp."
+          ],
+          "why": "*Nu* va delante del verbo, nunca detrás: *nu am* o *n-am*."
+        },
+        {
+          "type": "order",
+          "answer": "De ce nu vii cu noi?",
+          "also": [ "Cu noi de ce nu vii?", "De ce cu noi nu vii?" ],
+          "hint": "Empieza por *De*.",
+          "translation": "¿Por qué no vienes con nosotros?",
+          "why": "Primero va la palabra interrogativa (*de ce*) y después *nu* + verbo."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice «No veo a nadie»?",
+          "options": [ "Văd pe nimeni.", "Nu văd nimic.", "Nu văd pe nimeni." ],
+          "correct": 2,
+          "why": "Hace falta *nu* y también *nimeni* («nadie»). *Nimic* significa «nada»."
+        },
+        {
+          "type": "gap",
+          "text": "— ___ costă o cafea? — Zece lei.",
+          "answers": [ "Cât" ],
+          "hint": "cuánto",
+          "why": "Para preguntar el precio se usa *cât*: *Cât costă?*"
+        }
+      ]
+    },
+    {
+      "id": "ro-g05",
+      "level": "A1",
+      "title": "Más de uno: el plural",
+      "can": "Puedo hablar de varias personas o cosas.",
+      "explanation": [
+        "El plural rumano no lleva *-s*. Los masculinos acaban en *-i*: *un prieten, doi prieteni*.",
+        "Los femeninos suelen acabar en *-e* o en *-i*: *o casă, două case*; *o carte, două cărți*. Los neutros, en *-e* o en *-uri*: *un scaun, două scaune*; *un tren, două trenuri*.",
+        "A veces cambia también una letra de dentro: *frate, frați*; *stradă, străzi*; *floare, flori*. Por eso conviene aprender el plural con cada palabra.",
+        "«Dos» tiene dos formas: *doi* con masculinos y *două* con femeninos y neutros."
+      ],
+      "table": {
+        "head": [ "Género", "Uno", "Dos" ],
+        "rows": [
+          [ "masculino", "un copac", "doi copaci" ],
+          [ "femenino", "o pisică", "două pisici" ],
+          [ "femenino", "o cameră", "două camere" ],
+          [ "neutro", "un bilet", "două bilete" ],
+          [ "neutro", "un oraș", "două orașe" ],
+          [ "neutro", "un hotel", "două hoteluri" ]
+        ]
+      },
+      "examples": [
+        { "text": "Am doi frați și două surori.", "translation": "Tengo dos hermanos y dos hermanas." },
+        { "text": "Vreau două bilete, vă rog.", "translation": "Quiero dos billetes, por favor." },
+        { "text": "Orașul are multe parcuri.", "translation": "La ciudad tiene muchos parques." }
+      ],
+      "tip": "La *-i* final del plural apenas se oye: *prieteni* suena casi como «prieteñ», con una i muy corta.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Am doi ___ în Cluj.",
+          "answers": [ "prieteni" ],
+          "hint": "prieten",
+          "why": "*Prieten* es masculino y forma el plural con *-i*."
+        },
+        {
+          "type": "gap",
+          "text": "Avem două ___ mici.",
+          "answers": [ "camere" ],
+          "hint": "cameră",
+          "why": "*Cameră* cambia la *-ă* por *-e*: *două camere*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es el plural de *tren*?",
+          "options": [ "trene", "treni", "trenuri" ],
+          "correct": 2,
+          "why": "*Tren* es neutro y forma el plural con *-uri*: *două trenuri*."
+        },
+        {
+          "type": "choice",
+          "question": "Ana are … frați.",
+          "options": [ "doi", "două", "un" ],
+          "correct": 0,
+          "why": "*Frați* es masculino plural, así que «dos» es *doi*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *o* por *două*.",
+          "source": "Cumpăr o carte.",
+          "answers": [ "Cumpăr două cărți." ],
+          "why": "El plural de *carte* es *cărți*: cambian la vocal y la *t*."
+        },
+        {
+          "type": "fix",
+          "text": "Cumpăr doi bilete.",
+          "answers": [ "Cumpăr două bilete." ],
+          "why": "*Bilet* es neutro. En plural se comporta como femenino y lleva *două*."
+        },
+        {
+          "type": "order",
+          "answer": "Orașul are trei parcuri mari.",
+          "also": [ "Trei parcuri mari are orașul.", "Are orașul trei parcuri mari." ],
+          "hint": "Empieza por *Orașul*.",
+          "translation": "La ciudad tiene tres parques grandes.",
+          "why": "*Parc* es neutro: *trei parcuri*. El adjetivo también va en plural: *mari*."
+        },
+        {
+          "type": "gap",
+          "text": "Pe stradă sunt multe ___.",
+          "answers": [ "magazine" ],
+          "hint": "magazin",
+          "why": "*Magazin* es neutro y forma el plural con *-e*: *magazine*."
+        }
+      ]
+    },
+    {
+      "id": "ro-g06",
+      "level": "A1",
+      "title": "El artículo que va al final: casa, trenul",
+      "can": "Puedo decir «el» y «la» en rumano.",
+      "explanation": [
+        "En rumano, «el» y «la» no van delante: se pegan al final de la palabra. *Un tren* es «un tren» y *trenul* es «el tren».",
+        "Con *un*, se añade *-ul* si la palabra acaba en consonante (*orașul*), *-l* si acaba en *-u* (*biroul*) y *-le* si acaba en *-e* (*fratele*).",
+        "Con *o*, la *-ă* final se convierte en *-a*: *o casă, casa*. Si acaba en *-e*, se añade *-a*: *cartea*. Las acabadas en *-ie* pasan a *-ia* (*farmacia*) y las acabadas en *-ea*, a *-eaua* (*cafeaua*).",
+        "Detrás de casi todas las preposiciones, el nombre solo va sin artículo: *la școală* (en la escuela), *în parc* (en el parque). Una excepción es *cu* con los medios de transporte: *cu trenul*."
+      ],
+      "table": {
+        "head": [ "Un / una", "El / la", "Español" ],
+        "rows": [
+          [ "un tren", "trenul", "el tren" ],
+          [ "un birou", "biroul", "la oficina" ],
+          [ "un frate", "fratele", "el hermano" ],
+          [ "o casă", "casa", "la casa" ],
+          [ "o carte", "cartea", "el libro" ],
+          [ "o farmacie", "farmacia", "la farmacia" ],
+          [ "o cafea", "cafeaua", "el café" ]
+        ]
+      },
+      "examples": [
+        { "text": "Trenul pleacă la opt.", "translation": "El tren sale a las ocho." },
+        { "text": "Unde este cartea?", "translation": "¿Dónde está el libro?" },
+        { "text": "Casa are o grădină mică.", "translation": "La casa tiene un jardín pequeño." },
+        { "text": "Copiii sunt în parc.", "translation": "Los niños están en el parque." }
+      ],
+      "tip": "Una sola letra cambia el sentido: *casă* es «casa» y *casa* es «la casa». Escucha la diferencia: la *ă* suena más cerrada, casi como un titubeo.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "___ pleacă la ora opt.",
+          "answers": [ "Trenul" ],
+          "hint": "el tren",
+          "why": "*Tren* acaba en consonante, así que se añade *-ul*: *trenul*."
+        },
+        {
+          "type": "gap",
+          "text": "Unde este ___ ta?",
+          "answers": [ "casa" ],
+          "hint": "casă",
+          "strict": true,
+          "why": "Hace falta «la casa», con el artículo al final: la *-ă* se convierte en *-a*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice «el hermano»?",
+          "options": [ "fratul", "fratele", "frateul" ],
+          "correct": 1,
+          "why": "Las palabras con *un* que acaban en *-e* añaden *-le*: *fratele*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia «un libro» por «el libro».",
+          "source": "Citesc o carte.",
+          "answers": [ "Citesc cartea." ],
+          "why": "*O carte* es «un libro». Para decir «el libro» se quita *o* y se añade *-a*: *cartea*."
+        },
+        {
+          "type": "fix",
+          "text": "Azi mergem la parcul.",
+          "answers": [
+            "Azi mergem la parc.",
+            "Azi mergem în parc.",
+            "Azi mergem la un parc.",
+            "Mergem azi la parc.",
+            "Mergem la parc azi."
+          ],
+          "why": "Detrás de *la*, un nombre solo va sin artículo: *la parc*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo se dice «El café está caliente»?",
+          "options": [ "Cafeaua este caldă.", "O cafea este caldă.", "Cafea este caldă." ],
+          "correct": 0,
+          "why": "*Cafea* acaba en *-ea* y con artículo es *cafeaua*. *O cafea* es «un café»."
+        },
+        {
+          "type": "order",
+          "answer": "Câinele doarme sub masă.",
+          "also": [
+            "Sub masă doarme câinele.",
+            "Câinele sub masă doarme.",
+            "Doarme câinele sub masă.",
+            "Doarme sub masă câinele.",
+            "Sub masă câinele doarme."
+          ],
+          "translation": "El perro duerme debajo de la mesa.",
+          "why": "*Câinele* lleva el artículo al final, pero detrás de *sub* el nombre va solo: *masă*."
+        },
+        {
+          "type": "gap",
+          "text": "___ este deschisă azi.",
+          "answers": [ "Farmacia" ],
+          "hint": "la farmacia",
+          "why": "Las palabras en *-ie* cambian la *-e* por *-a*: *farmacie, farmacia*."
+        }
+      ]
+    }
+  ]
+}

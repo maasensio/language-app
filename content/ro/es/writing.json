@@ -1,0 +1,85 @@
+{
+  "tasks": [
+    {
+      "id": "ro-w01",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "Bună, eu sunt...",
+      "can": "Puedo presentarme por escrito.",
+      "task": "Entras en un grupo de intercambio de idiomas. Escribe un mensaje breve para presentarte (30-50 palabras).",
+      "points": [
+        "Tu nombre y de dónde eres",
+        "Dónde vives y qué lenguas hablas",
+        "Tu familia, tus amigos o tus animales",
+        "Algo que te gusta hacer"
+      ],
+      "useful": [
+        { "text": "Mă numesc...", "translation": "Me llamo..." },
+        { "text": "Sunt din Spania.", "translation": "Soy de España." },
+        { "text": "Locuiesc în...", "translation": "Vivo en..." },
+        { "text": "Îmi place să citesc.", "translation": "Me gusta leer." }
+      ],
+      "model": "Bună! Mă numesc Elena și am treizeci de ani. Sunt din Spania, dar locuiesc în Cluj. Lucrez la o școală. Vorbesc spaniolă și puțin română. Am un frate și o pisică neagră. Îmi place să citesc și să merg la munte.",
+      "checklist": [
+        "¿Has saludado y dicho tu nombre?",
+        "¿Concuerda cada verbo con la persona (*eu sunt*, *eu am*)?",
+        "¿Has elegido bien entre *un* y *o*?",
+        "¿Has escrito los signos de *ă, â, î, ș, ț*?"
+      ]
+    },
+    {
+      "id": "ro-w02",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Vii cu mine?",
+      "can": "Puedo invitar a alguien y proponer una hora y un lugar.",
+      "task": "Escribe un mensaje a una persona de tu grupo de amistades para hacer algo juntos el fin de semana (30-50 palabras).",
+      "points": [
+        "Saluda y pregunta cómo está",
+        "Propón un plan",
+        "Indica el día, la hora y el lugar",
+        "Pide una respuesta y despídete"
+      ],
+      "useful": [
+        { "text": "Ce faci?", "translation": "¿Qué tal?" },
+        { "text": "Vrei să vii cu mine?", "translation": "¿Quieres venir conmigo?" },
+        { "text": "Ne vedem la ora zece.", "translation": "Nos vemos a las diez." },
+        { "text": "Pe curând!", "translation": "¡Hasta pronto!" }
+      ],
+      "model": "Bună, Mihai! Ce faci? Sâmbătă merg la piață și apoi la o cafenea în centru. Vrei să vii cu mine? Ne vedem la ora zece, lângă gară. Cafeneaua are prăjituri foarte bune. Scrie-mi, te rog, dacă poți. Pe curând!",
+      "checklist": [
+        "¿Se entiende qué propones?",
+        "¿Aparecen el día, la hora y el lugar?",
+        "¿Has hecho al menos una pregunta?",
+        "¿Has puesto los nombres sin artículo detrás de *la* y *în* (*la piață*)?"
+      ]
+    },
+    {
+      "id": "ro-w03",
+      "level": "A1",
+      "topic": "home",
+      "title": "Casa mea",
+      "can": "Puedo describir mi casa con frases sencillas.",
+      "task": "Una amiga rumana quiere saber cómo es tu casa. Descríbela (30-50 palabras).",
+      "points": [
+        "Dónde está y si es grande o pequeña",
+        "Qué habitaciones tiene",
+        "Cuál es tu lugar preferido y por qué",
+        "Algo que no tiene"
+      ],
+      "useful": [
+        { "text": "Locuiesc într-un apartament.", "translation": "Vivo en un piso." },
+        { "text": "Am două camere.", "translation": "Tengo dos habitaciones." },
+        { "text": "Camera mea preferată este...", "translation": "Mi habitación preferida es..." },
+        { "text": "pentru că", "translation": "porque" }
+      ],
+      "model": "Locuiesc într-un apartament mic, la etajul doi. Am două camere, o bucătărie și o baie. Camera mea preferată este bucătăria, pentru că are o fereastră mare. Acolo beau cafea dimineața. Pe masă sunt mereu flori. Nu am balcon, dar lângă casă este un parc.",
+      "checklist": [
+        "¿Has nombrado al menos dos habitaciones?",
+        "¿Has explicado por qué te gusta un lugar?",
+        "¿Has usado *nu* delante del verbo para decir qué no tiene?",
+        "¿Son correctos los plurales (*două camere*)?"
+      ]
+    }
+  ]
+}

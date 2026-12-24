@@ -3,11 +3,70 @@
     {
       "id": "de",
       "speechLocale": "de-DE",
-      "names": { "es": "Alemán" },
+      "names": {
+        "es": "Alemán"
+      },
       "nativeName": "Deutsch",
-      "articles": ["der", "die", "das"],
-      "levels": ["B1", "B2"],
+      "articles": [
+        "der",
+        "die",
+        "das"
+      ],
+      "levels": [
+        "B1",
+        "B2"
+      ],
       "questionsInTarget": true,
+      "reviewedByNatives": false
+    },
+    {
+      "id": "fr",
+      "speechLocale": "fr-FR",
+      "names": {
+        "es": "Francés"
+      },
+      "nativeName": "Français",
+      "articles": [
+        "un",
+        "une"
+      ],
+      "levels": [
+        "A1"
+      ],
+      "reviewedByNatives": false
+    },
+    {
+      "id": "it",
+      "speechLocale": "it-IT",
+      "names": {
+        "es": "Italiano"
+      },
+      "nativeName": "Italiano",
+      "articles": [
+        "il",
+        "lo",
+        "la",
+        "l'"
+      ],
+      "levels": [
+        "A1"
+      ],
+      "reviewedByNatives": false
+    },
+    {
+      "id": "ro",
+      "speechLocale": "ro-RO",
+      "names": {
+        "es": "Rumano"
+      },
+      "nativeName": "Română",
+      "articles": [
+        "un",
+        "o"
+      ],
+      "levels": [
+        "A1"
+      ],
       "reviewedByNatives": false
     }
   ]

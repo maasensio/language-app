@@ -1,0 +1,94 @@
+{
+  "videos": [
+    {
+      "id": "fr-v01",
+      "youtube": "695ludBa7sc",
+      "level": "A1",
+      "kind": "Entrevista en la calle",
+      "title": "9 Beginner Questions to Get to Know Someone in French",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Nueve preguntas sencillas para conocer a alguien, con respuestas reales de gente en la calle.",
+      "before": [
+        "¿Qué le preguntas a alguien que acabas de conocer? Piensa en tres preguntas.",
+        "Escribe en francés las preguntas que ya sepas hacer."
+      ],
+      "during": [
+        "Apunta al menos tres de las preguntas que oigas.",
+        "Después de cada pregunta, para el vídeo y responde tú en francés."
+      ],
+      "after": [
+        "Elige tres preguntas y escribe tus respuestas en francés.",
+        "Practica una presentación de treinta segundos y grábate."
+      ]
+    },
+    {
+      "id": "fr-v02",
+      "youtube": "oXIWKV2VpbA",
+      "level": "A1",
+      "kind": "Francés lento",
+      "title": "How to Order at a French Bakery",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Cómo pedir en una panadería francesa, explicado en francés lento para principiantes.",
+      "before": [
+        "¿Qué te gustaría comprar en una panadería francesa? Haz una lista de tres cosas.",
+        "¿Qué palabras de cortesía conoces en francés? Dilas en voz alta."
+      ],
+      "during": [
+        "Escribe los productos que reconozcas.",
+        "Fíjate en los saludos y en las fórmulas de cortesía, y anota una.",
+        "Elige una frase para pedir y repítela tres veces."
+      ],
+      "after": [
+        "Haz tu propio pedido en francés: saluda, pide dos cosas y despídete.",
+        "¿En qué se parece a comprar el pan donde vives? Cuenta una semejanza o una diferencia."
+      ]
+    },
+    {
+      "id": "fr-v03",
+      "youtube": "tcF32PewZqY",
+      "level": "A1",
+      "kind": "Francés lento",
+      "title": "Morning Routine in Slow French",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Una rutina de mañana contada en francés lento, para aprender a hablar de lo que haces al empezar el día.",
+      "before": [
+        "Piensa en las cinco primeras cosas que haces por la mañana y ponlas en orden.",
+        "¿Cuáles de esas acciones sabes decir ya en francés?"
+      ],
+      "during": [
+        "Anota cinco palabras que reconozcas: acciones, horas u objetos.",
+        "Usa la imagen como ayuda: cuando veas una acción, intenta captar el verbo."
+      ],
+      "after": [
+        "Escribe tu rutina de la mañana en cuatro frases cortas en francés.",
+        "Compárala con la del vídeo: busca algo igual y algo distinto."
+      ]
+    },
+    {
+      "id": "fr-v04",
+      "youtube": "2l7akQYoxZE",
+      "level": "A1",
+      "kind": "Conversación lenta",
+      "title": "Talking About Hobbies in Slow French",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Una charla en francés lento sobre aficiones y tiempo libre.",
+      "before": [
+        "Escribe tres aficiones tuyas. ¿Sabes decir alguna en francés?",
+        "¿Qué aficiones crees que se mencionarán? Elige cuatro."
+      ],
+      "during": [
+        "Marca las aficiones que hayas acertado y añade una nueva.",
+        "Escucha cómo dice la gente que algo le gusta y anota una expresión.",
+        "Repite en voz alta la frase que te parezca más útil para ti."
+      ],
+      "after": [
+        "Di en francés dos cosas que te gusten y una que no.",
+        "Prepara dos preguntas en francés para hablar de aficiones con otra persona."
+      ]
+    }
+  ]
+}

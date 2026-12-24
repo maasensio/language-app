@@ -1,0 +1,828 @@
+{
+  "language": "fr",
+  "speechLocale": "fr-FR",
+  "names": { "es": "Francés" },
+  "topics": {
+    "paperwork": { "es": "Trámites" },
+    "relationships": { "es": "Relaciones" },
+    "food": { "es": "Comida" },
+    "travel": { "es": "Viajes" },
+    "health": { "es": "Salud" },
+    "work": { "es": "Trabajo" },
+    "leisure": { "es": "Ocio" },
+    "shopping": { "es": "Compras" },
+    "conversation": { "es": "Conversación" },
+    "home": { "es": "Casa" },
+    "city": { "es": "Ciudad" },
+    "technology": { "es": "Tecnología" },
+    "nature": { "es": "Naturaleza" },
+    "culture": { "es": "Cultura" },
+    "feelings": { "es": "Emociones" },
+    "society": { "es": "Sociedad" },
+    "education": { "es": "Educación" },
+    "sport": { "es": "Deporte" },
+    "family": { "es": "Familia" }
+  },
+  "cards": [
+    {
+      "id": "fr-001",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Quel est votre nom ?",
+      "noun": { "article": "un", "singular": "nom", "plural": "des noms", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Cuál es su apellido?", "noun": "el apellido, el nombre", "note": "*Nom* suele ser el apellido; el nombre de pila es *le prénom*." } }
+    },
+    {
+      "id": "fr-002",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Je voudrais un café.",
+      "noun": { "article": "un", "singular": "café", "plural": "des cafés", "gender": "m" },
+      "translations": { "es": { "sentence": "Quisiera un café.", "noun": "el café" } }
+    },
+    {
+      "id": "fr-003",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "C'est ma mère.",
+      "noun": { "article": "une", "singular": "mère", "plural": "des mères", "gender": "f" },
+      "translations": { "es": { "sentence": "Es mi madre.", "noun": "la madre" } }
+    },
+    {
+      "id": "fr-004",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Où est la gare ?",
+      "noun": { "article": "une", "singular": "gare", "plural": "des gares", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Dónde está la estación?", "noun": "la estación (de tren)" } }
+    },
+    {
+      "id": "fr-005",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "La porte est ouverte.",
+      "noun": { "article": "une", "singular": "porte", "plural": "des portes", "gender": "f" },
+      "translations": { "es": { "sentence": "La puerta está abierta.", "noun": "la puerta" } }
+    },
+    {
+      "id": "fr-006",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "J'ai un chat.",
+      "noun": { "article": "un", "singular": "chat", "plural": "des chats", "gender": "m" },
+      "translations": { "es": { "sentence": "Tengo un gato.", "noun": "el gato" } }
+    },
+    {
+      "id": "fr-007",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Le magasin est fermé.",
+      "noun": { "article": "un", "singular": "magasin", "plural": "des magasins", "gender": "m" },
+      "translations": { "es": { "sentence": "La tienda está cerrada.", "noun": "la tienda" } }
+    },
+    {
+      "id": "fr-008",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Voici mon livre.",
+      "noun": { "article": "un", "singular": "livre", "plural": "des livres", "gender": "m" },
+      "translations": { "es": { "sentence": "Este es mi libro.", "noun": "el libro" } }
+    },
+    {
+      "id": "fr-009",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Le train arrive.",
+      "noun": { "article": "un", "singular": "train", "plural": "des trains", "gender": "m" },
+      "translations": { "es": { "sentence": "Llega el tren.", "noun": "el tren" } }
+    },
+    {
+      "id": "fr-010",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "J'ai mal à la tête.",
+      "noun": { "article": "une", "singular": "tête", "plural": "des têtes", "gender": "f" },
+      "translations": { "es": { "sentence": "Me duele la cabeza.", "noun": "la cabeza", "note": "*Avoir mal à* + parte del cuerpo = «me duele…»." } }
+    },
+    {
+      "id": "fr-011",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Paul est mon ami.",
+      "noun": { "article": "un", "singular": "ami", "plural": "des amis", "gender": "m" },
+      "translations": { "es": { "sentence": "Paul es mi amigo.", "noun": "el amigo" } }
+    },
+    {
+      "id": "fr-012",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Un thé, s'il vous plaît.",
+      "noun": { "article": "un", "singular": "thé", "plural": "des thés", "gender": "m" },
+      "translations": { "es": { "sentence": "Un té, por favor.", "noun": "el té" } }
+    },
+    {
+      "id": "fr-013",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "J'aime la musique.",
+      "noun": { "article": "une", "singular": "musique", "plural": "des musiques", "gender": "f" },
+      "translations": { "es": { "sentence": "Me gusta la música.", "noun": "la música" } }
+    },
+    {
+      "id": "fr-014",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Mon téléphone ne marche pas.",
+      "noun": { "article": "un", "singular": "téléphone", "plural": "des téléphones", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi teléfono no funciona.", "noun": "el teléfono", "note": "*Marcher* es «caminar», pero también «funcionar»." } }
+    },
+    {
+      "id": "fr-015",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "J'ai une question.",
+      "noun": { "article": "une", "singular": "question", "plural": "des questions", "gender": "f" },
+      "translations": { "es": { "sentence": "Tengo una pregunta.", "noun": "la pregunta" } }
+    },
+    {
+      "id": "fr-016",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "La cuisine est petite.",
+      "noun": { "article": "une", "singular": "cuisine", "plural": "des cuisines", "gender": "f" },
+      "translations": { "es": { "sentence": "La cocina es pequeña.", "noun": "la cocina" } }
+    },
+    {
+      "id": "fr-017",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Mon frère a dix ans.",
+      "noun": { "article": "un", "singular": "frère", "plural": "des frères", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi hermano tiene diez años.", "noun": "el hermano" } }
+    },
+    {
+      "id": "fr-018",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "J'habite dans cette rue.",
+      "noun": { "article": "une", "singular": "rue", "plural": "des rues", "gender": "f" },
+      "translations": { "es": { "sentence": "Vivo en esta calle.", "noun": "la calle" } }
+    },
+    {
+      "id": "fr-019",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Elle mange une pomme.",
+      "noun": { "article": "une", "singular": "pomme", "plural": "des pommes", "gender": "f" },
+      "translations": { "es": { "sentence": "Ella come una manzana.", "noun": "la manzana" } }
+    },
+    {
+      "id": "fr-020",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Le ballon est sous la table.",
+      "noun": { "article": "un", "singular": "ballon", "plural": "des ballons", "gender": "m" },
+      "translations": { "es": { "sentence": "El balón está debajo de la mesa.", "noun": "el balón" } }
+    },
+    {
+      "id": "fr-021",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "J'ai mon passeport dans mon sac.",
+      "noun": { "article": "un", "singular": "passeport", "plural": "des passeports", "gender": "m" },
+      "translations": { "es": { "sentence": "Tengo el pasaporte en el bolso.", "noun": "el pasaporte" } }
+    },
+    {
+      "id": "fr-022",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Il y a un arbre devant la maison.",
+      "noun": { "article": "un", "singular": "arbre", "plural": "des arbres", "gender": "m" },
+      "translations": { "es": { "sentence": "Hay un árbol delante de la casa.", "noun": "el árbol" } }
+    },
+    {
+      "id": "fr-023",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "L'école commence à huit heures.",
+      "noun": { "article": "une", "singular": "école", "plural": "des écoles", "gender": "f" },
+      "translations": { "es": { "sentence": "La escuela empieza a las ocho.", "noun": "la escuela" } }
+    },
+    {
+      "id": "fr-024",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Combien coûte cette chemise ?",
+      "noun": { "article": "une", "singular": "chemise", "plural": "des chemises", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Cuánto cuesta esta camisa?", "noun": "la camisa" } }
+    },
+    {
+      "id": "fr-025",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Je cherche une pharmacie.",
+      "noun": { "article": "une", "singular": "pharmacie", "plural": "des pharmacies", "gender": "f" },
+      "translations": { "es": { "sentence": "Busco una farmacia.", "noun": "la farmacia" } }
+    },
+    {
+      "id": "fr-026",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Nous regardons un film.",
+      "noun": { "article": "un", "singular": "film", "plural": "des films", "gender": "m" },
+      "translations": { "es": { "sentence": "Estamos viendo una película.", "noun": "la película", "note": "En francés es masculino: *un film*." } }
+    },
+    {
+      "id": "fr-027",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Ma fille s'appelle Emma.",
+      "noun": { "article": "une", "singular": "fille", "plural": "des filles", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi hija se llama Emma.", "noun": "la hija, la chica" } }
+    },
+    {
+      "id": "fr-028",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Ta chambre est très jolie.",
+      "noun": { "article": "une", "singular": "chambre", "plural": "des chambres", "gender": "f" },
+      "translations": { "es": { "sentence": "Tu habitación es muy bonita.", "noun": "la habitación, el dormitorio" } }
+    },
+    {
+      "id": "fr-029",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Le musée ouvre à dix heures.",
+      "noun": { "article": "un", "singular": "musée", "plural": "des musées", "gender": "m" },
+      "translations": { "es": { "sentence": "El museo abre a las diez.", "noun": "el museo" } }
+    },
+    {
+      "id": "fr-030",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Le pain est encore chaud.",
+      "noun": { "article": "un", "singular": "pain", "plural": "des pains", "gender": "m" },
+      "translations": { "es": { "sentence": "El pan todavía está caliente.", "noun": "el pan" } }
+    },
+    {
+      "id": "fr-031",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "J'écris un message à Julie.",
+      "noun": { "article": "un", "singular": "message", "plural": "des messages", "gender": "m" },
+      "translations": { "es": { "sentence": "Le escribo un mensaje a Julie.", "noun": "el mensaje" } }
+    },
+    {
+      "id": "fr-032",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "Mon père travaille dans un bureau.",
+      "noun": { "article": "un", "singular": "bureau", "plural": "des bureaux", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi padre trabaja en una oficina.", "noun": "la oficina, el escritorio" } }
+    },
+    {
+      "id": "fr-033",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Qui est cette femme ?",
+      "noun": { "article": "une", "singular": "femme", "plural": "des femmes", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Quién es esa mujer?", "noun": "la mujer", "note": "Se pronuncia «fam»." } }
+    },
+    {
+      "id": "fr-034",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Notre hôtel est près de la plage.",
+      "noun": { "article": "un", "singular": "hôtel", "plural": "des hôtels", "gender": "m" },
+      "translations": { "es": { "sentence": "Nuestro hotel está cerca de la playa.", "noun": "el hotel" } }
+    },
+    {
+      "id": "fr-035",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Le chien dort au soleil.",
+      "noun": { "article": "un", "singular": "chien", "plural": "des chiens", "gender": "m" },
+      "translations": { "es": { "sentence": "El perro duerme al sol.", "noun": "el perro" } }
+    },
+    {
+      "id": "fr-036",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Je ne comprends pas ce mot.",
+      "noun": { "article": "un", "singular": "mot", "plural": "des mots", "gender": "m" },
+      "translations": { "es": { "sentence": "No entiendo esta palabra.", "noun": "la palabra" } }
+    },
+    {
+      "id": "fr-037",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Avez-vous un sac ?",
+      "noun": { "article": "un", "singular": "sac", "plural": "des sacs", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Tiene una bolsa?", "noun": "la bolsa, el bolso" } }
+    },
+    {
+      "id": "fr-038",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Je vais chez le médecin.",
+      "noun": { "article": "un", "singular": "médecin", "plural": "des médecins", "gender": "m" },
+      "translations": { "es": { "sentence": "Voy al médico.", "noun": "el médico", "note": "Con personas se usa *chez*: *chez le médecin*." } }
+    },
+    {
+      "id": "fr-039",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "La voiture est devant la maison.",
+      "noun": { "article": "une", "singular": "voiture", "plural": "des voitures", "gender": "f" },
+      "translations": { "es": { "sentence": "El coche está delante de la casa.", "noun": "el coche" } }
+    },
+    {
+      "id": "fr-040",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Il joue de la guitare.",
+      "noun": { "article": "une", "singular": "guitare", "plural": "des guitares", "gender": "f" },
+      "translations": { "es": { "sentence": "Toca la guitarra.", "noun": "la guitarra", "note": "Instrumentos: *jouer de*. Deportes y juegos: *jouer à*." } }
+    },
+    {
+      "id": "fr-041",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Le fromage est dans le frigo.",
+      "noun": { "article": "un", "singular": "fromage", "plural": "des fromages", "gender": "m" },
+      "translations": { "es": { "sentence": "El queso está en la nevera.", "noun": "el queso" } }
+    },
+    {
+      "id": "fr-042",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "La clé est sur la table.",
+      "noun": { "article": "une", "singular": "clé", "plural": "des clés", "gender": "f" },
+      "translations": { "es": { "sentence": "La llave está encima de la mesa.", "noun": "la llave" } }
+    },
+    {
+      "id": "fr-043",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Le professeur parle lentement.",
+      "noun": { "article": "un", "singular": "professeur", "plural": "des professeurs", "gender": "m" },
+      "translations": { "es": { "sentence": "El profesor habla despacio.", "noun": "el profesor" } }
+    },
+    {
+      "id": "fr-044",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Ce tableau est magnifique.",
+      "noun": { "article": "un", "singular": "tableau", "plural": "des tableaux", "gender": "m" },
+      "translations": { "es": { "sentence": "Este cuadro es magnífico.", "noun": "el cuadro" } }
+    },
+    {
+      "id": "fr-045",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Quelle bonne surprise !",
+      "noun": { "article": "une", "singular": "surprise", "plural": "des surprises", "gender": "f" },
+      "translations": { "es": { "sentence": "¡Qué buena sorpresa!", "noun": "la sorpresa" } }
+    },
+    {
+      "id": "fr-046",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Je voudrais un billet pour Paris.",
+      "noun": { "article": "un", "singular": "billet", "plural": "des billets", "gender": "m" },
+      "translations": { "es": { "sentence": "Quisiera un billete para París.", "noun": "el billete" } }
+    },
+    {
+      "id": "fr-047",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "La mer est calme aujourd'hui.",
+      "noun": { "article": "une", "singular": "mer", "plural": "des mers", "gender": "f" },
+      "translations": { "es": { "sentence": "El mar está en calma hoy.", "noun": "el mar", "note": "En francés siempre es femenino: *la mer*." } }
+    },
+    {
+      "id": "fr-048",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Elle nage à la piscine.",
+      "noun": { "article": "une", "singular": "piscine", "plural": "des piscines", "gender": "f" },
+      "translations": { "es": { "sentence": "Nada en la piscina.", "noun": "la piscina" } }
+    },
+    {
+      "id": "fr-049",
+      "level": "A1",
+      "topic": "paperwork",
+      "sentence": "Écrivez votre adresse ici.",
+      "noun": { "article": "une", "singular": "adresse", "plural": "des adresses", "gender": "f" },
+      "translations": { "es": { "sentence": "Escriba su dirección aquí.", "noun": "la dirección", "note": "Con una sola *d* y dos *s*, a diferencia del inglés «address»." } }
+    },
+    {
+      "id": "fr-050",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Leur fils a trois ans.",
+      "noun": { "article": "un", "singular": "fils", "plural": "des fils", "gender": "m" },
+      "translations": { "es": { "sentence": "Su hijo tiene tres años.", "noun": "el hijo", "note": "Se pronuncia «fis» y no cambia en plural." } }
+    },
+    {
+      "id": "fr-051",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Je bois un verre d'eau.",
+      "noun": { "article": "un", "singular": "verre", "plural": "des verres", "gender": "m" },
+      "translations": { "es": { "sentence": "Bebo un vaso de agua.", "noun": "el vaso" } }
+    },
+    {
+      "id": "fr-052",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Le bus passe toutes les dix minutes.",
+      "noun": { "article": "un", "singular": "bus", "plural": "des bus", "gender": "m" },
+      "translations": { "es": { "sentence": "El autobús pasa cada diez minutos.", "noun": "el autobús" } }
+    },
+    {
+      "id": "fr-053",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Quel est le prix ?",
+      "noun": { "article": "un", "singular": "prix", "plural": "des prix", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Cuál es el precio?", "noun": "el precio" } }
+    },
+    {
+      "id": "fr-054",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Le lit est très confortable.",
+      "noun": { "article": "un", "singular": "lit", "plural": "des lits", "gender": "m" },
+      "translations": { "es": { "sentence": "La cama es muy cómoda.", "noun": "la cama" } }
+    },
+    {
+      "id": "fr-055",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "C'est un cadeau pour toi.",
+      "noun": { "article": "un", "singular": "cadeau", "plural": "des cadeaux", "gender": "m" },
+      "translations": { "es": { "sentence": "Es un regalo para ti.", "noun": "el regalo" } }
+    },
+    {
+      "id": "fr-056",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Mon ordinateur est très lent.",
+      "noun": { "article": "un", "singular": "ordinateur", "plural": "des ordinateurs", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi ordenador va muy lento.", "noun": "el ordenador" } }
+    },
+    {
+      "id": "fr-057",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Ouvrez la bouche, s'il vous plaît.",
+      "noun": { "article": "une", "singular": "bouche", "plural": "des bouches", "gender": "f" },
+      "translations": { "es": { "sentence": "Abra la boca, por favor.", "noun": "la boca" } }
+    },
+    {
+      "id": "fr-058",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Je lis le journal le matin.",
+      "noun": { "article": "un", "singular": "journal", "plural": "des journaux", "gender": "m" },
+      "translations": { "es": { "sentence": "Leo el periódico por la mañana.", "noun": "el periódico" } }
+    },
+    {
+      "id": "fr-059",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Vous avez un stylo ?",
+      "noun": { "article": "un", "singular": "stylo", "plural": "des stylos", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Tiene un bolígrafo?", "noun": "el bolígrafo" } }
+    },
+    {
+      "id": "fr-060",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Il y a une fleur sur la table.",
+      "noun": { "article": "une", "singular": "fleur", "plural": "des fleurs", "gender": "f" },
+      "translations": { "es": { "sentence": "Hay una flor en la mesa.", "noun": "la flor" } }
+    },
+    {
+      "id": "fr-061",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Ma valise est trop lourde.",
+      "noun": { "article": "une", "singular": "valise", "plural": "des valises", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi maleta pesa demasiado.", "noun": "la maleta" } }
+    },
+    {
+      "id": "fr-062",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Ce gâteau est délicieux.",
+      "noun": { "article": "un", "singular": "gâteau", "plural": "des gâteaux", "gender": "m" },
+      "translations": { "es": { "sentence": "Este pastel está delicioso.", "noun": "el pastel, la tarta" } }
+    },
+    {
+      "id": "fr-063",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Mon oncle est très drôle.",
+      "noun": { "article": "un", "singular": "oncle", "plural": "des oncles", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi tío es muy gracioso.", "noun": "el tío" } }
+    },
+    {
+      "id": "fr-064",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Le marché est sur la place.",
+      "noun": { "article": "un", "singular": "marché", "plural": "des marchés", "gender": "m" },
+      "translations": { "es": { "sentence": "El mercado está en la plaza.", "noun": "el mercado" } }
+    },
+    {
+      "id": "fr-065",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Quelle langue parlez-vous ?",
+      "noun": { "article": "une", "singular": "langue", "plural": "des langues", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Qué idioma habla?", "noun": "el idioma, la lengua" } }
+    },
+    {
+      "id": "fr-066",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Il fait froid, ferme la fenêtre !",
+      "noun": { "article": "une", "singular": "fenêtre", "plural": "des fenêtres", "gender": "f" },
+      "translations": { "es": { "sentence": "Hace frío, ¡cierra la ventana!", "noun": "la ventana" } }
+    },
+    {
+      "id": "fr-067",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Le concert commence à vingt heures.",
+      "noun": { "article": "un", "singular": "concert", "plural": "des concerts", "gender": "m" },
+      "translations": { "es": { "sentence": "El concierto empieza a las ocho de la tarde.", "noun": "el concierto" } }
+    },
+    {
+      "id": "fr-068",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Je cherche un pantalon noir.",
+      "noun": { "article": "un", "singular": "pantalon", "plural": "des pantalons", "gender": "m" },
+      "translations": { "es": { "sentence": "Busco un pantalón negro.", "noun": "el pantalón" } }
+    },
+    {
+      "id": "fr-069",
+      "level": "A1",
+      "topic": "society",
+      "sentence": "Mon voisin est très gentil.",
+      "noun": { "article": "un", "singular": "voisin", "plural": "des voisins", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi vecino es muy amable.", "noun": "el vecino" } }
+    },
+    {
+      "id": "fr-070",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Elle a un nouveau vélo.",
+      "noun": { "article": "un", "singular": "vélo", "plural": "des vélos", "gender": "m" },
+      "translations": { "es": { "sentence": "Tiene una bicicleta nueva.", "noun": "la bicicleta" } }
+    },
+    {
+      "id": "fr-071",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Il a mal au dos.",
+      "noun": { "article": "un", "singular": "dos", "plural": "des dos", "gender": "m" },
+      "translations": { "es": { "sentence": "Le duele la espalda.", "noun": "la espalda" } }
+    },
+    {
+      "id": "fr-072",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Tu peux prendre une photo ?",
+      "noun": { "article": "une", "singular": "photo", "plural": "des photos", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Puedes hacer una foto?", "noun": "la foto" } }
+    },
+    {
+      "id": "fr-073",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Cette nuit, j'ai fait un rêve.",
+      "noun": { "article": "un", "singular": "rêve", "plural": "des rêves", "gender": "m" },
+      "translations": { "es": { "sentence": "Esta noche he tenido un sueño.", "noun": "el sueño" } }
+    },
+    {
+      "id": "fr-074",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "L'avion part à midi.",
+      "noun": { "article": "un", "singular": "avion", "plural": "des avions", "gender": "m" },
+      "translations": { "es": { "sentence": "El avión sale a mediodía.", "noun": "el avión" } }
+    },
+    {
+      "id": "fr-075",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "On mange au restaurant ce soir ?",
+      "noun": { "article": "un", "singular": "restaurant", "plural": "des restaurants", "gender": "m" },
+      "translations": { "es": { "sentence": "¿Cenamos en un restaurante esta noche?", "noun": "el restaurante" } }
+    },
+    {
+      "id": "fr-076",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Mon mari prépare le dîner.",
+      "noun": { "article": "un", "singular": "mari", "plural": "des maris", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi marido prepara la cena.", "noun": "el marido" } }
+    },
+    {
+      "id": "fr-077",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "On voit la montagne depuis ma fenêtre.",
+      "noun": { "article": "une", "singular": "montagne", "plural": "des montagnes", "gender": "f" },
+      "translations": { "es": { "sentence": "Desde mi ventana se ve la montaña.", "noun": "la montaña" } }
+    },
+    {
+      "id": "fr-078",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "La leçon est facile.",
+      "noun": { "article": "une", "singular": "leçon", "plural": "des leçons", "gender": "f" },
+      "translations": { "es": { "sentence": "La lección es fácil.", "noun": "la lección" } }
+    },
+    {
+      "id": "fr-079",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Le pont est très vieux.",
+      "noun": { "article": "un", "singular": "pont", "plural": "des ponts", "gender": "m" },
+      "translations": { "es": { "sentence": "El puente es muy viejo.", "noun": "el puente" } }
+    },
+    {
+      "id": "fr-080",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Nous allons au cinéma demain.",
+      "noun": { "article": "un", "singular": "cinéma", "plural": "des cinémas", "gender": "m" },
+      "translations": { "es": { "sentence": "Mañana vamos al cine.", "noun": "el cine" } }
+    },
+    {
+      "id": "fr-081",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "La chaise est cassée.",
+      "noun": { "article": "une", "singular": "chaise", "plural": "des chaises", "gender": "f" },
+      "translations": { "es": { "sentence": "La silla está rota.", "noun": "la silla" } }
+    },
+    {
+      "id": "fr-082",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Je vais acheter une robe bleue.",
+      "noun": { "article": "une", "singular": "robe", "plural": "des robes", "gender": "f" },
+      "translations": { "es": { "sentence": "Voy a comprar un vestido azul.", "noun": "el vestido" } }
+    },
+    {
+      "id": "fr-083",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "La réunion commence à neuf heures.",
+      "noun": { "article": "une", "singular": "réunion", "plural": "des réunions", "gender": "f" },
+      "translations": { "es": { "sentence": "La reunión empieza a las nueve.", "noun": "la reunión" } }
+    },
+    {
+      "id": "fr-084",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Vous pouvez répéter la phrase ?",
+      "noun": { "article": "une", "singular": "phrase", "plural": "des phrases", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Puede repetir la frase?", "noun": "la frase" } }
+    },
+    {
+      "id": "fr-085",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Nous organisons une fête samedi.",
+      "noun": { "article": "une", "singular": "fête", "plural": "des fêtes", "gender": "f" },
+      "translations": { "es": { "sentence": "El sábado organizamos una fiesta.", "noun": "la fiesta" } }
+    },
+    {
+      "id": "fr-086",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "La lune est belle ce soir.",
+      "noun": { "article": "une", "singular": "lune", "plural": "des lunes", "gender": "f" },
+      "translations": { "es": { "sentence": "La luna está preciosa esta noche.", "noun": "la luna" } }
+    },
+    {
+      "id": "fr-087",
+      "level": "A1",
+      "topic": "paperwork",
+      "sentence": "Vous devez remplir ce formulaire.",
+      "noun": { "article": "un", "singular": "formulaire", "plural": "des formulaires", "gender": "m" },
+      "translations": { "es": { "sentence": "Tiene que rellenar este formulario.", "noun": "el formulario" } }
+    },
+    {
+      "id": "fr-088",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Tu veux une glace à la fraise ?",
+      "noun": { "article": "une", "singular": "glace", "plural": "des glaces", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Quieres un helado de fresa?", "noun": "el helado" } }
+    },
+    {
+      "id": "fr-089",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Le voyage dure trois heures.",
+      "noun": { "article": "un", "singular": "voyage", "plural": "des voyages", "gender": "m" },
+      "translations": { "es": { "sentence": "El viaje dura tres horas.", "noun": "el viaje" } }
+    },
+    {
+      "id": "fr-090",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Tu connais cette chanson ?",
+      "noun": { "article": "une", "singular": "chanson", "plural": "des chansons", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Conoces esta canción?", "noun": "la canción" } }
+    },
+    {
+      "id": "fr-091",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "N'oublie pas ton parapluie !",
+      "noun": { "article": "un", "singular": "parapluie", "plural": "des parapluies", "gender": "m" },
+      "translations": { "es": { "sentence": "¡No olvides tu paraguas!", "noun": "el paraguas" } }
+    },
+    {
+      "id": "fr-092",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Notre équipe a gagné hier.",
+      "noun": { "article": "une", "singular": "équipe", "plural": "des équipes", "gender": "f" },
+      "translations": { "es": { "sentence": "Nuestro equipo ganó ayer.", "noun": "el equipo" } }
+    },
+    {
+      "id": "fr-093",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Ma tante vient de Belgique.",
+      "noun": { "article": "une", "singular": "tante", "plural": "des tantes", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi tía es de Bélgica.", "noun": "la tía" } }
+    },
+    {
+      "id": "fr-094",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Tu dois prendre ce médicament.",
+      "noun": { "article": "un", "singular": "médicament", "plural": "des médicaments", "gender": "m" },
+      "translations": { "es": { "sentence": "Tienes que tomar este medicamento.", "noun": "el medicamento" } }
+    },
+    {
+      "id": "fr-095",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "La banque est à côté de la poste.",
+      "noun": { "article": "une", "singular": "banque", "plural": "des banques", "gender": "f" },
+      "translations": { "es": { "sentence": "El banco está al lado de correos.", "noun": "el banco" } }
+    },
+    {
+      "id": "fr-096",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Chaque soir, elle me raconte une histoire.",
+      "noun": { "article": "une", "singular": "histoire", "plural": "des histoires", "gender": "f" },
+      "translations": { "es": { "sentence": "Cada noche me cuenta una historia.", "noun": "la historia" } }
+    },
+    {
+      "id": "fr-097",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Je ne trouve pas mon chargeur.",
+      "noun": { "article": "un", "singular": "chargeur", "plural": "des chargeurs", "gender": "m" },
+      "translations": { "es": { "sentence": "No encuentro mi cargador.", "noun": "el cargador" } }
+    },
+    {
+      "id": "fr-098",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "L'examen est demain matin.",
+      "noun": { "article": "un", "singular": "examen", "plural": "des examens", "gender": "m" },
+      "translations": { "es": { "sentence": "El examen es mañana por la mañana.", "noun": "el examen" } }
+    },
+    {
+      "id": "fr-099",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Demain, nous allons dans la forêt.",
+      "noun": { "article": "une", "singular": "forêt", "plural": "des forêts", "gender": "f" },
+      "translations": { "es": { "sentence": "Mañana vamos al bosque.", "noun": "el bosque" } }
+    },
+    {
+      "id": "fr-100",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Je garde un bon souvenir de Rome.",
+      "noun": { "article": "un", "singular": "souvenir", "plural": "des souvenirs", "gender": "m" },
+      "translations": { "es": { "sentence": "Guardo un buen recuerdo de Roma.", "noun": "el recuerdo" } }
+    }
+  ]
+}

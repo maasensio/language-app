@@ -1,0 +1,241 @@
+{
+  "texts": [
+    {
+      "id": "fr-r01",
+      "level": "A1",
+      "topic": "home",
+      "title": "Un chat pour deux",
+      "can": "Puedo entender una historia corta sobre la vida de un animal.",
+      "text": [
+        "Dans ma rue, il y a un gros chat gris. Il s'appelle Léon. Le matin, il mange chez moi. L'après-midi, il dort sur mon lit. Mais le soir, il n'est jamais là.",
+        "Aujourd'hui, Léon a un petit papier autour du cou. Je lis : « Bonjour ! Ici, ce chat s'appelle Victor. Il dîne chez moi tous les soirs. Et chez vous ? Anne, numéro 8. »",
+        "Je ris et je prends un stylo : « Chez moi, il prend le petit déjeuner. On boit un café ensemble ? »"
+      ],
+      "glossary": [
+        { "word": "gros, grosse", "translation": "gordo, gorda" },
+        { "word": "chez moi", "translation": "en mi casa" },
+        { "word": "ne… jamais", "translation": "nunca" },
+        { "word": "autour du cou", "translation": "alrededor del cuello" },
+        { "word": "dîner", "translation": "cenar" },
+        { "word": "rire", "translation": "reír" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué hace el gato por la tarde en casa de quien cuenta la historia?",
+          "options": [ "Come", "Duerme", "Sale a la calle" ],
+          "correct": 1,
+          "why": "Lo dice el primer párrafo: *L'après-midi, il dort sur mon lit.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué lleva hoy el gato?",
+          "options": [ "Una nota", "Una llave", "Un collar nuevo" ],
+          "correct": 0,
+          "why": "Lleva *un petit papier autour du cou*, con un mensaje de Anne."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué tiene dos nombres?",
+          "options": [
+            "Porque el primero no le gusta a Anne",
+            "Porque hay dos gatos iguales",
+            "Porque va a dos casas distintas"
+          ],
+          "correct": 2,
+          "why": "Aquí es *Léon* y en casa de Anne es *Victor*: el gato come en las dos casas."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuándo va el gato a casa de Anne?",
+          "options": [ "Todas las mañanas", "Todas las tardes, a dormir", "Todas las noches" ],
+          "correct": 2,
+          "why": "Anne escribe: *Il dîne chez moi tous les soirs.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué propone la respuesta a Anne?",
+          "options": [ "Tomar un café", "Cambiar el nombre del gato", "Cenar en el número 8" ],
+          "correct": 0,
+          "why": "La última frase es la invitación: *On boit un café ensemble ?*"
+        }
+      ]
+    },
+    {
+      "id": "fr-r02",
+      "level": "A1",
+      "topic": "food",
+      "title": "La soupe du samedi",
+      "can": "Puedo entender un texto sobre las costumbres de una persona.",
+      "text": [
+        "Chaque samedi, Monsieur Petit va au marché. Il achète des carottes, des pommes de terre et un oignon. Il n'est pas riche et il habite seul.",
+        "À la maison, il prépare une grande soupe. Trop grande pour une personne ! À sept heures, il ouvre sa porte. Les voisins arrivent avec du pain, du fromage et des chaises.",
+        "Dans l'immeuble, personne ne regarde la télévision le samedi soir. Monsieur Petit dit : « Ma cuisine est petite, mais ma table est longue. »"
+      ],
+      "glossary": [
+        { "word": "chaque", "translation": "cada" },
+        { "word": "la pomme de terre", "translation": "la patata" },
+        { "word": "seul, seule", "translation": "solo, sola" },
+        { "word": "l'immeuble (m.)", "translation": "el edificio" },
+        { "word": "personne ne…", "translation": "nadie" },
+        { "word": "long, longue", "translation": "largo, larga" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Con quién vive Monsieur Petit?",
+          "options": [ "Con su familia", "Con un vecino", "Con nadie" ],
+          "correct": 2,
+          "why": "El primer párrafo dice: *il habite seul*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Para quién es la sopa?",
+          "options": [ "Para él y sus vecinos", "Para la gente del mercado", "Solo para él" ],
+          "correct": 0,
+          "why": "Es demasiado grande para una persona. A las siete abre la puerta y *les voisins arrivent*."
+        },
+        {
+          "type": "choice",
+          "question": "Además de comida, ¿qué traen los vecinos?",
+          "options": [ "Platos", "Sillas", "Flores" ],
+          "correct": 1,
+          "why": "Llegan con *du pain, du fromage et des chaises*."
+        },
+        {
+          "type": "choice",
+          "question": "El sábado por la noche, los vecinos ven juntos la televisión.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "El texto dice lo contrario: *personne ne regarde la télévision le samedi soir*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo es la cocina de Monsieur Petit?",
+          "options": [ "Larga", "Pequeña", "Nueva" ],
+          "correct": 1,
+          "why": "Él dice: *Ma cuisine est petite*. Lo que es largo es la mesa."
+        }
+      ]
+    },
+    {
+      "id": "fr-r03",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Voiture 5, place 22",
+      "can": "Puedo seguir una escena sencilla durante un viaje.",
+      "text": [
+        "Sofia est dans le train. Elle va à Bordeaux pour voir une amie. Elle a un livre, un sandwich et une petite valise verte.",
+        "Un homme arrive : « Pardon, c'est ma place. » Sofia regarde son billet : voiture 5, place 22. C'est correct ! L'homme montre son billet : voiture 5, place 22. Mais lui, il va à Lille.",
+        "Le train pour Bordeaux part. « Oh non ! dit l'homme. Je suis dans le mauvais train. » Sofia sourit et coupe son sandwich en deux. « Le voyage est long », dit-elle."
+      ],
+      "glossary": [
+        { "word": "la voiture", "translation": "el coche, el vagón" },
+        { "word": "la place", "translation": "el asiento" },
+        { "word": "montrer", "translation": "mostrar" },
+        { "word": "mauvais, mauvaise", "translation": "malo, equivocado" },
+        { "word": "sourire", "translation": "sonreír" },
+        { "word": "couper en deux", "translation": "partir en dos" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Para qué viaja Sofia?",
+          "options": [ "Para trabajar", "Para ver a una amiga", "Para volver a casa" ],
+          "correct": 1,
+          "why": "Va a Burdeos *pour voir une amie*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué es diferente en los dos billetes?",
+          "options": [ "El destino", "El vagón", "El asiento" ],
+          "correct": 0,
+          "why": "Los dos dicen *voiture 5, place 22*, pero él va a Lille y ella, a Burdeos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién se ha equivocado?",
+          "options": [ "Sofia", "Los dos", "El hombre" ],
+          "correct": 2,
+          "why": "Él mismo lo dice: *Je suis dans le mauvais train.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pasa cuando el hombre se da cuenta?",
+          "options": [
+            "El tren ya está saliendo",
+            "El tren todavía espera en la estación",
+            "El tren ya ha llegado a Burdeos"
+          ],
+          "correct": 0,
+          "why": "Justo antes se lee: *Le train pour Bordeaux part.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace Sofia al final?",
+          "options": [ "Le da su asiento", "Le presta su libro", "Comparte su comida" ],
+          "correct": 2,
+          "why": "*Coupe son sandwich en deux*: parte el bocadillo para compartirlo."
+        }
+      ]
+    },
+    {
+      "id": "fr-r04",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Le piano de la gare",
+      "can": "Puedo entender qué hacen distintas personas cada día.",
+      "text": [
+        "À la gare de ma ville, il y a un vieux piano. Tout le monde peut jouer. Le lundi, un étudiant joue du jazz. Le mercredi, une petite fille joue avec un doigt.",
+        "Le vendredi, Madame Roux arrive à huit heures. Elle travaille à la gare : elle nettoie le sol. Elle pose son balai, elle ferme les yeux et elle joue Chopin. Les voyageurs ne marchent plus. Ils écoutent.",
+        "Après dix minutes, elle reprend son balai. « Mon public est pressé, dit-elle, mais il revient toujours. »"
+      ],
+      "glossary": [
+        { "word": "tout le monde", "translation": "todo el mundo" },
+        { "word": "le doigt", "translation": "el dedo" },
+        { "word": "nettoyer le sol", "translation": "limpiar el suelo" },
+        { "word": "le balai", "translation": "la escoba" },
+        { "word": "ne… plus", "translation": "ya no" },
+        { "word": "pressé, pressée", "translation": "con prisa" },
+        { "word": "revenir", "translation": "volver" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Quién puede tocar el piano?",
+          "options": [ "Solo estudiantes de música", "Cualquier persona", "Solo el personal de la estación" ],
+          "correct": 1,
+          "why": "El texto dice: *Tout le monde peut jouer.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué día toca la niña?",
+          "options": [ "El miércoles", "El lunes", "El viernes" ],
+          "correct": 0,
+          "why": "*Le mercredi, une petite fille joue avec un doigt.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿En qué trabaja Madame Roux?",
+          "options": [ "Vende billetes", "Da clases de piano", "Limpia la estación" ],
+          "correct": 2,
+          "why": "Trabaja en la estación: *elle nettoie le sol*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace la gente cuando ella toca?",
+          "options": [ "Canta", "Sigue caminando", "Se para a escuchar" ],
+          "correct": 2,
+          "why": "*Les voyageurs ne marchent plus. Ils écoutent.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto tiempo toca Madame Roux?",
+          "options": [ "Ocho minutos", "Diez minutos", "Una hora" ],
+          "correct": 1,
+          "why": "*Après dix minutes, elle reprend son balai.* El ocho es la hora a la que llega."
+        }
+      ]
+    }
+  ]
+}

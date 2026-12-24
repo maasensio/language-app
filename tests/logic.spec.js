@@ -73,3 +73,29 @@ test("only asks to write a word that appears in the sentence", async () => {
   expect(cardMode(card("Das Haus ist alt.", "Haus"), { step: 0 })).toBe("flip");
   expect(cardMode(card("Die Häuser sind alt.", "Haus"), { step: 1 })).toBe("flip");
 });
+
+test("the corrector accepts every stored answer and rejects the sentence with the mistake", async () => {
+  const { answersOf, grade } = await import("../js/check.js");
+  const { languages } = require("../content/index.json");
+  for (const { id } of languages) {
+    const read = (name) => require(`../content/${id}/es/${name}.json`);
+    const exercises = [
+      ...read("grammar").topics.flatMap((topic) => topic.exercises.map((exercise) => [topic.id, exercise])),
+      ...read("reading").texts.flatMap((text) => text.questions.map((exercise) => [text.id, exercise])),
+      ...read("listening").audios.flatMap((audio) => audio.questions.map((exercise) => [audio.id, exercise])),
+      ...read("exams").exams.flatMap((exam) => exam.sections.flatMap(({ questions = [] }) => questions.map((exercise) => [exam.id, exercise]))),
+    ];
+    for (const [where, exercise] of exercises) {
+      if (exercise.type === "choice") continue;
+      const label = `${where}: ${exercise.text ?? exercise.source ?? exercise.answer}`;
+      for (const answer of answersOf(exercise)) {
+        const result = grade(exercise, answer, id);
+        expect.soft(result.ok, label).toBe(true);
+        expect.soft(result.notes, label).toEqual([]);
+      }
+      // Otherwise the learner could send the mistake back and be told it is right.
+      if (exercise.type === "fix") expect.soft(grade(exercise, exercise.text, id).ok, `${label} (mistake not seen)`).toBe(false);
+      if (exercise.type === "transform") expect.soft(grade(exercise, exercise.source, id).ok, `${label} (nothing to change)`).toBe(false);
+    }
+  }
+});

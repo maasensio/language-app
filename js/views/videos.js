@@ -1,5 +1,5 @@
 // Videos of official channels. Nothing external loads until the learner asks for it.
-import { h, heading, button, target } from "../ui.js";
+import { button, h, heading } from "../ui.js";
 
 export function videos(app) {
   return h("div", {},
@@ -7,7 +7,7 @@ export function videos(app) {
       lead: "Personas nativas en canales oficiales. Se ven en YouTube, que es un servicio externo y necesita conexión." }),
     h("ul", { class: "index lessons" }, app.course.videos.map((video) =>
       h("li", {}, h("a", { href: `#/videos/${video.id}` }, h("span", {},
-        target(app.course.id, video.title, "strong"), h("small", {}, `${video.kind}, ${video.channel}. Nivel ${video.level}`)))))));
+        h("strong", {}, video.title), h("small", {}, `${video.kind}, ${video.channel}. Nivel ${video.level}`)))))));
 }
 
 export function video(app, id) {
@@ -22,7 +22,7 @@ export function video(app, id) {
     h("p", {}, "Al cargar el vídeo te conectas a YouTube, que recibirá datos como tu dirección IP y puede guardar información en este navegador."),
     button("Cargar el vídeo de YouTube", load, { kind: "primary", iconName: "play" }));
   return h("div", {},
-    heading(item.title, { back: "#/videos", backText: "Vídeos", language: app.course.id }),
+    heading(item.title, { back: "#/videos", backText: "Vídeos" }),
     h("p", {}, item.about),
     list("Antes de ver", item.before),
     frame,

@@ -1,0 +1,242 @@
+{
+  "texts": [
+    {
+      "id": "it-r01",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Il gatto ha due case",
+      "can": "Puedo entender una historia breve entre vecinos.",
+      "text": [
+        "Mi chiamo Irene e abito al secondo piano. Ho un gatto arancione. Per me si chiama Mandarino. Ogni sera Mandarino esce dalla finestra alle sette e torna alle nove.",
+        "Oggi sul suo collare c'è un biglietto: «Questo gatto mangia da me tutte le sere. Per me si chiama Dottore. Ha fame o è solo simpatico? Franco, terzo piano».",
+        "Scrivo subito la risposta: «È solo simpatico. Io ho una torta. La mangiamo insieme domani?»."
+      ],
+      "glossary": [
+        { "word": "il piano", "translation": "la planta, el piso" },
+        { "word": "uscire (esce)", "translation": "salir (sale)" },
+        { "word": "il collare", "translation": "el collar (de un animal)" },
+        { "word": "il biglietto", "translation": "la nota; el billete" },
+        { "word": "da me", "translation": "en mi casa" },
+        { "word": "insieme", "translation": "juntos" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿A qué hora sale el gato?",
+          "options": [ "A las siete", "A las nueve", "A las dos" ],
+          "correct": 0,
+          "why": "El texto dice que *esce dalla finestra alle sette*. A las nueve vuelve."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué lleva hoy el gato en el collar?",
+          "options": [ "Una llave", "Una nota", "Un trozo de tarta" ],
+          "correct": 1,
+          "why": "*Sul suo collare c'è un biglietto*: aquí *biglietto* es una nota."
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? Irene y Franco llaman al gato con el mismo nombre.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "Para Irene se llama *Mandarino* y para Franco, *Dottore*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde vive Franco?",
+          "options": [ "En el segundo piso", "En otra calle", "En el tercer piso" ],
+          "correct": 2,
+          "why": "Firma la nota como *Franco, terzo piano*. En el segundo vive Irene."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué propone Irene?",
+          "options": [ "Comer tarta con Franco", "Cambiar el nombre del gato", "Cerrar la ventana por la noche" ],
+          "correct": 0,
+          "why": "Escribe: *Io ho una torta. La mangiamo insieme domani?*"
+        }
+      ]
+    },
+    {
+      "id": "it-r02",
+      "level": "A1",
+      "topic": "city",
+      "title": "La signora dell'autobus sette",
+      "can": "Puedo entender quién es una persona y qué hace cada día.",
+      "text": [
+        "Bruno guida l'autobus numero sette. Ogni mattina sale una signora con un cappello blu. Non legge e non guarda il telefono: guarda solo dal finestrino e sorride. Scende all'ultima fermata, beve un caffè e torna indietro.",
+        "Un giorno Bruno chiede: «Signora, Lei lavora qui vicino?».",
+        "«No, sono in pensione» risponde lei. «Sono un'ex macchinista della metropolitana. Quarant'anni sotto terra! Adesso voglio vedere la città.»"
+      ],
+      "glossary": [
+        { "word": "guidare", "translation": "conducir" },
+        { "word": "salire (sale)", "translation": "subir (sube)" },
+        { "word": "il finestrino", "translation": "la ventanilla" },
+        { "word": "scendere", "translation": "bajar" },
+        { "word": "la fermata", "translation": "la parada" },
+        { "word": "in pensione", "translation": "jubilada, jubilado" },
+        { "word": "l'ex macchinista", "translation": "la exmaquinista, la antigua conductora" },
+        { "word": "sotto terra", "translation": "bajo tierra" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué hace la señora en el autobús?",
+          "options": [ "Lee un libro", "Mira por la ventanilla", "Habla por teléfono" ],
+          "correct": 1,
+          "why": "*Non legge e non guarda il telefono: guarda solo dal finestrino.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde baja?",
+          "options": [ "En la última parada", "Delante del metro", "En la primera parada" ],
+          "correct": 0,
+          "why": "El texto dice *Scende all'ultima fermata*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? La señora trabaja cerca de la parada.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "Responde que no: *sono in pensione*, ya no trabaja."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál era su profesión?",
+          "options": [ "Conductora de autobús", "Camarera", "Conductora de metro" ],
+          "correct": 2,
+          "why": "Dice que es *un'ex macchinista della metropolitana*. El autobús lo conduce Bruno."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué toma el autobús?",
+          "options": [ "Porque visita a su familia", "Porque quiere ver la ciudad", "Porque el metro está cerrado" ],
+          "correct": 1,
+          "why": "Después de cuarenta años bajo tierra, dice: *Adesso voglio vedere la città.*"
+        }
+      ]
+    },
+    {
+      "id": "it-r03",
+      "level": "A1",
+      "topic": "food",
+      "title": "L'ingrediente segreto",
+      "can": "Puedo entender una historia sencilla sobre una receta.",
+      "text": [
+        "La torta di mele di nonna Ada è famosa in tutta la famiglia. La ricetta è in un vecchio quaderno: tre mele, due uova, farina, burro, zucchero e «un ingrediente segreto».",
+        "Oggi è domenica e Tommaso guarda la nonna in cucina. Lei mette la torta in forno, prende una sedia, chiude gli occhi e canta.",
+        "«Nonna, e l'ingrediente segreto?» chiede Tommaso.",
+        "«È questa canzone» risponde Ada. «Non ho un orologio in cucina. Canto la canzone dieci volte e la torta è pronta!»"
+      ],
+      "glossary": [
+        { "word": "la mela", "translation": "la manzana" },
+        { "word": "la ricetta", "translation": "la receta" },
+        { "word": "il quaderno", "translation": "el cuaderno" },
+        { "word": "la farina", "translation": "la harina" },
+        { "word": "il burro", "translation": "la mantequilla" },
+        { "word": "il forno", "translation": "el horno" },
+        { "word": "l'orologio", "translation": "el reloj" },
+        { "word": "la volta", "translation": "la vez" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Dónde está la receta?",
+          "options": [ "En un cuaderno viejo", "En el teléfono de Tommaso", "En un libro nuevo" ],
+          "correct": 0,
+          "why": "*La ricetta è in un vecchio quaderno.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuántos huevos lleva la tarta?",
+          "options": [ "Tres", "Diez", "Dos" ],
+          "correct": 2,
+          "why": "La receta dice *due uova*. Tres son las manzanas."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace la abuela con la tarta en el horno?",
+          "options": [ "Lee un libro", "Canta", "Limpia la cocina" ],
+          "correct": 1,
+          "why": "Se sienta, cierra los ojos *e canta*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? En la cocina de Ada hay un reloj.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 1,
+          "why": "Ada dice: *Non ho un orologio in cucina.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Para qué sirve el «ingrediente secreto»?",
+          "options": [ "Para dar más sabor", "Para saber cuándo está lista la tarta", "Para dormir a Tommaso" ],
+          "correct": 1,
+          "why": "La canción mide el tiempo: *Canto la canzone dieci volte e la torta è pronta!*"
+        }
+      ]
+    },
+    {
+      "id": "it-r04",
+      "level": "A1",
+      "topic": "society",
+      "title": "Gli ombrelli gialli",
+      "can": "Puedo entender cómo funciona un servicio sencillo del barrio.",
+      "text": [
+        "Nel nostro quartiere ci sono venti ombrelli gialli. Sono di tutti e sono gratis.",
+        "Quando piove, prendi un ombrello davanti alla biblioteca, alla farmacia o al bar. Quando torna il sole, lasci l'ombrello in uno di questi tre posti.",
+        "Dopo un anno contiamo gli ombrelli: adesso sono ventisei! Non sappiamo perché. Sull'ultimo ombrello c'è un piccolo biglietto: «Grazie per quel giovedì di pioggia»."
+      ],
+      "glossary": [
+        { "word": "l'ombrello", "translation": "el paraguas" },
+        { "word": "il quartiere", "translation": "el barrio" },
+        { "word": "piovere (piove)", "translation": "llover (llueve)" },
+        { "word": "lasciare", "translation": "dejar" },
+        { "word": "il posto", "translation": "el lugar, el sitio" },
+        { "word": "contare", "translation": "contar" },
+        { "word": "la pioggia", "translation": "la lluvia" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Cuánto cuesta usar un paraguas?",
+          "options": [ "Nada", "Veinte euros", "Tres euros" ],
+          "correct": 0,
+          "why": "*Sono gratis.* Veinte es el número de paraguas y tres, el de lugares."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde puedes dejar el paraguas?",
+          "options": [
+            "Solo donde lo has tomado",
+            "En casa de otra persona del barrio",
+            "En la biblioteca, la farmacia o el bar"
+          ],
+          "correct": 2,
+          "why": "Se deja *in uno di questi tre posti*, no necesariamente en el mismo."
+        },
+        {
+          "type": "choice",
+          "question": "¿Verdadero o falso? Después de un año hay más paraguas que al principio.",
+          "options": [ "Verdadero", "Falso" ],
+          "correct": 0,
+          "why": "Al principio son *venti* y después, *ventisei*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué ha cambiado el número?",
+          "options": [ "Porque el bar compra paraguas", "No se sabe", "Porque llueve mucho" ],
+          "correct": 1,
+          "why": "El texto lo dice claramente: *Non sappiamo perché.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué dice la nota del último paraguas?",
+          "options": [ "Da las gracias", "Pide dinero", "Anuncia lluvia para el jueves" ],
+          "correct": 0,
+          "why": "*Grazie per quel giovedì di pioggia*: alguien agradece la ayuda de un día de lluvia."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "topics": [
+    {
+      "id": "fr-g01",
+      "level": "A1",
+      "title": "Ser, estar y tener: être y avoir",
+      "can": "Puedo decir quién soy, cómo estoy y qué tengo.",
+      "explanation": [
+        "*Être* vale para «ser» y para «estar»: *je suis Ana* (soy Ana), *je suis à Paris* (estoy en París). ¡Un verbo menos que elegir!",
+        "*Avoir* es «tener». También se usa para la edad, el hambre, la sed, el frío y el calor, igual que en español: *j'ai vingt ans, j'ai faim*.",
+        "Si no hay otro sujeto (*Marie, mon frère…*), en francés **siempre** hay que decir el pronombre (*je, tu, il…*), porque muchas formas suenan igual. Delante de vocal o de *h* muda, *je* se convierte en *j'*: *j'ai, j'habite*."
+      ],
+      "table": {
+        "head": [ "Persona", "être", "avoir" ],
+        "rows": [
+          [ "je / j'", "suis", "ai" ],
+          [ "tu", "es", "as" ],
+          [ "il / elle / on", "est", "a" ],
+          [ "nous", "sommes", "avons" ],
+          [ "vous", "êtes", "avez" ],
+          [ "ils / elles", "sont", "ont" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Je suis fatigué, mais je suis content.",
+          "translation": "Estoy cansado, pero estoy contento."
+        },
+        { "text": "Elle a trente ans.", "translation": "Tiene treinta años." },
+        { "text": "Vous êtes de Madrid ?", "translation": "¿Es usted de Madrid? / ¿Sois de Madrid?" }
+      ],
+      "tip": "*Ils ont* suena con una «s» suave, como un zumbido (tienen). *Ils sont* suena con una «s» fuerte (son, están).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Je ___ espagnol, de Valence.",
+          "answers": [ "suis" ],
+          "hint": "ser",
+          "why": "Con *je*, el verbo *être* es *suis*."
+        },
+        {
+          "type": "choice",
+          "question": "Marie ___ vingt ans.",
+          "options": [ "est", "a", "as" ],
+          "correct": 1,
+          "why": "La edad se dice con *avoir*, como en español. Con *Marie* (*elle*) la forma es *a*."
+        },
+        {
+          "type": "gap",
+          "text": "Nous ___ deux enfants.",
+          "answers": [ "avons" ],
+          "hint": "tener",
+          "why": "Con *nous*, el verbo *avoir* es *avons*."
+        },
+        {
+          "type": "order",
+          "answer": "Ils ont une grande maison.",
+          "translation": "Tienen una casa grande.",
+          "why": "*Ils ont* significa «tienen». El adjetivo *grande* va normalmente delante del nombre."
+        },
+        {
+          "type": "choice",
+          "question": "Vous ___ fatigués ?",
+          "options": [ "êtes", "avez", "sont" ],
+          "correct": 0,
+          "why": "El cansancio se dice con *être*. Con *vous* la forma es *êtes*."
+        },
+        {
+          "type": "fix",
+          "text": "Je suis faim.",
+          "answers": [ "J'ai faim." ],
+          "why": "El hambre «se tiene»: *avoir faim*. Delante de vocal, *je* pasa a *j'*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *je* por *nous*.",
+          "source": "J'ai froid.",
+          "answers": [ "Nous avons froid." ],
+          "why": "La forma de *avoir* con *nous* es *avons*. *Froid* no cambia en esta expresión."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *il* por *ils*.",
+          "source": "Il est à la maison.",
+          "answers": [ "Ils sont à la maison." ],
+          "why": "Con *ils*, el verbo *être* es *sont*."
+        }
+      ]
+    },
+    {
+      "id": "fr-g02",
+      "level": "A1",
+      "title": "Masculino, femenino y artículos",
+      "can": "Puedo usar un, une, le, la y l' con palabras frecuentes.",
+      "explanation": [
+        "«Un» y «una» son *un* y *une*. «El» y «la» son *le* y *la*. Delante de vocal o de *h* muda, los dos se convierten en *l'*: *l'ami, l'école, l'hôtel*.",
+        "En plural todo es más fácil: *les* (los, las) y *des* (unos, unas) sirven para los dos géneros.",
+        "Ojo: el género no siempre coincide con el español. *La voiture* (el coche), *la fleur* (la flor), pero *le lait* (la leche) y *la mer* (el mar). Aprende cada palabra con su artículo."
+      ],
+      "table": {
+        "head": [ "", "Masculino", "Femenino", "Plural" ],
+        "rows": [
+          [ "un, una…", "un livre", "une table", "des livres, des tables" ],
+          [ "el, la…", "le livre", "la table", "les livres, les tables" ],
+          [ "con vocal", "l'arbre", "l'école", "les arbres, les écoles" ]
+        ]
+      },
+      "examples": [
+        { "text": "La voiture est devant l'hôtel.", "translation": "El coche está delante del hotel." },
+        { "text": "Il y a une fleur dans le jardin.", "translation": "Hay una flor en el jardín." },
+        { "text": "L'école est fermée.", "translation": "La escuela está cerrada." }
+      ],
+      "tip": "Pista útil: casi todas las palabras en *-tion* son femeninas (*la question*) y la mayoría de las terminadas en *-age* son masculinas (*le voyage*).",
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "___ voiture est rouge.",
+          "options": [ "Le", "L'", "La" ],
+          "correct": 2,
+          "why": "*Voiture* es femenino en francés: *la voiture*, aunque digamos «el coche»."
+        },
+        {
+          "type": "gap",
+          "text": "J'ouvre ___ fenêtre.",
+          "answers": [ "la" ],
+          "hint": "la ventana",
+          "why": "*Fenêtre* es femenino, como «ventana»: *la fenêtre*."
+        },
+        {
+          "type": "gap",
+          "text": "___ hôtel est complet.",
+          "answers": [ "L'" ],
+          "hint": "el hotel",
+          "why": "La *h* de *hôtel* es muda, así que el artículo pierde la vocal: *l'hôtel*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál de estas palabras es masculina en francés?",
+          "options": [ "lait", "fleur", "voiture", "mer" ],
+          "correct": 0,
+          "why": "Se dice *le lait*, aunque «leche» sea femenino. Las otras son *la fleur*, *la voiture* y *la mer*."
+        },
+        {
+          "type": "fix",
+          "text": "Le lait est dans la frigo.",
+          "answers": [ "Le lait est dans le frigo." ],
+          "why": "*Frigo* es masculino: *le frigo*. *Le lait* está bien."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia «una» por «la».",
+          "source": "Je mange une orange.",
+          "answers": [ "Je mange l'orange." ],
+          "why": "*Orange* empieza por vocal, por eso se usa *l'* y no *la*."
+        },
+        {
+          "type": "order",
+          "answer": "La mer est calme ce matin.",
+          "also": [ "Ce matin la mer est calme." ],
+          "translation": "El mar está en calma esta mañana.",
+          "why": "*Mer* es femenino en francés: *la mer*."
+        },
+        {
+          "type": "gap",
+          "text": "C'est ___ bonne idée.",
+          "answers": [ "une" ],
+          "hint": "una",
+          "why": "*Idée* es femenino, por eso lleva *une* y el adjetivo es *bonne*."
+        }
+      ]
+    },
+    {
+      "id": "fr-g03",
+      "level": "A1",
+      "title": "El presente de los verbos en -er",
+      "can": "Puedo contar qué hago cada día con verbos regulares.",
+      "explanation": [
+        "La mayoría de los verbos franceses terminan en *-er*. Quita *-er* y añade la terminación: *parler → je parle, nous parlons*.",
+        "Cuatro formas suenan **igual**, aunque se escriban distinto: *parle, parles, parle, parlent*. La *-s* y el *-ent* finales no se pronuncian.",
+        "El presente francés también sirve para lo que pasa ahora: *je mange* es «como» y «estoy comiendo»."
+      ],
+      "table": {
+        "head": [ "Persona", "parler", "Terminación" ],
+        "rows": [
+          [ "je", "parle", "-e" ],
+          [ "tu", "parles", "-es" ],
+          [ "il / elle / on", "parle", "-e" ],
+          [ "nous", "parlons", "-ons" ],
+          [ "vous", "parlez", "-ez" ],
+          [ "ils / elles", "parlent", "-ent" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "J'habite à Lyon et je travaille à la maison.",
+          "translation": "Vivo en Lyon y trabajo en casa."
+        },
+        { "text": "Nous cherchons un hôtel.", "translation": "Buscamos un hotel." },
+        { "text": "Elles dansent dans la cuisine.", "translation": "Están bailando en la cocina." }
+      ],
+      "tip": "Los verbos en *-ger* guardan una *e* con *nous*, para que la *g* suene suave: *nous mangeons*. *Aller* (ir) termina en *-er*, pero es irregular.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Tu ___ très bien.",
+          "answers": [ "parles" ],
+          "hint": "parler",
+          "why": "Con *tu*, la terminación es *-es*. La *s* se escribe, pero no se oye."
+        },
+        {
+          "type": "gap",
+          "text": "Nous ___ à Marseille.",
+          "answers": [ "habitons" ],
+          "hint": "habiter",
+          "why": "Con *nous*, la terminación es *-ons*."
+        },
+        {
+          "type": "choice",
+          "question": "Les enfants ___ dans le parc.",
+          "options": [ "joue", "jouons", "jouez", "jouent" ],
+          "correct": 3,
+          "why": "*Les enfants* equivale a *ils*: la terminación es *-ent*, que no se pronuncia."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *je* por *vous*.",
+          "source": "Je cherche un hôtel.",
+          "answers": [ "Vous cherchez un hôtel." ],
+          "why": "Con *vous*, la terminación es *-ez*."
+        },
+        {
+          "type": "fix",
+          "text": "Ils regarde la télévision.",
+          "answers": [ "Ils regardent la télévision.", "Il regarde la télévision." ],
+          "why": "Con *ils* se escribe *regardent*. Con *il*, en singular, *regarde*."
+        },
+        {
+          "type": "order",
+          "answer": "Elle travaille souvent à la maison.",
+          "also": [
+            "Souvent elle travaille à la maison.",
+            "Elle travaille à la maison souvent.",
+            "À la maison elle travaille souvent."
+          ],
+          "translation": "A menudo trabaja en casa.",
+          "why": "Los adverbios como *souvent* suelen ir justo detrás del verbo."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué forma **no** suena igual que *parle*?",
+          "options": [ "parles", "parlez", "parlent" ],
+          "correct": 1,
+          "why": "*Parlez* termina con el sonido «é». En *parles* y *parlent* el final es mudo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *tu* por *nous*.",
+          "source": "Tu manges une pomme.",
+          "answers": [ "Nous mangeons une pomme." ],
+          "why": "*Manger* conserva la *e* delante de *-ons*: *mangeons*."
+        }
+      ]
+    },
+    {
+      "id": "fr-g04",
+      "level": "A1",
+      "title": "Negar y preguntar",
+      "can": "Puedo decir que no y hacer preguntas sencillas.",
+      "explanation": [
+        "La negación tiene dos partes que abrazan el verbo: *je ne parle pas*. Delante de vocal, *ne* se convierte en *n'*: *il n'est pas là*.",
+        "Para preguntar, lo más fácil es subir la voz al final: *Tu as faim ?* También puedes poner *est-ce que* delante de la frase, sin cambiar nada más: *Est-ce que tu as faim ?*",
+        "Las palabras interrogativas van antes de *est-ce que*: *Où est-ce que tu habites ?* En la conversación también se oye *Tu habites où ?*"
+      ],
+      "table": {
+        "head": [ "Francés", "Español" ],
+        "rows": [
+          [ "qui", "quién" ],
+          [ "où", "dónde" ],
+          [ "quand", "cuándo" ],
+          [ "comment", "cómo" ],
+          [ "pourquoi", "por qué" ],
+          [ "combien", "cuánto" ]
+        ]
+      },
+      "examples": [
+        { "text": "Je ne comprends pas.", "translation": "No entiendo." },
+        { "text": "Est-ce que le musée est ouvert ?", "translation": "¿Está abierto el museo?" },
+        { "text": "Quand est-ce que tu arrives ?", "translation": "¿Cuándo llegas?" }
+      ],
+      "tip": "Al hablar, mucha gente se come el *ne*: *je sais pas*. Entiéndelo, pero escribe siempre las dos partes.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Je ne parle ___ allemand.",
+          "answers": [ "pas" ],
+          "hint": "segunda parte de «no»",
+          "why": "La negación necesita dos partes: *ne* delante del verbo y *pas* detrás."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di lo contrario con *ne … pas*.",
+          "source": "Il est malade.",
+          "answers": [ "Il n'est pas malade." ],
+          "why": "*Est* empieza por vocal, así que *ne* pasa a *n'*: *il n'est pas*."
+        },
+        {
+          "type": "choice",
+          "question": "— ___ est-ce que tu habites ? — À Nice.",
+          "options": [ "Quand", "Où", "Comment" ],
+          "correct": 1,
+          "why": "La respuesta es un lugar (*à Nice*), así que se pregunta con *où*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Convierte la frase en pregunta con *est-ce que*.",
+          "source": "Vous aimez le chocolat.",
+          "answers": [ "Est-ce que vous aimez le chocolat ?" ],
+          "why": "Se pone *est-ce que* delante y el resto de la frase no cambia."
+        },
+        {
+          "type": "order",
+          "answer": "Nous ne travaillons pas le dimanche.",
+          "also": [ "Le dimanche nous ne travaillons pas." ],
+          "translation": "No trabajamos los domingos.",
+          "why": "*Ne* y *pas* rodean el verbo. *Le dimanche* significa «los domingos»."
+        },
+        {
+          "type": "fix",
+          "text": "Je ne pas comprends.",
+          "answers": [ "Je ne comprends pas." ],
+          "why": "El verbo va en medio de las dos partes: *ne comprends pas*."
+        },
+        {
+          "type": "choice",
+          "question": "— ___ tu t'appelles ? — Léa.",
+          "options": [ "Comment", "Quoi", "Où" ],
+          "correct": 0,
+          "why": "Para preguntar el nombre se usa *comment*, como «¿cómo te llamas?»."
+        },
+        {
+          "type": "gap",
+          "text": "— ___ est-ce que tu pleures ? — Parce que je suis triste.",
+          "answers": [ "Pourquoi" ],
+          "hint": "por qué",
+          "why": "*Pourquoi* pregunta la causa y *parce que* la responde."
+        }
+      ]
+    },
+    {
+      "id": "fr-g05",
+      "level": "A1",
+      "title": "El plural",
+      "can": "Puedo hablar de varias personas o cosas.",
+      "explanation": [
+        "La regla general es añadir *-s*, pero esa *-s* **no se oye**: *chat* y *chats* suenan igual. Lo que se oye es el artículo: *le chat, les chats*.",
+        "Las palabras que acaban en *-s, -x* o *-z* no cambian: *un bus, des bus*. Las que acaban en *-eau* añaden *-x*: *des gâteaux*. La mayoría de las que acaban en *-al* pasan a *-aux*: *un cheval, des chevaux*.",
+        "El adjetivo también se pone en plural: *les petites maisons*."
+      ],
+      "table": {
+        "head": [ "Final", "Singular", "Plural" ],
+        "rows": [
+          [ "general", "une fleur", "des fleurs" ],
+          [ "-s, -x, -z", "un prix", "des prix" ],
+          [ "-eau", "un bureau", "des bureaux" ],
+          [ "-al", "un journal", "des journaux" ]
+        ]
+      },
+      "examples": [
+        { "text": "Mes voisins ont trois chiens.", "translation": "Mis vecinos tienen tres perros." },
+        { "text": "Les tableaux sont magnifiques.", "translation": "Los cuadros son magníficos." },
+        { "text": "J'achète des fleurs rouges.", "translation": "Compro flores rojas." }
+      ],
+      "tip": "Delante de vocal, la *-s* de *les*, *des* o *mes* sí se oye, como un zumbido: *les‿amis*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "J'ai deux ___.",
+          "answers": [ "frères" ],
+          "hint": "frère",
+          "why": "Se añade una *-s* que no se pronuncia: *deux frères*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es el plural de *un journal*?",
+          "options": [ "des journals", "des journales", "des journaux" ],
+          "correct": 2,
+          "why": "Como la mayoría de las palabras en *-al*, *journal* cambia a *-aux*."
+        },
+        {
+          "type": "gap",
+          "text": "Il achète trois ___ pour sa mère.",
+          "answers": [ "cadeaux" ],
+          "hint": "cadeau",
+          "why": "Las palabras en *-eau* forman el plural con *-x*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pon toda la frase en plural.",
+          "source": "Le chat est petit.",
+          "answers": [ "Les chats sont petits." ],
+          "why": "Cambia todo: el artículo, el nombre, el verbo y el adjetivo."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué palabra se escribe igual en singular y en plural?",
+          "options": [ "prix", "gâteau", "jour", "animal" ],
+          "correct": 0,
+          "why": "*Prix* ya termina en *-x* y no cambia. Las otras: *gâteaux, jours, animaux*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia *une* por *deux*.",
+          "source": "Elle a une fille.",
+          "answers": [ "Elle a deux filles." ],
+          "why": "Con *deux*, el nombre lleva *-s*: *filles*."
+        },
+        {
+          "type": "fix",
+          "text": "Les chien dorment dans le jardin.",
+          "answers": [ "Les chiens dorment dans le jardin." ],
+          "why": "Después de *les*, el nombre va en plural: *chiens*."
+        },
+        {
+          "type": "order",
+          "answer": "Mes amis ont deux chats noirs.",
+          "translation": "Mis amigos tienen dos gatos negros.",
+          "why": "Los colores van detrás del nombre y también llevan plural: *noirs*."
+        }
+      ]
+    },
+    {
+      "id": "fr-g06",
+      "level": "A1",
+      "title": "Un poco de…: du, de la, de l'",
+      "can": "Puedo pedir comida y bebida sin decir la cantidad exacta.",
+      "explanation": [
+        "En español decimos «como pan» sin artículo. En francés no se puede: hace falta el **partitivo**, que significa «algo de». *Je mange du pain.*",
+        "Es *du* en masculino, *de la* en femenino y *de l'* delante de vocal o *h* muda.",
+        "En frases negativas y con cantidades, todo se reduce a *de* (o *d'* delante de vocal): *je n'ai pas de pain, beaucoup d'eau, un kilo de pommes*.",
+        "Con verbos de gusto se usa *le, la, les*, porque hablas de la cosa en general: *j'aime le café*."
+      ],
+      "table": {
+        "head": [ "", "Afirmación", "Negación" ],
+        "rows": [
+          [ "masculino", "du pain", "pas de pain" ],
+          [ "femenino", "de la soupe", "pas de soupe" ],
+          [ "con vocal", "de l'eau", "pas d'eau" ]
+        ]
+      },
+      "examples": [
+        { "text": "Je voudrais du fromage.", "translation": "Quisiera queso." },
+        { "text": "Il y a de la soupe ce soir.", "translation": "Esta noche hay sopa." },
+        { "text": "Nous n'avons pas de lait.", "translation": "No tenemos leche." }
+      ],
+      "tip": "Nunca digas *de le*: siempre se une en *du*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Au petit déjeuner, je mange ___ pain.",
+          "answers": [ "du" ],
+          "hint": "algo de (masculino)",
+          "why": "*Pain* es masculino y no se dice la cantidad: *du pain*."
+        },
+        {
+          "type": "gap",
+          "text": "Tu veux ___ salade ?",
+          "answers": [ "de la" ],
+          "hint": "algo de (femenino)",
+          "why": "*Salade* es femenino: *de la salade*."
+        },
+        {
+          "type": "choice",
+          "question": "Il y a ___ eau sur la table.",
+          "options": [ "du", "de la", "de l'" ],
+          "correct": 2,
+          "why": "*Eau* empieza por vocal, así que se usa *de l'*: *de l'eau*."
+        },
+        {
+          "type": "choice",
+          "question": "Nous n'avons pas ___ pain.",
+          "options": [ "du", "de", "des" ],
+          "correct": 1,
+          "why": "Después de *pas*, el partitivo se convierte en *de*."
+        },
+        {
+          "type": "fix",
+          "text": "Je n'ai pas du temps.",
+          "answers": [ "Je n'ai pas de temps.", "Je n'ai pas le temps." ],
+          "why": "En una frase negativa, *du* pasa a *de*. También es muy común *je n'ai pas le temps*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pon la frase en negativo con *ne … pas*.",
+          "source": "Je mange de la viande.",
+          "answers": [ "Je ne mange pas de viande." ],
+          "why": "Con la negación, *de la* se reduce a *de*."
+        },
+        {
+          "type": "order",
+          "answer": "Il boit du lait avec du miel.",
+          "translation": "Bebe leche con miel.",
+          "why": "*Lait* y *miel* son masculinos en francés: *du lait, du miel*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di que es mucha cantidad: usa *beaucoup*.",
+          "source": "Elle boit de l'eau.",
+          "answers": [ "Elle boit beaucoup d'eau." ],
+          "why": "Después de una cantidad se usa *de*, y delante de vocal, *d'*: *beaucoup d'eau*."
+        }
+      ]
+    }
+  ]
+}

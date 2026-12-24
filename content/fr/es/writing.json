@@ -1,0 +1,85 @@
+{
+  "tasks": [
+    {
+      "id": "fr-w01",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "Me presento",
+      "can": "Puedo presentarme en un mensaje corto.",
+      "task": "Vas a escribirte con una persona francesa para practicar. Preséntate en un mensaje de 30 a 50 palabras.",
+      "points": [
+        "Di tu nombre y tu edad.",
+        "Cuenta dónde vives y con quién.",
+        "Di qué te gusta hacer.",
+        "Termina con una pregunta."
+      ],
+      "useful": [
+        { "text": "Je m'appelle…", "translation": "Me llamo…" },
+        { "text": "J'ai … ans.", "translation": "Tengo … años." },
+        { "text": "J'habite à…", "translation": "Vivo en…" },
+        { "text": "Et toi ?", "translation": "¿Y tú?" }
+      ],
+      "model": "Bonjour ! Je m'appelle Irene et j'ai trente ans. Je suis espagnole et j'habite à Séville avec ma sœur. Je parle espagnol et un peu français. J'aime la cuisine et les vieux films. Le dimanche, je nage à la piscine. Et toi ?",
+      "checklist": [
+        "¿Has usado *avoir* para la edad?",
+        "¿Todos los verbos llevan su pronombre (*je*, *tu*…)?",
+        "¿Has escrito *j'* delante de vocal o *h* muda?",
+        "¿Has terminado con una pregunta?"
+      ]
+    },
+    {
+      "id": "fr-w02",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Una postal desde la playa",
+      "can": "Puedo escribir una postal sobre un viaje.",
+      "task": "Estás de viaje. Escribe una postal de 30 a 50 palabras a una amiga francesa, Manon.",
+      "points": [
+        "Di dónde estás y con quién.",
+        "Describe el hotel o el lugar.",
+        "Di qué tiempo hace.",
+        "Cuenta qué haces cada día."
+      ],
+      "useful": [
+        { "text": "Chère Manon,", "translation": "Querida Manon:" },
+        { "text": "Il fait beau.", "translation": "Hace buen tiempo." },
+        { "text": "Il pleut.", "translation": "Llueve." },
+        { "text": "Bises", "translation": "Besos" }
+      ],
+      "model": "Chère Manon, je suis en Bretagne avec des amis. Notre hôtel est petit, mais il est près de la mer. Il pleut beaucoup ! Le matin, nous marchons sur la plage et l'après-midi, nous mangeons des crêpes. C'est parfait. Bises, Alba",
+      "checklist": [
+        "¿Has saludado y te has despedido?",
+        "¿Has dicho qué tiempo hace?",
+        "¿Los verbos con *nous* terminan en *-ons* (salvo *nous sommes*)?",
+        "¿Cada nombre lleva su artículo u otra palabra delante (*le*, *une*, *notre*…)?"
+      ]
+    },
+    {
+      "id": "fr-w03",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Una invitación",
+      "can": "Puedo invitar a alguien a una fiesta.",
+      "task": "Celebras tu cumpleaños. Escribe un mensaje de 30 a 50 palabras para invitar a Hugo.",
+      "points": [
+        "Di qué celebras y qué día.",
+        "Indica la hora y el lugar.",
+        "Cuenta qué hay en la fiesta.",
+        "Pídele que traiga algo."
+      ],
+      "useful": [
+        { "text": "C'est mon anniversaire.", "translation": "Es mi cumpleaños." },
+        { "text": "chez moi", "translation": "en mi casa" },
+        { "text": "Tu peux apporter… ?", "translation": "¿Puedes traer…?" },
+        { "text": "À samedi !", "translation": "¡Hasta el sábado!" }
+      ],
+      "model": "Salut Hugo ! Samedi, c'est mon anniversaire. Je fais une petite fête chez moi à sept heures. Il y a de la musique et une grande tortilla. Tu peux venir ? Et tu peux apporter du jus de fruits, s'il te plaît ? À samedi ! Pau",
+      "checklist": [
+        "¿Has dicho el día, la hora y el lugar?",
+        "¿Has hecho al menos una pregunta?",
+        "¿Has usado *il y a* para decir qué hay?",
+        "¿Has usado *du*, *de la* o *des* con la comida y la bebida?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "videos": [
+    {
+      "id": "it-v01",
+      "youtube": "tDESxMneCuM",
+      "level": "A1",
+      "kind": "Escena para estudiantes",
+      "title": "Italiano per stranieri: Dove abiti?",
+      "channel": "Loescher Editore video",
+      "channelUrl": "https://www.youtube.com/@loeschervideo",
+      "about": "Marta y Roberto estudian italiano y tienen que rellenar la inscripción de un curso: dirección, teléfono y correo electrónico.",
+      "before": [
+        "¿Qué datos te suelen pedir al apuntarte a un curso? Haz una lista.",
+        "Repasa en voz alta los números del cero al diez en italiano."
+      ],
+      "during": [
+        "Apunta las preguntas que reconozcas.",
+        "Presta atención a los números: ¿puedes escribir alguno?"
+      ],
+      "after": [
+        "Invéntate un personaje y preséntalo en italiano: nombre, ciudad y teléfono imaginarios.",
+        "Vuelve a ver la escena y repite las frases de uno de los personajes."
+      ]
+    },
+    {
+      "id": "it-v02",
+      "youtube": "W9ecfj5N0Vo",
+      "level": "A1",
+      "kind": "Italiano lento",
+      "title": "Al mercato! Useful Italian Words and Phrases",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Mary y Fotis van al mercado para descubrir qué se dice en italiano al hacer la compra.",
+      "before": [
+        "Haz una lista de la compra con cinco productos. ¿Cuáles sabes decir en italiano?",
+        "¿Qué frases necesitas para comprar en un mercado? Piensa en dos."
+      ],
+      "during": [
+        "Escribe las frutas, verduras u otros productos que reconozcas.",
+        "Anota una frase para pedir algo y otra que te sirva para ser amable.",
+        "Para el vídeo y nombra en italiano lo que ves en la imagen."
+      ],
+      "after": [
+        "Imagina que estás en el puesto: saluda, pide dos productos y da las gracias en italiano.",
+        "¿Compras en un mercado o en una tienda? Cuéntalo en italiano con una o dos frases."
+      ]
+    },
+    {
+      "id": "it-v03",
+      "youtube": "Er843Ktu84I",
+      "level": "A1",
+      "kind": "Italiano lento",
+      "title": "Aperitivo in Slow Italian",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Katie, Matteo y Antonella quedan para tomar un aperitivo y charlan en italiano lento.",
+      "before": [
+        "¿Qué sueles tomar cuando quedas con alguien? Dilo en italiano si puedes.",
+        "Imagina la mesa: escribe cinco cosas de comer o beber que podrían aparecer."
+      ],
+      "during": [
+        "Comprueba tu lista: ¿qué has visto u oído?",
+        "Apunta una expresión que se use para pedir, ofrecer o brindar."
+      ],
+      "after": [
+        "Invita a alguien a un aperitivo con un mensaje corto en italiano.",
+        "Resume el vídeo con tres frases muy sencillas en italiano."
+      ]
+    },
+    {
+      "id": "it-v04",
+      "youtube": "RFow6lZSthM",
+      "level": "A1",
+      "kind": "Italiano lento",
+      "title": "A Day With Our Dog in Slow Italian",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Katie y Matteo muestran en italiano lento cómo es un día normal de Brody, su perra.",
+      "before": [
+        "¿Cómo imaginas el día de un perro? Piensa en cuatro acciones.",
+        "Repasa las partes del día en italiano: mañana, tarde y noche."
+      ],
+      "during": [
+        "Anota tres verbos que reconozcas.",
+        "Cada vez que cambie la escena, di en italiano una palabra sobre lo que ves.",
+        "Repite una frase que te haga gracia."
+      ],
+      "after": [
+        "Ordena en italiano tres momentos del día de Brody.",
+        "Describe el día de un animal que conozcas o que te inventes, en tres frases."
+      ]
+    }
+  ]
+}

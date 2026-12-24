@@ -8,6 +8,9 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 | Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
 |---|---|---|---|---|---|---|---|
 | German B1-B2 | 300 | 15 | 10 | 10 | 6 | 2 | 8 |
+| French A1 | 100 | 6 | 4 | 4 | 3 | 1 | 4 |
+| Italian A1 | 100 | 6 | 4 | 4 | 3 | 1 | 4 |
+| Romanian A1 | 100 | 6 | 4 | 4 | 3 | 1 | 4 |
 
 ## Next step
 

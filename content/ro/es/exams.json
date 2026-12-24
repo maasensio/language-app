@@ -1,0 +1,289 @@
+{
+  "exams": [
+    {
+      "id": "ro-e01",
+      "level": "A1",
+      "title": "Examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: una nota en la cocina",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Bună, Matei!",
+            "Eu sunt la birou până la ora șase. În frigider este supă și pe masă este pâine. Câinele vrea să iasă la ora patru. Te rog, cumpără lapte și ouă. Banii sunt lângă telefon.",
+            "Nu deschide cutia roșie din bucătărie! Este o surpriză pentru tata.",
+            "Pa! Mama"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Hasta qué hora está la madre en la oficina?",
+              "options": [ "Hasta las cuatro", "Hasta las cinco", "Hasta las seis" ],
+              "correct": 2,
+              "why": "*Sunt la birou până la ora șase.* A las cuatro hay que sacar al perro."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde está la sopa?",
+              "options": [ "En la nevera", "En la mesa", "En la caja roja" ],
+              "correct": 0,
+              "why": "*În frigider este supă.* En la mesa está el pan."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué tiene que comprar Matei?",
+              "options": [ "Pan y sopa", "Leche y huevos", "Comida para el perro" ],
+              "correct": 1,
+              "why": "La madre escribe: *cumpără lapte și ouă*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Para quién es la sorpresa?",
+              "options": [ "Para el padre", "Para Matei", "Para la madre" ],
+              "correct": 0,
+              "why": "*Este o surpriză pentru tata*: es para el padre."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: Autobuzul numărul nouă",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Doamna Elena conduce autobuzul numărul nouă. În fiecare dimineață spune „Bună dimineața!” la toată lumea.",
+            "Vinerea, în autobuz este muzică. Un domn vine cu chitara și o studentă aduce biscuiți. Oamenii cântă și nimeni nu se uită la telefon. La ultima stație, toți spun: „Pe vineri!”",
+            "Eu merg mereu pe jos la școală, dar vinerea iau autobuzul."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Quién es Elena?",
+              "options": [ "Una estudiante", "La conductora", "Una cantante" ],
+              "correct": 1,
+              "why": "*Conduce autobuzul*: conduce el autobús."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué día hay música?",
+              "options": [ "El viernes", "El lunes", "El domingo" ],
+              "correct": 0,
+              "why": "*Vinerea, în autobuz este muzică.* *Vinerea* significa «los viernes»."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué trae la estudiante?",
+              "options": [ "Una guitarra", "Flores", "Galletas" ],
+              "correct": 2,
+              "why": "*O studentă aduce biscuiți.* La guitarra la trae un señor."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo va casi siempre a la escuela quien cuenta la historia?",
+              "options": [ "En coche", "A pie", "En autobús" ],
+              "correct": 1,
+              "why": "*Merg mereu pe jos*: va a pie. Solo toma el autobús los viernes."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: un anuncio en la estación",
+          "instructions": "Escucha y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Atenție, vă rog! Trenul spre Sibiu pleacă de la linia trei, nu de la linia unu."
+            },
+            {
+              "speaker": "A",
+              "text": "În vagonul doi este o cafenea. Astăzi, cafeaua și ceaiul sunt gratuite, pentru că trenul pleacă mai târziu."
+            },
+            { "speaker": "A", "text": "Vă mulțumim și vă dorim o călătorie plăcută!" }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Adónde va el tren?",
+              "options": [ "A Sibiu", "A Cluj", "A Brașov" ],
+              "correct": 0,
+              "why": "Se oye *Trenul spre Sibiu*: el tren hacia Sibiu."
+            },
+            {
+              "type": "choice",
+              "question": "¿De qué vía sale?",
+              "options": [ "De la uno", "De la dos", "De la tres" ],
+              "correct": 2,
+              "why": "*Pleacă de la linia trei, nu de la linia unu.* El dos es el número del vagón."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué es gratis hoy?",
+              "options": [ "El billete", "El café y el té", "La comida" ],
+              "correct": 1,
+              "why": "*Cafeaua și ceaiul sunt gratuite*: el café y el té son gratis."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué es gratis?",
+              "options": [
+                "Porque es un día de fiesta",
+                "Porque el tren es nuevo",
+                "Porque el tren sale más tarde"
+              ],
+              "correct": 2,
+              "why": "Lo explica con *pentru că trenul pleacă mai târziu*: sale más tarde de lo previsto."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: en la cafetería",
+          "instructions": "Escucha la conversación entre Dan y su amiga Mara y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Bună, Dan! Ce bei?" },
+            { "speaker": "B", "text": "Bună, Mara! Un ceai, te rog. Nu beau cafea seara." },
+            { "speaker": "A", "text": "Vrei și o prăjitură?" },
+            { "speaker": "B", "text": "Da, una cu mere. Unde este sora ta?" },
+            { "speaker": "A", "text": "Vine mai târziu. Este la piscină până la șapte." },
+            { "speaker": "B", "text": "Mergem joi la film?" },
+            { "speaker": "A", "text": "Joi nu pot, am lecție de chitară. Vineri?" },
+            { "speaker": "B", "text": "Vineri este perfect. Dar eu aleg filmul!" },
+            { "speaker": "A", "text": "Bine, dar nu un film trist!" }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué bebe Dan?",
+              "options": [ "Café", "Zumo", "Té" ],
+              "correct": 2,
+              "why": "Dan pide *un ceai* y explica que por la noche no bebe café."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde está la hermana de Mara?",
+              "options": [ "En casa", "En la piscina", "En clase de guitarra" ],
+              "correct": 1,
+              "why": "Mara dice: *Este la piscină până la șapte.* La clase de guitarra es de Mara."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué día van a ver la película?",
+              "options": [ "El viernes", "El jueves", "El sábado" ],
+              "correct": 0,
+              "why": "El jueves Mara no puede y Dan acepta: *Vineri este perfect.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién elige la película?",
+              "options": [ "Mara", "Dan", "La hermana de Mara" ],
+              "correct": 1,
+              "why": "Dan dice: *eu aleg filmul*, «la película la elijo yo»."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Noi ___ din Italia.",
+              "answers": [ "suntem" ],
+              "hint": "a fi",
+              "why": "Con *noi*, el verbo *a fi* es *suntem*."
+            },
+            {
+              "type": "choice",
+              "question": "Am … soră în Spania.",
+              "options": [ "un", "o", "niște" ],
+              "correct": 1,
+              "why": "*Soră* es femenino singular: *o soră*."
+            },
+            {
+              "type": "gap",
+              "text": "Ele ___ la un hotel.",
+              "answers": [ "lucrează" ],
+              "hint": "a lucra",
+              "why": "Con *ele*, *a lucra* tiene la misma forma que con *ea*: *lucrează*."
+            },
+            {
+              "type": "choice",
+              "question": "— … este? — Este fratele meu.",
+              "options": [ "Unde", "Când", "Cine" ],
+              "correct": 2,
+              "why": "La respuesta es una persona, así que se pregunta con *cine*."
+            },
+            {
+              "type": "fix",
+              "text": "Copiii merge la școală.",
+              "answers": [ "Copiii merg la școală.", "Copilul merge la școală." ],
+              "why": "*Copiii* es «ellos», así que el verbo es *merg*. También vale poner el nombre en singular."
+            },
+            {
+              "type": "transform",
+              "prompt": "Pon la frase en negativo.",
+              "source": "Avem timp.",
+              "answers": [ "Nu avem timp.", "N-avem timp.", "Noi nu avem timp.", "Noi n-avem timp." ],
+              "why": "*Nu* va delante del verbo. Con *a avea* también se dice *n-avem*."
+            },
+            {
+              "type": "gap",
+              "text": "Pe masă sunt două ___.",
+              "answers": [ "flori" ],
+              "hint": "floare",
+              "why": "El plural de *floare* es *flori*: *oa* cambia a *o*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo se dice «la calle»?",
+              "options": [ "strada", "o stradă", "stradaua" ],
+              "correct": 0,
+              "why": "El artículo va al final: la *-ă* de *stradă* se convierte en *-a*. *O stradă* es «una calle»."
+            },
+            {
+              "type": "order",
+              "answer": "Unde este gara, vă rog?",
+              "also": [
+                "Vă rog, unde este gara?",
+                "Unde, vă rog, este gara?", "Unde este, vă rog, gara?",
+                "Gara unde este, vă rog?",
+                "Vă rog, gara unde este?"
+              ],
+              "translation": "¿Dónde está la estación, por favor?",
+              "why": "La palabra interrogativa va al principio y el verbo, justo detrás."
+            },
+            {
+              "type": "gap",
+              "text": "Tu ___ douăzeci de ani?",
+              "answers": [ "ai" ],
+              "hint": "a avea",
+              "why": "La edad se dice con *a avea*. Con *tu*, la forma es *ai*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura: un mensaje desde la playa",
+          "instructions": "Escribe entre 30 y 50 palabras.",
+          "task": "Estás de vacaciones. Escribe un mensaje a una amiga rumana.",
+          "points": [
+            "Di dónde estás",
+            "Cuenta qué haces cada día",
+            "Di qué te gusta",
+            "Haz una pregunta a tu amiga"
+          ],
+          "model": "Dragă Irina, sunt în vacanță la mare, într-un oraș mic. Stau la un hotel lângă plajă. Dimineața citesc și seara merg la restaurant. Mâncarea este foarte bună. Îmi place mult aici! Tu ce faci? Vii și tu săptămâna viitoare? Cu drag, Laura",
+          "checklist": [
+            "¿Has saludado y te has despedido?",
+            "¿Has contado dónde estás y qué haces?",
+            "¿Concuerdan los verbos con *eu* y con *tu*?",
+            "¿Has hecho al menos una pregunta?"
+          ]
+        }
+      ]
+    }
+  ]
+}

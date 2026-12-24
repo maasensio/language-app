@@ -1,0 +1,282 @@
+{
+  "exams": [
+    {
+      "id": "it-e01",
+      "level": "A1",
+      "title": "Examen de práctica A1",
+      "minutes": 25,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: tres anuncios",
+          "instructions": "Lee los anuncios del tablón y elige la respuesta correcta.",
+          "text": [
+            "Cerco casa per due tartarughe tranquille. Mangiano insalata e amano il sole. Solo per il mese di agosto: io vado in Sardegna. Livia",
+            "Regalo un pianoforte. È vecchio, ma suona bene. Un problema: è al quarto piano e non c'è l'ascensore! Enrico",
+            "Lezioni di cucina il sabato mattina, in via Garibaldi. Una lezione costa quindici euro. Alla fine mangiamo tutti insieme. Samira"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuándo necesita ayuda Livia?",
+              "options": [ "Los sábados", "En agosto", "Todo el año" ],
+              "correct": 1,
+              "why": "Busca casa para sus tortugas *solo per il mese di agosto*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuánto cuesta el piano?",
+              "options": [ "Nada", "Quince euros", "Cuatro euros" ],
+              "correct": 0,
+              "why": "*Regalo un pianoforte*: Enrico lo regala. Quince euros cuesta la clase de cocina."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué problema tiene el piano?",
+              "options": [ "Suena mal", "Es muy caro", "Está en un cuarto piso sin ascensor" ],
+              "correct": 2,
+              "why": "*È al quarto piano e non c'è l'ascensore.* Sonar, suena bien."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa al final de las clases de Samira?",
+              "options": [ "Todo el mundo come", "Se elige la mejor receta", "Se limpia la cocina" ],
+              "correct": 0,
+              "why": "*Alla fine mangiamo tutti insieme.*"
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: un correo de Ilaria",
+          "instructions": "Lee el correo y elige la respuesta correcta.",
+          "text": [
+            "Ciao Nadia,",
+            "ho una casa nuova! È piccola: ci sono una camera, una cucina e un bagno. Non c'è il salotto, ma c'è una terrazza grandissima. La mattina faccio colazione fuori. I gabbiani mangiano i miei biscotti e io bevo il caffè.",
+            "La mia vicina suona la tromba. Suona sempre la stessa canzone, ma adesso la suona molto bene!",
+            "Vieni a trovarmi a giugno?",
+            "Ilaria"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué no hay en la casa?",
+              "options": [ "Baño", "Terraza", "Salón" ],
+              "correct": 2,
+              "why": "*Non c'è il salotto*: no hay salón."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde desayuna Ilaria?",
+              "options": [ "En la terraza", "En la cocina", "En un bar" ],
+              "correct": 0,
+              "why": "Tiene una terraza y dice: *La mattina faccio colazione fuori* (fuera)."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hace la vecina?",
+              "options": [ "Da de comer a los pájaros", "Toca un instrumento", "Prepara galletas" ],
+              "correct": 1,
+              "why": "*La mia vicina suona la tromba*: toca la trompeta."
+            },
+            {
+              "type": "choice",
+              "question": "¿Para qué escribe Ilaria la última frase?",
+              "options": [ "Para pedir muebles", "Para vender la casa", "Para invitar a Nadia" ],
+              "correct": 2,
+              "why": "*Vieni a trovarmi a giugno?* significa «¿Vienes a verme en junio?»."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: en el mercado",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Buongiorno! Quanto costano le arance?" },
+            { "speaker": "B", "text": "Due euro al chilo. Sono dolcissime." },
+            { "speaker": "A", "text": "Allora prendo un chilo di arance e tre limoni." },
+            { "speaker": "B", "text": "Ecco. Vuole anche le fragole?" },
+            { "speaker": "A", "text": "No, grazie, sono allergica. Mia figlia però vuole una zucca." },
+            { "speaker": "B", "text": "Grande o piccola?" },
+            { "speaker": "A", "text": "Molto piccola: è per la casa delle bambole!" },
+            { "speaker": "B", "text": "Allora questa zucca è un regalo." }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuánto cuesta un kilo de naranjas?",
+              "options": [ "Dos euros", "Tres euros", "Doce euros" ],
+              "correct": 0,
+              "why": "*Due euro al chilo.* Tres son los limones."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuántos limones compra?",
+              "options": [ "Uno", "Tres", "Dos" ],
+              "correct": 1,
+              "why": "Pide *un chilo di arance e tre limoni*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no compra fresas?",
+              "options": [ "Porque son caras", "Porque ya tiene en casa", "Porque tiene alergia" ],
+              "correct": 2,
+              "why": "Dice: *No, grazie, sono allergica.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Para qué quiere la calabaza?",
+              "options": [ "Para hacer una sopa", "Para que juegue su hija", "Para decorar una tienda" ],
+              "correct": 1,
+              "why": "*È per la casa delle bambole*: es para la casa de muñecas de su hija."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: cambio de planes",
+          "instructions": "Escucha el mensaje de voz y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Ciao, sono Davide. Stasera non andiamo al cinema: il film comincia alle undici, è troppo tardi per me."
+            },
+            {
+              "speaker": "A",
+              "text": "In piazza c'è un concerto, alle nove, ed è gratis. Andiamo? Io arrivo in autobus. Ci vediamo davanti alla fontana."
+            },
+            {
+              "speaker": "A",
+              "text": "Porta una giacca, perché la sera fa freddo. Ah, un'altra cosa: mio padre suona la batteria! Ciao!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Por qué no quiere ir Davide al cine?",
+              "options": [ "La entrada es cara", "La película empieza tarde", "La película es aburrida" ],
+              "correct": 1,
+              "why": "*Il film comincia alle undici, è troppo tardi per me.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿A qué hora es el concierto?",
+              "options": [ "A las nueve", "A las once", "A las siete" ],
+              "correct": 0,
+              "why": "El concierto es *alle nove*. A las once empieza la película."
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde propone quedar?",
+              "options": [ "En la parada del autobús", "En la puerta del cine", "Delante de la fuente" ],
+              "correct": 2,
+              "why": "*Ci vediamo davanti alla fontana.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué hace el padre de Davide?",
+              "options": [ "Toca la batería", "Vende las entradas", "Lleva las chaquetas" ],
+              "correct": 0,
+              "why": "*Mio padre suona la batteria*: toca en el concierto."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Io e Sara ___ sorelle.",
+              "answers": [ "siamo" ],
+              "hint": "essere",
+              "why": "*Io e Sara* equivale a *noi*: *siamo*."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *___ zucchero è finito.*",
+              "options": [ "Il", "La", "Lo", "L'" ],
+              "correct": 2,
+              "why": "*Zucchero* es masculino y empieza por *z*: *lo zucchero*."
+            },
+            {
+              "type": "gap",
+              "text": "I bambini ___ nel parco.",
+              "answers": [ "giocano" ],
+              "hint": "giocare",
+              "why": "Con *loro*, los verbos en *-are* acaban en *-ano*: *giocano*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuál es el plural de *il giornale*?",
+              "options": [ "le giornali", "i giornali", "i giornale", "gli giornali" ],
+              "correct": 1,
+              "why": "*Il* pasa a *i*, y la *-e* final pasa a *-i*."
+            },
+            {
+              "type": "fix",
+              "text": "Ho due sorella a Milano.",
+              "answers": [ "Ho due sorelle a Milano.", "Ho una sorella a Milano." ],
+              "why": "Con *due* hace falta el plural: *sorella*, *sorelle*."
+            },
+            {
+              "type": "gap",
+              "text": "Sul tavolo ___ una lettera per te.",
+              "answers": [ "c'è" ],
+              "hint": "hay",
+              "why": "«Hay» con un singular (*una lettera*) es *c'è*."
+            },
+            {
+              "type": "order",
+              "answer": "Non bevo mai il caffè la sera.",
+              "also": [ "La sera non bevo mai il caffè.", "Non bevo mai la sera il caffè." ],
+              "translation": "Nunca bebo café por la noche.",
+              "why": "*Non* va delante del verbo y *mai* (nunca), justo detrás."
+            },
+            {
+              "type": "choice",
+              "question": "Completa: *— ___ costa il biglietto? — Cinque euro.*",
+              "options": [ "Quanto", "Quando", "Come" ],
+              "correct": 0,
+              "why": "Se pregunta por un precio: *quanto* (cuánto). *Quando* es «cuándo»."
+            },
+            {
+              "type": "transform",
+              "prompt": "Cambia de *lui* a *loro*.",
+              "source": "Capisce tutto.",
+              "answers": [ "Capiscono tutto.", "Loro capiscono tutto." ],
+              "why": "*Capire* lleva *-isc-* con *loro*: *capiscono*."
+            },
+            {
+              "type": "fix",
+              "text": "Laura è trent'anni.",
+              "answers": [ "Laura ha trent'anni." ],
+              "why": "La edad se dice con *avere*: *ha trent'anni*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe un mensaje de 30 a 50 palabras.",
+          "task": "Vas a pasar una semana en casa de Teresa, una mujer italiana que alquila una habitación. Escríbele un mensaje.",
+          "points": [
+            "Preséntate.",
+            "Di qué día y a qué hora llegas.",
+            "Di qué te gusta comer o qué no comes.",
+            "Haz una pregunta sobre la casa o la ciudad."
+          ],
+          "model": "Buongiorno Teresa, mi chiamo Lucas e sono di Bilbao. Arrivo lunedì alle sei di sera, in treno. Mangio tutto, ma non bevo latte. Mi piace molto la pasta! Ho una domanda: c'è un supermercato vicino a casa? Grazie e a presto, Lucas",
+          "checklist": [
+            "¿He escrito sobre los cuatro puntos?",
+            "¿Acaban en *-o* los verbos que hablan de mí (*arrivo*, *mangio*)?",
+            "¿He usado bien *c'è* y *ci sono*?",
+            "¿Hay un saludo y una despedida?"
+          ]
+        }
+      ]
+    }
+  ]
+}

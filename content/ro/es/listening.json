@@ -1,0 +1,251 @@
+{
+  "audios": [
+    {
+      "id": "ro-l01",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "La piață",
+      "situation": "Una persona compra en un puesto del mercado.",
+      "can": "Puedo entender una compra sencilla en el mercado.",
+      "lines": [
+        { "speaker": "A", "text": "Bună ziua! Ce doriți?" },
+        { "speaker": "B", "text": "Bună ziua! Un kilogram de mere, vă rog." },
+        { "speaker": "A", "text": "Mere roșii sau verzi?" },
+        { "speaker": "B", "text": "Roșii. Cât costă?" },
+        { "speaker": "A", "text": "Cinci lei. Doriți și pere? Sunt foarte dulci." },
+        { "speaker": "B", "text": "Nu, mulțumesc. Aveți flori?" },
+        { "speaker": "A", "text": "Eu nu am flori, dar soția mea are. Este acolo, lângă intrare." },
+        { "speaker": "B", "text": "Perfect! Astăzi este ziua mamei mele." },
+        { "speaker": "A", "text": "Atunci luați și o pară. Este un cadou de la mine!" }
+      ],
+      "glossary": [
+        { "word": "doriți", "translation": "desea usted" },
+        { "word": "verzi", "translation": "verdes" },
+        { "word": "pere", "translation": "peras" },
+        { "word": "dulci", "translation": "dulces" },
+        { "word": "soția mea", "translation": "mi mujer" },
+        { "word": "ziua mamei mele", "translation": "el cumpleaños de mi madre" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué compra la persona?",
+          "options": [ "Manzanas verdes", "Manzanas rojas", "Peras" ],
+          "correct": 1,
+          "why": "Pide *mere* y, cuando le preguntan el color, contesta *roșii*: rojas."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto cuesta?",
+          "options": [ "Cinco lei", "Siete lei", "Diez lei" ],
+          "correct": 0,
+          "why": "La respuesta a *Cât costă?* es *cinci lei*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién vende flores?",
+          "options": [
+            "La persona de la fruta",
+            "La madre de quien compra",
+            "La mujer de quien vende la fruta"
+          ],
+          "correct": 2,
+          "why": "Quien vende la fruta dice: *Eu nu am flori, dar soția mea are.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué recibe de regalo?",
+          "options": [ "Una flor", "Una pera", "Una manzana" ],
+          "correct": 1,
+          "why": "Al final oye: *luați și o pară. Este un cadou de la mine!*"
+        }
+      ],
+      "dictation": [ "Sunt foarte dulci.", "Astăzi este ziua mamei mele.", "Este un cadou de la mine!" ]
+    },
+    {
+      "id": "ro-l02",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Un mesaj de la Ioana",
+      "situation": "Ioana le deja un mensaje de voz a su amigo Andrei.",
+      "can": "Puedo entender una invitación en un mensaje de voz.",
+      "lines": [
+        { "speaker": "A", "text": "Bună, Andrei! Sunt Ioana. Sâmbătă este ziua mea și fac o petrecere mică." },
+        { "speaker": "A", "text": "Nu este la mine acasă, este în parc, lângă lac. Începe la ora cinci." },
+        {
+          "speaker": "A",
+          "text": "Nu vreau cadouri. Vreau doar povești! Fiecare prieten vine cu o poveste scurtă și amuzantă."
+        },
+        { "speaker": "A", "text": "Eu aduc tortul și sucul. Tu poți să aduci o pătură? Te aștept! Pa!" }
+      ],
+      "glossary": [
+        { "word": "ziua mea", "translation": "mi cumpleaños" },
+        { "word": "lac", "translation": "lago" },
+        { "word": "poveste", "translation": "historia, cuento" },
+        { "word": "fiecare", "translation": "cada" },
+        { "word": "aduc", "translation": "traigo, llevo" },
+        { "word": "pătură", "translation": "manta" },
+        { "word": "te aștept", "translation": "te espero" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué día es la fiesta?",
+          "options": [ "El viernes", "El sábado", "El domingo" ],
+          "correct": 1,
+          "why": "Ioana dice *Sâmbătă este ziua mea*. *Sâmbătă* es «sábado»."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde es la fiesta?",
+          "options": [ "En casa de Ioana", "En una cafetería", "En un parque" ],
+          "correct": 2,
+          "why": "*Nu este la mine acasă, este în parc*: no es en su casa, sino en el parque."
+        },
+        {
+          "type": "choice",
+          "question": "¿Con qué tiene que venir cada persona?",
+          "options": [ "Con una historia", "Con un regalo", "Con una foto" ],
+          "correct": 0,
+          "why": "No quiere regalos: *Fiecare prieten vine cu o poveste*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué le pide a Andrei?",
+          "options": [ "La tarta", "Una manta", "El zumo" ],
+          "correct": 1,
+          "why": "Pregunta: *Tu poți să aduci o pătură?* De la tarta y el zumo se encarga ella."
+        }
+      ],
+      "dictation": [ "Începe la ora cinci.", "Nu vreau cadouri.", "Eu aduc tortul și sucul." ]
+    },
+    {
+      "id": "ro-l03",
+      "level": "A1",
+      "topic": "city",
+      "title": "Unde este muzeul?",
+      "situation": "Alguien que está de viaje pide ayuda en la calle.",
+      "can": "Puedo entender indicaciones sencillas en la calle.",
+      "lines": [
+        { "speaker": "A", "text": "Bună ziua! Unde este muzeul, vă rog?" },
+        { "speaker": "B", "text": "Mergeți drept, apoi la stânga. Este lângă bibliotecă." },
+        { "speaker": "A", "text": "Este departe?" },
+        { "speaker": "B", "text": "Nu, cinci minute pe jos. Dar astăzi este luni." },
+        { "speaker": "A", "text": "Și ce este luni?" },
+        { "speaker": "B", "text": "Luni muzeul este închis." },
+        { "speaker": "A", "text": "O, nu! Plec mâine dimineață." },
+        {
+          "speaker": "B",
+          "text": "Atunci mergeți la bibliotecă. Acolo este o expoziție frumoasă și intrarea este gratuită."
+        },
+        { "speaker": "A", "text": "Mulțumesc mult! Lucrați la bibliotecă?" },
+        { "speaker": "B", "text": "Nu, dar fotografiile din expoziție sunt ale mele!" }
+      ],
+      "glossary": [
+        { "word": "drept", "translation": "recto" },
+        { "word": "la stânga", "translation": "a la izquierda" },
+        { "word": "departe", "translation": "lejos" },
+        { "word": "pe jos", "translation": "a pie" },
+        { "word": "închis", "translation": "cerrado" },
+        { "word": "expoziție", "translation": "exposición" },
+        { "word": "ale mele", "translation": "mías" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué lugar busca la persona que está de viaje?",
+          "options": [ "El museo", "La biblioteca", "La estación" ],
+          "correct": 0,
+          "why": "Pregunta: *Unde este muzeul?* La biblioteca está al lado."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué no puede visitarlo hoy?",
+          "options": [ "Porque está lejos", "Porque es muy caro", "Porque está cerrado" ],
+          "correct": 2,
+          "why": "*Luni muzeul este închis*: el lunes está cerrado, y hoy es lunes. Lejos no está: son cinco minutos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuándo se va de la ciudad?",
+          "options": [ "Hoy", "Mañana", "El domingo" ],
+          "correct": 1,
+          "why": "Dice *Plec mâine dimineață*: se va mañana por la mañana."
+        },
+        {
+          "type": "choice",
+          "question": "¿De quién son las fotos de la exposición?",
+          "options": [
+            "De quien trabaja en la biblioteca",
+            "De quien busca el museo",
+            "De quien explica el camino"
+          ],
+          "correct": 2,
+          "why": "Quien explica el camino dice que las fotos *sunt ale mele*: son suyas."
+        }
+      ],
+      "dictation": [ "Este lângă bibliotecă.", "Luni muzeul este închis.", "Plec mâine dimineață." ]
+    },
+    {
+      "id": "ro-l04",
+      "level": "A1",
+      "topic": "health",
+      "title": "La doctor",
+      "situation": "Un hombre va a la consulta médica.",
+      "can": "Puedo entender una conversación sencilla en la consulta médica.",
+      "lines": [
+        { "speaker": "A", "text": "Bună ziua! Ce vă doare?" },
+        { "speaker": "B", "text": "Bună ziua, doamna doctor! Mă doare spatele." },
+        { "speaker": "A", "text": "De când?" },
+        { "speaker": "B", "text": "De trei zile." },
+        { "speaker": "A", "text": "Lucrați la calculator?" },
+        { "speaker": "B", "text": "Nu, sunt profesor de dans. Dar am un câine nou." },
+        { "speaker": "A", "text": "Și ce face câinele?" },
+        { "speaker": "B", "text": "Doarme în patul meu. El are tot patul și eu am un colț mic." },
+        {
+          "speaker": "A",
+          "text": "Înțeleg. Nu aveți nevoie de pastile. Aveți nevoie de un pat pentru câine!"
+        }
+      ],
+      "glossary": [
+        { "word": "ce vă doare?", "translation": "¿qué le duele?" },
+        { "word": "spatele", "translation": "la espalda" },
+        { "word": "de când?", "translation": "¿desde cuándo?" },
+        { "word": "dans", "translation": "baile" },
+        { "word": "tot patul", "translation": "toda la cama" },
+        { "word": "aveți nevoie de", "translation": "necesita usted" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué le duele al hombre?",
+          "options": [ "La cabeza", "La espalda", "El pie" ],
+          "correct": 1,
+          "why": "Dice *Mă doare spatele*: le duele la espalda."
+        },
+        {
+          "type": "choice",
+          "question": "¿En qué trabaja?",
+          "options": [ "Da clases de baile", "Trabaja con el ordenador", "Cuida perros" ],
+          "correct": 0,
+          "why": "Contesta *sunt profesor de dans*. Con el ordenador no trabaja."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde duerme el perro?",
+          "options": [ "En el jardín", "En el sofá", "En la cama del hombre" ],
+          "correct": 2,
+          "why": "*Doarme în patul meu*: duerme en su cama."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué necesita el hombre, según la doctora?",
+          "options": [ "Unas pastillas", "Una cama para el perro", "Unos días sin trabajar" ],
+          "correct": 1,
+          "why": "La doctora dice: *Aveți nevoie de un pat pentru câine!* Las pastillas no hacen falta."
+        }
+      ],
+      "dictation": [ "Mă doare spatele.", "Doarme în patul meu.", "Nu aveți nevoie de pastile." ]
+    }
+  ]
+}
