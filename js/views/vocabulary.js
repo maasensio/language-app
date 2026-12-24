@@ -1,7 +1,7 @@
 // Vocabulary: spaced cards, writing the word, articles, plurals and the list of words.
 import { SOURCE, topicName } from "../content.js";
 import { player, runExercises } from "../exercises.js";
-import { cardMode, clozeOf } from "../session.js";
+import { cardMode, clozeOf, wordOf } from "../session.js";
 import { INTERVALS, buildSession, daysUntilNext, review as schedule } from "../schedule.js";
 import { stop } from "../speech.js";
 import { button, genderName, h, heading, link, nounTag, plural, rich, showEnd, shuffle, target } from "../ui.js";
@@ -12,13 +12,21 @@ const SET = 10;
 
 const daysText = (days) => (days === 0 ? "hoy" : plural(days, "día", "días"));
 
-const nounDetails = (course, { noun, translations }) => h("div", { class: "details" },
-  h("p", { class: "headword" }, nounTag(course.id, noun)),
-  h("p", {}, translations[SOURCE].noun),
-  noun.plural
-    ? h("p", {}, "Plural: ", target(course.id, noun.plural))
-    : h("p", {}, "Sin plural habitual"),
-  translations[SOURCE].note && h("p", { class: "note" }, rich(translations[SOURCE].note, course.id)));
+const meaning = ({ noun, translations }) => translations[SOURCE][noun ? "noun" : "verb"];
+
+// The word with what has to be learned with it: the article, or the preposition and its case.
+const wordTag = (course, { noun, verb }) => (noun ? nounTag(course.id, noun)
+  : h("span", {}, target(course.id, verb.infinitive), verb.with && h("small", { class: "verb-with" }, ` ${verb.with}`)));
+
+const wordDetails = (course, card) => h("div", { class: "details" },
+  h("p", { class: "headword" }, wordTag(course, card)),
+  h("p", {}, meaning(card)),
+  card.verb
+    ? h("p", {}, "Pasado: ", target(course.id, `${card.verb.past}, ${card.verb.perfect}`))
+    : card.noun.plural
+      ? h("p", {}, "Plural: ", target(course.id, card.noun.plural))
+      : h("p", {}, "Sin plural habitual"),
+  card.translations[SOURCE].note && h("p", { class: "note" }, rich(card.translations[SOURCE].note, course.id)));
 
 // Goes through the cards and saves when each one comes back. Wrong ones return at the end.
 // "day" is when it started, in case it passes midnight.
@@ -68,7 +76,7 @@ export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
     }
 
     const back = h("div", { class: "back-face", hidden: true },
-      target(course.id, card.sentence, "p", "sentence"), nounDetails(course, card),
+      target(course.id, card.sentence, "p", "sentence"), wordDetails(course, card),
       player(card.sentence, course, { compact: true }));
     const flip = button("Ver la respuesta", () => {
       back.hidden = false;
@@ -93,7 +101,7 @@ export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
     onAnswer: (_, ok, exercise, close) => {
       // One wrong letter is not the same as having forgotten the word.
       item.result = ok ? "right" : close ? "unsure" : "wrong";
-      box.append(h("div", { class: "card small" }, nounDetails(course, card)));
+      box.append(h("div", { class: "card small" }, wordDetails(course, card)));
     },
     onEnd: () => answer(item, item.result),
   });
@@ -112,10 +120,10 @@ export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
 }
 
 export const writeExercise = (card) => ({
-  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [card.noun.singular, ...(card.noun.also ?? [])],
+  type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [wordOf(card), ...((card.noun ?? card.verb).also ?? [])],
   translation: card.translations[SOURCE].sentence,
   // The first letter rules out synonyms that would also fit.
-  hint: `${card.translations[SOURCE].noun}, empieza por *${card.noun.singular[0]}*`,
+  hint: `${meaning(card)}, empieza por *${wordOf(card)[0]}*`,
 });
 
 const articleExercise = (course, { noun, translations }) => ({
@@ -134,10 +142,17 @@ const pluralExercise = ({ noun, translations }) => {
   };
 };
 
+const perfectExercise = (card) => ({
+  type: "transform", prompt: `Escribe el Perfekt con *er* (${meaning(card)})`, source: card.verb.infinitive,
+  answers: [`er ${card.verb.perfect}`, card.verb.perfect],
+  why: `Las tres formas: *${card.verb.infinitive}*, *${card.verb.past}*, *${card.verb.perfect}*.`,
+});
+
 const PRACTICE = {
   escribir: ["Escribir la palabra", "Completa frases con la palabra que falta", (card) => clozeOf(card) && writeExercise(card)],
-  articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun.article) && articleExercise(course, card)],
-  plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun.plural && pluralExercise(card)],
+  articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun?.article) && articleExercise(course, card)],
+  plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun?.plural && pluralExercise(card)],
+  pasado: ["Pasado", "Escribe el Perfekt de cada verbo", (card) => card.verb && perfectExercise(card)],
 };
 
 export function vocabulary(app) {
@@ -149,7 +164,7 @@ export function vocabulary(app) {
       lead: `Has empezado ${learning} de ${course.cards.length} frases.` }),
     h("ul", { class: "index" },
       session.length > 0 && item("#/repaso", "Tarjetas", `${plural(session.length, "frase", "frases")} para hoy, entre repasos y nuevas`),
-      Object.entries(PRACTICE).map(([id, [title, detail]]) => item(`#/vocabulario/${id}`, title, detail)),
+      Object.entries(PRACTICE).filter(([, [, , make]]) => course.cards.some((card) => make(card, course))).map(([id, [title, detail]]) => item(`#/vocabulario/${id}`, title, detail)),
       item("#/vocabulario/lista", "Lista de palabras", "Todas las palabras por temas, con lo que ya sabes")),
     h("p", { class: "aside" }, "Solo las tarjetas cambian tus repasos. El resto es práctica libre."));
 }
@@ -164,6 +179,7 @@ export function words(app, id) {
   const { course, progress } = app;
   const [title, , make] = PRACTICE[id];
   const usable = course.cards.filter((card) => make(card, course));
+  if (usable.length === 0) return null; // Only German has verbs for now.
   const seen = usable.filter((card) => progress.cards[card.id]);
   // Until there are enough words seen, some of the chosen level join in.
   const others = usable.filter((card) => !progress.cards[card.id] && card.level === app.level);
@@ -197,7 +213,7 @@ function list(app) {
         h("ul", {}, cards.map((card) => {
           const [name, label] = status(progress.cards[card.id]);
           return h("li", {},
-            h("span", {}, nounTag(course.id, card.noun), h("small", {}, card.translations[SOURCE].noun)),
+            h("span", {}, wordTag(course, card), h("small", {}, meaning(card))),
             h("small", { class: `status ${name}` }, label));
         })));
     }));

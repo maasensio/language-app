@@ -18,9 +18,13 @@ export function cardMode(card, record) {
   return record?.step >= 1 && record.step % 2 === 1 && clozeOf(card) ? "write" : "flip";
 }
 
-// The sentence with a gap instead of the noun, or null if the noun appears in another form.
-export function clozeOf({ sentence, noun }) {
-  const escaped = noun.singular.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+// What a card teaches: a noun, or a verb with the form it has in the sentence.
+export const wordOf = ({ noun, verb }) => (verb ? verb.used : noun.singular);
+
+// The sentence with a gap instead of the word, or null if a noun appears in another form.
+export function clozeOf(card) {
+  const { sentence } = card;
+  const escaped = wordOf(card).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   // Without "(?<!": iPhones before iOS 16.4 do not understand it.
   const match = sentence.match(new RegExp(`(^|[^\\p{L}])${escaped}(?!\\p{L})`, "iu"));
   if (!match) return null;

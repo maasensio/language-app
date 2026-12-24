@@ -32,6 +32,10 @@ saved progress depends on them.
   "translations": { "es": { "sentence": "Quisiera pedir cita para la semana que viene.", "noun": "la cita", "note": "optional" } } }
 ```
 
+A card teaches a noun or a verb. For a verb, `noun` changes to:
+`"verb": { "infinitive": "sich verlassen", "with": "auf + Akkusativ", "past": "verließ sich", "perfect": "hat sich verlassen", "used": "verlassen" }`,
+and its translation is `translations.es.verb`. `with` is optional and `used` is the form in the sentence.
+
 The sentence contains the noun. `gender` is `m`, `f` or `n`. A noun without a usual plural has `"plural": null`.
 The optional `"also": ["Synonym"]` lists other words accepted when typing the missing word.
 

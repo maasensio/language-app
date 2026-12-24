@@ -51,14 +51,20 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
       expect(names.es && nativeName).toBeTruthy();
       const { topics, cards } = read(id, "cards.json");
       for (const field of ["id"]) expect(new Set(cards.map((card) => card[field])).size).toBe(cards.length);
-      expect(new Set(cards.map(({ noun }) => noun.singular)).size, "repeated nouns").toBe(cards.length);
+      expect(new Set(cards.map(({ noun, verb }) => noun?.singular ?? `verb ${verb.infinitive}`)).size, "repeated words").toBe(cards.length);
       for (const card of cards) {
-        const { noun, translations: { es } } = card;
+        const { noun, verb, translations: { es } } = card;
         expect.soft(card.id).toMatch(new RegExp(`^${id}-\\d{3}$`));
         expect.soft(levels, card.id).toContain(card.level);
         expect.soft(topics[card.topic]?.es, `${card.id}: topic`).toBeTruthy();
         expect.soft(card.sentence, card.id).toMatch(/[.!?…]$/);
         expect.soft(es.sentence, card.id).toMatch(/[.!?…]$/);
+        if (verb) {
+          expect.soft(allFilled([verb.infinitive, verb.past, verb.perfect, verb.used, es.verb]), `${card.id}: verb`).toBe(true);
+          expect.soft(card.sentence.match(new RegExp(`(?<!\\p{L})${verb.used}(?!\\p{L})`, "gu")), `${card.id}: used once`).toHaveLength(1);
+          expect.soft(verb.infinitive.startsWith("sich "), `${card.id}: reflexive`).toBe(/ sich /.test(verb.perfect));
+          continue;
+        }
         expect.soft(filled(noun.singular) && filled(es.noun), `${card.id}: noun`).toBe(true);
         expect.soft(noun.plural === null || filled(noun.plural), `${card.id}: plural`).toBe(true);
         expect.soft((noun.also ?? []).every((word) => filled(word) && word !== noun.singular), `${card.id}: also`).toBe(true);
@@ -67,7 +73,7 @@ for (const { id, speechLocale, names, nativeName, articles, levels } of language
       }
       if (id === "de") {
         const gender = { der: "m", die: "f", das: "n" };
-        for (const { id: card, noun } of cards) expect.soft(gender[noun.article], card).toBe(noun.gender);
+        for (const { id: card, noun } of cards.filter((each) => each.noun)) expect.soft(gender[noun.article], card).toBe(noun.gender);
       }
     });
 

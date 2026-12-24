@@ -442,6 +442,20 @@ test("a session that passes midnight still belongs to its day", async ({ page })
   expect((await saved(page)).today).toMatchObject({ day: TODAY, count: 5, activity });
 });
 
+test("verbs: the card shows preposition and past, and the past can be practised", async ({ page }) => {
+  const card = cards.find(({ verb }) => verb?.with);
+  await open(page, "#/repaso", { progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } } } });
+  await button(page, "Ver la respuesta").click();
+  await expect(page.locator(".details")).toContainText(card.verb.infinitive);
+  await expect(page.locator(".details")).toContainText(card.verb.with);
+  await expect(page.locator(".details")).toContainText(card.verb.perfect);
+  await page.goto("/#/vocabulario/pasado");
+  const infinitive = await page.locator(".exercise .sentence").textContent();
+  const { verb } = cards.find((each) => each.verb?.infinitive === infinitive);
+  await answer(page, { type: "transform", answers: [`Er ${verb.perfect}.`] });
+  await expect(page.locator(".feedback.ok")).toBeVisible();
+});
+
 test("reviews that end after midnight do not bring new cards again and again", async ({ page }) => {
   const [card] = cards;
   await open(page, "#/hoy", { progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } }, results: {}, mistakes: {} } });
