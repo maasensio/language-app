@@ -1,6 +1,6 @@
 // First visit: choose language and level.
 import { SOURCE } from "../content.js";
-import { button, h, target } from "../ui.js";
+import { button, flag, h, target } from "../ui.js";
 
 const LEVELS = {
   A1: "Empiezo de cero o sé muy poco",
@@ -28,7 +28,7 @@ export function welcome(app) {
     const title = h("h1", { tabindex: "-1" }, "¿Qué nivel tienes?");
     box.replaceChildren(
       title,
-      h("p", { class: "lead" }, "Puedes cambiarlo cuando quieras. Si dudas, elige el más bajo."),
+      h("p", { class: "lead" }, `Puedes cambiarlo cuando quieras. Si dudas, elige el más bajo.${language.levels[0].startsWith("A") ? "" : " Este curso todavía no tiene nivel inicial."}`),
       h("div", { class: "choices" }, language.levels.map((level) =>
         h("button", { type: "button", onclick: () => start(language, level) },
           h("strong", {}, level), h("span", {}, levelText(level))))),
@@ -43,7 +43,7 @@ export function welcome(app) {
       h("div", { class: "choices" }, app.languages.map((language) =>
         h("button", { type: "button", onclick: () =>
           (language.levels.length > 1 ? chooseLevel(language) : start(language, language.levels[0])) },
-        target(language.id, language.nativeName, "strong"),
+        flag(language), target(language.id, language.nativeName, "strong"),
         h("span", {}, `${language.names[SOURCE]}, ${language.levels.length > 1 ? "niveles" : "nivel"} ${language.levels.join(" y ")}`)))));
   };
   chooseLanguage();

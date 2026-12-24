@@ -242,6 +242,251 @@
           "why": "Va a la cocina y *face o omletă mare*."
         }
       ]
+    },
+    {
+      "id": "ro-r05",
+      "level": "A2",
+      "topic": "nature",
+      "title": "Profesorul de la munte",
+      "can": "Puedo entender el relato de una excursión en pasado.",
+      "text": [
+        "Sâmbăta trecută am mers cu sora mea la munte. Voiam să ajungem la o cabană înainte de prânz, dar pe la ora unsprezece a venit ceața și nu mai vedeam drumul.",
+        "Deodată am auzit un clopoțel. În fața noastră a apărut un măgar gri, cu un sac în spate. S-a uitat la noi, s-a întors și a plecat încet. „Hai după el!”, a zis sora mea.",
+        "După patruzeci de minute am ajuns la cabană. Cabanierul a luat sacul și i-a dat măgarului un morcov.",
+        "„Îl cheamă Profesorul”, ne-a spus el. „În fiecare sâmbătă aduce singur pâinea din sat. Astăzi a adus și doi turiști!”"
+      ],
+      "glossary": [
+        { "word": "cabană", "translation": "refugio de montaña" },
+        { "word": "ceața", "translation": "la niebla" },
+        { "word": "clopoțel", "translation": "campanilla" },
+        { "word": "măgar", "translation": "burro" },
+        { "word": "hai după el", "translation": "vamos detrás de él" },
+        { "word": "cabanierul", "translation": "el encargado del refugio" },
+        { "word": "singur", "translation": "solo" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Por qué no veían el camino?",
+          "options": [ "Porque era de noche", "Porque había niebla", "Porque nevaba" ],
+          "correct": 1,
+          "why": "*A venit ceața și nu mai vedeam drumul*: llegó la niebla. Eran cerca de las once de la mañana."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué notaron primero?",
+          "options": [ "El sonido de una campanilla", "La luz del refugio", "La voz de un hombre" ],
+          "correct": 0,
+          "why": "*Deodată am auzit un clopoțel*: oyeron la campanilla y después apareció el burro."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hicieron entonces?",
+          "options": [ "Volvieron al pueblo", "Esperaron allí el buen tiempo", "Siguieron al burro" ],
+          "correct": 2,
+          "why": "La hermana dijo *Hai după el!*, y así llegaron al refugio."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué había en el saco?",
+          "options": [ "Zanahorias", "Pan", "Libros" ],
+          "correct": 1,
+          "why": "El encargado explica que el burro *aduce pâinea din sat*. La zanahoria fue su premio."
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién es «Profesorul»?",
+          "options": [ "El burro", "El encargado del refugio", "Un turista" ],
+          "correct": 0,
+          "why": "*Îl cheamă Profesorul* se refiere al burro, que cada sábado hace solo el camino."
+        }
+      ]
+    },
+    {
+      "id": "ro-r06",
+      "level": "A2",
+      "topic": "society",
+      "title": "Biblioteca de lucruri",
+      "can": "Puedo entender el anuncio de un servicio de barrio y sus condiciones.",
+      "text": [
+        "Ai nevoie de o scară, dar numai pentru o zi? Nu o cumpăra! Vino la Biblioteca de lucruri, lângă piață.",
+        "La noi nu împrumuți cărți, ci obiecte: scări, corturi, mașini de cusut și chiar un costum de Moș Crăciun. Poți să păstrezi un obiect cel mult o săptămână. Nu plătești nimic, dar trebuie să-l aduci înapoi curat.",
+        "Cel mai căutat obiect este o tavă mare pentru cozonac. În decembrie o așteaptă peste treizeci de persoane! Cine o aduce înapoi ne lasă mereu și o felie de cozonac. Nu este o regulă, este o tradiție.",
+        "Suntem deschiși de marți până sâmbătă, între ora zece și ora șase."
+      ],
+      "glossary": [
+        { "word": "lucruri", "translation": "cosas" },
+        { "word": "împrumuți", "translation": "tomas prestado" },
+        { "word": "corturi", "translation": "tiendas de campaña" },
+        { "word": "mașini de cusut", "translation": "máquinas de coser" },
+        { "word": "Moș Crăciun", "translation": "Papá Noel" },
+        { "word": "cel mult", "translation": "como máximo" },
+        { "word": "tavă", "translation": "bandeja de horno" },
+        { "word": "cozonac", "translation": "bollo dulce de las fiestas" },
+        { "word": "felie", "translation": "porción, rebanada" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué se puede hacer en este lugar?",
+          "options": [ "Leer libros antiguos", "Comprar objetos usados", "Llevarse objetos prestados" ],
+          "correct": 2,
+          "why": "*Nu împrumuți cărți, ci obiecte*: se prestan objetos, no libros."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto tiempo puedes tener un objeto?",
+          "options": [ "Un día", "Una semana como máximo", "Un mes" ],
+          "correct": 1,
+          "why": "El anuncio dice *cel mult o săptămână*. *O zi* solo aparece en el ejemplo de la escalera."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuál es la condición?",
+          "options": [ "Devolverlo limpio", "Pagar un poco", "Dejar algo a cambio" ],
+          "correct": 0,
+          "why": "*Trebuie să-l aduci înapoi curat.* Es gratis, y lo del bollo es una tradición, no una regla."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué objeto pide más gente?",
+          "options": [ "La escalera", "La bandeja de horno", "El traje de Papá Noel" ],
+          "correct": 1,
+          "why": "*Cel mai căutat obiect este o tavă mare pentru cozonac.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué día está cerrado?",
+          "options": [ "El sábado", "El martes", "El lunes" ],
+          "correct": 2,
+          "why": "Abre *de marți până sâmbătă*: de martes a sábado. El lunes, no."
+        }
+      ]
+    },
+    {
+      "id": "ro-r07",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Număr greșit",
+      "can": "Puedo entender cómo empezó una amistad.",
+      "text": [
+        "Acum un an am primit un mesaj de la un număr necunoscut: „Ai mâncat ceva cald azi?” Nu știam cine era, dar am răspuns: „Nu, doar un sandvici.”",
+        "După un minut a venit o rețetă de supă. Am scris: „Mulțumesc, dar cred că ați greșit numărul.” Răspunsul a fost: „Aveți dreptate, mesajul era pentru fiul meu. Dar supa tot trebuie să o faceți!”",
+        "Am făcut supa și i-am trimis o fotografie. De atunci, doamna Viorica îmi scrie în fiecare duminică. Știu deja să gătesc unsprezece feluri de mâncare.",
+        "Luna trecută ne-am întâlnit prima dată. Eu am adus supa. Ea a gustat-o și a zis: „E bună. Dar mai pune puțină sare.”"
+      ],
+      "glossary": [
+        { "word": "necunoscut", "translation": "desconocido" },
+        { "word": "acum un an", "translation": "hace un año" },
+        { "word": "ați greșit numărul", "translation": "se ha equivocado de número" },
+        { "word": "aveți dreptate", "translation": "tiene razón" },
+        { "word": "tot", "translation": "de todos modos" },
+        { "word": "feluri de mâncare", "translation": "platos, comidas" },
+        { "word": "a gustat-o", "translation": "la probó" },
+        { "word": "sare", "translation": "sal" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué preguntaba el primer mensaje?",
+          "options": [ "Si había comido algo caliente", "Si sabía cocinar", "Si quería un bocadillo" ],
+          "correct": 0,
+          "why": "*Ai mâncat ceva cald azi?* significa «¿has comido hoy algo caliente?»."
+        },
+        {
+          "type": "choice",
+          "question": "¿Para quién era el mensaje?",
+          "options": [ "Para una vecina", "Para el hijo de Viorica", "Para un cocinero" ],
+          "correct": 1,
+          "why": "Ella reconoce el error: *mesajul era pentru fiul meu*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué envió después quien cuenta la historia?",
+          "options": [ "Una receta", "Una invitación", "Una foto de la sopa" ],
+          "correct": 2,
+          "why": "*Am făcut supa și i-am trimis o fotografie.* La receta la había mandado Viorica."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cada cuánto escribe Viorica?",
+          "options": [ "Una vez al mes", "Una vez a la semana", "Todos los días" ],
+          "correct": 1,
+          "why": "*Îmi scrie în fiecare duminică*: cada domingo."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué opina Viorica de la sopa?",
+          "options": [ "Que le falta un poco de sal", "Que está fría", "Que tiene demasiada sal" ],
+          "correct": 0,
+          "why": "Dice que está buena, pero añade: *mai pune puțină sare*, «ponle un poco más de sal»."
+        }
+      ]
+    },
+    {
+      "id": "ro-r08",
+      "level": "A2",
+      "topic": "city",
+      "title": "Ceasul care se grăbește",
+      "can": "Puedo entender una leyenda local.",
+      "text": [
+        "Ceasul din turnul orașului nostru merge cu șapte minute înainte. Turiștii cred că este stricat, dar noi știm adevărul.",
+        "Acum mulți ani, de ceas avea grijă domnul Toma. El era îndrăgostit de o profesoară care lucra în satul vecin. Ea pierdea mereu trenul de dimineață și ajungea la școală supărată. Într-o noapte, Toma a urcat în turn și a mutat ceasul cu șapte minute înainte.",
+        "De a doua zi, profesoara nu a mai pierdut niciun tren. A aflat secretul abia la nunta lor.",
+        "Primăria a vrut de trei ori să repare ceasul, dar oamenii au spus nu. Numai de Anul Nou arată ora exactă. A doua zi, nepoata lui Toma urcă în turn și îl mută din nou."
+      ],
+      "glossary": [
+        { "word": "ceasul", "translation": "el reloj" },
+        { "word": "se grăbește", "translation": "tiene prisa" },
+        { "word": "turnul", "translation": "la torre" },
+        { "word": "stricat", "translation": "estropeado" },
+        { "word": "avea grijă de", "translation": "cuidaba, se ocupaba de" },
+        { "word": "îndrăgostit", "translation": "enamorado" },
+        { "word": "supărată", "translation": "disgustada" },
+        { "word": "a aflat", "translation": "se enteró" },
+        { "word": "abia", "translation": "solo, no antes de" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué piensan los turistas del reloj?",
+          "options": [ "Que es muy antiguo", "Que es nuevo", "Que está estropeado" ],
+          "correct": 2,
+          "why": "*Turiștii cred că este stricat.* La gente de la ciudad sabe que no es así."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué movió Toma el reloj?",
+          "options": [
+            "Para que la profesora llegara a tiempo al tren",
+            "Para salir antes del trabajo",
+            "Porque se lo pidió el ayuntamiento"
+          ],
+          "correct": 0,
+          "why": "La profesora *pierdea mereu trenul*, y desde el cambio *nu a mai pierdut niciun tren*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuándo supo ella la verdad?",
+          "options": [ "Al día siguiente", "El día de su boda", "En Año Nuevo" ],
+          "correct": 1,
+          "why": "*A aflat secretul abia la nunta lor*: se enteró en la boda de los dos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué respondió la gente cuando el ayuntamiento quiso reparar el reloj?",
+          "options": [ "Que era muy caro", "Que no", "Que sí, pero más tarde" ],
+          "correct": 1,
+          "why": "*Primăria a vrut de trei ori să repare ceasul, dar oamenii au spus nu.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién mueve ahora el reloj después de Año Nuevo?",
+          "options": [ "La nieta de Toma", "La profesora", "Un empleado del tren" ],
+          "correct": 0,
+          "why": "*Nepoata lui Toma urcă în turn și îl mută din nou.* *Nepoată* es «nieta» o «sobrina»."
+        }
+      ]
     }
   ]
 }

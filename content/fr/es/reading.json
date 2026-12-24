@@ -236,6 +236,260 @@
           "why": "*Après dix minutes, elle reprend son balai.* El ocho es la hora a la que llega."
         }
       ]
+    },
+    {
+      "id": "fr-r05",
+      "level": "A2",
+      "topic": "society",
+      "title": "Une carte très en retard",
+      "can": "Puedo entender una noticia curiosa sobre algo que pasó.",
+      "text": [
+        "Lundi dernier, Hélène Morin a ouvert sa boîte aux lettres et elle a trouvé une carte postale. La photo montrait une plage, mais les couleurs étaient très pâles. À côté du timbre, il y avait une date : août 1985.",
+        "La carte n'était pas pour elle. Elle était pour Josette, l'ancienne propriétaire de la maison. Hélène a cherché son numéro et lui a téléphoné. Josette a aujourd'hui quatre-vingt-six ans et elle habite près du port.",
+        "C'était une carte de son mari. Il écrivait : « Il pleut tous les jours. Je rentre plus tôt que prévu. Achète du vin ! » Josette a beaucoup ri. « Il est rentré avant sa carte, a-t-elle expliqué, et il n'y avait pas de vin. » Samedi, ils vont enfin ouvrir une bouteille."
+      ],
+      "glossary": [
+        { "word": "la boîte aux lettres", "translation": "el buzón" },
+        { "word": "le timbre", "translation": "el sello" },
+        { "word": "pâle", "translation": "pálido, pálida" },
+        { "word": "l'ancienne propriétaire", "translation": "la antigua dueña" },
+        { "word": "plus tôt que prévu", "translation": "antes de lo previsto" },
+        { "word": "enfin", "translation": "por fin" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué encontró Hélène en el buzón?",
+          "options": [ "Una postal antigua", "Una foto de su casa", "Una factura de 1985" ],
+          "correct": 0,
+          "why": "Era *une carte postale* con una fecha: *août 1985*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Para quién era?",
+          "options": [
+            "Para el marido de Josette",
+            "Para una mujer que vivió antes en la casa",
+            "Para una vecina de Hélène"
+          ],
+          "correct": 1,
+          "why": "Era para Josette, *l'ancienne propriétaire de la maison*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hizo Hélène después?",
+          "options": [ "Devolvió la postal al cartero", "Escribió a Josette", "Llamó a Josette" ],
+          "correct": 2,
+          "why": "*Hélène a cherché son numéro et lui a téléphoné.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pedía el marido en la postal?",
+          "options": [ "Un paraguas", "Vino", "Dinero para el viaje" ],
+          "correct": 1,
+          "why": "Escribía: *Achète du vin !*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué ocurrió en 1985?",
+          "options": [
+            "El marido volvió antes de que llegara la postal",
+            "La postal llegó antes que el marido",
+            "El marido se quedó más días en la playa"
+          ],
+          "correct": 0,
+          "why": "Josette lo explica: *Il est rentré avant sa carte.*"
+        }
+      ]
+    },
+    {
+      "id": "fr-r06",
+      "level": "A2",
+      "topic": "city",
+      "title": "La Bibliothèque des choses",
+      "can": "Puedo entender cómo funciona un servicio a partir de su anuncio.",
+      "text": [
+        "Vous avez besoin d'une perceuse une fois par an ? Ne l'achetez pas : empruntez-la ! À la Bibliothèque des choses, il y a peu de livres, mais plus de huit cents objets : des outils, des tentes, des jeux et même un costume de dinosaure.",
+        "Comment ça marche ? L'inscription coûte quinze euros par an. Ensuite, vous pouvez prendre trois objets en même temps et les garder deux semaines. Si vous êtes en retard, vous ne payez rien, mais vous devez apporter un gâteau à l'équipe.",
+        "Nous sommes ouverts du mercredi au samedi, de quatorze heures à dix-neuf heures. L'objet le plus demandé ? La machine à crêpes ! Pour elle, il faut réserver un mois à l'avance."
+      ],
+      "glossary": [
+        { "word": "la perceuse", "translation": "el taladro" },
+        { "word": "emprunter", "translation": "tomar prestado" },
+        { "word": "l'outil (m.)", "translation": "la herramienta" },
+        { "word": "la tente", "translation": "la tienda de campaña" },
+        { "word": "l'inscription (f.)", "translation": "la inscripción" },
+        { "word": "garder", "translation": "quedarse con, conservar" },
+        { "word": "à l'avance", "translation": "con antelación" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Para qué sirve este lugar?",
+          "options": [
+            "Para comprar objetos de segunda mano",
+            "Para tomar objetos prestados",
+            "Para reparar cosas rotas"
+          ],
+          "correct": 1,
+          "why": "La idea es no comprar: *Ne l'achetez pas : empruntez-la !*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto tiempo puedes tener un objeto en casa?",
+          "options": [ "Dos semanas", "Tres semanas", "Un mes" ],
+          "correct": 0,
+          "why": "Se pueden *garder deux semaines*. Tres es el número de objetos."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pasa si devuelves algo tarde?",
+          "options": [ "Pagas quince euros", "No puedes volver", "Tienes que llevar un pastel" ],
+          "correct": 2,
+          "why": "No se paga nada, *mais vous devez apporter un gâteau à l'équipe*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué día está cerrado?",
+          "options": [ "El martes", "El miércoles", "El sábado" ],
+          "correct": 0,
+          "why": "Abre *du mercredi au samedi*, así que el martes está cerrado."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hay que reservar con mucha antelación?",
+          "options": [
+            "El disfraz de dinosaurio",
+            "La máquina para hacer crepes",
+            "Las tiendas de campaña"
+          ],
+          "correct": 1,
+          "why": "Es *la machine à crêpes*: hay que reservarla *un mois à l'avance*."
+        }
+      ]
+    },
+    {
+      "id": "fr-r07",
+      "level": "A2",
+      "topic": "family",
+      "title": "Quatre mots",
+      "can": "Puedo seguir un relato personal sobre cómo cambió una persona.",
+      "text": [
+        "Mon père n'a jamais aimé les téléphones. Pour lui, une conversation, c'était autour d'une table. Mais l'hiver dernier, je suis partie vivre au Canada et il a dû changer d'avis.",
+        "Au début, c'était difficile. Pendant les appels vidéo, je voyais seulement son oreille ou le plafond de la cuisine. Il criait, parce que « le Canada, c'est loin ». Puis ma nièce lui a donné quelques leçons.",
+        "Maintenant, il m'envoie des photos tous les jours : son café, le chat, le ciel. Hier, j'ai reçu un message de quatre mots, sans faute : « Regarde par la fenêtre. » Il était devant ma porte, avec une valise et un énorme gâteau."
+      ],
+      "glossary": [
+        { "word": "changer d'avis", "translation": "cambiar de opinión" },
+        { "word": "l'appel vidéo (m.)", "translation": "la videollamada" },
+        { "word": "l'oreille (f.)", "translation": "la oreja" },
+        { "word": "le plafond", "translation": "el techo" },
+        { "word": "crier", "translation": "gritar" },
+        { "word": "la nièce", "translation": "la sobrina" },
+        { "word": "sans faute", "translation": "sin faltas" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Por qué empezó el padre a usar el teléfono?",
+          "options": [
+            "Porque su hija se fue a vivir lejos",
+            "Porque se lo regaló su nieta",
+            "Porque lo necesitaba en el trabajo"
+          ],
+          "correct": 0,
+          "why": "*Je suis partie vivre au Canada et il a dû changer d'avis.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué veía la hija en las primeras videollamadas?",
+          "options": [ "El gato en la cocina", "La pantalla en negro", "Una oreja o el techo" ],
+          "correct": 2,
+          "why": "*Je voyais seulement son oreille ou le plafond de la cuisine.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién ayudó al padre a aprender?",
+          "options": [ "Su hija", "Una chica de la familia", "Un profesor canadiense" ],
+          "correct": 1,
+          "why": "*Ma nièce lui a donné quelques leçons.* Es la sobrina de quien escribe."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué envía ahora el padre todos los días?",
+          "options": [ "Mensajes de voz", "Recetas", "Imágenes de su vida diaria" ],
+          "correct": 2,
+          "why": "Manda *des photos tous les jours : son café, le chat, le ciel*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde estaba el padre cuando llegó el mensaje de ayer?",
+          "options": [ "Delante de la casa de su hija", "En la cocina de su casa", "En el avión" ],
+          "correct": 0,
+          "why": "*Il était devant ma porte, avec une valise.* ¡Había viajado hasta Canadá!"
+        }
+      ]
+    },
+    {
+      "id": "fr-r08",
+      "level": "A2",
+      "topic": "sport",
+      "title": "Le dernier de la course",
+      "can": "Puedo entender una anécdota divertida contada en pasado.",
+      "text": [
+        "Dimanche, il y avait une course dans notre village : dix kilomètres à travers les champs. J'étais moins rapide que les autres et, après deux kilomètres, j'étais déjà dernier.",
+        "Enfin, presque. Derrière moi, il y avait une chèvre. Quand je marchais, elle marchait. Quand je courais, elle courait. J'ai essayé de lui parler, mais elle n'écoutait pas.",
+        "À trois cents mètres de l'arrivée, elle a vu la table avec les fruits. Elle est partie comme une fusée et le public a applaudi plus fort que pour le gagnant. J'ai fini dernier, mais j'ai une belle photo : la chèvre porte ma médaille et moi, je lui donne une pomme."
+      ],
+      "glossary": [
+        { "word": "à travers les champs", "translation": "a través de los campos" },
+        { "word": "presque", "translation": "casi" },
+        { "word": "la chèvre", "translation": "la cabra" },
+        { "word": "essayer de", "translation": "intentar" },
+        { "word": "la fusée", "translation": "el cohete" },
+        { "word": "le gagnant", "translation": "el ganador" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Entre las personas que corrían, ¿cómo iba el narrador después de dos kilómetros?",
+          "options": [ "En último lugar", "En mitad del grupo", "En primer lugar" ],
+          "correct": 0,
+          "why": "*Après deux kilomètres, j'étais déjà dernier.* Detrás solo iba la cabra."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hacía la cabra cuando él caminaba?",
+          "options": [ "Corría", "Caminaba también", "Se paraba a comer" ],
+          "correct": 1,
+          "why": "*Quand je marchais, elle marchait.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué salió tan rápido la cabra cerca de la meta?",
+          "options": [ "Porque el público gritaba", "Porque él le habló", "Porque vio comida" ],
+          "correct": 2,
+          "why": "*Elle a vu la table avec les fruits*, y entonces salió como un cohete."
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién recibió el aplauso más fuerte?",
+          "options": [ "El ganador", "La cabra", "El narrador" ],
+          "correct": 1,
+          "why": "Con la cabra, *le public a applaudi plus fort que pour le gagnant*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué se ve en la foto?",
+          "options": [
+            "La cabra lleva una medalla",
+            "El narrador se come una manzana",
+            "El ganador abraza a la cabra"
+          ],
+          "correct": 0,
+          "why": "*La chèvre porte ma médaille*, y él le da una manzana."
+        }
+      ]
     }
   ]
 }

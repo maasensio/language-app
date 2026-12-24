@@ -53,6 +53,7 @@ test("keeps the progress of the first version of the app", async ({ page }) => {
 });
 
 test("the whole guided session, with a clear end", async ({ page }) => {
+  test.setTimeout(90_000); // The longest walk through the app.
   const [topic] = grammar;
   await open(page, "#/hoy", { progress: { cards: { [cards[0].id]: card(0) }, mistakes: { [`${topic.id}:0`]: "2027-01-29" } } });
   await expect(page.locator(".steps li")).toHaveCount(4);
@@ -288,11 +289,16 @@ test("exports and imports progress, asking first, and it can be undone", async (
 
   await page.locator("#backup-file").setInputFiles(file(JSON.stringify(backup)));
   await button(page, "Sustituir").click();
-  await button(page, "Deshacer la última importación").waitFor();
+  const back = button(page, "Volver a los datos de antes de importar");
+  await back.waitFor();
   expect(Object.keys((await saved(page)).cards)).toEqual([cards[4].id, cards[5].id]);
-  await button(page, "Deshacer la última importación").click();
-  await expect(button(page, "Deshacer la última importación")).toHaveCount(0);
+  // Going back also asks first, and what is replaced is kept.
+  await back.click();
+  await expect(page.locator(".confirm")).toContainText("1 frase.");
+  await Promise.all([page.waitForEvent("load"), button(page, "Sustituir").click()]);
   expect(Object.keys((await saved(page)).cards)).toEqual([cards[0].id]);
+  await back.click();
+  await expect(page.locator(".confirm")).toContainText("2 frases");
 });
 
 test("keeps unreadable progress aside instead of losing it", async ({ page }) => {
@@ -382,4 +388,65 @@ test("a dialogue: the voice plays one part and the learner the other", async ({ 
     await button(page, "Continuar").click();
   }
   await expect(page.locator(".panel")).toContainText("Diálogo terminado");
+});
+
+test("keys never answer a card that has already left", async ({ page }) => {
+  await open(page, "#/sesion", { progress: { cards: { [cards[0].id]: card(0) } } });
+  await button(page, "Ver la respuesta").click();
+  await page.keyboard.press("Control+3");
+  await expect(page.locator("h1")).toHaveText("Repasar");
+  await page.keyboard.press("3");
+  await expect(page.locator("h1")).toHaveText("Aprender frases nuevas");
+  await page.keyboard.press("1");
+  expect((await saved(page)).cards[cards[0].id].step).toBe(1);
+  await expect(page.locator(".prompt")).toHaveText(spanish(cards[1]));
+});
+
+test("one wrong letter repeats the interval instead of starting again", async ({ page }) => {
+  await open(page, "#/repaso", { progress: { cards: { [cards[0].id]: card(3) } } });
+  await page.locator(".exercise input").fill(`${cards[0].noun.singular}x`);
+  await page.keyboard.press("Enter");
+  await expect(page.locator(".feedback")).toContainText("Casi");
+  await next(page).click();
+  expect((await saved(page)).cards[cards[0].id]).toMatchObject({ step: 3, due: "2027-02-13" });
+});
+
+test("a session that passes midnight still belongs to its day", async ({ page }) => {
+  const activity = { kind: "writing", id: writing[0].id };
+  await open(page, "#/hoy", { progress: { cards: {}, today: { day: TODAY, activity } } });
+  await page.goto("/#/sesion");
+  await setDay(page, "2027-01-31");
+  for (let i = 0; i < 5; i++) await answerCard(page, "right");
+  await expect(page.locator("h1")).toHaveText("Un texto tuyo");
+  expect((await saved(page)).today).toMatchObject({ day: TODAY, count: 5, activity });
+});
+
+test("the microphone is switched off when leaving, even if permission comes late", async ({ page }) => {
+  await page.addInitScript(() => {
+    window.tracks = [];
+    const stream = () => {
+      const track = { on: true, stop() { this.on = false; } };
+      window.tracks.push(track);
+      return { getTracks: () => [track] };
+    };
+    Object.defineProperty(navigator, "mediaDevices", {
+      value: { getUserMedia: () => new Promise((resolve) => { window.allow = () => resolve(stream()); }) },
+    });
+    window.MediaRecorder = class {
+      state = "inactive";
+      start() { this.state = "recording"; }
+      stop() { this.state = "inactive"; this.onstop(); }
+    };
+  });
+  await open(page, "#/voz/repetir");
+  await button(page, "Grabar mi voz").click();
+  await expect(button(page, "Grabar mi voz")).toBeDisabled();
+  await page.evaluate(() => window.allow());
+  await expect(page.locator(".recording .message")).toHaveText("Grabando…");
+  await button(page, "Siguiente").click();
+  await button(page, "Grabar mi voz").click();
+  await page.goto("/#/hoy");
+  await expect(page.locator("h1")).toHaveText("Hoy");
+  await page.evaluate(() => window.allow());
+  await expect.poll(() => page.evaluate(() => window.tracks.map(({ on }) => on))).toEqual([false, false]);
 });

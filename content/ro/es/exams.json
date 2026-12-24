@@ -284,6 +284,304 @@
           ]
         }
       ]
+    },
+    {
+      "id": "ro-e02",
+      "level": "A2",
+      "title": "Examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1: un papagayo en casa",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Dragă Sorin,",
+            "Îți mulțumesc că ai grijă de casa noastră săptămâna aceasta. Plantele din salon au nevoie de apă numai joi, dar cele de pe balcon, în fiecare seară.",
+            "Papagalul nostru, Coco, mănâncă de două ori pe zi. Dacă strigă „Ajutor!”, nu te speria: a învățat cuvântul dintr-un film. Îi place să asculte muzică la radio, dar nu-i plac știrile.",
+            "Ți-am lăsat o plăcintă în frigider. Te rog să nu-i dai și lui Coco!",
+            "Ne întoarcem duminică seara. Cu drag, Anca"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuándo hay que regar las plantas del balcón?",
+              "options": [ "Solo el jueves", "Todas las noches", "Dos veces al día" ],
+              "correct": 1,
+              "why": "*Cele de pe balcon, în fiecare seară.* El jueves se riegan las del salón."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué grita Coco «Ajutor!»?",
+              "options": [ "Porque tiene hambre", "Porque tiene miedo", "Porque lo aprendió de una película" ],
+              "correct": 2,
+              "why": "*A învățat cuvântul dintr-un film*: no pasa nada malo."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no le gusta a Coco?",
+              "options": [ "Las noticias", "La música", "La tarta" ],
+              "correct": 0,
+              "why": "*Nu-i plac știrile.* La música sí le gusta."
+            },
+            {
+              "type": "choice",
+              "question": "¿Para quién es la tarta?",
+              "options": [ "Para Coco", "Para Sorin", "Para Anca" ],
+              "correct": 1,
+              "why": "Anca escribe a Sorin *Ți-am lăsat o plăcintă*, y le pide que no se la dé al papagayo."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2: Liftul stricat",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Luna trecută s-a stricat liftul din blocul nostru, care are zece etaje. În prima zi, toți erau supărați.",
+            "A doua zi, doamna Pop a pus pe scară două scaune și un termos cu ceai. „Pentru cine obosește”, a scris pe o hârtie. Apoi au apărut reviste la etajul trei și un joc de șah la etajul șapte. Eu locuiesc aici de șase ani, dar abia atunci mi-am cunoscut vecinii.",
+            "După două săptămâni, liftul mergea din nou. Dar vinerea, cineva pune pe ușa lui un bilet: „Astăzi mergem pe scări.” Și nimeni nu se supără."
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para quién puso las sillas la señora Pop?",
+              "options": [ "Para quien se cansara", "Para quien quisiera leer", "Para sus amigas" ],
+              "correct": 0,
+              "why": "En el papel escribió *Pentru cine obosește*: «para quien se canse»."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué había en el séptimo piso?",
+              "options": [ "Té", "Revistas", "Un ajedrez" ],
+              "correct": 2,
+              "why": "*Un joc de șah la etajul șapte.* Las revistas estaban en el tercero."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué cambió para quien cuenta la historia?",
+              "options": [ "Encontró otra casa", "Conoció a sus vecinos", "Aprendió a jugar al ajedrez" ],
+              "correct": 1,
+              "why": "*Abia atunci mi-am cunoscut vecinii*: solo entonces, después de seis años."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa ahora los viernes?",
+              "options": [
+                "La gente sube por la escalera",
+                "El ascensor se estropea",
+                "Hay una fiesta en el portal"
+              ],
+              "correct": 0,
+              "why": "El papel dice *Astăzi mergem pe scări*, aunque el ascensor ya funciona."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 1: un mensaje del taller",
+          "instructions": "Escucha el mensaje de voz y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bună ziua, doamnă Marin! Vă sun de la atelierul de biciclete. Bicicleta dumneavoastră este gata."
+            },
+            {
+              "speaker": "A",
+              "text": "Am schimbat o roată și am reparat lumina. Costă optzeci de lei, nu o sută, cum v-am spus ieri."
+            },
+            {
+              "speaker": "A",
+              "text": "Puteți să veniți astăzi până la ora șapte sau mâine dimineață. Mâine după-amiază este închis."
+            },
+            {
+              "speaker": "A",
+              "text": "Și încă ceva: în coșul bicicletei am găsit o pisică mică. Doarme foarte bine, dar nu știm a cui este. La revedere!"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuánto hay que pagar?",
+              "options": [ "Setenta lei", "Ochenta lei", "Cien lei" ],
+              "correct": 1,
+              "why": "*Costă optzeci de lei, nu o sută*: cien era el precio que le dijeron ayer."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué han reparado?",
+              "options": [ "La luz", "La cesta", "El freno" ],
+              "correct": 0,
+              "why": "*Am reparat lumina.* También han cambiado una rueda. En la cesta solo estaba la gata."
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo no se puede ir?",
+              "options": [ "Hoy a las seis", "Mañana por la mañana", "Mañana por la tarde" ],
+              "correct": 2,
+              "why": "*Mâine după-amiază este închis*: mañana por la tarde está cerrado."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no saben en el taller?",
+              "options": [ "De quién es la gata", "De quién es la bicicleta", "Dónde vive la clienta" ],
+              "correct": 0,
+              "why": "*Nu știm a cui este*: no saben de quién es la gata."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Audio 2: clase de baile",
+          "instructions": "Escucha la conversación entre Corina y Vlad y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Vlad, cum a fost prima lecție de dans?" },
+            { "speaker": "B", "text": "Grea! Am călcat-o pe profesoară pe picior de trei ori." },
+            { "speaker": "A", "text": "Săraca! Și o să mai mergi?" },
+            { "speaker": "B", "text": "Da, miercuri. Vrei să vii cu mine?" },
+            { "speaker": "A", "text": "Miercuri am curs de engleză. Nu este și în altă zi?" },
+            { "speaker": "B", "text": "Ba da, sâmbătă, la ora unsprezece." },
+            { "speaker": "A", "text": "Atunci vin sâmbătă. Ce pantofi trebuie să port?" },
+            { "speaker": "B", "text": "Pantofi comozi. Profesoara poartă acum bocanci!" }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Qué le pasó a Vlad en la clase?",
+              "options": [ "Se cayó", "Llegó tarde", "Pisó a la profesora" ],
+              "correct": 2,
+              "why": "*Am călcat-o pe profesoară pe picior de trei ori*: la pisó tres veces."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué no puede ir Corina el miércoles?",
+              "options": [ "Porque trabaja", "Porque tiene clase de inglés", "Porque no tiene zapatos" ],
+              "correct": 1,
+              "why": "Corina dice: *Miercuri am curs de engleză.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo irá Corina?",
+              "options": [ "El sábado a las once", "El sábado a las diez", "El miércoles a las once" ],
+              "correct": 0,
+              "why": "Vlad le dice que hay clase *sâmbătă, la ora unsprezece*, y ella responde *Atunci vin sâmbătă*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué lleva ahora la profesora?",
+              "options": [ "Zapatos de baile", "Botas", "Zapatillas" ],
+              "correct": 1,
+              "why": "*Profesoara poartă acum bocanci!* Así protege sus pies de los pisotones."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "gap",
+              "text": "Ieri am ___ o scrisoare lungă.",
+              "answers": [ "scris" ],
+              "hint": "a scrie",
+              "why": "El participio de *a scrie* es *scris*."
+            },
+            {
+              "type": "choice",
+              "question": "Ei vor … o pizza.",
+              "options": [ "să mănâncă", "să mănânce", "mănâncă" ],
+              "correct": 1,
+              "why": "Detrás de *vor* hace falta *să*, y la forma de *ei* cambia a *mănânce*."
+            },
+            {
+              "type": "gap",
+              "text": "Îl aștept ___ Mihai.",
+              "answers": [ "pe" ],
+              "hint": "espero a Mihai",
+              "why": "Con una persona como objeto se usa *pe*, además del pronombre *îl*."
+            },
+            {
+              "type": "choice",
+              "question": "«Me gustan mucho los perros»: … plac foarte mult câinii.",
+              "options": [ "Îmi", "Mă", "Îl" ],
+              "correct": 0,
+              "why": "«Me gustan» es *îmi plac*. *Mă* se usa, por ejemplo, en *mă doare*."
+            },
+            {
+              "type": "fix",
+              "text": "Mâine noi vom mergem la mare.",
+              "answers": [
+                "Mâine noi vom merge la mare.",
+                "Mâine vom merge la mare.",
+                "Noi vom merge mâine la mare.",
+                "Mâine noi mergem la mare.",
+                "Mâine mergem la mare.",
+                "Mâine noi o să mergem la mare.",
+                "Mâine o să mergem la mare.",
+                "Mâine noi vrem să mergem la mare.",
+                "Mâine vrem să mergem la mare."
+              ],
+              "why": "*Vom* va con el infinitivo: *vom merge*. También valen el presente *mergem* y *o să mergem*."
+            },
+            {
+              "type": "gap",
+              "text": "Aceasta este camera ___.",
+              "answers": [ "copiilor" ],
+              "hint": "copiii",
+              "why": "«De los niños» es *copiilor*: el plural acaba en *-lor*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Sustituye *cartea* por un pronombre.",
+              "source": "Am citit cartea.",
+              "answers": [ "Am citit-o.", "Eu am citit-o.", "Noi am citit-o." ],
+              "why": "*Cartea* es femenino. En pasado, *o* va detrás del participio."
+            },
+            {
+              "type": "choice",
+              "question": "Bunicul este … înalt decât tata.",
+              "options": [ "cel", "mult", "mai" ],
+              "correct": 2,
+              "why": "«Más … que» se dice *mai … decât*."
+            },
+            {
+              "type": "order",
+              "answer": "Nu i-am spus nimic lui Radu.",
+              "also": [
+                "Lui Radu nu i-am spus nimic.",
+                "Nu i-am spus lui Radu nimic.",
+                "Nimic nu i-am spus lui Radu.",
+                "Lui Radu nimic nu i-am spus.",
+                "Nimic lui Radu nu i-am spus."
+              ],
+              "translation": "No le he dicho nada a Radu.",
+              "why": "*I-* anuncia a *lui Radu*, y *nu* se mantiene aunque aparezca *nimic*."
+            },
+            {
+              "type": "gap",
+              "text": "— Ați fost la mare? — Da, ___ fost luna trecută.",
+              "answers": [ "am" ],
+              "hint": "auxiliar del pasado",
+              "why": "Tanto «he estado» como «hemos estado» llevan *am*: *am fost*."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura: una disculpa",
+          "instructions": "Escribe entre 50 y 70 palabras.",
+          "task": "Ayer no pudiste ir a cenar a casa de un amigo rumano. Escríbele un mensaje.",
+          "points": [ "Pide disculpas", "Explica qué pasó", "Propón otro día", "Di qué vas a llevar" ],
+          "model": "Dragă Mihai, îmi pare rău că nu am venit aseară la cină. Autobuzul s-a stricat pe drum și am așteptat două ore în frig. Nu te-am sunat pentru că telefonul meu nu mai avea baterie. Vrei să ne vedem sâmbătă? Poți să vii tu la mine sau vin eu la tine. O să aduc o prăjitură mare cu ciocolată! Pe curând, Elena",
+          "checklist": [
+            "¿Has pedido disculpas (*îmi pare rău*)?",
+            "¿Has contado en pasado qué ocurrió?",
+            "¿Has propuesto otro día?",
+            "¿Has usado *o să* para decir qué llevarás?"
+          ]
+        }
+      ]
     }
   ]
 }

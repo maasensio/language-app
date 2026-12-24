@@ -246,6 +246,277 @@
         }
       ],
       "dictation": [ "J'habite au deuxième étage.", "J'aime beaucoup cette chanson.", "Mais non, vous chantez bien." ]
+    },
+    {
+      "id": "fr-l05",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Une nuit pas très calme",
+      "situation": "Por la noche, una clienta llama a la recepción de su hotel.",
+      "can": "Puedo explicar un problema en un hotel y entender la solución.",
+      "lines": [
+        { "speaker": "A", "text": "Réception, bonsoir ! Je peux vous aider ?" },
+        { "speaker": "B", "text": "Bonsoir. J'ai réservé une chambre calme, mais j'entends de la musique." },
+        { "speaker": "A", "text": "Ah oui, il y a un mariage au rez-de-chaussée." },
+        { "speaker": "B", "text": "Est-ce que je pourrais changer de chambre, s'il vous plaît ?" },
+        { "speaker": "A", "text": "Malheureusement, l'hôtel est complet. Mais j'ai une idée." },
+        { "speaker": "B", "text": "Laquelle ?" },
+        {
+          "speaker": "A",
+          "text": "Les mariés sont très sympathiques et ils ont un gâteau énorme. Voulez-vous descendre ?"
+        },
+        { "speaker": "B", "text": "Mais je ne les connais pas ! Et je suis en pyjama." },
+        { "speaker": "A", "text": "La grand-mère aussi est en pyjama. Elle danse depuis une heure." },
+        { "speaker": "B", "text": "Alors, d'accord. Gardez-moi une part, je mets mes chaussures !" }
+      ],
+      "glossary": [
+        { "word": "le rez-de-chaussée", "translation": "la planta baja" },
+        { "word": "malheureusement", "translation": "por desgracia" },
+        { "word": "complet, complète", "translation": "completo, completa" },
+        { "word": "les mariés", "translation": "los novios (en la boda)" },
+        { "word": "descendre", "translation": "bajar" },
+        { "word": "une part", "translation": "un trozo, una porción" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué problema tiene la clienta?",
+          "options": [ "Su habitación está sucia", "Hay ruido", "Tiene frío" ],
+          "correct": 1,
+          "why": "Quería una habitación tranquila, *mais j'entends de la musique*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué no puede cambiar de habitación?",
+          "options": [ "El hotel está lleno", "Es demasiado tarde", "Las otras son más caras" ],
+          "correct": 0,
+          "why": "La respuesta es *l'hôtel est complet*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué se celebra en el hotel?",
+          "options": [ "Un cumpleaños", "Un concurso de baile", "Una boda" ],
+          "correct": 2,
+          "why": "*Il y a un mariage au rez-de-chaussée.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué decide hacer la clienta?",
+          "options": [ "Buscar otro hotel", "Ir a la fiesta", "Intentar dormir" ],
+          "correct": 1,
+          "why": "Acepta bajar: *Alors, d'accord. Gardez-moi une part.*"
+        }
+      ],
+      "dictation": [
+        "Est-ce que je pourrais changer de chambre, s'il vous plaît ?",
+        "Mais je ne les connais pas !",
+        "Elle danse depuis une heure."
+      ]
+    },
+    {
+      "id": "fr-l06",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Trop petit !",
+      "situation": "Una persona vuelve a una tienda de ropa.",
+      "can": "Puedo cambiar en una tienda algo que no me queda bien.",
+      "lines": [
+        { "speaker": "A", "text": "Bonjour ! Qu'est-ce que je peux faire pour vous ?" },
+        { "speaker": "B", "text": "Bonjour. J'ai acheté ce pull bleu hier, mais il est trop petit." },
+        { "speaker": "A", "text": "Vous voulez l'échanger ?" },
+        { "speaker": "B", "text": "Oui, vous l'avez dans une taille plus grande ?" },
+        { "speaker": "A", "text": "Je suis désolé, en bleu, il n'y en a plus." },
+        { "speaker": "B", "text": "Et en vert ?" },
+        { "speaker": "A", "text": "En vert, oui, mais il coûte cinq euros de plus." },
+        {
+          "speaker": "B",
+          "text": "Ce n'est pas grave, je le prends. Et finalement, je garde aussi le petit."
+        },
+        { "speaker": "A", "text": "Mais il ne vous va pas !" },
+        { "speaker": "B", "text": "À moi, non. Mais il va très bien à mon chien !" }
+      ],
+      "glossary": [
+        { "word": "le pull", "translation": "el jersey" },
+        { "word": "échanger", "translation": "cambiar (una compra)" },
+        { "word": "la taille", "translation": "la talla" },
+        { "word": "de plus", "translation": "más, de más" },
+        { "word": "ce n'est pas grave", "translation": "no pasa nada" },
+        { "word": "il ne vous va pas", "translation": "no le queda bien" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Cuándo compró el jersey?",
+          "options": [ "Esta mañana", "Ayer", "La semana pasada" ],
+          "correct": 1,
+          "why": "Dice *J'ai acheté ce pull bleu hier*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué no se lleva otro jersey azul más grande?",
+          "options": [ "Porque ya no quedan", "Porque es más caro", "Porque no le gusta el azul" ],
+          "correct": 0,
+          "why": "Se oye *en bleu, il n'y en a plus*: ya no quedan."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué diferencia tiene el jersey verde?",
+          "options": [ "Es más pequeño", "Es para niños", "Es más caro" ],
+          "correct": 2,
+          "why": "*Il coûte cinq euros de plus.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Para quién será el jersey pequeño?",
+          "options": [ "Para su hijo", "Para su perro", "Para el vendedor" ],
+          "correct": 1,
+          "why": "La sorpresa llega al final: *il va très bien à mon chien*."
+        }
+      ],
+      "dictation": [
+        "Vous voulez l'échanger ?",
+        "Et finalement, je garde aussi le petit.",
+        "Mais il ne vous va pas !"
+      ]
+    },
+    {
+      "id": "fr-l07",
+      "level": "A2",
+      "topic": "relationships",
+      "title": "Tu es où ?",
+      "situation": "Alguien llama por teléfono a su amiga Inès.",
+      "can": "Puedo disculparme por llegar tarde y proponer otro plan.",
+      "lines": [
+        { "speaker": "A", "text": "Allô, Inès ? Tu es où ? Je t'attends depuis vingt minutes !" },
+        { "speaker": "B", "text": "Excuse-moi ! Je me suis trompée de ligne de métro." },
+        { "speaker": "A", "text": "Encore ? La semaine dernière, tu as pris le mauvais bus." },
+        { "speaker": "B", "text": "Je sais, mais je viens de descendre. J'arrive dans dix minutes." },
+        { "speaker": "A", "text": "Le film a déjà commencé, tu sais." },
+        { "speaker": "B", "text": "Je suis vraiment désolée. On peut faire autre chose ?" },
+        { "speaker": "A", "text": "Oui, il y a un petit restaurant italien à côté du cinéma." },
+        { "speaker": "B", "text": "Bonne idée ! Et c'est moi qui paie." },
+        { "speaker": "A", "text": "Alors, je vais prendre une entrée, un plat et deux desserts." },
+        { "speaker": "B", "text": "D'accord, mais ne commande rien avant mon arrivée !" },
+        { "speaker": "A", "text": "Dépêche-toi, j'ai très faim !" }
+      ],
+      "glossary": [
+        { "word": "attendre", "translation": "esperar" },
+        { "word": "se tromper de", "translation": "equivocarse de" },
+        { "word": "mauvais, mauvaise", "translation": "equivocado, equivocada" },
+        { "word": "autre chose", "translation": "otra cosa" },
+        { "word": "l'entrée (f.)", "translation": "el primer plato, el entrante" },
+        { "word": "commander", "translation": "pedir (en un restaurante)" },
+        { "word": "dépêche-toi", "translation": "date prisa" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Por qué llega tarde Inès?",
+          "options": [ "Se quedó dormida", "Se equivocó de línea de metro", "Perdió el autobús" ],
+          "correct": 1,
+          "why": "*Je me suis trompée de ligne de métro.* Lo del autobús fue la semana pasada."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto tiempo lleva esperando la otra persona?",
+          "options": [ "Diez minutos", "Una hora", "Veinte minutos" ],
+          "correct": 2,
+          "why": "*Je t'attends depuis vingt minutes.* Diez son los que Inès todavía va a tardar."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué iban a hacer?",
+          "options": [ "Ver una película", "Cenar en casa", "Visitar un museo" ],
+          "correct": 0,
+          "why": "El plan era el cine: *Le film a déjà commencé.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién va a pagar la comida?",
+          "options": [ "Cada persona lo suyo", "La persona que espera", "Inès" ],
+          "correct": 2,
+          "why": "Inès lo ofrece: *c'est moi qui paie*."
+        }
+      ],
+      "dictation": [
+        "J'arrive dans dix minutes.",
+        "On peut faire autre chose ?",
+        "Dépêche-toi, j'ai très faim !"
+      ]
+    },
+    {
+      "id": "fr-l08",
+      "level": "A2",
+      "topic": "nature",
+      "title": "Un perroquet dans la ville",
+      "situation": "Un aviso especial en la radio local.",
+      "can": "Puedo entender un aviso de radio y saber qué hay que hacer.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bonjour à tous ! Avant la météo, nous avons une annonce un peu spéciale."
+        },
+        {
+          "speaker": "A",
+          "text": "Hier après-midi, un perroquet s'est échappé d'un appartement, près du parc. Il est vert et jaune, et il s'appelle Maurice."
+        },
+        {
+          "speaker": "A",
+          "text": "Il parle beaucoup. Il sait dire « bonjour », « encore du fromage » et le numéro de téléphone de sa propriétaire."
+        },
+        {
+          "speaker": "A",
+          "text": "Ce matin, un boulanger l'a vu sur son toit. Il est monté, mais l'oiseau était déjà parti."
+        },
+        {
+          "speaker": "A",
+          "text": "Si vous voyez Maurice, ne criez pas et ne courez pas. Demandez-lui simplement son numéro !"
+        },
+        { "speaker": "A", "text": "Et maintenant, la météo : demain, il fera moins chaud qu'aujourd'hui." }
+      ],
+      "glossary": [
+        { "word": "la météo", "translation": "el tiempo, el parte meteorológico" },
+        { "word": "l'annonce (f.)", "translation": "el anuncio, el aviso" },
+        { "word": "le perroquet", "translation": "el loro" },
+        { "word": "s'échapper", "translation": "escaparse" },
+        { "word": "la propriétaire", "translation": "la dueña" },
+        { "word": "le boulanger", "translation": "el panadero" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Cuándo se escapó el loro?",
+          "options": [ "Ayer por la tarde", "Esta mañana", "Hace una semana" ],
+          "correct": 0,
+          "why": "*Hier après-midi, un perroquet s'est échappé.* Esta mañana lo vieron en un tejado."
+        },
+        {
+          "type": "choice",
+          "question": "¿Quién lo ha visto?",
+          "options": [ "Su dueña", "Un niño en el parque", "Un panadero" ],
+          "correct": 2,
+          "why": "*Ce matin, un boulanger l'a vu sur son toit.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hay que hacer si lo ves?",
+          "options": [ "Darle queso", "Preguntarle un número de teléfono", "Llamar a la radio" ],
+          "correct": 1,
+          "why": "Maurice se sabe el teléfono de su dueña: *Demandez-lui simplement son numéro !*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué tiempo hará mañana?",
+          "options": [ "Hará menos calor", "Hará más calor", "Lloverá" ],
+          "correct": 0,
+          "why": "*Demain, il fera moins chaud qu'aujourd'hui.*"
+        }
+      ],
+      "dictation": [
+        "Il parle beaucoup.",
+        "Ce matin, un boulanger l'a vu sur son toit.",
+        "Demandez-lui simplement son numéro !"
+      ]
     }
   ]
 }

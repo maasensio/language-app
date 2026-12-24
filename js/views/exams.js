@@ -2,6 +2,7 @@
 import { createField, feedback, player } from "../exercises.js";
 import { grade } from "../check.js";
 import { addResult } from "../progress.js";
+import { stop } from "../speech.js";
 import { button, fill, h, heading, link, plural, rich, target } from "../ui.js";
 import { lessonList, resultText } from "./lessons.js";
 import { checklist } from "./writing.js";
@@ -42,16 +43,17 @@ export function exam(app, id) {
       area: section.skill === "writing" &&
         h("textarea", { rows: "9", class: "target", lang: course.id, spellcheck: "false", "aria-label": "Tu texto" }),
     }));
-    const finish = () => {
+    const finish = (timeOver = false) => {
+      stop();
       clearInterval(timer);
       app.leaveWarning = null;
-      correct(parts);
+      correct(parts, timeOver);
     };
     const timer = setInterval(() => {
       const left = Math.max(0, Math.round((end - Date.now()) / 1000));
       time.textContent = clock(left);
       if (left === 300) spoken.textContent = "Quedan 5 minutos";
-      if (left === 0) finish();
+      if (left === 0) finish(true);
     }, 1000);
     app.onLeave(() => clearInterval(timer));
     app.leaveWarning = "Si sales ahora, se pierde este examen. ¿Quieres salir?";
@@ -82,7 +84,7 @@ export function exam(app, id) {
     window.scrollTo(0, 0);
   };
 
-  const correct = (parts) => {
+  const correct = (parts, timeOver) => {
     const day = app.today();
     let right = 0;
     const wrongKeys = [];
@@ -118,6 +120,7 @@ export function exam(app, id) {
     });
     fill(box, head(),
       h("section", { class: "panel done" },
+        timeOver && h("p", {}, "Se ha acabado el tiempo. Esto es lo que habías respondido."),
         h("p", { class: "display" }, `${right} de ${questions} aciertos`),
         h("ul", {}, Object.entries(bySkill).map(([skill, { right: own, count }]) => h("li", {}, `${SKILLS[skill]}: ${own} de ${count}`))),
         h("p", {}, "La escritura no suma: la valoras tú más abajo. Los fallos se guardan en «Mis errores»."),

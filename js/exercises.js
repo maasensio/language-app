@@ -24,7 +24,11 @@ export function player(content, course, { limit = Infinity, compact = false } = 
           label.textContent = text;
           if (left <= 0) for (const each of box.querySelectorAll("button")) each.disabled = true;
         },
-        onError: () => { message.textContent = "No se ha podido reproducir el audio. Inténtalo de nuevo."; },
+        onError: () => {
+          left += 1; // It was not heard, so it does not count.
+          for (const each of box.querySelectorAll("button")) each.disabled = false;
+          message.textContent = "No se ha podido reproducir el audio. Inténtalo de nuevo.";
+        },
       });
       message.textContent = ok ? "" : NO_VOICE;
       if (!ok) return;
@@ -172,7 +176,7 @@ export function feedback(exercise, value, result, course) {
 
 // Goes through a list of exercises one by one: [{ key, exercise, before }].
 // "before" is an optional element shown above, for example the text of a question.
-// onAnswer(key, ok) is called after each one, and onEnd(score) at the end.
+// onAnswer(key, ok, exercise, close) is called after each one, and onEnd(score) at the end.
 export function runExercises(items, course, { onAnswer, onEnd, endText = "Terminar" }) {
   const box = h("section", { class: "runner", "aria-label": "Ejercicios" });
   let right = 0;
@@ -195,11 +199,12 @@ export function runExercises(items, course, { onAnswer, onEnd, endText = "Termin
       message.textContent = "";
       result.append(feedback(exercise, value, graded, course));
       const next = button(isLast ? endText : "Siguiente", () => {
+        stop();
         if (isLast) onEnd(right / items.length);
         else show(index + 1);
       }, { kind: "primary" });
       actions.replaceChildren(next);
-      onAnswer?.(key, graded.ok, exercise);
+      onAnswer?.(key, graded.ok, exercise, graded.close);
       next.focus({ preventScroll: true });
       actions.scrollIntoView({ block: "nearest" });
     };

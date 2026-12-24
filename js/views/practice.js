@@ -1,4 +1,5 @@
 // Index of everything that can be practised freely.
+import { pendingMistakes } from "../content.js";
 import { PASS } from "../session.js";
 import { h, heading, icon, plural } from "../ui.js";
 
@@ -6,7 +7,7 @@ export function practice(app) {
   const { course, progress } = app;
   const done = (list) => list.filter(({ id }) => progress.results[id]?.best >= PASS).length;
   const count = (list, one, many) => `${plural(list.length, one, many)}, ${done(list)} con buen resultado`;
-  const mistakes = Object.keys(progress.mistakes).length;
+  const mistakes = pendingMistakes(course, progress.mistakes).length;
   const sections = [
     ["vocabulario", "vocabulary", "Vocabulario", `${course.cards.length} frases con su palabra, artículo y plural`],
     ["gramatica", "grammar", "Gramática", count(course.grammar, "tema", "temas")],

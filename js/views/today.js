@@ -1,5 +1,5 @@
 // "Hoy" and the guided session: reviews, earlier mistakes, new sentences and one activity.
-import { findExercise } from "../content.js";
+import { findExercise, pendingMistakes } from "../content.js";
 import { recordAnswer, runExercises } from "../exercises.js";
 import { MAX_REVIEWS, PASS, planToday } from "../session.js";
 import { daysBetween, nextSessionDay } from "../schedule.js";
@@ -9,16 +9,20 @@ import { runCards } from "./vocabulary.js";
 
 const KINDS = { grammar: "Un tema de gramática", listening: "Una escucha", reading: "Una lectura", writing: "Un texto tuyo" };
 
-const planFor = (app) => planToday(app.course, app.progress, app.level, app.today());
+const planFor = (app, day = app.today()) => planToday(app.course, app.progress, app.level, day);
 const activityOf = (app, { activity }) => activity && app.course[activity.kind].find(({ id }) => id === activity.id);
 
-function markToday(app, changes) {
-  const day = app.today();
+function markToday(app, day, changes) {
   app.save((progress) => {
     const before = progress.today?.day === day ? progress.today : { day };
     progress.today = { ...before, ...changes };
   });
 }
+
+const workedText = (count, activity) => {
+  const parts = [count > 0 && plural(count, "frase", "frases"), activity && "una actividad"].filter(Boolean);
+  return `Has trabajado ${parts.join(" y ") || "tus repasos"}.`;
+};
 
 function nextText(app) {
   const day = nextSessionDay(app.course.cards, app.progress.cards, app.today());
@@ -39,7 +43,7 @@ export function today(app) {
       h("section", { class: "panel done" },
         h("h2", {}, "Sesión de hoy terminada"),
         activity && lessonTitle(app.course, activity, "p", "display"),
-        h("p", {}, `Has trabajado ${plural(learned, "frase", "frases")} y una actividad. ${nextText(app)}`),
+        h("p", {}, `${workedText(learned, activity)} ${nextText(app)}`),
         link("Seguir practicando", "#/practicar", { kind: "light" })),
       extras(app, plan));
   }
@@ -64,7 +68,7 @@ export function today(app) {
 }
 
 function extras(app, plan) {
-  const mistakes = Object.keys(app.progress.mistakes).length;
+  const mistakes = pendingMistakes(app.course, app.progress.mistakes).length;
   const due = plan.finished ? plan.reviews.length + plan.moreReviews : plan.moreReviews;
   const items = [
     due > 0 && ["#/repaso", "vocabulary", "Repasos pendientes", plural(due, "frase", "frases")],
@@ -78,12 +82,13 @@ function extras(app, plan) {
 export function session(app) {
   const first = planFor(app);
   if (first.finished) return today(app);
-  markToday(app, { activity: first.activity });
+  const day = app.today(); // The day it started, in case it passes midnight.
+  markToday(app, day, { activity: first.activity });
   const box = h("div", { class: "session" });
   const practised = [];
   let part = 0;
 
-  const countCard = () => markToday(app, { count: (app.progress.today?.count ?? 0) + 1 });
+  const countCard = () => markToday(app, day, { count: (app.progress.today?.count ?? 0) + 1 });
   const stage = (title, content) => {
     part += 1;
     const element = h("h1", { tabindex: "-1" }, title);
@@ -97,7 +102,7 @@ export function session(app) {
 
   // Each part is decided when it starts, from what is saved. That is why it can be left and resumed.
   const next = () => {
-    const plan = planFor(app);
+    const plan = planFor(app, day);
     const isReview = plan.reviews.length > 0 && !practised.includes("reviews");
     if (isReview) {
       practised.push("reviews");
@@ -119,23 +124,24 @@ export function session(app) {
     if (activity && !plan.activityDone) {
       return stage(KINDS[plan.activity.kind], lessonFor(app, plan.activity.kind, activity, {
         onEnd: () => {
-          markToday(app, { activityDone: true });
+          markToday(app, day, { activityDone: true });
           next();
         },
       }));
     }
-    markToday(app, { finished: true });
+    markToday(app, day, { finished: true });
     return closing(activity);
   };
 
   const closing = (activity) => {
     const count = app.progress.today.count ?? 0;
     const score = activity && app.progress.results[activity.id]?.last;
+    const isWriting = app.course.writing.includes(activity);
     const can = score >= PASS ? activity.can : null;
     stage("Sesión terminada", h("section", { class: "panel done" },
       activity && lessonTitle(app.course, activity, "p", "display"),
-      h("p", {}, `Has trabajado ${plural(count, "frase", "frases")} y ${activity ? "una actividad" : "tus repasos"}.`),
-      score < PASS && h("p", {}, `En la actividad has acertado un ${Math.round(score * 100)} %. Los fallos volverán en las próximas sesiones.`),
+      h("p", {}, workedText(count, activity)),
+      score < PASS && (isWriting ? h("p", {}, "Ya sabes qué mejorar en tu texto. Queda guardado en Escritura.") : h("p", {}, `En la actividad has acertado un ${Math.round(score * 100)} %. Los fallos volverán en las próximas sesiones.`)),
       can && h("p", {}, "Hoy has demostrado esto: ", h("strong", {}, `${can.replace(/\.$/, "")}.`)),
       h("p", {}, nextText(app)),
       h("div", { class: "row" },

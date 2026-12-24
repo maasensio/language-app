@@ -2,6 +2,7 @@
 import { topicName } from "../content.js";
 import { player } from "../exercises.js";
 import { addResult } from "../progress.js";
+import { stop } from "../speech.js";
 import { button, h, heading, link, rich, target } from "../ui.js";
 import { lessonList } from "./lessons.js";
 
@@ -48,6 +49,7 @@ export function writingLesson(app, lesson, { onEnd, endText }) {
         player(lesson.model, course, { compact: true })),
       list.element,
       h("div", { class: "row actions" }, button(endText, () => {
+        stop();
         const score = list.score();
         app.save((progress) => addResult(progress, lesson.id, score, app.today()));
         onEnd(score);

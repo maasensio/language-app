@@ -509,6 +509,534 @@
           "why": "Después de una cantidad se usa *de*, y delante de vocal, *d'*: *beaucoup d'eau*."
         }
       ]
+    },
+    {
+      "id": "fr-g07",
+      "level": "A2",
+      "title": "Voy a… y acabo de…",
+      "can": "Puedo decir qué voy a hacer y qué acabo de hacer.",
+      "explanation": [
+        "Para los planes cercanos, el francés usa *aller* + infinitivo: *je vais manger* (voy a comer). Atención: **sin «a»**. *Je vais à manger* es un error muy típico de quien habla español.",
+        "Para algo que pasó hace un momento se usa *venir de* + infinitivo: *je viens de manger* (acabo de comer). Delante de vocal o de *h* muda, *de* pasa a *d'*: *je viens d'arriver*.",
+        "En la negación, *ne… pas* rodea el verbo conjugado, no el infinitivo: *je ne vais pas sortir*. En cambio, los pronombres van justo delante del infinitivo: *je vais me lever* (me voy a levantar)."
+      ],
+      "table": {
+        "head": [ "Persona", "aller", "venir" ],
+        "rows": [
+          [ "je", "vais", "viens" ],
+          [ "tu", "vas", "viens" ],
+          [ "il / elle / on", "va", "vient" ],
+          [ "nous", "allons", "venons" ],
+          [ "vous", "allez", "venez" ],
+          [ "ils / elles", "vont", "viennent" ]
+        ]
+      },
+      "examples": [
+        { "text": "Nous allons prendre le bus.", "translation": "Vamos a tomar el autobús." },
+        { "text": "Elle vient de partir.", "translation": "Acaba de irse." },
+        { "text": "Je ne vais pas attendre.", "translation": "No voy a esperar." },
+        { "text": "Tu vas te coucher ?", "translation": "¿Te vas a acostar?" }
+      ],
+      "tip": "Si después de *aller* hay un lugar, sí se usa *à*: *je vais à la plage*. Si hay un infinitivo, no: *je vais nager*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Demain, nous ___ visiter le château.",
+          "answers": [ "allons" ],
+          "hint": "aller, en presente",
+          "why": "Con *nous*, el verbo *aller* es *allons*."
+        },
+        {
+          "type": "choice",
+          "question": "Ce soir, je ___ un gâteau.",
+          "options": [ "vais à faire", "vais faire", "vais de faire" ],
+          "correct": 1,
+          "why": "El plan se dice con *aller* + infinitivo, sin nada en medio."
+        },
+        {
+          "type": "gap",
+          "text": "Elle est fatiguée : elle vient ___ courir dix kilomètres.",
+          "answers": [ "de" ],
+          "why": "«Acaba de correr» es *elle vient de courir*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di que es un plan: usa *aller* + infinitivo.",
+          "source": "Je téléphone à ma sœur.",
+          "answers": [ "Je vais téléphoner à ma sœur." ],
+          "why": "*Aller* se conjuga y el otro verbo queda en infinitivo: *téléphoner*."
+        },
+        {
+          "type": "fix",
+          "text": "Ils vont à jouer au tennis samedi.",
+          "answers": [ "Ils vont jouer au tennis samedi." ],
+          "why": "Entre *aller* y el infinitivo no se pone *à*, aunque en español digamos «van a jugar»."
+        },
+        {
+          "type": "order",
+          "answer": "Je ne vais pas sortir ce soir.",
+          "also": [ "Ce soir, je ne vais pas sortir." ],
+          "translation": "No voy a salir esta noche.",
+          "why": "*Ne* y *pas* rodean el verbo conjugado, *vais*."
+        },
+        {
+          "type": "choice",
+          "question": "Attention, le sol est encore mouillé : je ___ le laver.",
+          "options": [ "vais", "viens à", "viens de" ],
+          "correct": 2,
+          "why": "Está mojado porque acabo de fregarlo: *je viens de le laver*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di que acaba de pasar: usa *venir de* + infinitivo.",
+          "source": "Le train arrive.",
+          "answers": [ "Le train vient d'arriver." ],
+          "why": "*Arriver* empieza por vocal: *de* se convierte en *d'*."
+        }
+      ]
+    },
+    {
+      "id": "fr-g08",
+      "level": "A2",
+      "title": "El passé composé",
+      "can": "Puedo contar lo que hice ayer.",
+      "explanation": [
+        "El *passé composé* es el pasado más usado para contar hechos. *J'ai mangé* sirve para «he comido» y también para «comí».",
+        "Se forma con *avoir* + participio: *manger → mangé, finir → fini*. Muchos verbos frecuentes tienen un participio irregular: *fait* (faire), *vu* (voir), *pris* (prendre), *eu* (avoir), *été* (être).",
+        "La gran diferencia con el español: algunos verbos usan *être*. Son los reflexivos (*je me suis levé*) y unos pocos de movimiento o cambio, como *aller, venir, arriver, partir, entrer, sortir, rester, tomber, naître* y *mourir*.",
+        "Con *être*, el participio casi siempre concuerda con el sujeto, como un adjetivo: *elle est partie, ils sont partis*. Con *avoir* no concuerda con el sujeto: *elle a mangé*."
+      ],
+      "table": {
+        "head": [ "Infinitivo", "Passé composé", "Español" ],
+        "rows": [
+          [ "manger", "j'ai mangé", "he comido, comí" ],
+          [ "finir", "j'ai fini", "he terminado, terminé" ],
+          [ "prendre", "j'ai pris", "he tomado, tomé" ],
+          [ "aller", "je suis allé(e)", "he ido, fui" ],
+          [ "venir", "je suis venu(e)", "he venido, vine" ],
+          [ "se lever", "je me suis levé(e)", "me he levantado, me levanté" ]
+        ]
+      },
+      "examples": [
+        { "text": "Hier, j'ai pris le train.", "translation": "Ayer tomé el tren." },
+        { "text": "Elle est née à Lyon.", "translation": "Nació en Lyon." },
+        { "text": "Nous ne sommes pas sortis.", "translation": "No hemos salido." },
+        { "text": "Elles se sont couchées tard.", "translation": "Se acostaron tarde." }
+      ],
+      "tip": "*Rester* no es «restar», sino «quedarse»: *je suis resté à la maison* (me quedé en casa).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Hier soir, nous ___ mangé une pizza.",
+          "answers": [ "avons" ],
+          "hint": "être o avoir, en presente",
+          "why": "*Manger* forma el pasado con *avoir*: *nous avons mangé*."
+        },
+        {
+          "type": "choice",
+          "question": "Ma sœur ___ à Rome en avril.",
+          "options": [ "a allé", "est allé", "est allée" ],
+          "correct": 2,
+          "why": "*Aller* va con *être* y el participio concuerda con *ma sœur*: *allée*."
+        },
+        {
+          "type": "gap",
+          "text": "Tu as ___ ce film ?",
+          "answers": [ "vu" ],
+          "hint": "voir",
+          "why": "El participio de *voir* es irregular: *vu*."
+        },
+        {
+          "type": "fix",
+          "text": "Ils ont arrivés en retard.",
+          "answers": [ "Ils sont arrivés en retard." ],
+          "why": "*Arriver* es uno de los verbos que usan *être*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pon la frase en *passé composé*.",
+          "source": "Je fais une tarte.",
+          "answers": [ "J'ai fait une tarte." ],
+          "why": "*Faire* usa *avoir* y su participio es *fait*."
+        },
+        {
+          "type": "order",
+          "answer": "Je n'ai pas bien dormi cette nuit.",
+          "also": [ "Cette nuit, je n'ai pas bien dormi." ],
+          "translation": "No he dormido bien esta noche.",
+          "why": "*Ne* y *pas* rodean *avoir*; el participio va después."
+        },
+        {
+          "type": "gap",
+          "text": "Emma et Julie sont ___ à huit heures.",
+          "answers": [ "parties" ],
+          "hint": "partir",
+          "why": "Con *être* hay concordancia: son dos mujeres, así que se añade *-es*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pon la frase en *passé composé*.",
+          "source": "Elle se lève à six heures.",
+          "answers": [ "Elle s'est levée à six heures." ],
+          "why": "Los reflexivos usan *être*: *elle s'est levée*, con *-e* de femenino."
+        }
+      ]
+    },
+    {
+      "id": "fr-g09",
+      "level": "A2",
+      "title": "¿Imparfait o passé composé?",
+      "can": "Puedo contar una historia y describir cómo era todo.",
+      "explanation": [
+        "El *imparfait* se parece a «comía, vivía, era». Sirve para describir y para hablar de costumbres del pasado: *il faisait froid, je jouais au foot le samedi*.",
+        "Se forma con la raíz de *nous* en presente: *nous prenons → je prenais*. Las terminaciones son *-ais, -ais, -ait, -ions, -iez, -aient*. Solo *être* cambia de raíz: *j'étais*.",
+        "El *passé composé* cuenta lo que pasó, acción tras acción. El *imparfait* pinta el fondo: *Je dormais quand tu as appelé* (dormía cuando llamaste).",
+        "Una buena noticia: la elección entre los dos suele coincidir con «llamaba» y «llamó» en español."
+      ],
+      "table": {
+        "head": [ "Persona", "parler", "être" ],
+        "rows": [
+          [ "je / j'", "parlais", "étais" ],
+          [ "tu", "parlais", "étais" ],
+          [ "il / elle / on", "parlait", "était" ],
+          [ "nous", "parlions", "étions" ],
+          [ "vous", "parliez", "étiez" ],
+          [ "ils / elles", "parlaient", "étaient" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Quand j'étais petite, je détestais le poisson.",
+          "translation": "De pequeña odiaba el pescado."
+        },
+        {
+          "text": "Il pleuvait, alors nous avons pris un taxi.",
+          "translation": "Llovía, así que tomamos un taxi."
+        },
+        { "text": "Avant, il y avait un cinéma ici.", "translation": "Antes había un cine aquí." }
+      ],
+      "tip": "*Parlais, parlait* y *parlaient* suenan igual. El sujeto te dice de quién se habla.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Quand j'avais dix ans, j'___ à la campagne.",
+          "answers": [ "habitais" ],
+          "hint": "habiter",
+          "why": "Es una situación que duraba, no un hecho puntual: *j'habitais*."
+        },
+        {
+          "type": "choice",
+          "question": "Je ___ quand le téléphone a sonné.",
+          "options": [ "dormais", "ai dormi", "dors" ],
+          "correct": 0,
+          "why": "Dormir es el fondo y la llamada es lo que pasa: *je dormais*."
+        },
+        {
+          "type": "choice",
+          "question": "Hier, j'étais dans le parc et soudain, il ___ à pleuvoir.",
+          "options": [ "commençait", "commence", "a commencé" ],
+          "correct": 2,
+          "why": "*Soudain* («de repente») anuncia un hecho nuevo: *il a commencé*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di que antes era así: empieza por *avant* y usa el *imparfait*.",
+          "source": "Nous prenons le bus.",
+          "answers": [ "Avant, nous prenions le bus." ],
+          "why": "A la raíz *pren-* se le añade *-ions*: *nous prenions*."
+        },
+        {
+          "type": "gap",
+          "text": "Il y ___ beaucoup de monde à la fête.",
+          "answers": [ "avait" ],
+          "hint": "avoir, en imparfait",
+          "why": "«Había» se dice *il y avait*."
+        },
+        {
+          "type": "fix",
+          "text": "Quand il étais jeune, il jouait du piano.",
+          "answers": [ "Quand il était jeune, il jouait du piano." ],
+          "why": "Con *il*, la terminación es *-ait*. Suena igual que *-ais*, pero se escribe distinto."
+        },
+        {
+          "type": "order",
+          "answer": "Elle lisait quand je suis arrivé.",
+          "also": [ "Quand je suis arrivé, elle lisait." ],
+          "translation": "Leía cuando llegué.",
+          "why": "La acción en curso va en *imparfait*, y lo que ocurre, en *passé composé*."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué frase habla de una costumbre del pasado?",
+          "options": [
+            "Samedi, j'ai mangé chez ma tante.",
+            "Le samedi, je mangeais chez ma tante.",
+            "Samedi, je vais manger chez ma tante."
+          ],
+          "correct": 1,
+          "why": "*Le samedi* es «los sábados», y *je mangeais* indica que se repetía."
+        }
+      ]
+    },
+    {
+      "id": "fr-g10",
+      "level": "A2",
+      "title": "Pronombres: le, la, les, lui, leur",
+      "can": "Puedo evitar repeticiones usando pronombres.",
+      "explanation": [
+        "*Le, la* y *les* sustituyen a una persona o cosa que va sin preposición: *Tu vois Paul ? → Oui, je le vois*. Delante de vocal o de *h* muda, *le* y *la* pasan a *l'*: *je l'aime*.",
+        "*Lui* (singular) y *leur* (plural) sustituyen a *à* + persona: *je parle à Marie → je lui parle*. *Lui* vale para «a él» y para «a ella».",
+        "El pronombre va delante del verbo conjugado (*je l'ai vu*). Si hay un infinitivo, va delante del infinitivo: *je vais le voir*, nunca «voir-le».",
+        "En francés no se repite como en español: «a Ana le escribo mucho» es *j'écris beaucoup à Ana*, sin *lui*."
+      ],
+      "table": {
+        "head": [ "Persona", "Sin preposición", "Con *à*" ],
+        "rows": [
+          [ "yo", "me / m'", "me / m'" ],
+          [ "tú", "te / t'", "te / t'" ],
+          [ "él, ella", "le, la / l'", "lui" ],
+          [ "nosotros, nosotras", "nous", "nous" ],
+          [ "vosotros, vosotras, usted", "vous", "vous" ],
+          [ "ellos, ellas", "les", "leur" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "J'adore cette chanson, je l'écoute tous les jours.",
+          "translation": "Me encanta esta canción, la escucho todos los días."
+        },
+        { "text": "Je lui ai offert des fleurs.", "translation": "Le regalé flores." },
+        { "text": "Tu peux m'aider ?", "translation": "¿Puedes ayudarme?" }
+      ],
+      "tip": "En una orden afirmativa, el pronombre va detrás y con guion: *Appelle-la !* (¡Llámala!), *Dis-lui !* (¡Dile!).",
+      "exercises": [
+        {
+          "type": "choice",
+          "question": "Ce pull est joli. Je ___ achète !",
+          "options": [ "le", "l'", "lui" ],
+          "correct": 1,
+          "why": "*Achète* empieza por vocal: *le* se convierte en *l'*."
+        },
+        {
+          "type": "gap",
+          "text": "J'aime bien mes voisins. Je ___ invite souvent.",
+          "answers": [ "les" ],
+          "hint": "a ellos",
+          "why": "*Inviter quelqu'un* va sin *à*, así que el plural es *les*."
+        },
+        {
+          "type": "choice",
+          "question": "Paul est triste. Je vais ___ téléphoner.",
+          "options": [ "le", "la", "lui" ],
+          "correct": 2,
+          "why": "Se dice *téléphoner à quelqu'un*: hace falta *lui*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *à mes parents* por un pronombre.",
+          "source": "J'écris à mes parents.",
+          "answers": [ "Je leur écris." ],
+          "why": "*À* + varias personas se sustituye por *leur*, sin *-s*."
+        },
+        {
+          "type": "fix",
+          "text": "Je vois la tous les jours.",
+          "answers": [ "Je la vois tous les jours." ],
+          "why": "El pronombre va delante del verbo conjugado, igual que en «la veo»."
+        },
+        {
+          "type": "order",
+          "answer": "Je ne le connais pas.",
+          "translation": "No lo conozco.",
+          "why": "El pronombre va pegado al verbo, y *ne… pas* rodea a los dos."
+        },
+        {
+          "type": "gap",
+          "text": "Ma tante habite loin. Je ___ écris une lettre chaque mois.",
+          "answers": [ "lui" ],
+          "hint": "a ella",
+          "why": "Se escribe *à quelqu'un*. *Lui* sirve también para una mujer."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *cette voiture* por un pronombre.",
+          "source": "Il va vendre cette voiture.",
+          "answers": [ "Il va la vendre." ],
+          "why": "Con dos verbos, el pronombre va delante del infinitivo: *la vendre*."
+        }
+      ]
+    },
+    {
+      "id": "fr-g11",
+      "level": "A2",
+      "title": "Dos palabras pequeñas: y, en",
+      "can": "Puedo hablar de lugares y cantidades sin repetirlos.",
+      "explanation": [
+        "En español no existen, y por eso es fácil olvidarlas. *Y* sustituye a un lugar: *Tu vas à Paris ? → Oui, j'y vais demain*. En español basta con «sí, voy mañana»; en francés hace falta *y*.",
+        "*Y* también sustituye a *à* + cosa: *Tu penses à ton examen ? → Oui, j'y pense*.",
+        "*En* sustituye a *de* + cosa y a las cantidades: *Tu veux du pain ? → Oui, j'en veux*. Si dices cuántos, el número se queda detrás: *j'ai deux frères → j'en ai deux*.",
+        "Los dos van delante del verbo. En la negación, *ne* se coloca antes: *je n'y vais pas, je n'en veux plus*."
+      ],
+      "table": {
+        "head": [ "Sustituye a…", "Pronombre", "Ejemplo" ],
+        "rows": [
+          [ "un lugar (*à, dans, chez*…)", "y", "J'habite à Nice. → J'y habite." ],
+          [ "*du, de la, de l', des* + cosa", "en", "Je mange du riz. → J'en mange." ],
+          [ "número + cosa", "en … número", "J'ai trois chats. → J'en ai trois." ]
+        ]
+      },
+      "examples": [
+        { "text": "J'y suis allé hier.", "translation": "Fui ayer." },
+        { "text": "Il y en a beaucoup.", "translation": "Hay muchos." },
+        { "text": "Je n'en ai pas.", "translation": "No tengo." }
+      ],
+      "tip": "Apréndelas también dentro de frases hechas: *On y va !* (¡Vamos!) y *J'en ai marre !* (¡Ya no aguanto más!).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "— Tu vas à la piscine ? — Oui, j'___ vais ce soir.",
+          "answers": [ "y" ],
+          "why": "*Y* sustituye al lugar, *à la piscine*. En español no se dice nada."
+        },
+        {
+          "type": "choice",
+          "question": "— Vous avez des enfants ? — Oui, nous ___ avons deux.",
+          "options": [ "les", "en", "y" ],
+          "correct": 1,
+          "why": "Con un número se usa *en*: *nous en avons deux* («tenemos dos»)."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *au marché* por un pronombre.",
+          "source": "Nous allons au marché.",
+          "answers": [ "Nous y allons." ],
+          "why": "*Au marché* es un lugar: se sustituye por *y*, delante del verbo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Sustituye *du café* por un pronombre.",
+          "source": "Elle boit du café.",
+          "answers": [ "Elle en boit." ],
+          "why": "*Du café* es una cantidad sin precisar: se sustituye por *en*."
+        },
+        {
+          "type": "fix",
+          "text": "Des pommes ? J'ai trois dans mon sac.",
+          "answers": [
+            "Des pommes ? J'en ai trois dans mon sac.",
+            "Des pommes ? J'ai trois pommes dans mon sac."
+          ],
+          "why": "Si no repites *pommes*, necesitas *en*: *j'en ai trois*."
+        },
+        {
+          "type": "order",
+          "answer": "Il n'y en a plus.",
+          "translation": "Ya no queda.",
+          "why": "El orden es fijo: *y* va delante de *en*, y *ne… plus* rodea el conjunto."
+        },
+        {
+          "type": "choice",
+          "question": "— Tu habites encore à Lyon ? — Non, je ___ habite plus.",
+          "options": [ "n'en", "ne la", "n'y" ],
+          "correct": 2,
+          "why": "*Y* sustituye a *à Lyon*, y *ne* pasa a *n'* delante de vocal."
+        },
+        {
+          "type": "gap",
+          "text": "Il me reste des biscuits. Tu ___ veux un ?",
+          "answers": [ "en" ],
+          "why": "*Un* es la cantidad y *en* sustituye a *biscuits*: *tu en veux un ?*"
+        }
+      ]
+    },
+    {
+      "id": "fr-g12",
+      "level": "A2",
+      "title": "Comparar: plus, moins, aussi, meilleur",
+      "can": "Puedo comparar personas, lugares y cosas.",
+      "explanation": [
+        "Con adjetivos se usa *plus… que* (más), *moins… que* (menos) y *aussi… que* (tan… como). La segunda parte siempre lleva *que*, nunca *comme*: *il est aussi grand que moi*.",
+        "Con nombres se añade *de*: *plus de temps, moins de bruit, autant de livres que toi* (tantos libros como tú).",
+        "Nuestro «mejor» tiene dos traducciones. *Meilleur* viene de *bon* y acompaña a un nombre: *un meilleur prix*. *Mieux* viene de *bien* y acompaña a un verbo: *elle chante mieux que moi*.",
+        "Para «el más…» se pone el artículo: *la plus belle ville*. Si el adjetivo va detrás del nombre, el artículo se repite: *la ville la plus calme du pays*."
+      ],
+      "table": {
+        "head": [ "Con…", "más", "menos", "igual" ],
+        "rows": [
+          [ "adjetivo", "plus grand que", "moins grand que", "aussi grand que" ],
+          [ "nombre", "plus de temps que", "moins de temps que", "autant de temps que" ],
+          [ "*bon*", "meilleur que", "moins bon que", "aussi bon que" ],
+          [ "*bien*", "mieux que", "moins bien que", "aussi bien que" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Le train est plus rapide que le bus.",
+          "translation": "El tren es más rápido que el autobús."
+        },
+        { "text": "J'ai autant de travail que toi.", "translation": "Tengo tanto trabajo como tú." },
+        {
+          "text": "C'est la meilleure crêpe de la ville.",
+          "translation": "Es la mejor crepe de la ciudad."
+        },
+        { "text": "Tu danses mieux que moi.", "translation": "Bailas mejor que yo." }
+      ],
+      "tip": "Después de *que* se dice *moi, toi, lui, elle, nous, vous, eux, elles*: *plus grand que moi* (más alto que yo).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Ma valise pèse dix kilos et ton sac, six. Ma valise est ___ lourde que ton sac.",
+          "answers": [ "plus" ],
+          "why": "Diez es más que seis: *plus lourde que*."
+        },
+        {
+          "type": "choice",
+          "question": "Il est aussi timide ___ son frère.",
+          "options": [ "comme", "de", "que" ],
+          "correct": 2,
+          "why": "«Tan… como» es *aussi… que*. *Comme* no se usa en esta comparación."
+        },
+        {
+          "type": "choice",
+          "question": "C'est ton ___ gâteau !",
+          "options": [ "meilleur", "mieux", "plus bon" ],
+          "correct": 0,
+          "why": "Acompaña a un nombre, *gâteau*: es *meilleur*. *Plus bon* no se dice."
+        },
+        {
+          "type": "gap",
+          "text": "Tu chantes ___ que moi ! Moi, je chante très mal.",
+          "answers": [ "mieux" ],
+          "hint": "mejor",
+          "why": "Acompaña a un verbo, *chantes*: es *mieux*."
+        },
+        {
+          "type": "fix",
+          "text": "J'ai plus livres que ma sœur.",
+          "answers": [ "J'ai plus de livres que ma sœur." ],
+          "why": "Delante de un nombre se dice *plus de*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di lo mismo con *moins*. Empieza por *Le bus*.",
+          "source": "Le train est plus cher que le bus.",
+          "answers": [ "Le bus est moins cher que le train." ],
+          "why": "Al cambiar el orden, *plus* se convierte en *moins*."
+        },
+        {
+          "type": "order",
+          "answer": "C'est la plus belle plage de l'île.",
+          "translation": "Es la playa más bonita de la isla.",
+          "why": "*Belle* va delante del nombre, y con él todo el superlativo: *la plus belle plage*."
+        },
+        {
+          "type": "choice",
+          "question": "Nous avons ___ d'amis que vous.",
+          "options": [ "aussi", "autant", "même" ],
+          "correct": 1,
+          "why": "Con un nombre, la igualdad se expresa con *autant de*."
+        }
+      ]
     }
   ]
 }

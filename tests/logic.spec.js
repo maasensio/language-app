@@ -3,10 +3,11 @@ const { test, expect } = require("@playwright/test");
 
 const course = {
   cards: Array.from({ length: 30 }, (_, index) => ({ id: `de-${index}`, level: index < 15 ? "B1" : "B2" })),
-  grammar: [{ id: "g1", level: "B1" }, { id: "g2", level: "B2" }],
+  grammar: [{ id: "g1", level: "B1", exercises: [{}, {}] }, { id: "g2", level: "B2", exercises: [] }],
   listening: [{ id: "l1", level: "B1" }],
   reading: [],
   writing: [{ id: "w1", level: "B1" }],
+  exams: [],
 };
 const DAY = "2027-01-30";
 const progress = (changes) => ({ cards: {}, results: {}, mistakes: {}, today: null, ...changes });
@@ -44,7 +45,7 @@ test("shows which words are wrong, compared with the closest answer", async () =
 test("the daily session mixes reviews, mistakes, new cards and one activity", async () => {
   const { planToday, MAX_REVIEWS } = await import("../js/session.js");
   const cards = Object.fromEntries(course.cards.slice(0, 15).map(({ id }) => [id, { step: 1, due: DAY, started: "2027-01-01" }]));
-  const plan = planToday(course, progress({ cards, mistakes: { "g1:0": "2027-01-29", "g1:1": DAY } }), "B2", DAY);
+  const plan = planToday(course, progress({ cards, mistakes: { "gone:0": "2027-01-01", "g1:7": "2027-01-01", "g1:0": "2027-01-29", "g1:1": DAY } }), "B2", DAY);
   expect(plan.reviews.length).toBe(MAX_REVIEWS);
   expect(plan.moreReviews).toBe(3);
   expect(plan.mistakes).toEqual(["g1:0"]);

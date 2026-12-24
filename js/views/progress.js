@@ -1,4 +1,5 @@
 // What the learner already knows, by skill.
+import { pendingMistakes } from "../content.js";
 import { PASS } from "../session.js";
 import { h, heading, icon, link, plural, rich } from "../ui.js";
 import { KNOWN_STEP } from "./vocabulary.js";
@@ -24,7 +25,7 @@ export function progress(app) {
   const lessons = SKILLS.flatMap(([kind]) => course[kind]).filter(({ can }) => can);
   const able = lessons.filter(isLearned);
   const next = lessons.filter((lesson) => !isLearned(lesson) && lesson.level === app.level).slice(0, 3);
-  const mistakes = Object.keys(saved.mistakes).length;
+  const mistakes = pendingMistakes(course, saved.mistakes).length;
 
   return h("div", {},
     heading("Progreso", { lead: `Lo que llevas aprendido de ${course.names.es.toLowerCase()} en este dispositivo.` }),

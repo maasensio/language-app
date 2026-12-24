@@ -246,6 +246,273 @@
         }
       ],
       "dictation": [ "Mă doare spatele.", "Doarme în patul meu.", "Nu aveți nevoie de pastile." ]
+    },
+    {
+      "id": "ro-l05",
+      "level": "A2",
+      "topic": "home",
+      "title": "Apartamentul",
+      "situation": "Una persona visita un piso que se alquila.",
+      "can": "Puedo entender una visita a un piso y preguntar lo importante.",
+      "lines": [
+        { "speaker": "A", "text": "Bună ziua! Ați venit pentru apartament?" },
+        { "speaker": "B", "text": "Da, am sunat ieri. Pot să văd camerele?" },
+        { "speaker": "A", "text": "Sigur. Aici este dormitorul, iar acolo e bucătăria." },
+        { "speaker": "B", "text": "Îmi place lumina. Cât este chiria?" },
+        { "speaker": "A", "text": "Trei sute de euro pe lună. Apa este inclusă, dar curentul nu." },
+        { "speaker": "B", "text": "Și vecinii sunt liniștiți?" },
+        { "speaker": "A", "text": "Foarte! Numai domnul de sus cântă la trompetă, dar doar marțea." },
+        { "speaker": "B", "text": "Nu-i nimic, marțea lucrez până seara. Când pot să mă mut?" },
+        { "speaker": "A", "text": "De la întâi martie. Mai aveți întrebări?" },
+        { "speaker": "B", "text": "Da, una. Pot să aduc și un pian?" },
+        { "speaker": "A", "text": "Un pian? Domnul de sus o să fie foarte fericit!" }
+      ],
+      "glossary": [
+        { "word": "dormitorul", "translation": "el dormitorio" },
+        { "word": "chiria", "translation": "el alquiler" },
+        { "word": "curentul", "translation": "la electricidad" },
+        { "word": "liniștiți", "translation": "tranquilos" },
+        { "word": "de sus", "translation": "de arriba" },
+        { "word": "nu-i nimic", "translation": "no pasa nada" },
+        { "word": "să mă mut", "translation": "mudarme" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué está incluido en el alquiler?",
+          "options": [ "La electricidad", "El agua", "Las dos cosas" ],
+          "correct": 1,
+          "why": "*Apa este inclusă, dar curentul nu*: el agua sí, la electricidad no."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hace el vecino de arriba los martes?",
+          "options": [ "Toca la trompeta", "Toca el piano", "Trabaja hasta la noche" ],
+          "correct": 0,
+          "why": "*Domnul de sus cântă la trompetă, dar doar marțea.* Quien trabaja hasta la noche es quien visita el piso."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuándo puede mudarse?",
+          "options": [ "Mañana", "El martes", "El uno de marzo" ],
+          "correct": 2,
+          "why": "La respuesta es *De la întâi martie*: desde el uno de marzo."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué quiere llevar al piso?",
+          "options": [ "Un perro", "Un piano", "Una cama" ],
+          "correct": 1,
+          "why": "Su última pregunta es *Pot să aduc și un pian?*"
+        }
+      ],
+      "dictation": [ "Pot să văd camerele?", "Cât este chiria?", "Apa este inclusă, dar curentul nu." ]
+    },
+    {
+      "id": "ro-l06",
+      "level": "A2",
+      "topic": "travel",
+      "title": "Rucsacul pierdut",
+      "situation": "Alguien va a la oficina de objetos perdidos de una estación.",
+      "can": "Puedo entender y describir un objeto perdido.",
+      "lines": [
+        { "speaker": "A", "text": "Bună ziua! Cu ce vă pot ajuta?" },
+        { "speaker": "B", "text": "Bună ziua! Mi-am uitat rucsacul în trenul de la Iași." },
+        { "speaker": "A", "text": "Când ați călătorit?" },
+        { "speaker": "B", "text": "Azi-dimineață. Am coborât acum două ore." },
+        { "speaker": "A", "text": "Cum arată rucsacul?" },
+        { "speaker": "B", "text": "Este albastru și are un buzunar rupt." },
+        { "speaker": "A", "text": "Și ce aveați în el?" },
+        { "speaker": "B", "text": "O carte, un pulover și un borcan cu miere de la bunica." },
+        { "speaker": "A", "text": "Miere? Atunci l-am găsit! Dar borcanul s-a deschis." },
+        { "speaker": "B", "text": "O, nu! Și cartea?" },
+        { "speaker": "A", "text": "Acum este cea mai dulce poveste din gară!" }
+      ],
+      "glossary": [
+        { "word": "rucsacul", "translation": "la mochila" },
+        { "word": "am coborât", "translation": "me bajé" },
+        { "word": "cum arată?", "translation": "¿cómo es?, ¿qué aspecto tiene?" },
+        { "word": "buzunar", "translation": "bolsillo" },
+        { "word": "rupt", "translation": "roto" },
+        { "word": "borcan", "translation": "tarro" },
+        { "word": "miere", "translation": "miel" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Dónde se dejó la mochila?",
+          "options": [ "En la estación", "En casa de su abuela", "En el tren" ],
+          "correct": 2,
+          "why": "*Mi-am uitat rucsacul în trenul de la Iași.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Cuánto hace que se bajó?",
+          "options": [ "Dos horas", "Dos días", "Diez minutos" ],
+          "correct": 0,
+          "why": "*Am coborât acum două ore*: hace dos horas."
+        },
+        {
+          "type": "choice",
+          "question": "¿Cómo es la mochila?",
+          "options": [ "Verde y nueva", "Azul, con un bolsillo roto", "Azul, con dos bolsillos" ],
+          "correct": 1,
+          "why": "*Este albastru și are un buzunar rupt.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Por qué dice que el libro es «la historia más dulce»?",
+          "options": [
+            "Porque es una historia de amor",
+            "Porque habla de una abuela",
+            "Porque se ha manchado de miel"
+          ],
+          "correct": 2,
+          "why": "*Borcanul s-a deschis*: el tarro de miel se abrió dentro de la mochila, junto al libro."
+        }
+      ],
+      "dictation": [
+        "Când ați călătorit?",
+        "Am coborât acum două ore.",
+        "Este albastru și are un buzunar rupt."
+      ]
+    },
+    {
+      "id": "ro-l07",
+      "level": "A2",
+      "topic": "culture",
+      "title": "O oră fără lumină",
+      "situation": "En la radio local anuncian una actividad para esta noche.",
+      "can": "Puedo entender en la radio los datos principales de una actividad.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Bună seara, dragi ascultători! Astăzi, la ora zece, orașul nostru va stinge luminile pentru o oră. De ce? Ca să vedem stelele!"
+        },
+        {
+          "speaker": "A",
+          "text": "Cerul o să fie senin, dar o să fie frig, așa că luați o haină groasă. Cel mai bun loc este dealul de lângă lac."
+        },
+        { "speaker": "A", "text": "Acolo, o profesoară de fizică o să ne arate planetele cu un telescop." },
+        {
+          "speaker": "A",
+          "text": "Anul trecut au venit două sute de oameni și un câine. Câinele a lătrat la lună toată seara. Anul acesta, câinele a promis că stă acasă. Vă așteptăm!"
+        }
+      ],
+      "glossary": [
+        { "word": "ascultători", "translation": "oyentes" },
+        { "word": "va stinge", "translation": "apagará" },
+        { "word": "senin", "translation": "despejado" },
+        { "word": "haină groasă", "translation": "ropa de abrigo" },
+        { "word": "dealul", "translation": "la colina" },
+        { "word": "a lătrat", "translation": "ladró" },
+        { "word": "lună", "translation": "luna" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Para qué se apagan las luces?",
+          "options": [ "Para ver las estrellas", "Para gastar menos", "Para dormir mejor" ],
+          "correct": 0,
+          "why": "Lo explica así: *Ca să vedem stelele!*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué tiempo hará?",
+          "options": [ "Lloverá un poco", "Hará frío, pero sin nubes", "Hará calor" ],
+          "correct": 1,
+          "why": "*Cerul o să fie senin, dar o să fie frig*: cielo despejado y frío."
+        },
+        {
+          "type": "choice",
+          "question": "¿Dónde se ve mejor?",
+          "options": [ "En la plaza", "En el puente", "En una colina junto al lago" ],
+          "correct": 2,
+          "why": "*Cel mai bun loc este dealul de lângă lac.*"
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué hizo el perro el año pasado?",
+          "options": [ "Se escapó", "Ladró a la luna", "Se quedó en casa" ],
+          "correct": 1,
+          "why": "*Câinele a lătrat la lună toată seara.* Lo de quedarse en casa es la promesa de este año."
+        }
+      ],
+      "dictation": [
+        "Ca să vedem stelele!",
+        "Cel mai bun loc este dealul de lângă lac.",
+        "Anul trecut au venit două sute de oameni și un câine."
+      ]
+    },
+    {
+      "id": "ro-l08",
+      "level": "A2",
+      "topic": "shopping",
+      "title": "Puloverul",
+      "situation": "Una persona vuelve a una tienda con un jersey.",
+      "can": "Puedo entender y explicar un problema en una tienda.",
+      "lines": [
+        { "speaker": "A", "text": "Bună ziua! Vă pot ajuta?" },
+        { "speaker": "B", "text": "Bună ziua! Am o problemă cu acest pulover." },
+        { "speaker": "A", "text": "Este prea mic?" },
+        { "speaker": "B", "text": "Nu, mărimea e bună. Dar cântă!" },
+        { "speaker": "A", "text": "Cum adică, cântă?" },
+        { "speaker": "B", "text": "Când ridic mâna, se aude un cântec de Crăciun." },
+        { "speaker": "A", "text": "A, da, este modelul pentru petreceri." },
+        { "speaker": "B", "text": "Eu l-am cumpărat pentru un interviu!" },
+        { "speaker": "A", "text": "Îmi pare foarte rău! Și cum a fost interviul?" },
+        { "speaker": "B", "text": "Directoarea a râs zece minute și mi-a dat postul." },
+        { "speaker": "A", "text": "Felicitări! Atunci vreți banii înapoi?" },
+        { "speaker": "B", "text": "Nu, mai vreau două, pentru colegii mei." }
+      ],
+      "glossary": [
+        { "word": "pulover", "translation": "jersey" },
+        { "word": "mărimea", "translation": "la talla" },
+        { "word": "cum adică?", "translation": "¿cómo que…?" },
+        { "word": "ridic", "translation": "levanto" },
+        { "word": "Crăciun", "translation": "Navidad" },
+        { "word": "postul", "translation": "el puesto de trabajo" },
+        { "word": "banii înapoi", "translation": "la devolución del dinero" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "¿Qué problema tiene el jersey?",
+          "options": [ "Es pequeño", "Suena una canción", "Está roto" ],
+          "correct": 1,
+          "why": "La talla está bien, *dar cântă*: «pero canta»."
+        },
+        {
+          "type": "choice",
+          "question": "¿Para qué lo compró?",
+          "options": [ "Para una fiesta", "Para un regalo", "Para una entrevista" ],
+          "correct": 2,
+          "why": "*Eu l-am cumpărat pentru un interviu!* El modelo sí es para fiestas."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué pasó con el trabajo?",
+          "options": [ "Lo consiguió", "No lo consiguió", "Todavía no lo sabe" ],
+          "correct": 0,
+          "why": "*Mi-a dat postul*: la directora le dio el puesto."
+        },
+        {
+          "type": "choice",
+          "question": "¿Qué quiere al final?",
+          "options": [
+            "Que le devuelvan el dinero",
+            "Cambiar el jersey por otro más grande",
+            "Comprar dos jerséis más"
+          ],
+          "correct": 2,
+          "why": "Rechaza el dinero: *Nu, mai vreau două, pentru colegii mei.*"
+        }
+      ],
+      "dictation": [
+        "Am o problemă cu acest pulover.",
+        "Când ridic mâna, se aude un cântec de Crăciun.",
+        "Eu l-am cumpărat pentru un interviu!"
+      ]
     }
   ]
 }

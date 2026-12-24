@@ -80,6 +80,91 @@
         "¿Has usado *il y a* para decir qué hay?",
         "¿Has usado *du*, *de la* o *des* con la comida y la bebida?"
       ]
+    },
+    {
+      "id": "fr-w04",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "Un día para recordar",
+      "can": "Puedo contar por escrito qué hice y cómo fue.",
+      "task": "El fin de semana pasado hiciste algo especial. Cuéntaselo a tu amigo Théo en un mensaje de 50 a 80 palabras.",
+      "points": [
+        "Di adónde fuiste y con quién.",
+        "Describe el tiempo o el lugar.",
+        "Cuenta algo divertido o inesperado que pasó.",
+        "Pregúntale qué hizo."
+      ],
+      "useful": [
+        { "text": "Samedi dernier, …", "translation": "El sábado pasado…" },
+        { "text": "Il faisait beau.", "translation": "Hacía buen tiempo." },
+        { "text": "Soudain, …", "translation": "De repente…" },
+        { "text": "Et toi, qu'est-ce que tu as fait ?", "translation": "Y tú, ¿qué hiciste?" }
+      ],
+      "model": "Salut Théo ! Samedi, je suis allé à la campagne avec mes cousins. Il faisait très beau et nous avons fait un pique-nique près d'une rivière. Soudain, un canard a volé mon sandwich ! Tout le monde a ri, sauf moi. Le soir, nous sommes rentrés fatigués, mais contents. C'était une journée parfaite. Et toi, qu'est-ce que tu as fait ? À bientôt, Nico",
+      "checklist": [
+        "¿Has usado el *passé composé* para lo que pasó?",
+        "¿Has usado el *imparfait* para describir?",
+        "¿Has puesto *être* con *aller, partir, rentrer*…?",
+        "¿El participio con *être* concuerda con el sujeto?",
+        "¿Has terminado con una pregunta?"
+      ]
+    },
+    {
+      "id": "fr-w05",
+      "level": "A2",
+      "topic": "education",
+      "title": "Información sobre un curso",
+      "can": "Puedo pedir información con cortesía en un correo.",
+      "task": "Has visto el anuncio de un curso que te interesa. Escribe un correo de 50 a 80 palabras para pedir información.",
+      "points": [
+        "Di quién eres y qué curso te interesa.",
+        "Explica dónde has visto el anuncio.",
+        "Haz dos preguntas sobre el curso.",
+        "Da las gracias y despídete."
+      ],
+      "useful": [
+        { "text": "Je voudrais m'inscrire à…", "translation": "Me gustaría inscribirme en…" },
+        { "text": "Pourriez-vous me dire… ?", "translation": "¿Podría decirme…?" },
+        {
+          "text": "Merci d'avance pour votre réponse.",
+          "translation": "Gracias de antemano por su respuesta."
+        },
+        { "text": "Cordialement,", "translation": "Atentamente," }
+      ],
+      "model": "Bonjour, je m'appelle Marta Gil et je voudrais m'inscrire au cours de cuisine du jeudi soir. J'ai vu votre annonce à la bibliothèque. Pourriez-vous me dire combien coûte le cours et à quelle heure il finit ? Je n'ai jamais préparé de plats français, mais j'apprends vite. Est-ce qu'il faut apporter quelque chose ? Merci d'avance pour votre réponse. Cordialement, Marta Gil",
+      "checklist": [
+        "¿Has usado siempre *vous* y no *tu*?",
+        "¿Has pedido las cosas con *je voudrais* o *pourriez-vous*?",
+        "¿Hay dos preguntas claras?",
+        "¿Has saludado y te has despedido?"
+      ]
+    },
+    {
+      "id": "fr-w06",
+      "level": "A2",
+      "topic": "home",
+      "title": "Antes y ahora",
+      "can": "Puedo comparar mi vida de antes con la de ahora.",
+      "task": "En un foro preguntan: «¿Cómo ha cambiado tu vida en los últimos diez años?». Responde con un texto de 50 a 80 palabras.",
+      "points": [
+        "Cuenta dónde vivías hace diez años y cómo era.",
+        "Di qué hacías normalmente.",
+        "Explica qué cambió.",
+        "Compara: ¿qué es mejor o peor ahora?"
+      ],
+      "useful": [
+        { "text": "Il y a dix ans, …", "translation": "Hace diez años…" },
+        { "text": "L'année dernière, …", "translation": "El año pasado…" },
+        { "text": "Maintenant, …", "translation": "Ahora…" },
+        { "text": "Je préfère…", "translation": "Prefiero…" }
+      ],
+      "model": "Il y a dix ans, j'habitais dans une grande ville. Mon appartement était petit et il y avait beaucoup de bruit. Je prenais le métro tous les jours. L'année dernière, j'ai déménagé dans un village. Maintenant, j'ai un jardin et mes voisins sont plus sympathiques. La vie est moins chère, mais il y a moins de cinémas. Je préfère ma vie d'aujourd'hui, surtout le matin, quand j'entends les oiseaux.",
+      "checklist": [
+        "¿Has usado el *imparfait* para la vida de antes?",
+        "¿Has contado el cambio en *passé composé*?",
+        "¿Hay al menos una comparación con *plus* o *moins*?",
+        "¿Has escrito *plus de* o *moins de* delante de los nombres?"
+      ]
     }
   ]
 }

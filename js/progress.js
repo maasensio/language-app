@@ -154,13 +154,19 @@ export function restoreBackup(backup, day) {
   }
 }
 
-export const canUndoRestore = () => {
-  try { return localStorage.getItem(BEFORE_IMPORT) !== null; } catch { return false; }
-};
+// Data kept before the last import, or null.
+export function dataBeforeRestore() {
+  try {
+    return readBackup(localStorage.getItem(BEFORE_IMPORT));
+  } catch {
+    return null;
+  }
+}
 
-export function undoRestore() {
-  replaceAll(readBackup(localStorage.getItem(BEFORE_IMPORT)));
-  localStorage.removeItem(BEFORE_IMPORT);
+// Changes the current data for the data before the import. Nothing is deleted:
+// doing it again goes back.
+export function undoRestore(day) {
+  restoreBackup(readBackup(localStorage.getItem(BEFORE_IMPORT)), day);
 }
 
 // Asks the browser not to delete the data when it needs space. It may refuse.

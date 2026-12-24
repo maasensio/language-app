@@ -900,6 +900,822 @@
         "Das ist tatsächlich meine kleinste Sorge.",
         "Ich rufe ihn morgen an."
       ]
+    },
+    {
+      "id": "de-l11",
+      "level": "B1",
+      "topic": "shopping",
+      "title": "Eine Lampe mit Geschichte",
+      "situation": "En un mercadillo, alguien se interesa por una lámpara antigua.",
+      "can": "Puedo preguntar por un objeto y negociar el precio.",
+      "lines": [
+        { "speaker": "A", "text": "Guten Morgen! Schauen Sie sich ruhig um." },
+        { "speaker": "B", "text": "Guten Morgen! Was kostet denn diese grüne Lampe?" },
+        { "speaker": "A", "text": "Vierzig Euro. Sie ist mindestens sechzig Jahre alt." },
+        {
+          "speaker": "B",
+          "text": "Sie ist wirklich schön, aber das ist mir ein bisschen zu teuer. Funktioniert sie überhaupt?"
+        },
+        { "speaker": "A", "text": "Natürlich! Na ja, meistens. Manchmal muss man leicht auf den Fuß klopfen." },
+        { "speaker": "B", "text": "Dann würde ich Ihnen zwanzig Euro geben." },
+        { "speaker": "A", "text": "Zwanzig? Unter dieser Lampe hat meine Tante ihre Liebesbriefe geschrieben!" },
+        { "speaker": "B", "text": "Das ist eine schöne Geschichte. Und wen hat sie geheiratet?" },
+        { "speaker": "A", "text": "Niemanden. Sie hat die Briefe nie abgeschickt." },
+        {
+          "speaker": "B",
+          "text": "Wie schade! Sagen wir dreißig Euro, und ich schreibe unter der Lampe einen Brief, den ich wirklich abschicke."
+        },
+        { "speaker": "A", "text": "Einverstanden! Aber bitte mit der Hand, nicht am Computer." },
+        {
+          "speaker": "B",
+          "text": "Versprochen. Können Sie mir die Lampe bitte gut einpacken? Ich bin mit dem Fahrrad da."
+        }
+      ],
+      "glossary": [
+        { "word": "sich umschauen", "translation": "echar un vistazo" },
+        { "word": "klopfen", "translation": "dar golpecitos" },
+        { "word": "der Fuß", "translation": "el pie (de la lámpara)" },
+        { "word": "der Liebesbrief", "translation": "la carta de amor" },
+        { "word": "heiraten", "translation": "casarse con" },
+        { "word": "abschicken", "translation": "enviar" },
+        { "word": "Einverstanden!", "translation": "¡De acuerdo!" },
+        { "word": "einpacken", "translation": "envolver" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Welches Problem hat die Lampe?",
+          "options": [ "Sie funktioniert nicht immer.", "Ihr Fuß ist vor Jahren abgebrochen.", "Sie ist sehr schwer." ],
+          "correct": 0,
+          "why": "Funciona *meistens*, pero *manchmal muss man leicht auf den Fuß klopfen*."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat die Tante mit ihren Liebesbriefen gemacht?",
+          "options": [
+            "Sie hat sie verkauft.",
+            "Sie hat sie ihrem Mann gegeben.",
+            "Sie hat sie nicht verschickt."
+          ],
+          "correct": 2,
+          "why": "*Sie hat die Briefe nie abgeschickt*, y tampoco se casó."
+        },
+        {
+          "type": "choice",
+          "question": "Wie viel kostet die Lampe am Ende?",
+          "options": [ "Zwanzig Euro", "Dreißig Euro", "Vierzig Euro" ],
+          "correct": 1,
+          "why": "Pedían cuarenta y ofrecieron veinte. Al final acuerdan *dreißig Euro*."
+        },
+        {
+          "type": "choice",
+          "question": "Was verspricht die Person, die die Lampe kauft?",
+          "options": [
+            "Die Tante zu besuchen",
+            "Einen Brief mit der Hand zu schreiben",
+            "Der Tante die Lampe zurückzugeben"
+          ],
+          "correct": 1,
+          "why": "Promete escribir y enviar una carta *mit der Hand, nicht am Computer*."
+        },
+        {
+          "type": "choice",
+          "question": "Warum soll die Lampe gut eingepackt werden?",
+          "options": [ "Sie ist ein Geschenk für eine gute Freundin.", "Es regnet gerade.", "Sie wird mit dem Fahrrad transportiert." ],
+          "correct": 2,
+          "why": "La razón viene al final: *Ich bin mit dem Fahrrad da.*"
+        }
+      ],
+      "dictation": [
+        "Funktioniert sie überhaupt?",
+        "Sie hat die Briefe nie abgeschickt.",
+        "Ich bin mit dem Fahrrad da."
+      ]
+    },
+    {
+      "id": "de-l12",
+      "level": "B1",
+      "topic": "food",
+      "title": "Abendessen im Dunkeln",
+      "situation": "Alguien llama a un restaurante muy especial para reservar mesa.",
+      "can": "Puedo reservar mesa por teléfono y explicar qué necesito.",
+      "lines": [
+        { "speaker": "A", "text": "Restaurant Mitternacht, guten Tag. Was kann ich für Sie tun?" },
+        {
+          "speaker": "B",
+          "text": "Guten Tag. Ich möchte gern für Samstagabend einen Tisch für zwei Personen reservieren."
+        },
+        { "speaker": "A", "text": "Gern. Wissen Sie, dass man bei uns im Dunkeln isst?" },
+        {
+          "speaker": "B",
+          "text": "Ja, deshalb rufe ich an. Meine Schwester hat Geburtstag, und sie liebt Überraschungen. Sieht man wirklich gar nichts?"
+        },
+        { "speaker": "A", "text": "Überhaupt nichts. Unsere Kellner sind blind und bringen Sie sicher zum Tisch." },
+        { "speaker": "B", "text": "Das klingt spannend. Kann man vorher die Speisekarte lesen?" },
+        {
+          "speaker": "A",
+          "text": "Am Eingang wählen Sie nur zwischen Fleisch, Fisch und vegetarisch. Was genau auf dem Teller war, erfahren Sie erst nach dem Essen."
+        },
+        { "speaker": "B", "text": "Ich habe eine Allergie gegen Nüsse. Ist das ein Problem?" },
+        {
+          "speaker": "A",
+          "text": "Nein, aber gut, dass Sie es sagen. Ich schreibe es auf. Passt Ihnen halb acht?"
+        },
+        { "speaker": "B", "text": "Könnten wir auch etwas später kommen? Um acht wäre es uns lieber." },
+        { "speaker": "A", "text": "Kein Problem, dann um acht. Noch ein Tipp: Ziehen Sie kein weißes Hemd an." },
+        { "speaker": "B", "text": "Danke für den Rat! Dann bis Samstag." }
+      ],
+      "glossary": [
+        { "word": "im Dunkeln", "translation": "a oscuras" },
+        { "word": "die Überraschung", "translation": "la sorpresa" },
+        { "word": "blind", "translation": "ciego, ciega" },
+        { "word": "die Speisekarte", "translation": "la carta (del restaurante)" },
+        { "word": "der Teller", "translation": "el plato" },
+        { "word": "die Nuss", "translation": "el fruto seco, la nuez" },
+        { "word": "der Rat", "translation": "el consejo" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum möchte die Person in dieses Restaurant gehen?",
+          "options": [
+            "Es liegt in der Nähe ihrer Wohnung.",
+            "Sie möchte dort arbeiten.",
+            "Ihre Schwester hat Geburtstag."
+          ],
+          "correct": 2,
+          "why": "*Meine Schwester hat Geburtstag, und sie liebt Überraschungen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Wer bringt die Gäste zum Tisch?",
+          "options": [ "Blinde Kellner", "Die Köche", "Andere Gäste" ],
+          "correct": 0,
+          "why": "*Unsere Kellner sind blind und bringen Sie sicher zum Tisch.*"
+        },
+        {
+          "type": "choice",
+          "question": "Wann erfahren die Gäste genau, was sie gegessen haben?",
+          "options": [ "Bei der Reservierung", "Am Eingang", "Nach dem Essen" ],
+          "correct": 2,
+          "why": "En la entrada solo se elige entre carne, pescado o vegetariano. Lo demás se sabe *erst nach dem Essen*."
+        },
+        {
+          "type": "choice",
+          "question": "Für wann wird der Tisch reserviert?",
+          "options": [ "Für halb acht", "Für acht Uhr", "Für halb neun" ],
+          "correct": 1,
+          "why": "Le ofrecen las siete y media (*halb acht*), pero prefiere más tarde: *dann um acht*."
+        },
+        {
+          "type": "choice",
+          "question": "Warum ist ein weißes Hemd wohl keine gute Idee?",
+          "options": [
+            "Man sieht es im Dunkeln zu gut.",
+            "Man bekommt leicht Flecken.",
+            "Nur die Kellner tragen Weiß."
+          ],
+          "correct": 1,
+          "why": "No se ve *überhaupt nichts*: comiendo a oscuras es fácil mancharse, y en lo blanco se nota."
+        }
+      ],
+      "dictation": [
+        "Ich habe eine Allergie gegen Nüsse.",
+        "Könnten wir auch etwas später kommen?",
+        "Ziehen Sie kein weißes Hemd an."
+      ]
+    },
+    {
+      "id": "de-l13",
+      "level": "B1",
+      "topic": "paperwork",
+      "title": "Liegeplatz sieben",
+      "situation": "Una persona recién llegada a la ciudad acude a una oficina municipal.",
+      "can": "Puedo hacer un trámite sencillo y explicar una situación poco habitual.",
+      "lines": [
+        { "speaker": "A", "text": "Guten Morgen. Nehmen Sie bitte Platz. Worum geht es?" },
+        { "speaker": "B", "text": "Guten Morgen. Ich bin vor einer Woche umgezogen und möchte mich anmelden." },
+        { "speaker": "A", "text": "Haben Sie Ihren Ausweis und das Formular dabei?" },
+        {
+          "speaker": "B",
+          "text": "Ja, hier bitte. Bei einer Frage war ich nicht sicher. Deshalb habe ich das Feld leer gelassen."
+        },
+        { "speaker": "A", "text": "Ach so, das Stockwerk. In welchem Stock wohnen Sie denn?" },
+        { "speaker": "B", "text": "In keinem. Ich wohne auf einem Boot." },
+        { "speaker": "A", "text": "Auf einem Boot? Hat das Boot denn eine Adresse?" },
+        {
+          "speaker": "B",
+          "text": "Ja, Hafenstraße drei, Liegeplatz sieben. Ich habe dort sogar einen Briefkasten."
+        },
+        { "speaker": "A", "text": "Sehr gut, das ist das Wichtigste. Und wenn Sie mit dem Boot wegfahren?" },
+        { "speaker": "B", "text": "Das geht leider nicht. Der Motor ist seit zwanzig Jahren kaputt." },
+        {
+          "speaker": "A",
+          "text": "Dann ist es für mich eine ganz normale Wohnung. Jetzt fehlt nur noch Ihre Unterschrift."
+        },
+        { "speaker": "B", "text": "Könnten Sie mir bitte zeigen, wo ich unterschreiben muss?" },
+        { "speaker": "A", "text": "Hier unten rechts. Herzlich willkommen in unserer Stadt!" },
+        {
+          "speaker": "B",
+          "text": "Vielen Dank! Kommen Sie doch einmal auf einen Kaffee vorbei. Das Boot ist gelb, Sie finden es sofort."
+        }
+      ],
+      "glossary": [
+        { "word": "umziehen", "translation": "mudarse" },
+        { "word": "sich anmelden", "translation": "empadronarse, registrarse" },
+        { "word": "das Feld", "translation": "la casilla" },
+        { "word": "das Stockwerk, der Stock", "translation": "la planta, el piso" },
+        { "word": "der Liegeplatz", "translation": "el amarre" },
+        { "word": "der Briefkasten", "translation": "el buzón" },
+        { "word": "die Unterschrift", "translation": "la firma" },
+        { "word": "vorbeikommen", "translation": "pasarse (por un sitio)" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was möchte die Person im Amt machen?",
+          "options": [ "Einen neuen Ausweis beantragen", "Ihre neue Adresse anmelden", "Eine Wohnung suchen" ],
+          "correct": 1,
+          "why": "Se ha mudado hace una semana: *Ich … möchte mich anmelden.*"
+        },
+        {
+          "type": "choice",
+          "question": "Welches Feld im Formular ist leer?",
+          "options": [ "Das Feld für das Stockwerk", "Das Feld für den Namen", "Das Feld für die Adresse" ],
+          "correct": 0,
+          "why": "Vive en un barco, *in keinem* piso, y por eso dejó vacía la casilla de *das Stockwerk*."
+        },
+        {
+          "type": "choice",
+          "question": "Was ist für das Amt besonders wichtig?",
+          "options": [
+            "Dass das Boot fahren kann",
+            "Dass das Boot groß genug ist",
+            "Dass es eine Adresse mit Briefkasten gibt"
+          ],
+          "correct": 2,
+          "why": "Al oír la dirección y que hay buzón, responde: *Sehr gut, das ist das Wichtigste.*"
+        },
+        {
+          "type": "choice",
+          "question": "Warum fährt das Boot nicht weg?",
+          "options": [ "Der Hafen ist geschlossen.", "Der Motor ist kaputt.", "Es ist nicht erlaubt." ],
+          "correct": 1,
+          "why": "*Der Motor ist seit zwanzig Jahren kaputt.*"
+        },
+        {
+          "type": "choice",
+          "question": "Wozu lädt die Person am Ende ein?",
+          "options": [ "Zu einem Kaffee auf dem Boot", "Zu einer Fahrt auf dem Fluss", "Zu einem Essen im Hafen" ],
+          "correct": 0,
+          "why": "Dice *Kommen Sie doch einmal auf einen Kaffee vorbei* y explica cómo encontrar el barco."
+        }
+      ],
+      "dictation": [
+        "Ich wohne auf einem Boot.",
+        "Der Motor ist seit zwanzig Jahren kaputt.",
+        "Jetzt fehlt nur noch Ihre Unterschrift."
+      ]
+    },
+    {
+      "id": "de-l14",
+      "level": "B1",
+      "topic": "nature",
+      "title": "Ohne Taschenlampe",
+      "situation": "Participas en una excursión nocturna y la guía da la bienvenida al grupo.",
+      "can": "Puedo entender las instrucciones de una guía en una excursión.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Guten Abend und willkommen zu unserer Nachtwanderung! Ich heiße Ronja, und ich gehe heute zwei Stunden mit Ihnen durch den Wald."
+        },
+        {
+          "speaker": "A",
+          "text": "Zuerst eine Bitte: Machen Sie Ihre Taschenlampen und Handys jetzt aus. Unsere Augen brauchen ungefähr eine halbe Stunde, bis sie sich gut an die Dunkelheit gewöhnt haben. Ein einziges helles Licht, und wir müssen wieder von vorn anfangen."
+        },
+        {
+          "speaker": "A",
+          "text": "Wir gehen hintereinander und sprechen nur leise. Wenn ich zweimal in die Hände klatsche, bleiben alle stehen. Dann hören wir eine Minute lang einfach zu. Vielleicht ruft eine Eule, vielleicht läuft nur eine Maus durch die Blätter."
+        },
+        {
+          "speaker": "A",
+          "text": "Auf halbem Weg kommen wir zu einer Wiese. Dort legen wir uns auf Decken und schauen in die Sterne. Die Decken habe ich dabei, und warmen Tee auch."
+        },
+        {
+          "speaker": "A",
+          "text": "Und noch etwas: Wenn Sie unterwegs etwas Kaltes an der Hand spüren, haben Sie keine Angst. Das ist nur die Nase von Mo, meinem Hund. Er kontrolliert gern, ob noch alle da sind."
+        }
+      ],
+      "glossary": [
+        { "word": "die Taschenlampe", "translation": "la linterna" },
+        { "word": "sich gewöhnen an", "translation": "acostumbrarse a" },
+        { "word": "von vorn anfangen", "translation": "empezar de cero" },
+        { "word": "hintereinander", "translation": "en fila" },
+        { "word": "klatschen", "translation": "dar palmadas" },
+        { "word": "die Eule", "translation": "el búho, la lechuza" },
+        { "word": "die Wiese", "translation": "el prado" },
+        { "word": "spüren", "translation": "notar, sentir" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum sollen alle Handys aus sein?",
+          "options": [
+            "Das Klingeln macht den Tieren Angst.",
+            "Im Wald gibt es kein Netz.",
+            "Ihr Licht stört die Augen."
+          ],
+          "correct": 2,
+          "why": "Los ojos tardan media hora en acostumbrarse a la oscuridad, y con *ein einziges helles Licht* hay que empezar de nuevo."
+        },
+        {
+          "type": "choice",
+          "question": "Was machen alle, wenn Ronja klatscht?",
+          "options": [
+            "Sie bleiben stehen und sind still.",
+            "Sie machen die Lampen an.",
+            "Sie gehen schneller weiter."
+          ],
+          "correct": 0,
+          "why": "*Bleiben alle stehen. Dann hören wir eine Minute lang einfach zu.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was macht die Gruppe auf der Wiese?",
+          "options": [ "Sie sucht Mäuse.", "Sie sieht sich den Himmel an.", "Sie macht ein Feuer." ],
+          "correct": 1,
+          "why": "Se tumban sobre mantas *und schauen in die Sterne*."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat Ronja für die Gruppe mitgebracht?",
+          "options": [ "Decken und Tee", "Taschenlampen und Karten", "Brot und Wasser" ],
+          "correct": 0,
+          "why": "*Die Decken habe ich dabei, und warmen Tee auch.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was kann man unterwegs an der Hand spüren?",
+          "options": [ "Ein nasses Blatt", "Die Nase eines Hundes", "Einen Tropfen Regen" ],
+          "correct": 1,
+          "why": "*Das ist nur die Nase von Mo, meinem Hund.*"
+        }
+      ],
+      "dictation": [
+        "Wir gehen hintereinander und sprechen nur leise.",
+        "Dort legen wir uns auf Decken und schauen in die Sterne.",
+        "Das ist nur die Nase von Mo, meinem Hund."
+      ]
+    },
+    {
+      "id": "de-l15",
+      "level": "B2",
+      "topic": "family",
+      "title": "Wer nimmt das Klavier?",
+      "situation": "Volker y su hermana Sabine hablan de la mudanza de su madre.",
+      "can": "Puedo expresar desacuerdo en una conversación familiar y buscar una solución.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Also, Sabine, Mama zieht im Oktober um, und in die neue Wohnung passt das Klavier nicht. Ich finde, wir sollten es verkaufen."
+        },
+        { "speaker": "B", "text": "Das sehe ich anders. An dem Klavier hängen doch so viele Erinnerungen." },
+        {
+          "speaker": "A",
+          "text": "Erinnerungen? Du hast den Unterricht gehasst! Einmal hast du sogar die Noten im Garten vergraben."
+        },
+        {
+          "speaker": "B",
+          "text": "Das stimmt, aber darum geht es nicht. Mama hat uns jeden Abend etwas vorgespielt. Hast du das vergessen?"
+        },
+        {
+          "speaker": "A",
+          "text": "Nein, natürlich nicht. Aber bei mir ist kein Platz, und du wohnst im vierten Stock ohne Aufzug."
+        },
+        { "speaker": "B", "text": "Das ist mir klar. Hast du Mama eigentlich gefragt, was sie selbst möchte?" },
+        { "speaker": "A", "text": "Ehrlich gesagt, nein. Ich wollte sie nicht traurig machen." },
+        {
+          "speaker": "B",
+          "text": "Ich habe gestern mit ihr telefoniert. Sie würde es am liebsten dem Kindergarten in ihrer neuen Straße schenken."
+        },
+        { "speaker": "A", "text": "Dem Kindergarten? Die Kinder machen das arme Klavier doch kaputt!" },
+        {
+          "speaker": "B",
+          "text": "Genau das habe ich auch gesagt. Und weißt du, was sie geantwortet hat? Das hätten wir zwei ja auch nicht geschafft."
+        },
+        { "speaker": "A", "text": "Typisch Mama. Und könnte sie dort ab und zu spielen?" },
+        {
+          "speaker": "B",
+          "text": "Jeden Mittwoch, das hat sie schon vereinbart. Lass uns am Samstag zusammen hinfahren und klären, wie wir das Klavier dorthin bekommen."
+        }
+      ],
+      "glossary": [
+        { "word": "das Klavier", "translation": "el piano" },
+        { "word": "die Erinnerung", "translation": "el recuerdo" },
+        { "word": "die Noten", "translation": "las partituras" },
+        { "word": "vergraben", "translation": "enterrar" },
+        { "word": "vorspielen", "translation": "tocar para alguien" },
+        { "word": "der Aufzug", "translation": "el ascensor" },
+        { "word": "schaffen", "translation": "conseguir, lograr" },
+        { "word": "vereinbaren", "translation": "acordar" },
+        { "word": "klären", "translation": "aclarar, resolver" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum kann die Mutter das Klavier nicht behalten?",
+          "options": [
+            "In der neuen Wohnung ist kein Platz dafür.",
+            "Sie kann nicht mehr spielen.",
+            "Die neuen Nachbarn sind dagegen."
+          ],
+          "correct": 0,
+          "why": "*In die neue Wohnung passt das Klavier nicht.*"
+        },
+        {
+          "type": "choice",
+          "question": "Woran erinnert Volker seine Schwester?",
+          "options": [
+            "An ihr erstes Konzert",
+            "An ihren Streit mit der Mutter",
+            "An ihre Abneigung gegen den Unterricht"
+          ],
+          "correct": 2,
+          "why": "Le recuerda que odiaba las clases y que enterró las partituras en el jardín."
+        },
+        {
+          "type": "choice",
+          "question": "Warum hat Volker nicht mit der Mutter darüber gesprochen?",
+          "options": [
+            "Er konnte sie nicht erreichen.",
+            "Er wollte ihre Gefühle schonen.",
+            "Er fand das Thema nicht wichtig."
+          ],
+          "correct": 1,
+          "why": "*Ich wollte sie nicht traurig machen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was meint die Mutter mit ihrer Antwort?",
+          "options": [
+            "Das Klavier hält auch Kinder aus.",
+            "Ihre Kinder waren viel vorsichtiger.",
+            "Das Klavier ist sowieso schon kaputt."
+          ],
+          "correct": 0,
+          "why": "Si sus propios hijos no lograron romperlo (*das hätten wir zwei ja auch nicht geschafft*), resistirá."
+        },
+        {
+          "type": "choice",
+          "question": "Was steht schon fest?",
+          "options": [
+            "Wie das Klavier transportiert wird",
+            "Wann die Mutter im Kindergarten spielt",
+            "Wie viel das Klavier kosten soll"
+          ],
+          "correct": 1,
+          "why": "*Jeden Mittwoch, das hat sie schon vereinbart.* El transporte aún hay que resolverlo."
+        }
+      ],
+      "dictation": [
+        "Das sehe ich anders.",
+        "Das stimmt, aber darum geht es nicht.",
+        "Ich wollte sie nicht traurig machen."
+      ]
+    },
+    {
+      "id": "de-l16",
+      "level": "B2",
+      "topic": "feelings",
+      "title": "Es ist mir herausgerutscht",
+      "situation": "Dos personas que son amigas tienen una conversación pendiente.",
+      "can": "Puedo pedir perdón, explicar un error y ofrecer una solución.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Ich muss mit dir reden. Meine Eltern wissen, dass ich nach Norwegen ziehe. Von wem wohl?"
+        },
+        {
+          "speaker": "B",
+          "text": "Oh nein. Von mir. Ich habe deine Mutter im Supermarkt getroffen, und da ist es mir herausgerutscht."
+        },
+        {
+          "speaker": "A",
+          "text": "Herausgerutscht? Ich hatte dich gebeten, nichts zu sagen! Ich wollte es ihnen am Sonntag selbst erzählen."
+        },
+        {
+          "speaker": "B",
+          "text": "Du hast recht, und es tut mir wirklich leid. Ich hätte besser aufpassen müssen."
+        },
+        {
+          "speaker": "A",
+          "text": "Warum hast du mich nicht wenigstens sofort angerufen? Dann hätte ich mich vorbereiten können."
+        },
+        {
+          "speaker": "B",
+          "text": "Weil ich mich geschämt habe. Ich habe gehofft, dass deine Mutter nicht richtig zugehört hat. Das war feige."
+        },
+        {
+          "speaker": "A",
+          "text": "Sie hat sehr gut zugehört. Um sieben Uhr morgens stand sie mit einem dicken Wollpullover vor meiner Tür."
+        },
+        { "speaker": "B", "text": "Moment mal. Sie war also gar nicht böse?" },
+        {
+          "speaker": "A",
+          "text": "Nein, sie strickt schon Socken. Aber darum geht es nicht. Ich muss mich auf dich verlassen können."
+        },
+        { "speaker": "B", "text": "Das verstehe ich. Wie kann ich das wiedergutmachen?" },
+        {
+          "speaker": "A",
+          "text": "Du könntest meinen Vater anrufen. Der ist nämlich beleidigt, weil er es als Letzter erfahren hat."
+        },
+        {
+          "speaker": "B",
+          "text": "Gut, das mache ich noch heute. Und deine Geheimnisse behalte ich ab jetzt für mich, auch im Supermarkt."
+        }
+      ],
+      "glossary": [
+        { "word": "herausrutschen", "translation": "escaparse (decir sin querer)" },
+        { "word": "sich schämen", "translation": "avergonzarse" },
+        { "word": "feige", "translation": "cobarde" },
+        { "word": "stricken", "translation": "tejer, hacer punto" },
+        { "word": "sich verlassen auf", "translation": "confiar en, contar con" },
+        { "word": "wiedergutmachen", "translation": "compensar, reparar" },
+        { "word": "beleidigt", "translation": "ofendido, ofendida" },
+        { "word": "das Geheimnis", "translation": "el secreto" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Wie sollten die Eltern eigentlich von dem Umzug erfahren?",
+          "options": [
+            "Durch einen Brief aus Norwegen",
+            "Am Sonntag im direkten Gespräch",
+            "Zufällig beim Einkaufen"
+          ],
+          "correct": 1,
+          "why": "*Ich wollte es ihnen am Sonntag selbst erzählen.*"
+        },
+        {
+          "type": "choice",
+          "question": "Warum gab es nach dem Treffen im Supermarkt keinen Anruf?",
+          "options": [ "Aus Zeitmangel", "Aus Ärger", "Aus Scham" ],
+          "correct": 2,
+          "why": "*Weil ich mich geschämt habe.* Además, tenía la esperanza de que no se hubiera enterado."
+        },
+        {
+          "type": "choice",
+          "question": "Wie hat die Mutter auf die Nachricht reagiert?",
+          "options": [
+            "Sie hilft auf ihre Weise bei den Vorbereitungen.",
+            "Sie hat den Umzug verboten.",
+            "Sie spricht seitdem nicht mehr mit ihrem Mann."
+          ],
+          "correct": 0,
+          "why": "No se enfadó: llevó un jersey gordo de lana y *strickt schon Socken* para Noruega."
+        },
+        {
+          "type": "choice",
+          "question": "Was ist der eigentliche Vorwurf in diesem Gespräch?",
+          "options": [
+            "Der Umzug wurde kritisiert.",
+            "Das Vertrauen wurde enttäuscht.",
+            "Die Mutter wurde belogen."
+          ],
+          "correct": 1,
+          "why": "*Aber darum geht es nicht. Ich muss mich auf dich verlassen können.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was soll noch am selben Tag passieren?",
+          "options": [ "Ein gemeinsamer Einkauf", "Ein Besuch bei der Mutter", "Ein Anruf beim Vater" ],
+          "correct": 2,
+          "why": "A la propuesta *Du könntest meinen Vater anrufen* responde: *das mache ich noch heute*."
+        }
+      ],
+      "dictation": [
+        "Ich hätte besser aufpassen müssen.",
+        "Ich muss mich auf dich verlassen können.",
+        "Wie kann ich das wiedergutmachen?"
+      ]
+    },
+    {
+      "id": "de-l17",
+      "level": "B2",
+      "topic": "sport",
+      "title": "Der Ball und die Ruhe",
+      "situation": "Una vecina se acerca a la cancha de baloncesto del barrio.",
+      "can": "Puedo defender mis intereses con respeto y llegar a un acuerdo.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Entschuldigung, gehören Sie zu der Gruppe, die hier jeden Abend Basketball spielt?"
+        },
+        { "speaker": "B", "text": "Ja, guten Abend. Sind wir Ihnen zu laut?" },
+        {
+          "speaker": "A",
+          "text": "Ehrlich gesagt, ja. Ich wohne gleich dort oben und höre den Ball bis zehn Uhr abends. Ich bin Bäckerin und stehe um drei Uhr auf."
+        },
+        {
+          "speaker": "B",
+          "text": "Oh, das wusste ich nicht. Allerdings ist das hier der einzige Platz im Viertel, auf dem wir spielen können."
+        },
+        { "speaker": "A", "text": "Dann spielen Sie doch nachmittags!" },
+        {
+          "speaker": "B",
+          "text": "Im Sommer ist es dann viel zu heiß, und viele von uns arbeiten bis sechs. Könnten wir uns vielleicht auf eine Uhrzeit einigen?"
+        },
+        { "speaker": "A", "text": "Mir wäre acht Uhr am liebsten." },
+        {
+          "speaker": "B",
+          "text": "Das wäre für uns sehr früh. Was halten Sie davon: Wir hören um neun auf, und sonntags spielen wir gar nicht?"
+        },
+        { "speaker": "A", "text": "Neun Uhr … Damit könnte ich leben. Aber was ist mit der Musik?" },
+        {
+          "speaker": "B",
+          "text": "Die lassen wir ab sofort weg. Ich gebe Ihnen auch meine Nummer. Dann können Sie mich anrufen, falls es trotzdem zu laut wird."
+        },
+        {
+          "speaker": "A",
+          "text": "Das ist nett. Wissen Sie, ich habe früher selbst gespielt. Zwölf Jahre im Verein."
+        },
+        {
+          "speaker": "B",
+          "text": "Wirklich? Dann kommen Sie doch am Freitag vorbei! Uns fehlt jemand, der gut werfen kann."
+        },
+        { "speaker": "A", "text": "Um Himmels willen, in meinem Alter! Um wie viel Uhr denn?" }
+      ],
+      "glossary": [
+        { "word": "das Viertel", "translation": "el barrio" },
+        { "word": "sich einigen auf", "translation": "ponerse de acuerdo en" },
+        { "word": "Was halten Sie davon?", "translation": "¿Qué le parece?" },
+        { "word": "damit könnte ich leben", "translation": "eso me valdría" },
+        { "word": "weglassen", "translation": "quitar, prescindir de" },
+        { "word": "der Verein", "translation": "el club" },
+        { "word": "werfen", "translation": "lanzar" },
+        { "word": "Um Himmels willen!", "translation": "¡Por Dios!" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum ist der Lärm für die Nachbarin ein Problem?",
+          "options": [
+            "Sie muss mitten in der Nacht aufstehen.",
+            "Sie arbeitet abends zu Hause.",
+            "Sie hat ein kleines Kind."
+          ],
+          "correct": 0,
+          "why": "*Ich bin Bäckerin und stehe um drei Uhr auf.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was spricht gegen das Spielen am Nachmittag?",
+          "options": [
+            "Der Platz ist dann schon besetzt.",
+            "Die Hitze und die Arbeitszeiten",
+            "Die Regeln des Vereins"
+          ],
+          "correct": 1,
+          "why": "*Im Sommer ist es dann viel zu heiß, und viele von uns arbeiten bis sechs.*"
+        },
+        {
+          "type": "choice",
+          "question": "Welche Lösung finden die beiden?",
+          "options": [
+            "Spielen bis acht Uhr, auch am Sonntag",
+            "Spielen bis zehn Uhr, aber ohne Musik",
+            "Spielen bis neun Uhr, aber nicht am Sonntag"
+          ],
+          "correct": 2,
+          "why": "Acuerdan parar a las nueve, *und sonntags spielen wir gar nicht*. También quitan la música."
+        },
+        {
+          "type": "choice",
+          "question": "Wozu bekommt die Nachbarin eine Telefonnummer?",
+          "options": [ "Um einen Verein zu finden", "Um sich bei Lärm zu melden", "Um den Platz zu reservieren" ],
+          "correct": 1,
+          "why": "Puede llamar *falls es trotzdem zu laut wird*."
+        },
+        {
+          "type": "choice",
+          "question": "Was verrät die letzte Frage der Nachbarin?",
+          "options": [
+            "Sie hat Lust mitzuspielen.",
+            "Sie will sich noch einmal beschweren.",
+            "Sie hat die Abmachung schon vergessen."
+          ],
+          "correct": 0,
+          "why": "Primero dice *in meinem Alter!*, pero enseguida pregunta la hora: la invitación le tienta."
+        }
+      ],
+      "dictation": [
+        "Könnten wir uns vielleicht auf eine Uhrzeit einigen?",
+        "Mir wäre acht Uhr am liebsten.",
+        "Uns fehlt jemand, der gut werfen kann."
+      ]
+    },
+    {
+      "id": "de-l18",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Das Lied, das nicht geht",
+      "situation": "Escuchas un pódcast sobre un fenómeno que casi todo el mundo conoce.",
+      "can": "Puedo seguir la explicación de un fenómeno en un pódcast.",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Kennt ihr das? Ihr steht unter der Dusche, und plötzlich ist es da: ein Lied, das ihr nicht einmal mögt. Genauer gesagt, nicht das ganze Lied, sondern nur eine einzige Zeile, immer wieder von vorn. Willkommen in der Welt der Ohrwürmer!"
+        },
+        {
+          "speaker": "A",
+          "text": "Das Wort ist übrigens so anschaulich, dass man es im Englischen einfach wörtlich übersetzt hat."
+        },
+        {
+          "speaker": "A",
+          "text": "Aber was hilft dagegen? Eine Forschungsgruppe an einer englischen Universität hat etwas erstaunlich Einfaches getestet: Kaugummi. Wer kaute, dachte seltener an das Lied, das er gerade gehört hatte. Eine mögliche Erklärung: Beim Kauen sind Muskeln beschäftigt, die wir auch zum Sprechen brauchen. Und offenbar singen wir innerlich mit."
+        },
+        {
+          "speaker": "A",
+          "text": "Ich selbst schwöre auf eine andere Methode, für die ich allerdings keinerlei Beweise habe: Ich höre mir das Lied bis zum Ende an. Danach gibt mein Kopf meistens Ruhe."
+        },
+        {
+          "speaker": "A",
+          "text": "Bei meinem Mitbewohner hat beides nichts genützt. Er pfeift seit elf Tagen dieselbe Melodie. Und das Schlimmste ist: Seit gestern pfeife ich sie auch."
+        }
+      ],
+      "glossary": [
+        { "word": "der Ohrwurm", "translation": "la canción pegadiza (literalmente, «gusano del oído»)" },
+        { "word": "die Zeile", "translation": "la línea, el verso" },
+        { "word": "anschaulich", "translation": "gráfico, expresivo" },
+        { "word": "der Kaugummi", "translation": "el chicle" },
+        { "word": "kauen", "translation": "masticar" },
+        { "word": "schwören auf", "translation": "tener fe ciega en" },
+        { "word": "der Beweis", "translation": "la prueba" },
+        { "word": "nützen", "translation": "servir, ser útil" },
+        { "word": "pfeifen", "translation": "silbar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was ist laut Podcast typisch für einen Ohrwurm?",
+          "options": [
+            "Man hört nur Lieder, die man besonders liebt.",
+            "Ein kurzes Stück wiederholt sich ständig.",
+            "Er kommt meistens am Abend."
+          ],
+          "correct": 1,
+          "why": "No suena la canción entera, *sondern nur eine einzige Zeile, immer wieder von vorn*."
+        },
+        {
+          "type": "choice",
+          "question": "Was erfährt man über das Wort „Ohrwurm“?",
+          "options": [
+            "Es stammt ursprünglich aus dem Englischen.",
+            "Es wird nur in der Forschung benutzt.",
+            "Es wurde in eine andere Sprache übertragen."
+          ],
+          "correct": 2,
+          "why": "El inglés lo tradujo al pie de la letra: *dass man es im Englischen einfach wörtlich übersetzt hat*."
+        },
+        {
+          "type": "choice",
+          "question": "Warum könnte Kaugummi helfen?",
+          "options": [
+            "Das Kauen beschäftigt die Sprechmuskeln.",
+            "Der süße Geschmack lenkt die Gedanken ab.",
+            "Das Kauen ist lauter als die Melodie."
+          ],
+          "correct": 0,
+          "why": "Al masticar trabajan *Muskeln …, die wir auch zum Sprechen brauchen*, y por dentro cantamos."
+        },
+        {
+          "type": "choice",
+          "question": "Worauf beruht die zweite Methode?",
+          "options": [
+            "Auf einer Studie mit vielen Personen",
+            "Auf dem Rat eines Mitbewohners",
+            "Auf persönlicher Erfahrung"
+          ],
+          "correct": 2,
+          "why": "Es su propio truco, *für die ich allerdings keinerlei Beweise habe*."
+        },
+        {
+          "type": "choice",
+          "question": "Wie endet die Geschichte?",
+          "options": [
+            "Der Ohrwurm hat eine zweite Person erwischt.",
+            "Der Mitbewohner hat endlich aufgehört.",
+            "Beide haben ein neues Lied gefunden."
+          ],
+          "correct": 0,
+          "why": "El compañero de piso sigue silbando, y *seit gestern pfeife ich sie auch*."
+        }
+      ],
+      "dictation": [
+        "Danach gibt mein Kopf meistens Ruhe.",
+        "Er pfeift seit elf Tagen dieselbe Melodie.",
+        "Seit gestern pfeife ich sie auch."
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@ import { loadProgress, loadSettings, requestPersistence, saveSettings, updatePro
 import { forget } from "./recorder.js";
 import { toDay } from "./schedule.js";
 import { stop } from "./speech.js";
-import { h, icon } from "./ui.js";
+import { flag, h, icon } from "./ui.js";
 import { watchForUpdates } from "./updates.js";
 import { exam, exams } from "./views/exams.js";
 import { audio, grammar, listening, mistakes, reading, text, topic } from "./views/lessons.js";
@@ -95,7 +95,7 @@ function drawMenu(screen) {
   const current = IN_MENU[screen] ?? "practicar";
   nav.hidden = screen === "bienvenida";
   nav.replaceChildren(
-    h("p", { class: "brand" }, h("img", { src: "icons/icon.svg", alt: "", width: "36", height: "36" }), app.course?.names.es ?? "Idiomas"),
+    h("p", { class: "brand" }, app.course ? flag(app.course) : "", app.course?.names.es ?? "Idiomas"),
     ...MENU.map(([address, name, iconName]) =>
       h("a", { href: `#/${address}`, "aria-current": address === current ? "page" : null }, icon(iconName), h("span", {}, name))));
 }

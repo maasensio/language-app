@@ -103,6 +103,10 @@ i.target { font-style: normal; font-weight: 600; }
 .back .icon { width: 1.25rem; height: 1.25rem; }
 .back:hover { color: var(--ink); text-decoration: underline; }
 
+.flag { flex: none; width: 1.875rem; height: 1.25rem; border-radius: 3px; box-shadow: 0 0 0 1px var(--control); }
+.options .flag { transform: translateY(0.25rem); }
+.choices .flag { margin-bottom: 0.375rem; }
+
 /* --- Buttons --- */
 button, input, textarea { font: inherit; color: inherit; }
 button, a, label { touch-action: manipulation; }

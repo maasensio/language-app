@@ -40,19 +40,23 @@ function recording() {
     if (active) return stopRecording();
     stop();
     own.pause();
+    record.disabled = true;
     try {
-      await startRecording((url) => {
+      const started = await startRecording((url) => {
         active = false;
         label("Grabar otra vez");
         own.src = url;
         own.hidden = false;
         message.textContent = "Escúchate y compara con el modelo.";
       });
+      if (!started) return;
       active = true;
       label("Parar la grabación");
       message.textContent = "Grabando…";
     } catch {
       message.textContent = "No hay permiso o micrófono. Puedes hablar en voz alta sin grabar.";
+    } finally {
+      record.disabled = false;
     }
   }, { iconName: "speaking" });
   return canRecord() ? h("div", { class: "recording" }, h("div", { class: "row" }, record), own, message) : null;
@@ -72,9 +76,10 @@ function repeating(app) {
   const show = (index) => {
     stop();
     forget();
+    if (index >= cards.length) return fill(box, finished(app, "Ronda terminada"));
     const card = cards[index];
     const isLast = index === cards.length - 1;
-    const next = button(isLast ? "Terminar" : "Siguiente", () => (isLast ? fill(box, finished(app, "Ronda terminada")) : show(index + 1)), { kind: "primary" });
+    const next = button(isLast ? "Terminar" : "Siguiente", () => show(index + 1), { kind: "primary" });
     fill(box,
       h("p", { class: "count" }, `${index + 1} de ${cards.length}`),
       target(course.id, card.sentence, "p", "sentence"),
@@ -124,5 +129,5 @@ function rolePlay(app, { title, situation, lines }) {
   fill(box, h("div", { class: "row actions" }, button("Empezar el diálogo", () => show(0), { kind: "primary" })));
   return h("div", {},
     heading(title, { back: "#/voz", backText: "Voz", language: course.id, lead: situation }),
-    h("p", {}, `Tú eres ${own}. Hay ${plural(turns, "turno tuyo", "turnos tuyos")}: no hace falta decir lo mismo que el original.`), box);
+    h("p", {}, `Tu papel: ${own}. Hay ${plural(turns, "turno tuyo", "turnos tuyos")}: no hace falta decir lo mismo que el original.`), box);
 }

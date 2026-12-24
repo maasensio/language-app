@@ -35,8 +35,9 @@ export function runCards(app, cards, { onEnd, onCard }) {
     if (!item.again) onCard?.(item.card, result);
     queue = queue.slice(1);
     if (result === "wrong") queue.push({ card: item.card, again: true });
-    if (queue.length > 0) show();
-    else onEnd();
+    if (queue.length > 0) return show();
+    document.removeEventListener("keydown", keys);
+    onEnd();
   };
 
   const show = () => {
@@ -88,16 +89,17 @@ export function runCards(app, cards, { onEnd, onCard }) {
   // Known words are written in their sentence. The answer decides when the card comes back.
   const writeCard = (card, item) => runExercises([{ key: card.id, exercise: writeExercise(card) }], course, {
     endText: "Continuar",
-    onAnswer: (_, ok) => {
-      item.result = ok ? "right" : "wrong";
+    onAnswer: (_, ok, exercise, close) => {
+      // One wrong letter is not the same as having forgotten the word.
+      item.result = ok ? "right" : close ? "unsure" : "wrong";
       box.append(h("div", { class: "card small" }, nounDetails(course, card)));
     },
     onEnd: () => answer(item, item.result),
   });
 
   // Keys 1, 2 and 3 answer once the solution is on screen.
-  const keys = ({ key, repeat, target: element }) => {
-    if (repeat || element.matches("input, textarea")) return;
+  const keys = ({ key, repeat, ctrlKey, metaKey, altKey, target: element }) => {
+    if (repeat || ctrlKey || metaKey || altKey || element.matches("input, textarea")) return;
     const controls = box.querySelector(".answers:not([hidden])");
     controls?.children[Number(key) - 1]?.click();
   };
@@ -124,7 +126,7 @@ const articleExercise = (course, { noun, translations }) => ({
 const pluralExercise = ({ noun, translations }) => {
   const [first, ...rest] = noun.plural.split(" ");
   return {
-    type: "transform", prompt: `Escribe el plural (${translations[SOURCE].noun})`,
+    type: "transform", prompt: `Escribe el plural (${translations[SOURCE].noun})${rest.length > 0 ? `, con *${first}* o sin artículo` : ""}`,
     source: `${noun.article}${/['’]$/.test(noun.article) ? "" : " "}${noun.singular}`,
     answers: rest.length > 0 ? [noun.plural, rest.join(" ")] : [first],
     why: `Una forma de recordarlo: repite juntos *${noun.singular}* y *${noun.plural}*.`,

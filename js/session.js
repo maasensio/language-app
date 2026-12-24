@@ -1,4 +1,5 @@
 // Decides what goes in the guided session of each day. It only calculates.
+import { pendingMistakes } from "./content.js";
 import { buildSession } from "./schedule.js";
 
 export const MAX_REVIEWS = 12;
@@ -57,7 +58,7 @@ export function planToday(course, progress, level, today) {
     reviews: due.slice(0, MAX_REVIEWS),
     moreReviews: Math.max(0, due.length - MAX_REVIEWS),
     // Mistakes from earlier days: repeating them at once would only test short-term memory.
-    mistakes: Object.keys(progress.mistakes).filter((key) => progress.mistakes[key] < today).slice(0, MAX_MISTAKES),
+    mistakes: pendingMistakes(course, progress.mistakes).filter((key) => progress.mistakes[key] < today).slice(0, MAX_MISTAKES),
     fresh: cards.filter(({ id }) => !progress.cards[id]),
     activity,
     activityDone,

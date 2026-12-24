@@ -2,13 +2,19 @@
 // It only starts when they press the button, and the audio is never saved or sent.
 let recorder;
 let url;
+let request = 0; // Changes when the learner leaves, so a late permission does not start anything.
 
 export const canRecord = () => Boolean(navigator.mediaDevices?.getUserMedia && window.MediaRecorder);
 
-// Throws if there is no permission or no microphone. "onReady" receives the address of the audio.
+// Throws if there is no permission or no microphone. Returns false if the learner has already left. "onReady" receives the address of the audio.
 export async function startRecording(onReady) {
   forget();
+  const own = request;
   const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  if (own !== request) {
+    for (const track of stream.getTracks()) track.stop();
+    return false;
+  }
   const current = new MediaRecorder(stream);
   const parts = [];
   current.ondataavailable = ({ data }) => parts.push(data);
@@ -20,6 +26,7 @@ export async function startRecording(onReady) {
   };
   recorder = current;
   current.start();
+  return true;
 }
 
 export function stopRecording() {
@@ -27,6 +34,7 @@ export function stopRecording() {
 }
 
 export function forget() {
+  request += 1;
   const old = recorder;
   recorder = undefined;
   if (old?.state === "recording") old.stop();

@@ -57,6 +57,11 @@ export function findExercise(course, key) {
   return section && wrap(section.questions?.[path[1]], section, section.skill);
 }
 
+// Mistakes that can still be repeated, the oldest first.
+export const pendingMistakes = (course, mistakes) => Object.keys(mistakes)
+  .filter((key) => findExercise(course, key))
+  .sort((a, b) => mistakes[a].localeCompare(mistakes[b]));
+
 const wrap = (exercise, source, skill) => exercise && { exercise, source, skill };
 
 export const dictation = (text) => ({ type: "dictation", text, answers: [text] });

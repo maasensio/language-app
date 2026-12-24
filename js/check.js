@@ -72,7 +72,7 @@ function notesFor({ pairs }, language) {
     // The first word is left out: a capital there only marks the start of the sentence.
     const small = pairs.slice(1).concat(pairs.length === 1 ? pairs : [])
       .find(([a, b]) => /^\p{Lu}/u.test(b) && /^\p{Ll}/u.test(a));
-    if (small) notes.push(`En alemán, los sustantivos se escriben con mayúscula: *${small[1]}*.`);
+    if (small) notes.push(`Fíjate en la mayúscula: se escribe *${small[1]}*. En alemán la llevan todos los sustantivos.`);
   } else {
     const accent = pairs.find(([a, b]) => a.toLowerCase() !== b.toLowerCase());
     if (accent) notes.push(`Fíjate en los signos: se escribe *${accent[1]}*.`);

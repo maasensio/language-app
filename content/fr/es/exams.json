@@ -276,6 +276,313 @@
           ]
         }
       ]
+    },
+    {
+      "id": "fr-e02",
+      "level": "A2",
+      "title": "Examen de práctica A2",
+      "minutes": 30,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Un intercambio de casas",
+          "instructions": "Lee el mensaje y elige la respuesta correcta.",
+          "text": [
+            "Chers Lucas et Nora, bienvenue chez nous ! Nous sommes arrivés dans votre appartement hier soir et la vue est magnifique.",
+            "Voici quelques conseils. Dans la cuisine, le four est plus vieux que nous : il faut fermer la porte très fort. Pour le pain, allez chez Martin, pas au supermarché : il est meilleur et moins cher.",
+            "Vers six heures du matin, vous allez entendre un coq. Il n'est pas à nous, mais il vient souvent dans le jardin. Ne lui donnez rien à manger, sinon il restera toute la journée ! Nous rentrons dimanche prochain. Bon séjour ! La famille Dubois"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde está ahora la familia Dubois?",
+              "options": [ "En su propia casa", "En casa de Lucas y Nora", "En un hotel" ],
+              "correct": 1,
+              "why": "Escriben: *Nous sommes arrivés dans votre appartement hier soir.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasa con el horno?",
+              "options": [ "Hay que cerrarlo con fuerza", "No funciona", "Es nuevo y difícil de usar" ],
+              "correct": 0,
+              "why": "Es viejo y *il faut fermer la porte très fort*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué recomiendan comprar el pan en Martin?",
+              "options": [
+                "Porque está más cerca",
+                "Porque abre muy temprano",
+                "Porque es mejor y más barato"
+              ],
+              "correct": 2,
+              "why": "El pan de allí *est meilleur et moins cher*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué no hay que hacer con el gallo?",
+              "options": [ "Despertarlo", "Darle de comer", "Dejarlo entrar en el jardín" ],
+              "correct": 1,
+              "why": "*Ne lui donnez rien à manger*, porque se quedaría todo el día."
+            }
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "El banco amarillo",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "L'année dernière, une petite ville a installé un banc jaune dans son parc. Sur le banc, on peut lire : « Si vous êtes assis ici, vous avez envie de parler. »",
+            "Au début, personne ne l'utilisait. Les gens le regardaient et continuaient leur chemin. Puis un jour, Gérard, un ancien facteur, s'est assis avec son café. Une étudiante est venue lui demander l'heure. Ils ont parlé pendant deux heures.",
+            "Maintenant, il y a souvent plus de monde sur le banc jaune que sur tous les autres. La mairie va en installer trois nouveaux au printemps. Gérard a une seule demande : « Un peu plus grands, s'il vous plaît ! »"
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Para quién es el banco amarillo?",
+              "options": [
+                "Para quien quiere leer en silencio",
+                "Para quien espera a alguien",
+                "Para quien tiene ganas de hablar"
+              ],
+              "correct": 2,
+              "why": "El banco lo dice: *vous avez envie de parler*."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué pasó al principio?",
+              "options": [ "Nadie lo usaba", "Siempre estaba lleno", "Alguien lo rompió" ],
+              "correct": 0,
+              "why": "*Au début, personne ne l'utilisait.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Quién es Gérard?",
+              "options": [ "El alcalde", "Un hombre que fue cartero", "El profesor de una estudiante" ],
+              "correct": 1,
+              "why": "Es *un ancien facteur*, es decir, un antiguo cartero."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué va a hacer el ayuntamiento?",
+              "options": [
+                "Quitar los otros bancos",
+                "Pintar el banco de otro color",
+                "Poner más bancos amarillos"
+              ],
+              "correct": 2,
+              "why": "*La mairie va en installer trois nouveaux*: *en* se refiere a los bancos amarillos."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Objetos perdidos",
+          "instructions": "Escucha la conversación y elige la respuesta correcta.",
+          "lines": [
+            { "speaker": "A", "text": "Bureau des objets trouvés, bonjour !" },
+            { "speaker": "B", "text": "Bonjour. J'ai oublié mon sac dans le train hier soir." },
+            { "speaker": "A", "text": "Il est comment ?" },
+            { "speaker": "B", "text": "Il est noir, assez petit, avec une poche rouge." },
+            { "speaker": "A", "text": "Et qu'est-ce qu'il y avait dedans ?" },
+            { "speaker": "B", "text": "Un livre, mes lunettes et une boîte de chocolats pour ma mère." },
+            {
+              "speaker": "A",
+              "text": "Nous l'avons ! Vous pouvez venir le chercher avant dix-huit heures."
+            },
+            { "speaker": "B", "text": "Super, merci beaucoup ! Il ne manque rien ?" },
+            {
+              "speaker": "A",
+              "text": "Le livre et les lunettes sont là. Les chocolats, eux, étaient très bons."
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Dónde se quedó el bolso?",
+              "options": [ "En el tren", "En la estación", "En el autobús" ],
+              "correct": 0,
+              "why": "*J'ai oublié mon sac dans le train.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo es el bolso?",
+              "options": [ "Rojo y pequeño", "Negro y muy grande", "Negro, con un bolsillo rojo" ],
+              "correct": 2,
+              "why": "*Il est noir, assez petit, avec une poche rouge.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cuándo hay que ir a buscarlo?",
+              "options": [
+                "Antes de las ocho de la tarde",
+                "Antes de las seis de la tarde",
+                "Después de las seis de la tarde"
+              ],
+              "correct": 1,
+              "why": "*Avant dix-huit heures*: antes de las dieciocho, es decir, de las seis de la tarde."
+            },
+            {
+              "type": "choice",
+              "question": "¿Qué ha pasado con los bombones?",
+              "options": [ "Alguien se los ha comido", "Se han roto", "Siguen en el bolso" ],
+              "correct": 0,
+              "why": "*Les chocolats, eux, étaient très bons*: quien lo dice los ha probado."
+            }
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Excursión en barco",
+          "instructions": "Escucha a la guía y elige la respuesta correcta.",
+          "lines": [
+            {
+              "speaker": "A",
+              "text": "Bonjour à tous et bienvenue sur le bateau ! Aujourd'hui, nous allons visiter deux îles."
+            },
+            {
+              "speaker": "A",
+              "text": "Nous arriverons à la première île dans vingt minutes. Vous aurez une heure pour vous promener. Il n'y a pas de magasins, alors prenez de l'eau avec vous."
+            },
+            {
+              "speaker": "A",
+              "text": "À midi et demi, nous mangerons sur la deuxième île. Le restaurant est petit, mais le poisson est excellent."
+            },
+            {
+              "speaker": "A",
+              "text": "L'après-midi, vous pourrez nager. L'eau est plus froide que d'habitude, mais je me suis baignée hier et je suis toujours vivante !"
+            }
+          ],
+          "questions": [
+            {
+              "type": "choice",
+              "question": "¿Cuánto tiempo hay para pasear por la primera isla?",
+              "options": [ "Veinte minutos", "Una hora", "Dos horas" ],
+              "correct": 1,
+              "why": "*Vous aurez une heure pour vous promener.* Veinte minutos es lo que falta para llegar."
+            },
+            {
+              "type": "choice",
+              "question": "¿Por qué hay que llevar agua?",
+              "options": [
+                "Porque hará mucho calor",
+                "Porque el restaurante está cerrado",
+                "Porque no hay tiendas"
+              ],
+              "correct": 2,
+              "why": "*Il n'y a pas de magasins, alors prenez de l'eau avec vous.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Dónde van a comer?",
+              "options": [ "En la segunda isla", "En la primera isla", "En el barco" ],
+              "correct": 0,
+              "why": "*Nous mangerons sur la deuxième île.*"
+            },
+            {
+              "type": "choice",
+              "question": "¿Cómo está hoy el agua del mar?",
+              "options": [ "Más caliente que ayer", "Más fría que otros días", "Demasiado fría para nadar" ],
+              "correct": 1,
+              "why": "*Plus froide que d'habitude*, pero se puede nadar."
+            }
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {
+              "type": "choice",
+              "question": "Ce soir, nous ___ au restaurant.",
+              "options": [ "allons manger", "allons à manger", "venons manger de" ],
+              "correct": 0,
+              "why": "El futuro cercano es *aller* + infinitivo, sin *à*."
+            },
+            {
+              "type": "gap",
+              "text": "Elle ___ née en hiver.",
+              "answers": [ "est" ],
+              "hint": "être o avoir, en presente",
+              "why": "*Naître* forma el *passé composé* con *être*."
+            },
+            {
+              "type": "choice",
+              "question": "Quand j'étais petit, je ___ du piano tous les jours.",
+              "options": [ "ai joué", "joue", "jouais" ],
+              "correct": 2,
+              "why": "Es una costumbre del pasado: se usa el *imparfait*."
+            },
+            {
+              "type": "gap",
+              "text": "— Tu connais Marie ? — Oui, je ___ connais bien.",
+              "answers": [ "la" ],
+              "hint": "a ella",
+              "why": "*Connaître quelqu'un* va sin *à*: el femenino es *la*."
+            },
+            {
+              "type": "choice",
+              "question": "— Elle mange de la viande ? — Non, elle ___ mange jamais.",
+              "options": [ "ne la", "n'en", "n'y" ],
+              "correct": 1,
+              "why": "*De la viande* se sustituye por *en*, y *ne* pasa a *n'*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Pon la frase en *passé composé*.",
+              "source": "Ils prennent le train.",
+              "answers": [ "Ils ont pris le train." ],
+              "why": "*Prendre* usa *avoir* y su participio es *pris*."
+            },
+            {
+              "type": "fix",
+              "text": "Mon frère est plus grand comme moi.",
+              "answers": [ "Mon frère est plus grand que moi.", "Mon frère est grand comme moi." ],
+              "why": "La comparación con *plus* se completa con *que*."
+            },
+            {
+              "type": "order",
+              "answer": "Je lui ai donné mon numéro.",
+              "translation": "Le di mi número.",
+              "why": "El pronombre va delante de *avoir*, no detrás del participio."
+            },
+            {
+              "type": "gap",
+              "text": "C'est la ___ pizza de la ville !",
+              "answers": [ "meilleure" ],
+              "hint": "bon (superlativo)",
+              "why": "«La mejor» es *la meilleure*, en femenino como *pizza*."
+            },
+            {
+              "type": "transform",
+              "prompt": "Di que acaba de pasar: usa *venir de* + infinitivo.",
+              "source": "Nous mangeons.",
+              "answers": [ "Nous venons de manger." ],
+              "why": "*Venir* se conjuga (*venons*) y después va *de* + infinitivo."
+            }
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Una invitación",
+          "instructions": "Escribe un mensaje de 50 a 80 palabras.",
+          "task": "Tu amigo Samir te ha invitado a cenar el sábado, pero no puedes ir. Escríbele un mensaje.",
+          "points": [
+            "Dale las gracias.",
+            "Explica por qué no puedes ir.",
+            "Cuenta algo que hiciste esta semana.",
+            "Propón otro día."
+          ],
+          "model": "Salut Samir, merci beaucoup pour ton invitation ! Malheureusement, je ne peux pas venir samedi, parce que ma sœur va déménager et je vais l'aider. Cette semaine, j'ai commencé un cours de poterie. J'ai fait une tasse, mais elle ressemble plus à un chapeau ! Est-ce que tu es libre dimanche prochain ? On pourrait manger chez moi. Bises, Alex",
+          "checklist": [
+            "¿Has respondido a los cuatro puntos?",
+            "¿Has contado lo que hiciste en *passé composé*?",
+            "¿Has usado *aller* + infinitivo sin *à*?",
+            "¿Los pronombres van delante del verbo?"
+          ]
+        }
+      ]
     }
   ]
 }

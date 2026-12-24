@@ -1,5 +1,5 @@
 // Grammar, listening and reading, and the review of mistakes.
-import { dictation, findExercise, topicName } from "../content.js";
+import { dictation, findExercise, pendingMistakes, topicName } from "../content.js";
 import { player, recordAnswer, runExercises } from "../exercises.js";
 import { PASS, nextLesson } from "../session.js";
 import { addResult } from "../progress.js";
@@ -30,7 +30,7 @@ export function lessonList(app, { title, address, lessons, detail, lead }) {
           return h("li", { class: result?.best >= PASS ? "learned" : null },
             h("a", { href: `#/${address}/${lesson.id}` }, h("span", {},
               h("strong", {}, lessonTitle(app.course, lesson, "span")),
-              h("small", {}, [detail?.(lesson), result ? resultText(result) : lesson === next && "Buen punto para seguir"].filter(Boolean).join(". ")))));
+              h("small", {}, [detail?.(lesson), result ? resultText(result) : lesson === next && (lessons.some(({ id }) => app.progress.results[id]) ? "Buen punto para seguir" : "Empieza por aquí")].filter(Boolean).join(". ")))));
         })));
     }));
 }
@@ -151,11 +151,9 @@ export function contextOf(app, { exercise, source, skill }) {
 }
 
 export function mistakes(app) {
-  const items = Object.keys(app.progress.mistakes)
-    .sort((a, b) => app.progress.mistakes[a].localeCompare(app.progress.mistakes[b]))
-    .map((key) => ({ key, ...findExercise(app.course, key) }))
-    .filter(({ exercise }) => exercise)
+  const items = pendingMistakes(app.course, app.progress.mistakes)
     .slice(0, 10)
+    .map((key) => ({ key, ...findExercise(app.course, key) }))
     .map((item) => ({ ...item, before: contextOf(app, item) }));
   const head = () => heading("Mis errores", { back: "#/practicar", backText: "Practicar",
     lead: items.length > 0 ? "Lo que fallaste, para volver a intentarlo. Al acertar, desaparece de aquí." : null });
@@ -167,7 +165,7 @@ export function mistakes(app) {
   box.append(runExercises(items, app.course, {
     onAnswer: (key, ok) => recordAnswer(app, key, ok),
     onEnd: (score) => {
-      const left = Object.keys(app.progress.mistakes).length;
+      const left = pendingMistakes(app.course, app.progress.mistakes).length;
       box.replaceChildren(heading("Mis errores", { back: "#/practicar", backText: "Practicar" }),
         h("section", { class: "panel done" },
           h("p", { class: "display" }, `${Math.round(score * items.length)} de ${items.length} corregidos`),

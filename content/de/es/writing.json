@@ -185,6 +185,127 @@
         "¿Ocurre algo inesperado que se entienda bien?",
         "¿Tiene la historia un final?"
       ]
+    },
+    {
+      "id": "de-w07",
+      "level": "B1",
+      "topic": "home",
+      "title": "Una fiesta en el edificio",
+      "can": "Puedo avisar al vecindario con amabilidad y ofrecer una solución.",
+      "task": "El sábado celebras una fiesta en casa. Escribe una nota de unas 80 palabras para el portal de tu edificio.",
+      "points": [
+        "Di qué celebras, cuándo y hasta qué hora.",
+        "Pide comprensión por el ruido.",
+        "Explica qué puede hacer quien tenga alguna molestia.",
+        "Invita al vecindario a pasar un rato."
+      ],
+      "useful": [
+        {
+          "text": "Liebe Nachbarinnen und Nachbarn, …",
+          "translation": "Queridas vecinas y queridos vecinos:"
+        },
+        { "text": "Es könnte etwas lauter werden.", "translation": "Puede que haya un poco más de ruido." },
+        { "text": "Falls es Sie stört, …", "translation": "Si les molesta…" },
+        { "text": "Kommen Sie gern vorbei!", "translation": "¡Pasen cuando quieran!" }
+      ],
+      "model": "Liebe Nachbarinnen und Nachbarn,\n\nam Samstag feiere ich meinen vierzigsten Geburtstag. Die Party beginnt um sieben Uhr in meiner Wohnung im zweiten Stock. Es könnte leider etwas lauter werden, weil meine Freunde gern singen. Um elf Uhr machen wir die Musik aus.\n\nFalls es Sie trotzdem stört, klingeln Sie bitte bei mir oder rufen Sie mich an. Meine Nummer steht unten.\n\nNoch besser: Kommen Sie gern vorbei! Es gibt Gemüsesuppe und einen sehr großen Kuchen, den wir allein nicht schaffen.\n\nVielen Dank für Ihr Verständnis!\n\nToni Berger, 2. Stock",
+      "checklist": [
+        "¿Se entiende qué día es la fiesta y hasta qué hora dura?",
+        "¿He pedido comprensión con amabilidad?",
+        "¿He usado *Sie* y *Ihr* en toda la nota?",
+        "¿He puesto el verbo al final detrás de *weil* y *falls*?",
+        "¿He incluido una invitación y una despedida?"
+      ]
+    },
+    {
+      "id": "de-w08",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Un fin de semana en tu ciudad",
+      "can": "Puedo recomendar lugares y planes a una persona que viene de visita.",
+      "task": "Tu amiga Svenja va a visitar tu ciudad, pero ese fin de semana no estás. Escríbele un correo de unas 90 palabras con tus consejos.",
+      "points": [
+        "Di por qué no puedes estar.",
+        "Recomienda un lugar y explica por qué te gusta.",
+        "Aconseja qué comer o dónde.",
+        "Avisa de algo que es mejor no hacer."
+      ],
+      "useful": [
+        { "text": "Schade, dass ich nicht da bin!", "translation": "¡Qué pena que yo no esté!" },
+        { "text": "Du solltest unbedingt …", "translation": "No dejes de… / Tienes que…" },
+        { "text": "Am schönsten ist es dort, wenn …", "translation": "Cuando más bonito está es cuando…" },
+        { "text": "Geh lieber nicht …, denn …", "translation": "Mejor no vayas…, porque…" }
+      ],
+      "model": "Liebe Svenja,\n\nschade, dass ich nicht da bin! Ich muss an dem Wochenende zu einer Hochzeit in Lissabon. Aber ich habe ein paar Tipps für dich.\n\nDu solltest unbedingt auf den Hügel hinter dem alten Markt steigen. Am schönsten ist es dort, wenn die Sonne untergeht. Danach kannst du in der kleinen Bar an der Ecke Fischsuppe essen. Sie ist besser und billiger als in den Restaurants am Hafen.\n\nGeh lieber nicht am Sonntag ins Museum, denn dann ist es viel zu voll.\n\nSchreib mir, wie es dir gefallen hat!\n\nViele Grüße\nIker",
+      "checklist": [
+        "¿He explicado por qué no estaré?",
+        "¿He recomendado un lugar y dado una razón?",
+        "¿He usado algún comparativo o superlativo?",
+        "¿He dado consejos con *du solltest* o con el imperativo?",
+        "¿He empezado con un saludo y terminado con una despedida?"
+      ]
+    },
+    {
+      "id": "de-w09",
+      "level": "B2",
+      "topic": "feelings",
+      "title": "Una carta a quien fuiste",
+      "can": "Puedo reflexionar sobre mi pasado y decir qué habría hecho de otra manera.",
+      "task": "Escribe una carta de unas 130 palabras a la persona que eras a los quince años.",
+      "points": [
+        "Recuerda una situación o una preocupación de entonces.",
+        "Cuenta algo que habrías hecho de otra manera.",
+        "Di algo de lo que te alegras.",
+        "Termina con un consejo."
+      ],
+      "useful": [
+        { "text": "Damals dachtest du, dass …", "translation": "Entonces pensabas que…" },
+        { "text": "Rückblickend hätte ich …", "translation": "Viéndolo ahora, yo habría…" },
+        { "text": "Zum Glück hast du …", "translation": "Por suerte…" },
+        { "text": "Du wirst überrascht sein, wie …", "translation": "Te sorprenderá cómo…" }
+      ],
+      "model": "Liebes jüngeres Ich,\n\ndu sitzt gerade in deinem Zimmer und übst heimlich Trompete, mit einer Socke im Instrument, damit dich niemand hört. Damals dachtest du, dass alle über dich lachen würden.\n\nHeute weiß ich: Die meisten waren viel zu sehr mit sich selbst beschäftigt. Ich hätte beim Schulkonzert mitspielen sollen, statt Bauchschmerzen zu erfinden. Wenn ich mich getraut hätte, wäre ich vielleicht nicht gut gewesen, aber stolz.\n\nZum Glück hast du die Trompete nie verkauft. Mit einunddreißig wirst du sie aus dem Schrank holen und in einer ziemlich schlechten, aber sehr fröhlichen Band spielen. Du wirst überrascht sein, wie wenig falsche Töne ausmachen.\n\nMein Rat ist deshalb einfach: Nimm die Socke heraus. Die Nachbarn haben dich sowieso längst gehört, und einer von ihnen fand es schön.\n\nAlles Liebe\nDein älteres Ich",
+      "checklist": [
+        "¿Se entiende qué me preocupaba entonces?",
+        "¿He usado *hätte* o *wäre* + participio para lo que no ocurrió?",
+        "¿He contado algo positivo?",
+        "¿Distingo bien entre *damals* y *heute*?",
+        "¿Termina la carta con un consejo claro?"
+      ]
+    },
+    {
+      "id": "de-w10",
+      "level": "B2",
+      "topic": "nature",
+      "title": "¿Apagar las luces de noche?",
+      "can": "Puedo valorar una propuesta con argumentos a favor y en contra.",
+      "task": "Tu ayuntamiento propone apagar la mitad de las farolas entre la una y las cinco de la madrugada. Escribe un comentario de unas 130 palabras para la página web de la ciudad.",
+      "points": [
+        "Resume la propuesta y da tu opinión.",
+        "Presenta un argumento a favor.",
+        "Responde a una objeción importante.",
+        "Propón una condición o una alternativa."
+      ],
+      "useful": [
+        {
+          "text": "Grundsätzlich halte ich den Vorschlag für …",
+          "translation": "En principio, la propuesta me parece…"
+        },
+        { "text": "Dafür spricht, dass …", "translation": "A favor está el hecho de que…" },
+        {
+          "text": "Man darf jedoch nicht vergessen, dass …",
+          "translation": "Sin embargo, no hay que olvidar que…"
+        },
+        { "text": "Sinnvoll wäre es, … zu …", "translation": "Tendría sentido…" }
+      ],
+      "model": "Die Stadt möchte zwischen ein und fünf Uhr nachts jede zweite Straßenlaterne ausschalten. Grundsätzlich halte ich den Vorschlag für vernünftig.\n\nDafür spricht, dass die Stadt nicht nur Strom und Geld sparen würde. Auch Insekten und Vögel, die sich nachts am Licht orientieren, würden davon profitieren. Und wer hinter dünnen Vorhängen schläft, hätte sicher nichts dagegen.\n\nMan darf jedoch nicht vergessen, dass manche Menschen nachts unterwegs sein müssen, zum Beispiel nach der Arbeit im Krankenhaus. Viele fühlen sich auf dunklen Wegen unsicher, und dieses Gefühl sollte man ernst nehmen.\n\nSinnvoll wäre es deshalb, die Laternen an Haltestellen, Kreuzungen und in Unterführungen weiterhin brennen zu lassen. Außerdem könnte man die Idee zuerst drei Monate lang in einem einzigen Viertel testen. Danach sollten diejenigen entscheiden, die dort wohnen, und zwar nicht nur die, die um diese Zeit schlafen.",
+      "checklist": [
+        "¿He resumido la propuesta en una o dos frases?",
+        "¿Queda clara mi opinión desde el principio?",
+        "¿He respondido a una objeción con respeto?",
+        "¿He usado conectores como *jedoch*, *deshalb* o *außerdem*?",
+        "¿He propuesto una condición o una alternativa concreta?"
+      ]
     }
   ]
 }

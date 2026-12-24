@@ -1,16 +1,16 @@
 // Settings: language, level, appearance, backup, installation and information.
 import { SOURCE } from "../content.js";
-import { canUndoRestore, createBackup, readBackup, restoreBackup, undoRestore } from "../progress.js";
-import { button, h, heading, plural } from "../ui.js";
+import { createBackup, dataBeforeRestore, readBackup, restoreBackup, undoRestore } from "../progress.js";
+import { button, flag, h, heading, plural } from "../ui.js";
 import { levelText } from "./welcome.js";
 
 const THEMES = [["auto", "Como el dispositivo"], ["light", "Claro"], ["dark", "Oscuro"]];
 
 const options = (name, legend, values, chosen, onchange) => h("fieldset", { class: "options" },
   h("legend", {}, legend),
-  values.map(([value, text, language]) => h("label", {},
+  values.map(([value, text, image]) => h("label", {},
     h("input", { type: "radio", name, value, checked: value === chosen, onchange: () => onchange(value) }),
-    h("span", { lang: language }, text))));
+    image, h("span", {}, text))));
 
 const isInstalled = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 
@@ -26,6 +26,32 @@ function backupSection(app) {
     message.textContent = "Copia creada. Guárdala donde puedas encontrarla.";
   };
 
+  // Nothing changes until the learner confirms, and the current data is always kept.
+  const ask = (question, backup, replace) => {
+    const summary = Object.entries(backup.progress).map(([id, { cards }]) => {
+      const name = app.languages.find((language) => language.id === id)?.names[SOURCE] ?? id;
+      return `${name}, ${plural(Object.keys(cards).length, "frase", "frases")}`;
+    }).join("; ");
+    message.textContent = "";
+    confirmBox.replaceChildren(
+      h("p", {}, h("strong", {}, question)),
+      h("p", {}, `${backup.exported ? `Son datos del ${backup.exported}. ` : ""}Contienen: ${summary || "nada"}. Podrás deshacerlo.`),
+      h("div", { class: "row" },
+        button("Sustituir", () => {
+          try {
+            replace();
+            location.reload();
+          } catch (error) {
+            console.error(error);
+            message.textContent = "No se han podido cambiar los datos. Tu progreso sigue como estaba.";
+          }
+        }, { kind: "primary" }),
+        button("Cancelar", () => { confirmBox.hidden = true; })));
+    confirmBox.hidden = false;
+    confirmBox.querySelector("button").focus();
+  };
+  const previous = dataBeforeRestore();
+
   const input = h("input", { type: "file", accept: ".json,application/json", id: "backup-file", hidden: true, onchange: async () => {
     const [file] = input.files;
     input.value = "";
@@ -37,36 +63,14 @@ function backupSection(app) {
       message.textContent = "Ese archivo no es una copia de esta app o está dañado. No se ha cambiado nada.";
       return;
     }
-    const summary = Object.entries(backup.progress).map(([id, { cards }]) => {
-      const name = app.languages.find((language) => language.id === id)?.names[SOURCE] ?? id;
-      return `${name}, ${plural(Object.keys(cards).length, "frase", "frases")}`;
-    }).join("; ");
-    message.textContent = "";
-    confirmBox.replaceChildren(
-      h("p", {}, h("strong", {}, "¿Sustituir tu progreso actual por el de la copia?")),
-      h("p", {}, `La copia${backup.exported ? ` es del ${backup.exported} y` : ""} contiene: ${summary || "nada"}. Podrás deshacerlo.`),
-      h("div", { class: "row" },
-        button("Sustituir", () => {
-          try {
-            restoreBackup(backup, app.today());
-            location.reload();
-          } catch (error) {
-            console.error(error);
-            message.textContent = "No se ha podido importar. Tu progreso sigue como estaba.";
-          }
-        }, { kind: "primary" }),
-        button("Cancelar", () => { confirmBox.hidden = true; })));
-    confirmBox.hidden = false;
-    confirmBox.querySelector("button").focus();
+    ask("¿Sustituir tu progreso actual por el de la copia?", backup, () => restoreBackup(backup, app.today()));
   } });
 
   return h("section", {}, h("h2", {}, "Copia de seguridad"),
     h("p", {}, "El progreso vive solo en este dispositivo. Descarga una copia de vez en cuando, o para pasarlo a otro."),
     h("div", { class: "row" }, button("Descargar copia", download), button("Importar copia", () => input.click()), input,
-      canUndoRestore() && button("Deshacer la última importación", () => {
-        undoRestore();
-        location.reload();
-      }, { kind: "quiet" })),
+      previous && button("Volver a los datos de antes de importar", () =>
+        ask("¿Cambiar tu progreso actual por el que había antes de importar?", previous, () => undoRestore(app.today())), { kind: "quiet" })),
     confirmBox, message);
 }
 
@@ -77,6 +81,8 @@ export function settings(app) {
     try {
       await app.openCourse();
       app.show();
+      // Stay on the same option, so the arrow keys can keep choosing.
+      document.querySelector('input[name="language"]:checked').focus();
     } catch (error) {
       console.error(error);
       app.changeSettings({ language: course.id });
@@ -86,7 +92,7 @@ export function settings(app) {
   return h("div", {},
     heading("Ajustes"),
     app.languages.length > 1 && options("language", "Idioma que aprendo",
-      app.languages.map(({ id, names }) => [id, names[SOURCE]]), course.id, changeLanguage),
+      app.languages.map((language) => [language.id, language.names[SOURCE], flag(language)]), course.id, changeLanguage),
     course.levels.length > 1 && options("level", "Nivel", course.levels.map((level) => [level, `${level}: ${levelText(level).toLowerCase()}`]),
       app.level, (level) => app.changeSettings({ levels: { ...app.settings.levels, [course.id]: level } })),
     options("theme", "Aspecto", THEMES, app.settings.theme, (theme) => app.changeSettings({ theme })),

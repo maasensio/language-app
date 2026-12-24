@@ -745,6 +745,652 @@
           "why": "Vuelve a comprar, pero *ich schlafe vorher eine Nacht darüber*: espera al día siguiente."
         }
       ]
+    },
+    {
+      "id": "de-r11",
+      "level": "B1",
+      "topic": "home",
+      "title": "Wer klingelt um fünf Uhr morgens?",
+      "can": "Puedo seguir un chat entre varias personas.",
+      "text": [
+        "Hausgruppe Ahornweg 9, Donnerstag",
+        "Vera, 3. Stock: Guten Morgen! Wessen Handy klingelt seit Montag jeden Tag um fünf Uhr im Hof? Bitte geht endlich ran!",
+        "Bruno, Erdgeschoss: Meins ist es nicht. Ich mache es nachts immer aus.",
+        "Familie Demir, 1. Stock: Wir hören es auch. Unsere Tochter war heute früh im Hof und hat überall gesucht, sogar in den Mülltonnen. Da war nichts.",
+        "Bruno: Vielleicht liegt es auf dem Dach? Letzte Woche war der Schornsteinfeger hier.",
+        "Familie Demir, Freitag: Rätsel gelöst! Unsere Tochter hat das Telefon gefilmt. Es ist schwarz, hat Flügel und sitzt im Kirschbaum.",
+        "Vera: Ein Vogel?!",
+        "Familie Demir: Ein Star. Stare können Geräusche nachmachen, manchmal sogar das Klingeln von Handys.",
+        "Vera: Unglaublich! Und von wem hat er diese Melodie gelernt?",
+        "Bruno: Äh … Ich habe gerade das Video gesehen. Das ist mein Klingelton. Im Sommer telefoniere ich oft auf der Terrasse. Entschuldigung! Am Samstag backe ich für alle einen Kirschkuchen. Aber nur, wenn der Star uns ein paar Kirschen übrig lässt."
+      ],
+      "glossary": [
+        { "word": "der Hof", "translation": "el patio" },
+        { "word": "rangehen", "translation": "contestar (al teléfono)" },
+        { "word": "die Mülltonne", "translation": "el cubo de basura" },
+        { "word": "der Schornsteinfeger", "translation": "el deshollinador" },
+        { "word": "das Rätsel", "translation": "el misterio, el enigma" },
+        { "word": "der Flügel", "translation": "el ala" },
+        { "word": "der Star", "translation": "el estornino" },
+        { "word": "nachmachen", "translation": "imitar" },
+        { "word": "übrig lassen", "translation": "dejar (sin gastar)" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was stört Vera?",
+          "options": [
+            "Ein Klingeln am frühen Morgen",
+            "Laute Gespräche auf der Terrasse",
+            "Der Geruch der Mülltonnen"
+          ],
+          "correct": 0,
+          "why": "Vera se queja de un móvil que suena *jeden Tag um fünf Uhr im Hof*."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat die Tochter der Familie Demir am Donnerstag gemacht?",
+          "options": [
+            "Sie ist auf das Dach gestiegen.",
+            "Sie hat den Schornsteinfeger angerufen.",
+            "Sie hat im Hof ein Telefon gesucht."
+          ],
+          "correct": 2,
+          "why": "Su familia cuenta que *war heute früh im Hof und hat überall gesucht*, sin encontrar nada."
+        },
+        {
+          "type": "choice",
+          "question": "Was vermutet Bruno zuerst?",
+          "options": [
+            "Das Handy gehört Familie Demir.",
+            "Das Handy liegt auf dem Dach.",
+            "Ein Tier macht das Geräusch."
+          ],
+          "correct": 1,
+          "why": "Bruno propone: *Vielleicht liegt es auf dem Dach?*, porque el deshollinador estuvo allí."
+        },
+        {
+          "type": "choice",
+          "question": "Woher kennt der Vogel die Melodie wahrscheinlich?",
+          "options": [ "Von Brunos Handy", "Von einem anderen Star", "Von Veras Wecker" ],
+          "correct": 0,
+          "why": "Bruno reconoce el sonido: *Das ist mein Klingelton*, y en verano habla a menudo por teléfono en la terraza."
+        },
+        {
+          "type": "choice",
+          "question": "Warum ist es noch nicht sicher, dass es Kuchen gibt?",
+          "options": [
+            "Bruno hat am Samstag wenig Zeit.",
+            "Vielleicht frisst der Vogel die Kirschen.",
+            "Der Kirschbaum ist krank."
+          ],
+          "correct": 1,
+          "why": "Bruno solo lo hará *wenn der Star uns ein paar Kirschen übrig lässt*."
+        }
+      ]
+    },
+    {
+      "id": "de-r12",
+      "level": "B1",
+      "topic": "relationships",
+      "title": "Immer zwanzig Minuten zu spät",
+      "can": "Puedo entender un problema y los consejos de una columna.",
+      "text": [
+        "Liebe Frau Linde,",
+        "meine beste Freundin kommt immer zwanzig Minuten zu spät. Letzte Woche haben wir deshalb den Anfang eines Theaterstücks verpasst. Einmal habe ich ihr gesagt, dass wir uns um sechs treffen. Ich selbst bin aber erst um halb sieben gekommen. Sie kam um zehn vor sieben! Ich mag sie sehr und möchte keinen Streit. Was soll ich tun?",
+        "Theo, 34",
+        "Lieber Theo,",
+        "Ihr Trick war lustig, aber er löst das Problem nicht. Weiß Ihre Freundin eigentlich, wie sehr Sie sich ärgern? Davon schreiben Sie nichts. Sagen Sie es ihr, aber nicht in dem Moment, in dem Sie im Regen stehen und wütend sind. Warten Sie lieber auf einen ruhigen Abend.",
+        "Und wenn sich nichts ändert? Ins Theater gehen Sie dann pünktlich und allein. Die zweite Karte lassen Sie an der Kasse. Für alles andere wählen Sie einen Treffpunkt, an dem Sie gern sind. Mit einem guten Buch im Café sind zwanzig Minuten kein Problem, sondern eine Pause.",
+        "Ihre Frau Linde"
+      ],
+      "glossary": [
+        { "word": "verpassen", "translation": "perderse (algo)" },
+        { "word": "der Streit", "translation": "la pelea, la discusión" },
+        { "word": "lösen", "translation": "resolver" },
+        { "word": "sich ärgern", "translation": "enfadarse" },
+        { "word": "wütend", "translation": "furioso, furiosa" },
+        { "word": "die Kasse", "translation": "la taquilla" },
+        { "word": "der Treffpunkt", "translation": "el punto de encuentro" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was ist letzte Woche passiert?",
+          "options": [
+            "Theo hat seine Karte zu Hause vergessen.",
+            "Die beiden haben nicht das ganze Stück gesehen.",
+            "Das Theater hat später angefangen."
+          ],
+          "correct": 1,
+          "why": "Theo escribe que se perdieron *den Anfang eines Theaterstücks*."
+        },
+        {
+          "type": "choice",
+          "question": "Hat Theos Trick funktioniert?",
+          "options": [
+            "Nein, er musste trotzdem warten.",
+            "Ja, sie war vor ihm da.",
+            "Nein, sie ist nicht gekommen."
+          ],
+          "correct": 0,
+          "why": "Él llegó *um halb sieben* y ella *um zehn vor sieben*: esperó veinte minutos, como siempre."
+        },
+        {
+          "type": "choice",
+          "question": "Welche Information fehlt Frau Linde in Theos Brief?",
+          "options": [
+            "Wie lange er die Freundin schon kennt",
+            "Wo die beiden sich meistens treffen",
+            "Ob die Freundin von seinem Ärger weiß"
+          ],
+          "correct": 2,
+          "why": "Pregunta si la amiga sabe cuánto le molesta y añade: *Davon schreiben Sie nichts.*"
+        },
+        {
+          "type": "choice",
+          "question": "Wann soll Theo mit seiner Freundin sprechen?",
+          "options": [ "Sofort, wenn sie zu spät kommt", "An einem ruhigen Abend", "In der Pause im Theater" ],
+          "correct": 1,
+          "why": "No cuando esté furioso bajo la lluvia, sino *auf einen ruhigen Abend*."
+        },
+        {
+          "type": "choice",
+          "question": "Was soll Theo im Theater tun, wenn sie wieder zu spät ist?",
+          "options": [ "Draußen auf sie warten", "Ihre Karte verkaufen", "Ohne sie hineingehen" ],
+          "correct": 2,
+          "why": "Frau Linde aconseja: *Ins Theater gehen Sie dann pünktlich und allein.* La otra entrada se queda en la taquilla."
+        }
+      ]
+    },
+    {
+      "id": "de-r13",
+      "level": "B1",
+      "topic": "culture",
+      "title": "Das Schwerste, was sie tragen konnten",
+      "can": "Puedo entender una leyenda contada en pasado.",
+      "text": [
+        "Diese Geschichte erzählt man seit Jahrhunderten in Weinsberg, einer kleinen Stadt im Südwesten Deutschlands.",
+        "Im Jahr 1140 stand König Konrad mit seinen Soldaten vor der Burg. Wochenlang kam niemand hinein und niemand heraus. Drinnen gab es kaum noch Brot, und schließlich mussten die Menschen aufgeben. Der König war wütend und wollte alle Männer töten. Nur die Frauen durften gehen. „Jede darf mitnehmen, was sie auf dem Rücken tragen kann“, versprach er.",
+        "Am nächsten Morgen öffnete sich das Tor. Der König erwartete Kleider, Töpfe und Schmuck. Aber die Frauen gingen sehr langsam, denn auf dem Rücken trugen sie ihre Männer.",
+        "„So war das nicht gemeint!“, rief Herzog Friedrich, der Bruder des Königs. Der König aber lachte. Er hatte sein Wort gegeben, und ein König hält sein Wort.",
+        "Ob wirklich alles so passiert ist, weiß niemand. Aber die Ruine der Burg steht noch heute über der Stadt. Ihr Name ist Weibertreu, das bedeutet „Treue der Frauen“."
+      ],
+      "glossary": [
+        { "word": "die Burg", "translation": "el castillo" },
+        { "word": "aufgeben", "translation": "rendirse" },
+        { "word": "töten", "translation": "matar" },
+        { "word": "der Rücken", "translation": "la espalda" },
+        { "word": "das Tor", "translation": "el portón" },
+        { "word": "der Schmuck", "translation": "las joyas" },
+        { "word": "der Herzog", "translation": "el duque" },
+        { "word": "sein Wort halten", "translation": "cumplir su palabra" },
+        { "word": "die Treue", "translation": "la fidelidad" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum mussten die Menschen in der Burg aufgeben?",
+          "options": [
+            "Sie hatten fast nichts mehr zu essen.",
+            "Die Soldaten hatten das Tor zerstört.",
+            "Viele Männer waren krank."
+          ],
+          "correct": 0,
+          "why": "*Drinnen gab es kaum noch Brot, und schließlich mussten die Menschen aufgeben.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was versprach der König den Frauen?",
+          "options": [
+            "Er wollte ihnen Schmuck schenken.",
+            "Er wollte ihre Häuser nicht zerstören.",
+            "Sie durften gehen und etwas mitnehmen."
+          ],
+          "correct": 2,
+          "why": "Las mujeres podían irse, y cada una llevarse *was sie auf dem Rücken tragen kann*."
+        },
+        {
+          "type": "choice",
+          "question": "Was überraschte den König am nächsten Morgen?",
+          "options": [
+            "Die Frauen wollten in der Burg bleiben.",
+            "Die Frauen trugen ihre Männer hinaus.",
+            "Die Frauen kamen mit sehr viel Schmuck."
+          ],
+          "correct": 1,
+          "why": "Esperaba ropa, ollas y joyas, pero *auf dem Rücken trugen sie ihre Männer*."
+        },
+        {
+          "type": "choice",
+          "question": "Wie reagierte der König?",
+          "options": [
+            "Er wurde noch wütender.",
+            "Er fragte seinen Bruder um Rat.",
+            "Er blieb bei seinem Versprechen."
+          ],
+          "correct": 2,
+          "why": "Se rio y lo respetó: *ein König hält sein Wort*. Quien protestó fue su hermano."
+        },
+        {
+          "type": "choice",
+          "question": "Was sagt der Text über die Geschichte?",
+          "options": [
+            "Sie ist vielleicht nicht ganz wahr.",
+            "Sie ist komplett erfunden.",
+            "Die Ruine beweist, dass sie wahr ist."
+          ],
+          "correct": 0,
+          "why": "*Ob wirklich alles so passiert ist, weiß niemand*: ni se confirma ni se descarta."
+        }
+      ]
+    },
+    {
+      "id": "de-r14",
+      "level": "B1",
+      "topic": "education",
+      "title": "Kein Blei im Bleistift",
+      "can": "Puedo entender el texto de un museo sobre un objeto cotidiano.",
+      "text": [
+        "Raum 3: Der Bleistift",
+        "Er ist billig, braucht keinen Strom und schreibt sogar, wenn man ihn nach oben hält. Trotzdem hat der Bleistift einen falschen Namen, denn in ihm ist gar kein Blei.",
+        "Der Fehler ist alt. Vor mehreren hundert Jahren fand man in England ein weiches, schwarzes Material. Die Leute glaubten, es sei eine Art Blei. In Wirklichkeit war es Graphit. Man konnte damit gut schreiben, aber die Finger wurden schmutzig. Deshalb bekam der Graphit einen Mantel aus Holz.",
+        "Guter Graphit war selten. Ende des 18. Jahrhunderts hatte der Franzose Conté eine Idee: Er mischte Graphitpulver mit Ton und brannte die Mischung im Ofen. Seitdem kann man auch bestimmen, wie hart ein Stift wird. Mit viel Ton schreibt er hart und hell, mit wenig Ton weich und dunkel.",
+        "Und warum haben so viele Bleistifte sechs Ecken? Runde Stifte rollen leichter vom Tisch.",
+        "Bitte anfassen! Hier liegen Papier und zwölf verschiedene Stifte. Zeichnen Sie Ihr Lieblingsobjekt aus dem Museum und hängen Sie das Bild an die Wand."
+      ],
+      "glossary": [
+        { "word": "das Blei", "translation": "el plomo" },
+        { "word": "der Strom", "translation": "la electricidad" },
+        { "word": "weich", "translation": "blando, blanda" },
+        { "word": "der Mantel", "translation": "la funda (también: el abrigo)" },
+        { "word": "mischen", "translation": "mezclar" },
+        { "word": "der Ton", "translation": "la arcilla" },
+        { "word": "der Ofen", "translation": "el horno" },
+        { "word": "die Ecke", "translation": "la esquina, el ángulo" },
+        { "word": "anfassen", "translation": "tocar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum ist der Name „Bleistift“ falsch?",
+          "options": [
+            "Der Stift schreibt nicht schwarz.",
+            "Der Stift enthält kein Blei.",
+            "Der Stift kommt nicht aus England."
+          ],
+          "correct": 1,
+          "why": "*In ihm ist gar kein Blei*: contiene grafito, que antes se tomó por una clase de plomo."
+        },
+        {
+          "type": "choice",
+          "question": "Warum bekam der Graphit einen Mantel aus Holz?",
+          "options": [
+            "Damit er länger dunkel blieb",
+            "Damit er schöner aussah",
+            "Damit die Hände sauber blieben"
+          ],
+          "correct": 2,
+          "why": "Al escribir con grafito, *die Finger wurden schmutzig*. *Deshalb* se cubrió con madera."
+        },
+        {
+          "type": "choice",
+          "question": "Was war Contés Idee?",
+          "options": [
+            "Eine Mischung aus zwei Materialien",
+            "Ein Stift ganz ohne Graphit",
+            "Eine neue Form mit sechs Ecken"
+          ],
+          "correct": 0,
+          "why": "*Er mischte Graphitpulver mit Ton*: así no hacía falta tanto grafito bueno."
+        },
+        {
+          "type": "choice",
+          "question": "Ein Bleistift schreibt sehr dunkel. Was weiß man über ihn?",
+          "options": [ "Er ist besonders hart.", "Er enthält wenig Ton.", "Er enthält kein Graphitpulver." ],
+          "correct": 1,
+          "why": "El texto explica: *mit wenig Ton weich und dunkel*."
+        },
+        {
+          "type": "choice",
+          "question": "Was sollen die Gäste am Ende tun?",
+          "options": [
+            "Einen Stift nach Hause mitnehmen",
+            "Den ältesten Stift im Raum suchen",
+            "Etwas zeichnen und aufhängen"
+          ],
+          "correct": 2,
+          "why": "Se invita a dibujar el objeto favorito y a colgarlo: *hängen Sie das Bild an die Wand*."
+        }
+      ]
+    },
+    {
+      "id": "de-r15",
+      "level": "B2",
+      "topic": "work",
+      "title": "Eine Nase mit Arbeitsvertrag",
+      "can": "Puedo entender el retrato de una persona con un oficio poco común.",
+      "text": [
+        "Wenn Judith Wallner zur Arbeit kommt, wartet eine Reihe von Gläsern auf sie. Darin liegen unscheinbare Dinge: ein Stück Teppich, ein Rest Leder, ein schwarzer Knopf aus Kunststoff. Judith öffnet den ersten Deckel, schnuppert kurz und schließt ihn wieder. Dann notiert sie eine Zahl. Sie prüft, wie Autos von innen riechen.",
+        "Die Gläser wurden vorher erwärmt, denn Wärme verstärkt Gerüche. Schließlich soll ein Wagen auch dann angenehm riechen, wenn er im August stundenlang in der Sonne gestanden hat. Benotet wird wie in der Schule, von eins für „nicht wahrnehmbar“ bis sechs für „unerträglich“. Damit nicht der Geschmack einer einzelnen Person entscheidet, riechen mehrere Fachleute an derselben Probe. Am Ende zählt der Durchschnitt.",
+        "Ob sie eine bessere Nase habe als andere? Judith winkt ab. „Meine Nase ist ganz normal. Geübt ist nur der Kopf.“ Während die meisten Menschen lediglich „gut“ oder „eklig“ sagen, unterscheidet sie zwischen „süßlich“, „wie nasser Karton“ und „wie ein neuer Wasserball“. Für diese Sprache habe sie Jahre gebraucht.",
+        "Der Beruf hat seinen Preis. An Arbeitstagen verzichtet sie auf Parfüm und Knoblauch, und mit Schnupfen kann sie gleich zu Hause bleiben. Auch privat lässt sich die Nase nicht abschalten: Eine Wohnung, in die sie sich auf den Fotos verliebt hatte, lehnte sie nach drei Sekunden im Flur ab.",
+        "Und ihr Lieblingsgeruch? Weder Rosen noch Vanille. „Regen auf heißem Asphalt“, sagt sie, ohne zu zögern. „Leider passt der in kein Glas.“"
+      ],
+      "glossary": [
+        { "word": "unscheinbar", "translation": "poco llamativo, poco llamativa" },
+        { "word": "schnuppern", "translation": "olfatear" },
+        { "word": "verstärken", "translation": "intensificar" },
+        { "word": "unerträglich", "translation": "insoportable" },
+        { "word": "die Probe", "translation": "la muestra" },
+        { "word": "der Durchschnitt", "translation": "la media" },
+        { "word": "abwinken", "translation": "quitarle importancia con un gesto" },
+        { "word": "verzichten auf", "translation": "renunciar a" },
+        { "word": "der Schnupfen", "translation": "el resfriado" },
+        { "word": "zögern", "translation": "dudar" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Warum werden die Gläser vor der Prüfung erwärmt?",
+          "options": [
+            "Damit die Proben vollständig trocken werden",
+            "Damit man die Gerüche deutlicher wahrnimmt",
+            "Damit das Leder weich wird"
+          ],
+          "correct": 1,
+          "why": "*Wärme verstärkt Gerüche*: así se imita un coche que ha estado al sol."
+        },
+        {
+          "type": "choice",
+          "question": "Warum riechen mehrere Personen an derselben Probe?",
+          "options": [
+            "Das Ergebnis soll weniger subjektiv sein.",
+            "Die Prüfung soll schneller fertig werden.",
+            "Neue Fachleute sollen dabei etwas lernen."
+          ],
+          "correct": 0,
+          "why": "Se hace *damit nicht der Geschmack einer einzelnen Person entscheidet*."
+        },
+        {
+          "type": "choice",
+          "question": "Was hat Judith nach eigener Aussage anderen voraus?",
+          "options": [
+            "Eine besonders empfindliche Nase",
+            "Eine bessere Gesundheit",
+            "Genauere Wörter für Gerüche"
+          ],
+          "correct": 2,
+          "why": "Dice que su nariz es *ganz normal*. Lo que ha entrenado es la cabeza, y necesitó años *für diese Sprache*."
+        },
+        {
+          "type": "choice",
+          "question": "Was soll das Beispiel mit der Wohnung zeigen?",
+          "options": [
+            "Fotos von Wohnungen sind oft gefälscht.",
+            "Ihr Beruf wirkt sich auf ihr Privatleben aus.",
+            "Sie zieht wegen der Arbeit häufig um."
+          ],
+          "correct": 1,
+          "why": "El ejemplo ilustra la frase anterior: *Auch privat lässt sich die Nase nicht abschalten.*"
+        },
+        {
+          "type": "choice",
+          "question": "Was bedauert Judith am Schluss scherzhaft?",
+          "options": [
+            "Sie kann ihren Lieblingsgeruch nicht aufbewahren.",
+            "Sie hat bei der Arbeit nie Rosen im Glas.",
+            "Sie darf bei Regen nicht arbeiten."
+          ],
+          "correct": 0,
+          "why": "Su olor favorito es la lluvia sobre el asfalto caliente: *Leider passt der in kein Glas.*"
+        }
+      ]
+    },
+    {
+      "id": "de-r16",
+      "level": "B2",
+      "topic": "leisure",
+      "title": "Abgehakt",
+      "can": "Puedo seguir las ideas y la ironía de un ensayo breve.",
+      "text": [
+        "Ich muss etwas gestehen: Wenn ich etwas erledigt habe, das nicht auf meiner Liste stand, schreibe ich es nachträglich darauf, nur um es durchstreichen zu können. Lange hielt ich das für eine private Macke. Dann erzählte ich bei einem Abendessen davon, und drei von fünf Gästen fragten erleichtert: „Du auch?“",
+        "Meine Listen begleiten mich überallhin. Sie stecken in Manteltaschen, kleben am Kühlschrank und dienen als Lesezeichen. Manche sind nützlich, andere rätselhaft. Neulich fand ich einen Zettel, auf dem nur „Ente, dringend!“ stand. Bis heute weiß ich nicht, ob ich sie kaufen, füttern oder zeichnen sollte.",
+        "Man könnte meinen, Listen seien etwas für Ordentliche. Bei mir ist das Gegenteil der Fall. In meinem Kopf reden zehn Dinge gleichzeitig, und erst auf dem Papier lernen sie, sich hintereinander anzustellen. Die Aufgaben werden dadurch nicht weniger, aber leiser.",
+        "Gefährlich wird es, wenn die Liste das Kommando übernimmt. Im Frühling brach ich einen wunderbaren Spaziergang ab, obwohl niemand auf mich wartete außer drei leeren Kästchen. Seitdem gilt eine neue Regel: Die letzte Zeile bleibt frei. Dort steht kein Vorhaben. Erst abends trage ich ein, was ungeplant gekommen ist. Gestern zum Beispiel: „Mit dem Briefträger über Wale geredet.“ Durchgestrichen habe ich das nicht. So etwas will man ja nicht loswerden."
+      ],
+      "glossary": [
+        { "word": "abhaken", "translation": "marcar como hecho" },
+        { "word": "gestehen", "translation": "confesar" },
+        { "word": "nachträglich", "translation": "a posteriori" },
+        { "word": "durchstreichen", "translation": "tachar" },
+        { "word": "die Macke", "translation": "la manía" },
+        { "word": "das Lesezeichen", "translation": "el marcapáginas" },
+        { "word": "sich anstellen", "translation": "ponerse en la cola" },
+        { "word": "das Kästchen", "translation": "la casilla" },
+        { "word": "das Vorhaben", "translation": "el propósito, el plan" },
+        { "word": "loswerden", "translation": "librarse de" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was stellte sich bei dem Abendessen heraus?",
+          "options": [
+            "Mehrere Gäste machen das Gleiche.",
+            "Die Gäste fanden das Thema peinlich.",
+            "Niemand sonst schreibt Listen."
+          ],
+          "correct": 0,
+          "why": "Tres de cinco invitados preguntaron con alivio *„Du auch?“*: tienen la misma manía."
+        },
+        {
+          "type": "choice",
+          "question": "Wofür ist die Ente ein Beispiel?",
+          "options": [
+            "Für Aufgaben, die besonders eilig sind",
+            "Für den Nutzen von Einkaufslisten",
+            "Für Notizen, die man später nicht mehr versteht"
+          ],
+          "correct": 2,
+          "why": "Es un ejemplo de lista *rätselhaft*: ya no sabe qué quería hacer con el pato."
+        },
+        {
+          "type": "choice",
+          "question": "Wobei helfen die Listen laut Text?",
+          "options": [
+            "Sie verringern die Zahl der Aufgaben.",
+            "Sie bringen Ruhe in die Gedanken.",
+            "Sie machen aus jedem einen ordentlichen Menschen."
+          ],
+          "correct": 1,
+          "why": "Las tareas no son menos, *aber leiser*: sobre el papel, las ideas se ponen en fila."
+        },
+        {
+          "type": "choice",
+          "question": "Warum endete der Spaziergang im Frühling so früh?",
+          "options": [
+            "Drei Bekannte warteten schon.",
+            "Der Weg war länger als geplant.",
+            "Es waren noch Aufgaben offen."
+          ],
+          "correct": 2,
+          "why": "Nadie esperaba, *außer drei leeren Kästchen*: tareas sin marcar en la lista."
+        },
+        {
+          "type": "choice",
+          "question": "Warum wird der Satz über die Wale nicht durchgestrichen?",
+          "options": [
+            "Er steht für etwas, das man behalten möchte.",
+            "Er steht für etwas, das noch zu tun ist.",
+            "Er wurde aus Versehen auf die Liste geschrieben."
+          ],
+          "correct": 0,
+          "why": "Es un recuerdo bonito, no una tarea: *So etwas will man ja nicht loswerden.*"
+        }
+      ]
+    },
+    {
+      "id": "de-r17",
+      "level": "B2",
+      "topic": "home",
+      "title": "Beschwerde aus dem Nordturm",
+      "can": "Puedo reconocer el humor en una carta de queja formal.",
+      "text": [
+        "Sehr geehrte Familie Behrens,",
+        "seit 1683 spuke ich in diesem Schloss, und zwar zur vollen Zufriedenheit aller Beteiligten. Seit Ihrem Einzug im Mai ist ein geregeltes Arbeiten jedoch nicht mehr möglich. Ich sehe mich daher gezwungen, mich schriftlich an Sie zu wenden.",
+        "Erstens: die Treppe. Über dreihundert Jahre lang hat die siebte Stufe zuverlässig geknarrt. Sie haben sie reparieren lassen, ohne mich auch nur zu fragen. Nun schwebe ich völlig lautlos hinunter und werde von niemandem bemerkt.",
+        "Zweitens: das Licht. Kaum betrete ich den Flur, gehen sämtliche Lampen automatisch an. Wissen Sie eigentlich, wie blass man in dieser Beleuchtung wirkt?",
+        "Drittens, und das schmerzt am meisten: Ihre Tochter Frieda. Als ich ihr um Mitternacht mit dem Kopf unter dem Arm erschien, fragte sie, ob man damit auch kegeln könne. Seitdem klopft sie jeden Abend an meine Wand und möchte spielen. Ich komme kaum noch zum Heulen.",
+        "Ich fordere Sie deshalb auf, bis Monatsende mindestens eine Stufe wieder knarren zu lassen und die Lampen ab Mitternacht auszuschalten. Andernfalls müsste ich mir ein anderes Schloss suchen, was heutzutage bekanntlich nicht einfach ist.",
+        "Mit eisigen Grüßen",
+        "Kunibert von Grauenfels",
+        "PS: Was Frieda betrifft, brauchen Sie nichts zu unternehmen. Sie darf weiterhin klopfen. Dienstags bitte schon um acht, dann haben wir mehr Zeit."
+      ],
+      "glossary": [
+        { "word": "die Beschwerde", "translation": "la queja" },
+        { "word": "spuken", "translation": "aparecerse (un fantasma)" },
+        { "word": "die Stufe", "translation": "el escalón" },
+        { "word": "knarren", "translation": "crujir" },
+        { "word": "schweben", "translation": "flotar" },
+        { "word": "lautlos", "translation": "sin hacer ruido" },
+        { "word": "blass", "translation": "pálido, pálida" },
+        { "word": "kegeln", "translation": "jugar a los bolos" },
+        { "word": "heulen", "translation": "aullar" },
+        { "word": "auffordern", "translation": "instar, requerir" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was ist für Kunibert an der reparierten Treppe schlimm?",
+          "options": [
+            "Die Arbeiten haben zu viel Lärm gemacht.",
+            "Ohne das Geräusch nimmt ihn niemand wahr.",
+            "Er ist auf der neuen Stufe gestürzt."
+          ],
+          "correct": 1,
+          "why": "El escalón ya no cruje: baja *völlig lautlos* y *werde von niemandem bemerkt*."
+        },
+        {
+          "type": "choice",
+          "question": "Was stört ihn am Licht im Flur?",
+          "options": [ "Er sieht darin nicht gut aus.", "Es verbraucht zu viel Strom.", "Es geht oft nicht an." ],
+          "correct": 0,
+          "why": "Se queja de lo pálido que parece: *wie blass man in dieser Beleuchtung wirkt*."
+        },
+        {
+          "type": "choice",
+          "question": "Wie reagierte Frieda auf das Gespenst?",
+          "options": [ "Sie lief erschrocken weg.", "Sie rief sofort ihre Eltern.", "Sie wollte mit ihm spielen." ],
+          "correct": 2,
+          "why": "Preguntó si con la cabeza se podía jugar a los bolos, y desde entonces *möchte spielen*."
+        },
+        {
+          "type": "choice",
+          "question": "Was kündigt Kunibert an, falls nichts geschieht?",
+          "options": [
+            "Er würde das Schloss verlassen.",
+            "Er würde die Treppe zerstören.",
+            "Er würde jede Nacht lauter heulen."
+          ],
+          "correct": 0,
+          "why": "*Andernfalls müsste ich mir ein anderes Schloss suchen*: se iría de allí."
+        },
+        {
+          "type": "choice",
+          "question": "Was verrät das PS?",
+          "options": [
+            "Dienstags möchte er seine Ruhe haben.",
+            "Er hat Friedas Besuche in Wahrheit gern.",
+            "Friedas Eltern sollen strenger sein."
+          ],
+          "correct": 1,
+          "why": "En la carta se queja de Frieda, pero al final pide que venga antes: *dann haben wir mehr Zeit*."
+        }
+      ]
+    },
+    {
+      "id": "de-r18",
+      "level": "B2",
+      "topic": "technology",
+      "title": "Sieben Minuten Regen",
+      "can": "Puedo entender un relato breve de ciencia ficción y lo que no dice abiertamente.",
+      "text": [
+        "In der Siedlung auf dem Mars gab es für alles einen Plan, besonders für das Wasser. Jeder Tropfen wurde gereinigt, gezählt und wiederverwendet.",
+        "Juna war neun und hier geboren. Von der Erde kannte sie nur, was ihre Großmutter Edda erzählte, die das große Gewächshaus leitete. Berge konnte Juna sich vorstellen, sogar das Meer. Nur eine Sache glaubte sie nicht. „Wasser, das einfach vom Himmel fällt? Auf alle? Und niemand bezahlt dafür?“",
+        "„Manche haben sich sogar darüber beschwert“, sagte Edda.",
+        "Kurz vor ihrem Ruhestand bat Edda die ganze Siedlung ins Gewächshaus, angeblich zu einer Sicherheitsübung. Als alle zwischen den Tomaten standen, wurde das Licht grau, und unter der Decke öffneten sich hunderte Düsen. Jemand schrie auf. Zwei Techniker rannten zur Steuerung, doch der Schlüssel fehlte. Dann wurde es still, bis auf das Trommeln auf den Blättern. Juna streckte die Zunge heraus. Der strenge Direktor, der als junger Mann von der Erde gekommen war, stand mit geschlossenen Augen da und ging keinen Schritt zur Seite.",
+        "Nach sieben Minuten war es vorbei. Das Wasser floss durch den Boden zurück in die Tanks, kaum ein Liter ging verloren. „Technischer Defekt“, schrieb Edda in den Bericht. In ihrer Jackentasche klimperte ein Schlüssel.",
+        "Der Direktor las den Bericht lange. Dann unterschrieb er und fügte mit der Hand einen Satz hinzu: „Defekt bitte jedes Jahr wiederholen.“"
+      ],
+      "glossary": [
+        { "word": "die Siedlung", "translation": "la colonia, el asentamiento" },
+        { "word": "der Tropfen", "translation": "la gota" },
+        { "word": "das Gewächshaus", "translation": "el invernadero" },
+        { "word": "der Ruhestand", "translation": "la jubilación" },
+        { "word": "angeblich", "translation": "supuestamente" },
+        { "word": "die Düse", "translation": "el aspersor, la boquilla" },
+        { "word": "die Steuerung", "translation": "el panel de control" },
+        { "word": "das Trommeln", "translation": "el tamborileo" },
+        { "word": "klimpern", "translation": "tintinear" },
+        { "word": "hinzufügen", "translation": "añadir" }
+      ],
+      "questions": [
+        {
+          "type": "choice",
+          "question": "Was konnte Juna sich nicht vorstellen?",
+          "options": [
+            "Dass es auf der Erde Berge gibt",
+            "Dass das Meer aus Wasser besteht",
+            "Dass Wasser vom Himmel fällt"
+          ],
+          "correct": 2,
+          "why": "Montañas y mar sí se los imaginaba. Lo que no creía era *Wasser, das einfach vom Himmel fällt*."
+        },
+        {
+          "type": "choice",
+          "question": "Warum kamen alle ins Gewächshaus?",
+          "options": [
+            "Man hatte sie zu einer Übung eingeladen.",
+            "Sie wollten Eddas Abschied feiern.",
+            "Sie sollten bei der Ernte helfen."
+          ],
+          "correct": 0,
+          "why": "Edda los reunió *angeblich zu einer Sicherheitsübung*. Era un pretexto."
+        },
+        {
+          "type": "choice",
+          "question": "Was lässt das Verhalten des Direktors im Regen vermuten?",
+          "options": [
+            "Er ärgert sich über das verlorene Wasser.",
+            "Der Regen weckt bei ihm Erinnerungen.",
+            "Er versteht nicht, was gerade passiert."
+          ],
+          "correct": 1,
+          "why": "Vino de la Tierra de joven y se queda *mit geschlossenen Augen*, sin apartarse: conoce la lluvia y la disfruta."
+        },
+        {
+          "type": "choice",
+          "question": "Was erfährt man durch den Schlüssel in der Jackentasche?",
+          "options": [
+            "Edda hat den Regen geplant.",
+            "Edda hat den Defekt repariert.",
+            "Edda will die Siedlung verlassen."
+          ],
+          "correct": 0,
+          "why": "A los técnicos les faltaba la llave y la tenía Edda. No fue una avería: lo preparó ella."
+        },
+        {
+          "type": "choice",
+          "question": "Was will der Direktor mit seinem Satz erreichen?",
+          "options": [
+            "Die Anlage soll besser kontrolliert werden.",
+            "Edda soll ihren Fehler erklären.",
+            "Es soll wieder einmal regnen."
+          ],
+          "correct": 2,
+          "why": "Pide repetir la «avería» *jedes Jahr*: ha entendido lo que pasó y quiere más lluvia."
+        }
+      ]
     }
   ]
 }

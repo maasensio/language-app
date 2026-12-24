@@ -1352,6 +1352,505 @@
           "why": "El Konjunktiv I transmite palabras ajenas de forma neutral: ni las confirma ni las niega."
         }
       ]
+    },
+    {
+      "id": "de-g16",
+      "level": "B1",
+      "title": "Verbos modales: deber, permiso y suposiciones",
+      "can": "Puedo decir qué hay que hacer, qué está permitido y qué supongo.",
+      "explanation": [
+        "Con *müssen*, *können*, *dürfen* y *sollen*, el segundo verbo va al final, en infinitivo y **sin** *zu*: *Ich muss heute lange arbeiten.*",
+        "Cuidado con la negación: *Du musst nicht kommen* significa «no hace falta que vengas»; *Du darfst nicht kommen* significa «no puedes venir, está prohibido».",
+        "Para el pasado se usa casi siempre el Präteritum, sin *Umlaut*: *ich musste, ich konnte, ich durfte, ich sollte*.",
+        "También sirven para suponer: *Er muss krank sein* (seguro que está enfermo), *Das kann nicht stimmen* (no puede ser verdad), *Sie soll sehr nett sein* (dicen que es muy maja)."
+      ],
+      "table": {
+        "head": [ "Verbo", "Presente", "Pasado", "Idea" ],
+        "rows": [
+          [ "müssen", "ich muss", "ich musste", "obligación" ],
+          [ "können", "ich kann", "ich konnte", "capacidad, posibilidad" ],
+          [ "dürfen", "ich darf", "ich durfte", "permiso" ],
+          [ "sollen", "ich soll", "ich sollte", "encargo, consejo" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Du musst nicht warten, ich komme später nach.",
+          "translation": "No hace falta que esperes, ya iré más tarde."
+        },
+        { "text": "Hier darf man nicht parken.", "translation": "Aquí no se puede aparcar." },
+        { "text": "Wir konnten gestern nicht schlafen.", "translation": "Ayer no pudimos dormir." },
+        {
+          "text": "Der neue Film soll sehr lustig sein.",
+          "translation": "Dicen que la nueva película es muy divertida."
+        }
+      ],
+      "tip": "Si en español puedes decir «no hace falta», usa *nicht müssen*. Si puedes decir «está prohibido», usa *nicht dürfen*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Morgen ist Feiertag. Du ___ nicht früh aufstehen, du kannst ausschlafen.",
+          "answers": [ "musst" ],
+          "hint": "müssen",
+          "why": "*Nicht müssen* significa «no hace falta». Con *du*, la forma es *musst*."
+        },
+        {
+          "type": "choice",
+          "question": "Auf einem Schild steht: „Betreten verboten!“ Was bedeutet das?",
+          "options": [
+            "Man muss hier nicht hineingehen.",
+            "Man darf hier nicht hineingehen.",
+            "Man soll hier schnell hineingehen."
+          ],
+          "correct": 1,
+          "why": "*Verboten* es una prohibición, y se expresa con *nicht dürfen*. *Nicht müssen* solo diría que no es necesario."
+        },
+        {
+          "type": "transform",
+          "prompt": "Pasa la frase al pasado con Präteritum.",
+          "source": "Wir müssen lange warten.",
+          "answers": [ "Wir mussten lange warten." ],
+          "why": "El Präteritum de *müssen* pierde el *Umlaut*: *wir mussten*. *Warten* sigue al final."
+        },
+        {
+          "type": "gap",
+          "text": "Als Kind ___ ich abends nicht fernsehen. Meine Eltern hatten es verboten.",
+          "answers": [ "durfte" ],
+          "hint": "dürfen",
+          "why": "Era una prohibición en el pasado: *ich durfte nicht*, sin *Umlaut*."
+        },
+        {
+          "type": "fix",
+          "text": "Gestern musste ich lange gewartet.",
+          "answers": [ "Gestern musste ich lange warten.", "Ich musste gestern lange warten." ],
+          "why": "Detrás de un verbo modal va el infinitivo, *warten*, no el participio."
+        },
+        {
+          "type": "order",
+          "answer": "Das kann nicht die richtige Adresse sein.",
+          "also": [ "Das kann die richtige Adresse nicht sein.", "Die richtige Adresse kann das nicht sein." ],
+          "hint": "Empieza por *Das*.",
+          "translation": "Esta no puede ser la dirección correcta.",
+          "why": "*Kann nicht* expresa que algo te parece imposible. El infinitivo *sein* va al final."
+        },
+        {
+          "type": "choice",
+          "question": "„Das neue Restaurant soll sehr gut sein.“ Was bedeutet der Satz?",
+          "options": [
+            "Ich habe dort schon oft gut gegessen.",
+            "Das Restaurant war früher besser.",
+            "Andere Leute sagen, dass es gut ist."
+          ],
+          "correct": 2,
+          "why": "Aquí *soll* transmite lo que dice la gente: «dicen que es muy bueno»."
+        },
+        {
+          "type": "transform",
+          "prompt": "Expresa la segunda frase como deducción con *müssen*. Empieza por *Paula*.",
+          "source": "Das Licht ist an. Sicher ist Paula zu Hause.",
+          "answers": [ "Paula muss zu Hause sein." ],
+          "why": "*Muss … sein* expresa una deducción casi segura: «tiene que estar en casa»."
+        }
+      ]
+    },
+    {
+      "id": "de-g17",
+      "level": "B1",
+      "title": "El orden de la frase principal y el lugar de nicht",
+      "can": "Puedo ordenar cuándo, cómo y dónde, y negar una frase.",
+      "explanation": [
+        "El verbo conjugado ocupa siempre la **segunda posición**. Si empiezas por otra cosa que no sea el sujeto, el sujeto pasa detrás del verbo: *Heute gehe ich ins Kino.*",
+        "En el centro de la frase, el orden más habitual es **cuándo – cómo – dónde**: *Ich fahre morgen mit dem Zug nach Bonn.* En español solemos decirlo justo al revés.",
+        "Si *nicht* niega toda la frase, va hacia el final: *Ich kenne den Mann nicht.* Pero se coloca **delante** de lo que cierra la frase: participios, infinitivos, prefijos separados, adjetivos con *sein* y lugares: *Er ist nicht müde. Wir gehen nicht ins Kino.*",
+        "Si solo niegas una parte, *nicht* va justo delante de ella, y a menudo sigue *sondern*: *Nicht ich habe angerufen, sondern Eva.*"
+      ],
+      "examples": [
+        {
+          "text": "Am Freitag essen wir bei meinen Eltern.",
+          "translation": "El viernes comemos en casa de mis padres."
+        },
+        {
+          "text": "Sie geht jeden Morgen zu Fuß zur Schule.",
+          "translation": "Va todas las mañanas a pie al colegio."
+        },
+        { "text": "Ich habe die Nachricht nicht gelesen.", "translation": "No he leído el mensaje." },
+        { "text": "Wir treffen uns nicht heute, sondern morgen.", "translation": "No quedamos hoy, sino mañana." }
+      ],
+      "tip": "Recuerda las tres preguntas en este orden: *wann? – wie? – wo(hin)?*",
+      "exercises": [
+        {
+          "type": "order",
+          "answer": "Ich fahre morgen mit dem Bus in die Stadt.",
+          "hint": "Empieza por *Ich* y sigue el orden cuándo – cómo – adónde.",
+          "translation": "Mañana voy en autobús al centro.",
+          "why": "Primero *morgen* (cuándo), después *mit dem Bus* (cómo) y al final *in die Stadt* (adónde)."
+        },
+        {
+          "type": "fix",
+          "text": "Heute ich gehe ins Schwimmbad.",
+          "answers": [ "Heute gehe ich ins Schwimmbad.", "Ich gehe heute ins Schwimmbad." ],
+          "why": "El verbo va en segunda posición. Si la frase empieza por *heute*, el sujeto pasa detrás del verbo."
+        },
+        {
+          "type": "choice",
+          "question": "Welcher Satz ist richtig?",
+          "options": [
+            "Er hat mich angerufen nicht.",
+            "Er nicht hat mich angerufen.",
+            "Er hat mich nicht angerufen."
+          ],
+          "correct": 2,
+          "why": "*Nicht* se coloca delante del participio, que cierra la frase."
+        },
+        {
+          "type": "transform",
+          "prompt": "Niega la frase con *nicht*.",
+          "source": "Der Film ist interessant.",
+          "answers": [ "Der Film ist nicht interessant." ],
+          "why": "Con *sein*, *nicht* va delante del adjetivo."
+        },
+        {
+          "type": "transform",
+          "prompt": "Empieza la frase por *Am Sonntag*.",
+          "source": "Wir besuchen am Sonntag unsere Tante.",
+          "answers": [ "Am Sonntag besuchen wir unsere Tante." ],
+          "why": "*Am Sonntag* ocupa la primera posición, *besuchen* la segunda, y *wir* va justo detrás."
+        },
+        {
+          "type": "fix",
+          "text": "Ich habe gestern gesehen einen Fuchs.",
+          "answers": [
+            "Ich habe gestern einen Fuchs gesehen.",
+            "Gestern habe ich einen Fuchs gesehen.",
+            "Einen Fuchs habe ich gestern gesehen."
+          ],
+          "why": "En el Perfekt, el participio *gesehen* cierra la frase, detrás del complemento."
+        },
+        {
+          "type": "order",
+          "answer": "Sie wohnt seit März nicht mehr in Hamburg.",
+          "also": [
+            "Sie wohnt in Hamburg seit März nicht mehr.",
+            "Seit März wohnt sie nicht mehr in Hamburg.",
+            "In Hamburg wohnt sie seit März nicht mehr."
+          ],
+          "hint": "Empieza por *Sie*.",
+          "translation": "Desde marzo ya no vive en Hamburgo.",
+          "why": "*Nicht mehr* va detrás del tiempo y delante del lugar, *in Hamburg*."
+        },
+        {
+          "type": "choice",
+          "question": "„Ich fahre nicht morgen, sondern am Freitag.“ Was wird hier verneint?",
+          "options": [ "Die ganze Reise", "Nur der Tag", "Nur das Verkehrsmittel" ],
+          "correct": 1,
+          "why": "*Nicht* está justo delante de *morgen*: el viaje se hace, pero otro día."
+        }
+      ]
+    },
+    {
+      "id": "de-g18",
+      "level": "B1",
+      "title": "Comparar: más, menos, igual y el mejor",
+      "can": "Puedo comparar personas, cosas y lugares.",
+      "explanation": [
+        "El comparativo se forma con *-er*, no con *mehr*: *klein – kleiner*. «Que» se dice *als*: *Mein Zimmer ist kleiner als deins.*",
+        "Para decir que dos cosas son iguales se usa *so … wie* o *genauso … wie*: *Er ist genauso alt wie ich.*",
+        "El superlativo tiene dos formas: *am kleinsten* detrás del verbo y *der/die/das kleinste* con artículo. Muchos adjetivos cortos llevan *Umlaut*: *alt – älter – am ältesten*.",
+        "Delante de un sustantivo, el comparativo también lleva la terminación del adjetivo: *ein kleineres Zimmer, eine ältere Frau*."
+      ],
+      "table": {
+        "head": [ "Base", "Comparativo", "Superlativo" ],
+        "rows": [
+          [ "schnell", "schneller", "am schnellsten" ],
+          [ "groß", "größer", "am größten" ],
+          [ "gut", "besser", "am besten" ],
+          [ "viel", "mehr", "am meisten" ],
+          [ "gern", "lieber", "am liebsten" ],
+          [ "hoch", "höher", "am höchsten" ]
+        ]
+      },
+      "examples": [
+        { "text": "Heute ist es wärmer als gestern.", "translation": "Hoy hace más calor que ayer." },
+        {
+          "text": "Dein Kuchen schmeckt genauso gut wie der von Oma.",
+          "translation": "Tu tarta está tan buena como la de la abuela."
+        },
+        {
+          "text": "Im Frühling ist der Park am schönsten.",
+          "translation": "En primavera es cuando el parque está más bonito."
+        }
+      ],
+      "tip": "Dos parejas que conviene memorizar: **-er als** (diferente) y **so … wie** (igual).",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Der Rhein ist ___ als die Elbe.",
+          "answers": [ "länger" ],
+          "hint": "lang",
+          "why": "*Als* indica que hace falta un comparativo. *Lang* añade *-er* y *Umlaut*: *länger*."
+        },
+        {
+          "type": "gap",
+          "text": "Meine Schwester ist genauso groß ___ ich.",
+          "answers": [ "wie" ],
+          "why": "Con *genauso* las dos partes son iguales, y se usa *wie*. *Als* solo va con el comparativo."
+        },
+        {
+          "type": "fix",
+          "text": "Dieser Koffer ist mehr schwer als meiner.",
+          "answers": [ "Dieser Koffer ist schwerer als meiner." ],
+          "why": "El comparativo se forma con *-er*, no con *mehr*: *schwerer*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Compara los precios con una forma de *teuer*. Empieza por *Das Sofa*.",
+          "source": "Der Sessel kostet 200 Euro. Das Sofa kostet 500 Euro.",
+          "answers": [ "Das Sofa ist teurer als der Sessel.", "Das Sofa ist viel teurer als der Sessel.", "Das Sofa ist 300 Euro teurer als der Sessel." ],
+          "why": "*Teuer* pierde una *e* en el comparativo: *teurer*. Después va *als*."
+        },
+        {
+          "type": "choice",
+          "question": "Ich suche eine ___ Wohnung, denn diese hier ist zu klein.",
+          "options": [ "größer", "größeren", "größere", "am größten" ],
+          "correct": 2,
+          "why": "Delante del sustantivo, el comparativo se declina: *eine größere Wohnung* (acusativo femenino)."
+        },
+        {
+          "type": "gap",
+          "text": "Kaffee trinke ich gern, Tee trinke ich lieber, aber am ___ trinke ich Kakao.",
+          "answers": [ "liebsten" ],
+          "hint": "gern",
+          "why": "La serie es irregular: *gern – lieber – am liebsten*."
+        },
+        {
+          "type": "order",
+          "answer": "Das ist der schönste Strand der ganzen Insel.",
+          "also": [ "Der schönste Strand der ganzen Insel ist das." ],
+          "hint": "Empieza por *Das*.",
+          "translation": "Es la playa más bonita de toda la isla.",
+          "why": "Con artículo, el superlativo lleva *-ste*: *der schönste Strand*. «De toda la isla» va en genitivo."
+        },
+        {
+          "type": "fix",
+          "text": "Von allen Zimmern ist dieses am hellste.",
+          "answers": [
+            "Von allen Zimmern ist dieses am hellsten.",
+            "Von allen Zimmern ist dieses das hellste.",
+            "Dieses ist von allen Zimmern am hellsten.", "Dieses ist von allen Zimmern das hellste."
+          ],
+          "why": "Detrás de *am*, el superlativo termina siempre en *-en*: *am hellsten*."
+        }
+      ]
+    },
+    {
+      "id": "de-g19",
+      "level": "B2",
+      "title": "Lo que pudo ser: Konjunktiv II del pasado",
+      "can": "Puedo hablar de lo que habría pasado y de lo que lamento.",
+      "explanation": [
+        "Para imaginar un pasado que no ocurrió se usa *hätte* o *wäre* **+ participio**: *Ich hätte dich angerufen* (te habría llamado), *Ich wäre gekommen* (habría venido).",
+        "La elección es la misma que en el Perfekt: los verbos que van con *sein* (*gehen, kommen, bleiben*…) llevan *wäre*; los demás, *hätte*.",
+        "En las condiciones, el alemán usa la misma forma en las dos partes: *Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.* En español cambiamos: «si hubiera tenido…, habría ido».",
+        "Para un reproche o un arrepentimiento se usan dos infinitivos al final: *Du hättest mich fragen sollen* (deberías haberme preguntado)."
+      ],
+      "table": {
+        "head": [ "", "con haben", "con sein" ],
+        "rows": [
+          [ "ich / er / sie / es", "hätte gemacht", "wäre gegangen" ],
+          [ "du", "hättest gemacht", "wärst gegangen" ],
+          [ "wir / sie / Sie", "hätten gemacht", "wären gegangen" ],
+          [ "ihr", "hättet gemacht", "wärt gegangen" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Ohne die Karte hätten wir den Weg nie gefunden.",
+          "translation": "Sin el mapa nunca habríamos encontrado el camino."
+        },
+        {
+          "text": "Wenn du mich geweckt hättest, wäre ich pünktlich gewesen.",
+          "translation": "Si me hubieras despertado, habría llegado a tiempo."
+        },
+        { "text": "Beinahe wäre die Vase vom Tisch gefallen.", "translation": "El jarrón casi se cae de la mesa." }
+      ],
+      "tip": "*Fast* o *beinahe* + Konjunktiv II del pasado significa que estuvo a punto de pasar, pero **no** pasó.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Wenn ich das gewusst ___, wäre ich früher gekommen.",
+          "answers": [ "hätte" ],
+          "hint": "haben, Konjunktiv II",
+          "why": "*Wissen* forma el Perfekt con *haben*, así que lleva *hätte*, al final de la subordinada."
+        },
+        {
+          "type": "gap",
+          "text": "Ohne deine Hilfe ___ wir den Zug verpasst.",
+          "answers": [ "hätten" ],
+          "hint": "haben, Konjunktiv II",
+          "why": "*Verpassen* va con *haben*. Con *wir*, la forma es *hätten*. En realidad no lo perdieron."
+        },
+        {
+          "type": "choice",
+          "question": "„Fast wäre ich gestürzt.“ Was ist passiert?",
+          "options": [ "Ich bin nicht gestürzt.", "Ich bin nur leicht gestürzt.", "Ich bin schon oft gestürzt." ],
+          "correct": 0,
+          "why": "*Fast wäre ich…* indica que estuvo a punto de ocurrir, pero no ocurrió."
+        },
+        {
+          "type": "transform",
+          "prompt": "Expresa la condición irreal con Konjunktiv II. Empieza por *Wenn*.",
+          "source": "Ich hatte keine Zeit. Deshalb bin ich nicht mitgekommen.",
+          "answers": [
+            "Wenn ich Zeit gehabt hätte, wäre ich mitgekommen.",
+            "Wenn ich Zeit gehabt hätte, dann wäre ich mitgekommen.",
+            "Wenn ich mehr Zeit gehabt hätte, wäre ich mitgekommen.",
+            "Wenn ich genug Zeit gehabt hätte, wäre ich mitgekommen."
+          ],
+          "why": "Se imagina lo contrario de lo que pasó: *Zeit gehabt hätte* y *wäre mitgekommen* (*mitkommen* va con *sein*)."
+        },
+        {
+          "type": "fix",
+          "text": "Wenn es geregnet hätte, hätten wir zu Hause geblieben.",
+          "answers": [
+            "Wenn es geregnet hätte, wären wir zu Hause geblieben.",
+            "Wir wären zu Hause geblieben, wenn es geregnet hätte."
+          ],
+          "why": "*Bleiben* forma el Perfekt con *sein*, por eso lleva *wären*."
+        },
+        {
+          "type": "order",
+          "answer": "Ich hätte dir gern beim Umzug geholfen.",
+          "also": [
+            "Ich hätte dir beim Umzug gern geholfen.",
+            "Gern hätte ich dir beim Umzug geholfen.",
+            "Beim Umzug hätte ich dir gern geholfen."
+          ],
+          "hint": "Empieza por *Ich*.",
+          "translation": "Me habría gustado ayudarte con la mudanza.",
+          "why": "*Hätte* va en segunda posición y el participio *geholfen* cierra la frase. *Gern* expresa «me habría gustado»."
+        },
+        {
+          "type": "choice",
+          "question": "Welcher Satz spricht über eine Möglichkeit, die schon vorbei ist?",
+          "options": [
+            "Wenn ich Geld hätte, würde ich eine lange Reise machen.",
+            "Wenn ich Geld gehabt hätte, wäre ich verreist.",
+            "Wenn ich Geld habe, mache ich eine lange Reise."
+          ],
+          "correct": 1,
+          "why": "*Gehabt hätte* y *wäre verreist* hablan del pasado: ya no se puede cambiar."
+        },
+        {
+          "type": "transform",
+          "prompt": "Di qué habrías hecho tú. Empieza por *An deiner Stelle*.",
+          "source": "Ich habe den Arzt nicht angerufen.",
+          "answers": [ "An deiner Stelle hätte ich den Arzt angerufen." ],
+          "why": "*Anrufen* va con *haben*: *hätte … angerufen*. Tras *An deiner Stelle*, el verbo va en segunda posición."
+        }
+      ]
+    },
+    {
+      "id": "de-g20",
+      "level": "B2",
+      "title": "Participios como adjetivos: lachend y geschrieben",
+      "can": "Puedo describir cosas y personas con un participio delante del sustantivo.",
+      "explanation": [
+        "El **Partizip I** se forma con infinitivo + *-d* y describe algo que **está ocurriendo**: *lachen – lachend – das lachende Kind* (el niño que ríe).",
+        "El **Partizip II** describe normalmente algo **ya hecho** o terminado: *schreiben – geschrieben – der geschriebene Brief* (la carta escrita).",
+        "Delante de un sustantivo, los dos llevan las terminaciones normales del adjetivo: *ein lachendes Kind, mit dem geschriebenen Brief*.",
+        "En textos escritos, el participio puede llevar delante más información. Equivale a una frase de relativo: *die im Hof spielenden Kinder* = *die Kinder, die im Hof spielen*."
+      ],
+      "table": {
+        "head": [ "Verbo", "Partizip I (en curso)", "Partizip II (terminado)" ],
+        "rows": [
+          [ "kochen", "kochendes Wasser", "gekochtes Gemüse" ],
+          [ "fallen", "fallende Blätter", "gefallene Blätter" ],
+          [ "schreiben", "eine schreibende Hand", "ein geschriebener Brief" ]
+        ]
+      },
+      "examples": [
+        {
+          "text": "Der schlafende Hund bemerkte uns nicht.",
+          "translation": "El perro dormido no se dio cuenta de que estábamos allí."
+        },
+        {
+          "text": "Das gestohlene Fahrrad stand vor dem Rathaus.",
+          "translation": "La bici robada estaba delante del ayuntamiento."
+        },
+        {
+          "text": "Alle warteten auf den aus Prag kommenden Zug.",
+          "translation": "Todo el mundo esperaba el tren procedente de Praga."
+        }
+      ],
+      "tip": "Pregúntate: ¿está pasando (*-end*) o ya está hecho (*ge-*)? El español suele usar una frase con «que» donde el alemán usa *-end*.",
+      "exercises": [
+        {
+          "type": "gap",
+          "text": "Sei leise und weck das ___ Baby nicht!",
+          "answers": [ "schlafende" ],
+          "hint": "schlafen",
+          "why": "El bebé está durmiendo ahora: Partizip I, *schlafend*, con la terminación *-e* tras *das*."
+        },
+        {
+          "type": "choice",
+          "question": "Was ist „kochendes Wasser“?",
+          "options": [
+            "Wasser, das vorher gekocht wurde",
+            "Wasser, das gerade kocht",
+            "Wasser, das man zum Kochen braucht"
+          ],
+          "correct": 1,
+          "why": "El Partizip I indica algo en curso: el agua está hirviendo en este momento."
+        },
+        {
+          "type": "gap",
+          "text": "Der frisch ___ Kuchen riecht wunderbar.",
+          "answers": [ "gebackene" ],
+          "hint": "backen",
+          "why": "El pastel ya está hecho: Partizip II, *gebacken*, con la terminación *-e* tras *der*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Convierte la frase de relativo en un participio delante de *Brief*.",
+          "source": "Der Brief, der gestern geschrieben wurde, liegt auf dem Tisch.",
+          "answers": [
+            "Der gestern geschriebene Brief liegt auf dem Tisch.",
+            "Auf dem Tisch liegt der gestern geschriebene Brief."
+          ],
+          "why": "La información va entre el artículo y el sustantivo: *der gestern geschriebene Brief*."
+        },
+        {
+          "type": "transform",
+          "prompt": "Cambia el participio por una frase de relativo. Empieza por *Die Kinder, die*.",
+          "source": "Die im Hof spielenden Kinder sind laut.",
+          "answers": [
+            "Die Kinder, die im Hof spielen, sind laut.",
+            "Die Kinder, die gerade im Hof spielen, sind laut."
+          ],
+          "why": "*Spielend* equivale a una frase de relativo con el verbo al final: *die im Hof spielen*."
+        },
+        {
+          "type": "fix",
+          "text": "Wir suchen den verlorene Schlüssel.",
+          "answers": [ "Wir suchen den verlorenen Schlüssel." ],
+          "why": "El participio se declina como un adjetivo: en acusativo masculino, tras *den*, termina en *-en*."
+        },
+        {
+          "type": "order",
+          "answer": "Auf dem Dach saß eine laut singende Amsel.",
+          "also": [ "Eine laut singende Amsel saß auf dem Dach." ],
+          "hint": "Empieza por *Auf*.",
+          "translation": "En el tejado había un mirlo cantando a pleno pulmón.",
+          "why": "*Laut* acompaña al participio y va delante de él: *eine laut singende Amsel*."
+        },
+        {
+          "type": "choice",
+          "question": "Die Feuerwehr war nach fünf Minuten bei dem ___ Haus und löschte das Feuer.",
+          "options": [ "brennende", "gebrannten", "gebrannte", "brennenden" ],
+          "correct": 3,
+          "why": "La casa ardía en ese momento: Partizip I. En dativo, tras *dem*, la terminación es *-en*."
+        }
+      ]
     }
   ]
 }

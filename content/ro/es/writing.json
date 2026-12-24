@@ -80,6 +80,90 @@
         "¿Has usado *nu* delante del verbo para decir qué no tiene?",
         "¿Son correctos los plurales (*două camere*)?"
       ]
+    },
+    {
+      "id": "ro-w04",
+      "level": "A2",
+      "topic": "leisure",
+      "title": "Un weekend de neuitat",
+      "can": "Puedo contar qué hice el fin de semana.",
+      "task": "Una amiga rumana te pregunta qué tal el fin de semana. Escríbele y cuéntaselo (50-80 palabras).",
+      "points": [
+        "Dónde estuviste y con quién",
+        "Dos o tres cosas que hiciste",
+        "Algo inesperado o divertido que pasó",
+        "Qué te gustó más y una pregunta para ella"
+      ],
+      "useful": [
+        { "text": "Sâmbătă am fost la...", "translation": "El sábado estuve en..." },
+        { "text": "mai întâi... apoi...", "translation": "primero... después..." },
+        { "text": "Deodată...", "translation": "De repente..." },
+        { "text": "Mi-a plăcut mult.", "translation": "Me gustó mucho." }
+      ],
+      "model": "Bună, Ioana! Sâmbătă am fost la munte cu doi prieteni. Mai întâi am mers trei ore pe jos, apoi am mâncat lângă un lac. Deodată a apărut o capră și ne-a furat pâinea! Am râs mult, dar ne-a fost foame toată ziua. Seara am ajuns acasă obosiți și fericiți. Cel mai mult mi-a plăcut lacul. Tu ce ai făcut în weekend?",
+      "checklist": [
+        "¿Has usado el auxiliar correcto (*am, ai, a, am, ați, au*)?",
+        "¿Has ordenado la historia con *mai întâi*, *apoi* o *deodată*?",
+        "¿Has contado algo inesperado?",
+        "¿Has dicho qué te gustó con *mi-a plăcut*?",
+        "¿Has terminado con una pregunta?"
+      ]
+    },
+    {
+      "id": "ro-w05",
+      "level": "A2",
+      "topic": "education",
+      "title": "Întrebări despre un curs",
+      "can": "Puedo pedir información por escrito con cortesía.",
+      "task": "Has visto el anuncio de un curso de cocina rumana. Escribe un correo para pedir información (50-80 palabras).",
+      "points": [
+        "Saluda y di por qué escribes",
+        "Pregunta por el horario y el precio",
+        "Explica qué nivel de cocina y de rumano tienes",
+        "Haz otra pregunta, da las gracias y despídete"
+      ],
+      "useful": [
+        { "text": "Bună ziua,", "translation": "Buenos días:" },
+        { "text": "Aș vrea să știu...", "translation": "Me gustaría saber..." },
+        { "text": "Trebuie să aduc ceva?", "translation": "¿Tengo que llevar algo?" },
+        { "text": "Vă mulțumesc!", "translation": "¡Gracias!" },
+        { "text": "O zi bună!", "translation": "¡Que tenga un buen día!" }
+      ],
+      "model": "Bună ziua, am văzut anunțul pentru cursul de gătit și aș vrea să particip. Puteți să-mi spuneți în ce zile este și cât costă? Eu știu să fac doar omletă, dar îmi place mult mâncarea românească. Vorbesc puțin română și înțeleg mai bine când oamenii vorbesc rar. Trebuie să aduc ceva de acasă? Vă mulțumesc pentru răspuns! O zi bună, Marta Gil",
+      "checklist": [
+        "¿Has tratado de usted con *vă* y *puteți*?",
+        "¿Has preguntado por el horario y el precio?",
+        "¿Has usado *să* con el verbo conjugado (*aș vrea să particip*)?",
+        "¿Has dado las gracias y te has despedido?"
+      ]
+    },
+    {
+      "id": "ro-w06",
+      "level": "A2",
+      "topic": "city",
+      "title": "Vino în orașul meu!",
+      "can": "Puedo proponer planes y comparar lugares.",
+      "task": "Un amigo rumano va a pasar dos días en tu ciudad o pueblo. Escríbele qué vais a hacer (50-80 palabras).",
+      "points": [
+        "Di que te alegra su visita",
+        "Cuenta el plan de cada día",
+        "Compara dos lugares o dos comidas",
+        "Dale un consejo práctico"
+      ],
+      "useful": [
+        { "text": "Mă bucur că vii!", "translation": "¡Me alegro de que vengas!" },
+        { "text": "O să mergem la...", "translation": "Vamos a ir a..." },
+        { "text": "mai liniștit decât...", "translation": "más tranquilo que..." },
+        { "text": "Nu uita să aduci...", "translation": "No olvides traer..." }
+      ],
+      "model": "Dragă Matei, mă bucur mult că vii! Vineri o să te aștept la gară și o să mâncăm în centru. Sâmbătă o să vizităm piața veche și o să ne plimbăm pe lângă râu. Muzeul este interesant, dar grădina lui e și mai frumoasă decât tablourile. Seara o să-ți fac o supă după rețeta bunicii mele. Nu uita să aduci pantofi comozi! Pe curând, Alba",
+      "checklist": [
+        "¿Has hablado del futuro con *o să*?",
+        "¿Has explicado qué haréis cada día?",
+        "¿Has comparado algo con *mai … decât*?",
+        "¿Has dado un consejo?",
+        "¿Has saludado y te has despedido?"
+      ]
     }
   ]
 }

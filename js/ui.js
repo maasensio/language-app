@@ -42,12 +42,12 @@ export function nounTag(language, noun) {
 export const genderName = (noun) => GENDERS[noun.gender];
 
 const ICONS = {
-  today: "M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6 7 7M17 17l1.4 1.4M5.6 18.4 7 17M17 7l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z",
-  practice: "M4 6h9M4 12h16M4 18h6M17 3v6M14 6h6M14 15v6M11 18h6",
-  progress: "M4 20h16M6 20v-5M12 20V9M18 20V4",
-  settings: "M4 7h10M18 7h2M4 17h2M10 17h10M16 4.5v5M8 14.5v5",
+  today: "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8.5 15l2.5 2.5 4.5-4.5",
+  practice: "M7 6v12M4 9v6M17 6v12M20 9v6M7 12h10",
+  progress: "M4 20h16M5 15l5-5 4 3 6-8M15.5 5H20v4.5",
+  settings: "M12 8.700a3.300 3.300 0 1 0 0 6.600 3.300 3.300 0 0 0 0-6.600zM10.300 3h3.400l.5 2.600 1.700 1 2.500-.900 1.700 2.900-2 1.800v2.200l2 1.800-1.700 2.900-2.500-.900-1.700 1-.5 2.600h-3.400l-.5-2.600-1.700-1-2.500.900-1.700-2.900 2-1.800v-2.200l-2-1.800 1.700-2.900 2.500.900 1.700-1z",
   vocabulary: "M5 4h11l3 3v13H5zM9 10h6M9 14h4",
-  grammar: "M4 7h5v5H4zM15 7h5v5h-5zM9 9.500h6M6.500 12v6h11v-6",
+  grammar: "M4 5h16v11h-9l-4 4v-4H4zM8 9h8M8 12h5",
   listening: "M4 14v-2a8 8 0 0 1 16 0v2M4 14h3v6H5a1 1 0 0 1-1-1zM20 14h-3v6h2a1 1 0 0 0 1-1z",
   reading: "M12 6c-2-1.500-5-2-8-2v14c3 0 6 .5 8 2 2-1.500 5-2 8-2V4c-3 0-6 .5-8 2zM12 6v14",
   writing: "M4 20l1-4L16 5l3 3L8 19zM13 8l3 3M13 20h7",
@@ -72,6 +72,9 @@ export function icon(name) {
   svg.append(path);
   return svg;
 }
+
+// Flags are drawn by hand: Windows does not show the flag emoji.
+export const flag = ({ id }) => h("img", { class: "flag", src: `icons/flags/${id}.svg`, alt: "", width: "30", height: "20" });
 
 export const button = (text, onclick, { kind = "secondary", iconName, ...props } = {}) =>
   h("button", { type: "button", class: `button ${kind}`, onclick, ...props }, iconName && icon(iconName), h("span", {}, text));
