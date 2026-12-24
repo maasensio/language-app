@@ -138,3 +138,20 @@ test("the plan holds the check until its words are started, and goes on meanwhil
   expect(planned(false)).toBe("fr-g01");
   expect(planned(true)).toBe("fr-g02");
 });
+
+test("after the chosen level come the next ones, and then the nearest ones below", async () => {
+  const { levelRank } = await import("../js/schedule.js");
+  const from = (chosen) => ["B2", "A1", "B1", "A2"].sort((a, b) => levelRank(a, chosen) - levelRank(b, chosen)).join(" ");
+  expect(from("A1")).toBe("A1 A2 B1 B2");
+  expect(from("A2")).toBe("A2 B1 B2 A1");
+  expect(from("B2")).toBe("B2 B1 A2 A1");
+});
+
+test("questions are in Spanish for beginners and in German from B1 on", async () => {
+  const { reading, listening, exams } = Object.fromEntries(["reading", "listening", "exams"].map((name) => [name, require(`../content/de/es/${name}.json`)]));
+  const spanish = (question) => /¿/.test(question);
+  for (const { id, level, questions } of [...reading.texts, ...listening.audios]) {
+    for (const { question } of questions) if (question) expect.soft(spanish(question), id).toBe(level < "B1");
+  }
+  expect(exams.exams.length).toBeGreaterThan(2);
+});

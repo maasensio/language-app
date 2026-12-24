@@ -1716,6 +1716,270 @@
         "Er pfeift seit elf Tagen dieselbe Melodie.",
         "Seit gestern pfeife ich sie auch."
       ]
+    },
+    {
+      "id": "de-l19",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "Neu im Kurs",
+      "situation": "Dos personas se conocen el primer día de un curso.",
+      "can": "Puedo entender una presentación entre dos personas.",
+      "lines": [
+        {"speaker": "A", "text": "Hallo! Ist der Platz frei?"},
+        {"speaker": "B", "text": "Ja, klar. Ich bin Nora."},
+        {"speaker": "A", "text": "Ich heiße Tim. Bist du neu hier?"},
+        {"speaker": "B", "text": "Ja. Ich bin aus Graz. Und du?"},
+        {"speaker": "A", "text": "Ich bin aus Kiel."},
+        {"speaker": "B", "text": "Das ist weit! Hast du Hunger?"},
+        {"speaker": "A", "text": "Nein, aber ich habe Durst."},
+        {"speaker": "B", "text": "Ich habe Wasser und zwei Becher."},
+        {"speaker": "A", "text": "Super, danke! Wie alt bist du?"},
+        {"speaker": "B", "text": "Ich bin sechzig. Heute ist mein Geburtstag!"},
+        {"speaker": "A", "text": "Herzlichen Glückwunsch, Nora!"}
+      ],
+      "glossary": [
+        {"word": "frei", "translation": "libre"},
+        {"word": "klar", "translation": "claro"},
+        {"word": "ich heiße", "translation": "me llamo"},
+        {"word": "weit", "translation": "lejos"},
+        {"word": "der Becher", "translation": "el vaso (de plástico o papel)"},
+        {"word": "wie alt bist du?", "translation": "¿cuántos años tienes?"},
+        {"word": "Herzlichen Glückwunsch!", "translation": "¡felicidades!"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿De dónde es Tim?", "options": ["De Graz", "De Kiel", "De Colonia"], "correct": 1, "why": "Tim dice: *Ich bin aus Kiel.* De Graz es Nora."},
+        {"type": "choice", "question": "¿Cómo está Tim?", "options": ["Tiene hambre", "Tiene frío", "Tiene sed"], "correct": 2, "why": "Hambre no tiene, *aber ich habe Durst*."},
+        {"type": "choice", "question": "¿Qué tiene Nora?", "options": ["Agua", "Un pastel", "Dos libros"], "correct": 0, "why": "*Ich habe Wasser und zwei Becher.*"},
+        {"type": "choice", "question": "¿Cuántos años cumple Nora?", "options": ["Dieciséis", "Sesenta", "Setenta"], "correct": 1, "why": "*Ich bin sechzig.* No lo confundas con *sechzehn* (16) ni *siebzig* (70)."}
+      ],
+      "dictation": ["Ist der Platz frei?", "Bist du neu hier?", "Nein, aber ich habe Durst."]
+    },
+    {
+      "id": "de-l20",
+      "level": "A1",
+      "topic": "food",
+      "title": "Suppe und Kuchen",
+      "situation": "Una persona pide en un restaurante.",
+      "can": "Puedo pedir algo de comer y entender al camarero o la camarera.",
+      "lines": [
+        {"speaker": "A", "text": "Guten Tag! Was möchten Sie?"},
+        {"speaker": "B", "text": "Ich möchte bitte eine Suppe."},
+        {"speaker": "A", "text": "Die Suppe ist heute sehr scharf."},
+        {"speaker": "B", "text": "Kein Problem! Ist das ein Apfelkuchen?"},
+        {"speaker": "A", "text": "Nein, das ist ein Käsekuchen."},
+        {"speaker": "B", "text": "Dann bitte auch ein Stück Käsekuchen."},
+        {"speaker": "A", "text": "Gern. Und? Wie ist die Suppe?"},
+        {"speaker": "B", "text": "Sie ist… Wasser, bitte! Viel Wasser!"},
+        {"speaker": "A", "text": "Hier, bitte. Das Wasser kostet nichts."},
+        {"speaker": "B", "text": "Danke! Der Kuchen ist sehr gut."},
+        {"speaker": "A", "text": "Und die Suppe?"},
+        {"speaker": "B", "text": "Die Suppe ist… interessant."}
+      ],
+      "glossary": [
+        {"word": "was möchten Sie?", "translation": "¿qué desea?"},
+        {"word": "scharf", "translation": "picante"},
+        {"word": "der Käsekuchen", "translation": "la tarta de queso"},
+        {"word": "dann", "translation": "entonces"},
+        {"word": "das Stück", "translation": "el trozo"},
+        {"word": "gern", "translation": "con mucho gusto"},
+        {"word": "kostet nichts", "translation": "no cuesta nada"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué avisa A sobre la sopa?", "options": ["Que está fría", "Que pica", "Que se ha acabado"], "correct": 1, "why": "*Die Suppe ist heute sehr scharf.*"},
+        {"type": "choice", "question": "¿Qué pastel hay?", "options": ["De manzana", "De chocolate", "De queso"], "correct": 2, "why": "No es de manzana: *das ist ein Käsekuchen*."},
+        {"type": "choice", "question": "¿Qué necesita B enseguida?", "options": ["Agua", "Pan", "La cuenta"], "correct": 0, "why": "*Wasser, bitte! Viel Wasser!*"},
+        {"type": "choice", "question": "¿Qué piensa B de la sopa, en realidad?", "options": ["Que está muy rica", "Que pica demasiado, pero no lo dice claramente", "Que es pequeña"], "correct": 1, "why": "Duda antes de decir *interessant*, después de pedir mucha agua."}
+      ],
+      "dictation": ["Was möchten Sie?", "Nein, das ist ein Käsekuchen.", "Der Kuchen ist sehr gut."]
+    },
+    {
+      "id": "de-l21",
+      "level": "A1",
+      "topic": "sport",
+      "title": "Meine Katze im Tor",
+      "situation": "Dos personas hablan de lo que hacen en su tiempo libre.",
+      "can": "Puedo entender qué hace alguien por la noche y el fin de semana.",
+      "lines": [
+        {"speaker": "A", "text": "Was machst du heute Abend?"},
+        {"speaker": "B", "text": "Ich spiele Fußball."},
+        {"speaker": "A", "text": "Du spielst Fußball? Wo?"},
+        {"speaker": "B", "text": "In der Küche. Meine Katze steht im Tor."},
+        {"speaker": "A", "text": "Und wer gewinnt?"},
+        {"speaker": "B", "text": "Die Katze. Immer!"},
+        {"speaker": "A", "text": "Und was macht ihr dann?"},
+        {"speaker": "B", "text": "Ich esse Nudeln, und sie isst Fisch."},
+        {"speaker": "A", "text": "Und am Wochenende?"},
+        {"speaker": "B", "text": "Am Samstag arbeite ich. Am Sonntag schlafe ich lange."},
+        {"speaker": "A", "text": "Und deine Katze?"},
+        {"speaker": "B", "text": "Sie schläft jeden Tag lange!"}
+      ],
+      "glossary": [
+        {"word": "heute Abend", "translation": "esta noche"},
+        {"word": "das Tor", "translation": "la portería"},
+        {"word": "gewinnen", "translation": "ganar"},
+        {"word": "immer", "translation": "siempre"},
+        {"word": "dann", "translation": "después"},
+        {"word": "die Nudeln", "translation": "la pasta"},
+        {"word": "lange", "translation": "mucho tiempo"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde juega B al fútbol?", "options": ["En el parque", "En la cocina", "En el jardín"], "correct": 1, "why": "*In der Küche.*"},
+        {"type": "choice", "question": "¿Quién gana?", "options": ["B", "Nadie", "La gata"], "correct": 2, "why": "*Die Katze. Immer!*"},
+        {"type": "choice", "question": "¿Qué cena B?", "options": ["Pasta", "Pescado", "Sopa"], "correct": 0, "why": "B come *Nudeln*. El pescado es para la gata."},
+        {"type": "choice", "question": "¿Qué hace B el sábado?", "options": ["Duerme mucho", "Trabaja", "Juega un partido"], "correct": 1, "why": "*Am Samstag arbeite ich.* Dormir mucho, el domingo."}
+      ],
+      "dictation": ["Was machst du heute Abend?", "Ich spiele Fußball.", "Am Samstag arbeite ich."]
+    },
+    {
+      "id": "de-l22",
+      "level": "A1",
+      "topic": "city",
+      "title": "Wo ist das Rathaus?",
+      "situation": "Una persona pregunta por un lugar en la calle.",
+      "can": "Puedo preguntar cómo llegar a un sitio y entender la respuesta.",
+      "lines": [
+        {"speaker": "A", "text": "Entschuldigung, wo ist das Rathaus?"},
+        {"speaker": "B", "text": "Gehen Sie geradeaus und dann links."},
+        {"speaker": "A", "text": "Ist das weit?"},
+        {"speaker": "B", "text": "Nein, nur zehn Minuten zu Fuß."},
+        {"speaker": "A", "text": "Ist dort auch die Post?"},
+        {"speaker": "B", "text": "Nein, die Post ist nicht dort. Sie ist am Bahnhof."},
+        {"speaker": "A", "text": "Und wann schließt das Rathaus?"},
+        {"speaker": "B", "text": "Um zwölf Uhr. Haben Sie einen Termin?"},
+        {"speaker": "A", "text": "Ja. Ich heirate heute!"},
+        {"speaker": "B", "text": "Heute? Es ist schon fünf vor zwölf!"},
+        {"speaker": "A", "text": "Oh nein!"},
+        {"speaker": "B", "text": "Kommen Sie, ich habe ein Auto!"}
+      ],
+      "glossary": [
+        {"word": "geradeaus", "translation": "todo recto"},
+        {"word": "links", "translation": "a la izquierda"},
+        {"word": "zu Fuß", "translation": "a pie"},
+        {"word": "schließen", "translation": "cerrar"},
+        {"word": "der Termin", "translation": "la cita"},
+        {"word": "heiraten", "translation": "casarse"},
+        {"word": "schon", "translation": "ya"},
+        {"word": "fünf vor zwölf", "translation": "las doce menos cinco"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo se llega al ayuntamiento?", "options": ["Todo recto y a la derecha", "Todo recto y a la izquierda", "Primero a la izquierda y luego recto"], "correct": 1, "why": "*Gehen Sie geradeaus und dann links.*"},
+        {"type": "choice", "question": "¿Dónde está Correos?", "options": ["Al lado del ayuntamiento", "En la plaza", "En la estación"], "correct": 2, "why": "*Sie ist am Bahnhof.*"},
+        {"type": "choice", "question": "¿A qué hora cierra el ayuntamiento?", "options": ["A las doce", "A las dos", "A las diez"], "correct": 0, "why": "*Um zwölf Uhr.* *Zehn* (diez) son los minutos a pie."},
+        {"type": "choice", "question": "¿Por qué tiene prisa A?", "options": ["Porque sale su tren", "Porque se casa hoy", "Porque tiene que trabajar"], "correct": 1, "why": "*Ich heirate heute!*, y faltan cinco minutos para el cierre."}
+      ],
+      "dictation": ["Ist das weit?", "Nein, die Post ist nicht dort.", "Haben Sie einen Termin?"]
+    },
+    {
+      "id": "de-l23",
+      "level": "A1",
+      "topic": "family",
+      "title": "Alle heißen Mimi",
+      "situation": "Dos personas miran una foto.",
+      "can": "Puedo entender quién es quién en una foto de familia.",
+      "lines": [
+        {"speaker": "A", "text": "Wer sind die Leute auf dem Foto?"},
+        {"speaker": "B", "text": "Das sind meine Eltern und meine drei Brüder."},
+        {"speaker": "A", "text": "Und die zwei Frauen?"},
+        {"speaker": "B", "text": "Das sind meine Tanten. Ihr Haus hat zehn Zimmer."},
+        {"speaker": "A", "text": "Zehn Zimmer für zwei Personen?"},
+        {"speaker": "B", "text": "Nein, für zwei Personen und neun Katzen."},
+        {"speaker": "A", "text": "Neun Katzen! Haben die Katzen auch Namen?"},
+        {"speaker": "B", "text": "Ja. Alle Katzen heißen Mimi."},
+        {"speaker": "A", "text": "Alle? Warum?"},
+        {"speaker": "B", "text": "Das ist praktisch. Meine Tanten rufen einmal, und alle kommen!"}
+      ],
+      "glossary": [
+        {"word": "die Leute", "translation": "la gente"},
+        {"word": "die Eltern", "translation": "los padres"},
+        {"word": "der Bruder, die Brüder", "translation": "el hermano, los hermanos"},
+        {"word": "das Zimmer", "translation": "la habitación"},
+        {"word": "warum?", "translation": "¿por qué?"},
+        {"word": "rufen", "translation": "llamar (en voz alta)"},
+        {"word": "einmal", "translation": "una vez"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cuántos hermanos tiene B?", "options": ["Dos", "Tres", "Nueve"], "correct": 1, "why": "*Meine drei Brüder.*"},
+        {"type": "choice", "question": "¿Quiénes son las dos mujeres?", "options": ["Las tías de B", "Las hermanas de B", "Unas vecinas"], "correct": 0, "why": "*Das sind meine Tanten.*"},
+        {"type": "choice", "question": "¿Quién vive en la casa grande?", "options": ["Toda la familia", "Solo las dos mujeres", "Las tías y sus gatos"], "correct": 2, "why": "*Für zwei Personen und neun Katzen.*"},
+        {"type": "choice", "question": "¿Por qué se llaman igual todos los gatos?", "options": ["Porque son hermanos", "Porque así basta con llamar una vez", "Porque nadie los distingue"], "correct": 1, "why": "*Meine Tanten rufen einmal, und alle kommen!*"}
+      ],
+      "dictation": ["Das sind meine Tanten.", "Alle Katzen heißen Mimi.", "Das ist praktisch."]
+    },
+    {
+      "id": "de-l24",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "Ein Mantel für den Winter",
+      "situation": "Una persona compra ropa.",
+      "can": "Puedo decir qué busco en una tienda y preguntar el precio.",
+      "lines": [
+        {"speaker": "A", "text": "Guten Tag! Ich suche einen Mantel."},
+        {"speaker": "B", "text": "Gern. Welche Größe haben Sie?"},
+        {"speaker": "A", "text": "Der Mantel ist für meinen Hund."},
+        {"speaker": "B", "text": "Für Ihren Hund? Wir haben keine Kleidung für Hunde."},
+        {"speaker": "A", "text": "Schade! Er mag den Winter nicht."},
+        {"speaker": "B", "text": "Moment. Ich habe hier einen Mantel für Kinder. Er ist rot und sehr klein."},
+        {"speaker": "A", "text": "Den nehme ich! Was kostet er?"},
+        {"speaker": "B", "text": "Neunzehn Euro."},
+        {"speaker": "A", "text": "Gut. Haben Sie auch einen Hut?"},
+        {"speaker": "B", "text": "Für Ihren Hund?"},
+        {"speaker": "A", "text": "Nein, für mich!"}
+      ],
+      "glossary": [
+        {"word": "welche Größe?", "translation": "¿qué talla?"},
+        {"word": "die Kleidung", "translation": "la ropa"},
+        {"word": "schade!", "translation": "¡qué pena!"},
+        {"word": "er mag… nicht", "translation": "no le gusta"},
+        {"word": "der Winter", "translation": "el invierno"},
+        {"word": "den nehme ich", "translation": "me lo llevo"},
+        {"word": "der Hut", "translation": "el sombrero"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Para quién es el abrigo?", "options": ["Para A", "Para una niña", "Para un perro"], "correct": 2, "why": "*Der Mantel ist für meinen Hund.*"},
+        {"type": "choice", "question": "¿Qué solución encuentra B?", "options": ["Un abrigo infantil", "Una manta", "Otra tienda"], "correct": 0, "why": "*Ich habe hier einen Mantel für Kinder.*"},
+        {"type": "choice", "question": "¿Cuánto cuesta el abrigo?", "options": ["Noventa euros", "Diecinueve euros", "Nueve euros"], "correct": 1, "why": "*Neunzehn* es 19; *neunzig* es 90."},
+        {"type": "choice", "question": "¿Para quién es el sombrero?", "options": ["Para el perro", "Para B", "Para A"], "correct": 2, "why": "A contesta: *Nein, für mich!*"}
+      ],
+      "dictation": ["Ich suche einen Mantel.", "Was kostet er?", "Haben Sie auch einen Hut?"]
+    },
+    {
+      "id": "de-l25",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Schnell, der Zug!",
+      "situation": "Dos personas se preparan para un viaje.",
+      "can": "Puedo entender una conversación con prisas y horarios.",
+      "lines": [
+        {"speaker": "A", "text": "Steh auf! Der Zug fährt um acht Uhr ab!"},
+        {"speaker": "B", "text": "Wie spät ist es?"},
+        {"speaker": "A", "text": "Es ist schon sieben Uhr."},
+        {"speaker": "B", "text": "Kann ich noch einen Kaffee trinken?"},
+        {"speaker": "A", "text": "Nein, du kannst im Zug Kaffee trinken."},
+        {"speaker": "B", "text": "Ich muss noch den Koffer packen."},
+        {"speaker": "A", "text": "Der Koffer ist fertig."},
+        {"speaker": "B", "text": "Und wo sind meine Schuhe?"},
+        {"speaker": "A", "text": "Im Koffer!"},
+        {"speaker": "B", "text": "Gut, dann rufe ich ein Taxi."},
+        {"speaker": "A", "text": "Moment… Welcher Tag ist heute?"},
+        {"speaker": "B", "text": "Samstag."},
+        {"speaker": "A", "text": "Samstag? Unser Zug fährt am Sonntag ab!"}
+      ],
+      "glossary": [
+        {"word": "steh auf!", "translation": "¡levántate!"},
+        {"word": "wie spät ist es?", "translation": "¿qué hora es?"},
+        {"word": "schon", "translation": "ya"},
+        {"word": "den Koffer packen", "translation": "hacer la maleta"},
+        {"word": "fertig", "translation": "listo"},
+        {"word": "ein Taxi rufen", "translation": "pedir un taxi"},
+        {"word": "welcher Tag?", "translation": "¿qué día?"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A qué hora sale el tren?", "options": ["A las siete", "A las ocho", "A las nueve"], "correct": 1, "why": "*Der Zug fährt um acht Uhr ab!* Las siete es la hora actual."},
+        {"type": "choice", "question": "¿Dónde están los zapatos de B?", "options": ["En la maleta", "En el taxi", "Debajo de la cama"], "correct": 0, "why": "A contesta: *Im Koffer!*"},
+        {"type": "choice", "question": "¿Qué quiere hacer B antes de salir?", "options": ["Ducharse", "Comprar un billete", "Tomar un café"], "correct": 2, "why": "*Kann ich noch einen Kaffee trinken?*"},
+        {"type": "choice", "question": "¿Qué descubren al final?", "options": ["Que el tren va con retraso", "Que se han equivocado de día", "Que han perdido los billetes"], "correct": 1, "why": "Es sábado y *unser Zug fährt am Sonntag ab*."}
+      ],
+      "dictation": ["Wie spät ist es?", "Ich muss noch den Koffer packen.", "Der Koffer ist fertig."]
     }
   ]
 }

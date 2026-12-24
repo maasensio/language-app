@@ -1851,6 +1851,174 @@
           "why": "La casa ardía en ese momento: Partizip I. En dativo, tras *dem*, la terminación es *-en*."
         }
       ]
+    },
+    {
+      "id": "de-g21",
+      "level": "A1",
+      "title": "Ser, estar y tener: sein y haben",
+      "can": "Puedo decir quién soy, cómo estoy y qué tengo.",
+      "explanation": ["*Sein* vale para «ser» y para «estar»: *Ich bin Ana* (soy Ana), *Ich bin müde* (estoy cansada).", "*Haben* es «tener». Úsalo con el hambre y la sed, como en español: *Ich habe Hunger*. En cambio, la edad se dice con *sein*: *Ich bin zwanzig Jahre alt*.", "En alemán el verbo **siempre** lleva sujeto: si no hay un nombre, se dice el pronombre (*ich, du, er…*). Para hablar de usted se usa *Sie*, con mayúscula, y el verbo va como con *sie* (ellos)."],
+      "table": {"head": ["Persona", "sein", "haben"], "rows": [["ich", "bin", "habe"], ["du", "bist", "hast"], ["er / sie / es", "ist", "hat"], ["wir", "sind", "haben"], ["ihr", "seid", "habt"], ["sie / Sie", "sind", "haben"]]},
+      "examples": [
+        {"text": "Ich bin neu hier.", "translation": "Soy nuevo aquí. / Soy nueva aquí."},
+        {"text": "Er ist dreißig Jahre alt.", "translation": "Tiene treinta años."},
+        {"text": "Haben Sie Durst?", "translation": "¿Tiene usted sed?"}
+      ],
+      "tip": "*Ihr* es «vosotros» o «vosotras». *Sie* con mayúscula es «usted» o «ustedes».",
+      "exercises": [
+        {"type": "gap", "text": "Ich ___ aus Spanien.", "answers": ["bin"], "hint": "ser", "why": "Con *ich*, el verbo *sein* es *bin*."},
+        {"type": "choice", "question": "Lena ___ zwanzig Jahre alt.", "options": ["hat", "ist", "sind"], "correct": 1, "why": "La edad se dice con *sein*, no con «tener». Con *Lena* (*sie*) la forma es *ist*."},
+        {"type": "gap", "text": "Wir ___ zwei Kinder.", "answers": ["haben"], "hint": "tener", "why": "Con *wir*, la forma es *haben*."},
+        {"type": "choice", "question": "Du ___ Hunger.", "options": ["hast", "habt", "bist"], "correct": 0, "why": "El hambre «se tiene»: *Hunger haben*. Con *du* es *hast*."},
+        {"type": "order", "answer": "Ihr seid sehr nett.", "also": ["Sehr nett seid ihr."], "translation": "Sois muy simpáticos.", "why": "Con *ihr*, el verbo *sein* es *seid*."},
+        {"type": "fix", "text": "Ich bin Durst.", "answers": ["Ich habe Durst.", "Ich bin durstig."], "why": "La sed se dice con *haben*: *Durst haben*."},
+        {"type": "transform", "prompt": "Cambia *ich* por *er*.", "source": "Ich habe eine Frage.", "answers": ["Er hat eine Frage."], "why": "Con *er*, *haben* cambia a *hat*."},
+        {"type": "transform", "prompt": "Cambia *du* por *Sie* (usted).", "source": "Bist du müde?", "answers": ["Sind Sie müde?"], "why": "Con *Sie* se usa *sind*, y *Sie* se escribe con mayúscula."}
+      ]
+    },
+    {
+      "id": "de-g22",
+      "level": "A1",
+      "title": "Der, die, das; ein, eine; kein, keine",
+      "can": "Puedo nombrar cosas con su artículo y decir que algo no es lo que parece.",
+      "explanation": ["En alemán hay tres géneros: masculino (*der*), femenino (*die*) y neutro (*das*). Muchas veces no coinciden con el español: *der Löffel* es «la cuchara». Aprende cada palabra **con su artículo**.", "«Un» es *ein* con masculino y neutro, y «una» es *eine* con femenino: *ein Tisch, ein Glas, eine Tasse*.", "Para negar un nombre con *ein* o sin artículo se usa *kein* o *keine*: *Das ist kein Tee* (esto no es té). Todos los nombres se escriben con mayúscula."],
+      "table": {"head": ["Género", "el, la", "un, una", "ningún, ninguna"], "rows": [["masculino", "der Tee", "ein Tee", "kein Tee"], ["femenino", "die Suppe", "eine Suppe", "keine Suppe"], ["neutro", "das Glas", "ein Glas", "kein Glas"]]},
+      "examples": [
+        {"text": "Das ist ein Apfel. Der Apfel ist rot.", "translation": "Esto es una manzana. La manzana es roja."},
+        {"text": "Hier ist eine Tasse.", "translation": "Aquí hay una taza."},
+        {"text": "Das ist kein Zucker!", "translation": "¡Esto no es azúcar!"}
+      ],
+      "tip": "Las palabras en *-ung*, *-heit* y *-keit* son femeninas, y las que terminan en *-chen* son neutras: *die Wohnung, das Mädchen*.",
+      "exercises": [
+        {"type": "choice", "question": "___ Milch ist kalt.", "options": ["Der", "Die", "Das"], "correct": 1, "why": "*Milch* es femenino: *die Milch*."},
+        {"type": "choice", "question": "Das ist ___ Tasse.", "options": ["ein", "eine", "der"], "correct": 1, "why": "*Tasse* es femenino (*die Tasse*), así que «una» es *eine*."},
+        {"type": "gap", "text": "Das ist ___ Glas.", "answers": ["ein", "das", "kein"], "hint": "un", "why": "*Glas* es neutro: *das Glas, ein Glas, kein Glas*."},
+        {"type": "gap", "text": "Das ist kein Kaffee. Das ist ___ Tee.", "answers": ["ein"], "hint": "un", "why": "*Tee* es masculino: *der Tee, ein Tee*."},
+        {"type": "fix", "text": "Das Apfel ist rot.", "answers": ["Der Apfel ist rot."], "why": "*Apfel* es masculino: *der Apfel*."},
+        {"type": "transform", "prompt": "Niega la frase con *kein* o *keine*.", "source": "Das ist eine Suppe.", "answers": ["Das ist keine Suppe."], "why": "*Eine* se convierte en *keine*."},
+        {"type": "transform", "prompt": "Niega la frase con *kein* o *keine*.", "source": "Das ist ein Ei.", "answers": ["Das ist kein Ei."], "why": "*Ei* es neutro: *ein Ei, kein Ei*."},
+        {"type": "order", "answer": "Der Teller ist sehr heiß.", "also": ["Sehr heiß ist der Teller."], "translation": "El plato está muy caliente.", "why": "*Teller* es masculino: *der Teller*."}
+      ]
+    },
+    {
+      "id": "de-g23",
+      "level": "A1",
+      "title": "El presente: ich wohne, du schläfst",
+      "can": "Puedo contar qué hago cada día.",
+      "explanation": ["Quita *-en* al verbo y pon la terminación de cada persona: *wohnen → ich wohne, du wohnst, er wohnt*.", "Algunos verbos cambian la vocal, pero **solo** con *du* y *er / sie / es*: *schlafen → du schläfst, er schläft*; *lesen → du liest, sie liest*; *essen → du isst, er isst*.", "En una frase normal, el verbo va en **segundo lugar**. Si empiezas por el tiempo, el sujeto pasa detrás del verbo: *Am Abend lese ich*."],
+      "table": {"head": ["Persona", "wohnen", "schlafen", "lesen"], "rows": [["ich", "wohne", "schlafe", "lese"], ["du", "wohnst", "schläfst", "liest"], ["er / sie / es", "wohnt", "schläft", "liest"], ["wir", "wohnen", "schlafen", "lesen"], ["ihr", "wohnt", "schlaft", "lest"], ["sie / Sie", "wohnen", "schlafen", "lesen"]]},
+      "examples": [
+        {"text": "Ich arbeite in einer Schule.", "translation": "Trabajo en una escuela."},
+        {"text": "Am Sonntag schläft sie lange.", "translation": "Los domingos duerme mucho."},
+        {"text": "Wir kochen heute.", "translation": "Hoy cocinamos."}
+      ],
+      "tip": "Si la raíz termina en *-t* o *-d*, se añade una *e* para poder pronunciarlo: *du arbeitest, er findet*.",
+      "exercises": [
+        {"type": "gap", "text": "Ich ___ in Hamburg.", "answers": ["wohne"], "hint": "wohnen", "why": "Con *ich*, la terminación es *-e*."},
+        {"type": "gap", "text": "Mein Bruder ___ gern Comics.", "answers": ["liest"], "hint": "lesen", "why": "*Lesen* cambia la vocal con *er*: *er liest*."},
+        {"type": "choice", "question": "Du ___ zu wenig.", "options": ["schlafst", "schlaft", "schläfst"], "correct": 2, "why": "*Schlafen* lleva *ä* con *du*: *du schläfst*."},
+        {"type": "choice", "question": "Am Montag ___ um acht Uhr.", "options": ["ich arbeite", "arbeite ich", "ich arbeiten"], "correct": 1, "why": "El verbo va en segundo lugar. *Am Montag* es el primero, así que el sujeto va detrás."},
+        {"type": "fix", "text": "Er arbeitt im Büro.", "answers": ["Er arbeitet im Büro."], "why": "La raíz termina en *-t* y necesita una *e*: *er arbeitet*."},
+        {"type": "transform", "prompt": "Cambia *wir* por *er*.", "source": "Wir essen Suppe.", "answers": ["Er isst Suppe."], "why": "*Essen* cambia la vocal con *er*: *er isst*."},
+        {"type": "transform", "prompt": "Empieza la frase por *heute*.", "source": "Wir spielen heute Fußball.", "answers": ["Heute spielen wir Fußball."], "why": "Si *heute* va primero, el verbo sigue en segundo lugar y *wir* pasa detrás."},
+        {"type": "order", "answer": "Meine Schwester trinkt gern Tee.", "also": ["Tee trinkt meine Schwester gern.", "Gern trinkt meine Schwester Tee.", "Meine Schwester trinkt Tee gern."], "translation": "A mi hermana le gusta tomar té.", "why": "*Gern* va detrás del verbo. Con *sie*, la terminación es *-t*."}
+      ]
+    },
+    {
+      "id": "de-g24",
+      "level": "A1",
+      "title": "Preguntar y decir que no",
+      "can": "Puedo hacer preguntas sencillas y negar una frase.",
+      "explanation": ["Si la respuesta es «sí» o «no», la pregunta empieza por el **verbo**: *Wohnst du hier?*", "Con una palabra para preguntar, esa palabra va primero y el verbo después: *Wo wohnst du?* Las más útiles: *wer* (quién), *was* (qué), *wo* (dónde), *wann* (cuándo), *wie* (cómo), *warum* (por qué), *woher* (de dónde) y *wohin* (adónde).", "*Nicht* niega verbos, adjetivos y lugares: *Ich komme nicht, Das ist nicht weit*. *Kein* niega nombres con *ein* o sin artículo: *Ich habe kein Auto*."],
+      "table": {"head": ["Pregunta", "Significado"], "rows": [["Wer ist das?", "¿Quién es?"], ["Wo ist die Post?", "¿Dónde está Correos?"], ["Wann kommt der Bus?", "¿Cuándo viene el autobús?"], ["Woher kommst du?", "¿De dónde eres?"]]},
+      "examples": [
+        {"text": "Ist das weit?", "translation": "¿Está lejos?"},
+        {"text": "Nein, das ist nicht weit.", "translation": "No, no está lejos."},
+        {"text": "Ich habe keine Zeit.", "translation": "No tengo tiempo."}
+      ],
+      "tip": "Cuidado con *wer* y *wo*: se parecen a palabras inglesas, pero *wer* es «quién» y *wo* es «dónde».",
+      "exercises": [
+        {"type": "choice", "question": "— ___ ist der Bahnhof? — Dort links.", "options": ["Wer", "Wo", "Wann"], "correct": 1, "why": "La respuesta es un lugar: se pregunta con *wo*."},
+        {"type": "choice", "question": "— ___ kommt der Bus? — Um neun Uhr.", "options": ["Wann", "Wo", "Was"], "correct": 0, "why": "La respuesta es una hora: se pregunta con *wann*."},
+        {"type": "gap", "text": "— ___ ist das? — Das ist Frau Klein.", "answers": ["Wer"], "why": "Para preguntar por una persona se usa *wer*."},
+        {"type": "gap", "text": "Der Park ist ___ weit. Nur fünf Minuten!", "answers": ["nicht"], "why": "Un adjetivo se niega con *nicht*."},
+        {"type": "transform", "prompt": "Convierte la frase en una pregunta de sí o no.", "source": "Du wohnst hier.", "answers": ["Wohnst du hier?"], "why": "El verbo pasa al primer lugar."},
+        {"type": "fix", "text": "Ich habe nicht Auto.", "answers": ["Ich habe kein Auto."], "why": "Un nombre sin artículo se niega con *kein*."},
+        {"type": "order", "answer": "Woher kommen Sie?", "translation": "¿De dónde es usted?", "why": "Primero la palabra de pregunta, después el verbo y luego el sujeto."},
+        {"type": "transform", "prompt": "Niega la frase.", "source": "Das Museum ist offen.", "answers": ["Das Museum ist nicht offen."], "why": "*Nicht* va delante del adjetivo."}
+      ]
+    },
+    {
+      "id": "de-g25",
+      "level": "A1",
+      "title": "El plural: Kinder, Tische, Lampen",
+      "can": "Puedo hablar de varias personas o cosas.",
+      "explanation": ["En plural, el artículo es siempre *die*: *der Hund → die Hunde, das Kind → die Kinder*. «Unos» no se dice: *Hier sind Hunde* (aquí hay perros).", "No hay una sola terminación. Las más frecuentes son *-e*, *-er*, *-(e)n* y *-s*; a veces la vocal lleva diéresis: *der Stuhl → die Stühle*. Por eso conviene aprender el plural con la palabra.", "La mayoría de las palabras femeninas añaden *-n* o *-en*: *die Lampe → die Lampen*. La negación es *keine*: *keine Hunde*."],
+      "table": {"head": ["Terminación", "Singular", "Plural"], "rows": [["-e", "der Tisch", "die Tische"], ["-e con diéresis", "der Stuhl", "die Stühle"], ["-er", "das Kind", "die Kinder"], ["-n, -en", "die Tür", "die Türen"], ["-s", "das Baby", "die Babys"], ["sin cambio", "das Zimmer", "die Zimmer"]]},
+      "examples": [
+        {"text": "Die Kinder spielen im Garten.", "translation": "Los niños juegan en el jardín."},
+        {"text": "Wir haben drei Zimmer.", "translation": "Tenemos tres habitaciones."},
+        {"text": "Hier sind keine Stühle.", "translation": "Aquí no hay sillas."}
+      ],
+      "tip": "El verbo también va en plural: *Die Katze schläft, die Katzen schlafen*.",
+      "exercises": [
+        {"type": "gap", "text": "Meine Tante hat drei ___.", "answers": ["Katzen"], "hint": "Katze", "why": "Las palabras femeninas en *-e* añaden *-n*: *die Katzen*."},
+        {"type": "gap", "text": "Im Garten sind viele ___.", "answers": ["Blumen"], "hint": "Blume", "why": "*Die Blume, die Blumen*."},
+        {"type": "choice", "question": "___ Kinder schlafen schon.", "options": ["Das", "Der", "Die"], "correct": 2, "why": "En plural el artículo es siempre *die*."},
+        {"type": "choice", "question": "Wir haben vier ___.", "options": ["Stuhl", "Stühle", "Stuhls"], "correct": 1, "why": "*Der Stuhl, die Stühle*: con diéresis y *-e*."},
+        {"type": "transform", "prompt": "Pon la frase en plural.", "source": "Der Hund ist müde.", "answers": ["Die Hunde sind müde."], "why": "Cambian el artículo, el nombre y el verbo."},
+        {"type": "fix", "text": "Die Häuser ist alt.", "answers": ["Die Häuser sind alt.", "Das Haus ist alt."], "why": "Con un sujeto en plural, el verbo es *sind*."},
+        {"type": "order", "answer": "Die Zimmer sind sehr hell.", "also": ["Sehr hell sind die Zimmer."], "translation": "Las habitaciones son muy luminosas.", "why": "*Zimmer* no cambia en plural: lo muestran *die* y *sind*."},
+        {"type": "transform", "prompt": "Niega la frase con *keine*.", "source": "Hier sind Lampen.", "answers": ["Hier sind keine Lampen."], "why": "En plural, *kein* es siempre *keine*."}
+      ]
+    },
+    {
+      "id": "de-g26",
+      "level": "A1",
+      "title": "El acusativo: den, einen, keinen",
+      "can": "Puedo decir qué busco, qué compro y qué necesito.",
+      "explanation": ["Lo que se compra, se busca o se tiene va en **acusativo**. La buena noticia: solo cambia el masculino. *Der* pasa a *den*, *ein* a *einen* y *kein* a *keinen*.", "El femenino, el neutro y el plural se quedan igual: *Ich kaufe die Hose, das Hemd und die Schuhe*.", "Muchos verbos frecuentes llevan acusativo: *haben, kaufen, suchen, brauchen, nehmen, sehen, möchten*. También *es gibt* (hay): *Hier gibt es einen Markt*. En cambio, *sein* no: *Das ist ein Mantel*."],
+      "table": {"head": ["Género", "Es… (nominativo)", "Compro… (acusativo)"], "rows": [["masculino", "der / ein Mantel", "den / einen Mantel"], ["femenino", "die / eine Hose", "die / eine Hose"], ["neutro", "das / ein Hemd", "das / ein Hemd"], ["plural", "die / – Schuhe", "die / – Schuhe"]]},
+      "examples": [
+        {"text": "Ich suche einen Mantel.", "translation": "Busco un abrigo."},
+        {"text": "Wir nehmen das Brot.", "translation": "Nos llevamos el pan."},
+        {"text": "Er hat keinen Hund.", "translation": "No tiene perro."}
+      ],
+      "tip": "Pregúntate: ¿la palabra es *der*? Si no lo es, no hay nada que cambiar.",
+      "exercises": [
+        {"type": "gap", "text": "Ich brauche ___ Mantel.", "answers": ["einen", "den", "keinen"], "hint": "un", "why": "*Mantel* es masculino y aquí va en acusativo: *einen Mantel*."},
+        {"type": "choice", "question": "Sie kauft ___ Hose.", "options": ["einen", "eine", "ein"], "correct": 1, "why": "*Hose* es femenino: no cambia en acusativo."},
+        {"type": "choice", "question": "Kennst du ___ Mann dort?", "options": ["der", "den", "das"], "correct": 1, "why": "*Der Mann* pasa a *den Mann* en acusativo."},
+        {"type": "gap", "text": "Wir haben ___ Tisch, wir essen auf dem Sofa.", "answers": ["keinen"], "hint": "ningún", "why": "*Tisch* es masculino: *kein* pasa a *keinen*."},
+        {"type": "fix", "text": "Ich sehe der Hund.", "answers": ["Ich sehe den Hund.", "Ich sehe einen Hund."], "why": "Lo que se ve va en acusativo: *den Hund*."},
+        {"type": "transform", "prompt": "Di que buscas una tienda. Empieza por *Ich suche*.", "source": "Das ist ein Laden.", "answers": ["Ich suche einen Laden.", "Ich suche den Laden."], "why": "Detrás de *suchen*, el masculino *ein* pasa a *einen*."},
+        {"type": "order", "answer": "Hier gibt es einen Markt.", "also": ["Es gibt hier einen Markt.", "Einen Markt gibt es hier."], "translation": "Aquí hay un mercado.", "why": "*Es gibt* lleva acusativo. Con *hier* delante, el verbo va segundo."},
+        {"type": "choice", "question": "Das ist ___ Mantel.", "options": ["einen", "den", "ein"], "correct": 2, "why": "Con *sein* no hay acusativo: *Das ist ein Mantel*."}
+      ]
+    },
+    {
+      "id": "de-g27",
+      "level": "A1",
+      "title": "Dos piezas: ich muss gehen, ich stehe auf",
+      "can": "Puedo decir qué quiero, puedo o tengo que hacer, y contar planes.",
+      "explanation": ["Con *können* (poder, saber), *müssen* (tener que), *wollen* (querer) y *möchten* (querer, con amabilidad), el segundo verbo va **al final** y sin conjugar: *Ich muss heute arbeiten*.", "Estos verbos no llevan *-t* con *er*: *er kann, sie muss, er will, sie möchte*.", "Otros verbos se parten en dos: *aufstehen → Ich stehe um sieben auf*; *abfahren → Der Zug fährt um acht ab*. Con *müssen* o *können* se vuelven a juntar: *Ich muss aufstehen*."],
+      "table": {"head": ["Persona", "können", "müssen", "wollen", "möchten"], "rows": [["ich", "kann", "muss", "will", "möchte"], ["du", "kannst", "musst", "willst", "möchtest"], ["er / sie / es", "kann", "muss", "will", "möchte"], ["wir", "können", "müssen", "wollen", "möchten"], ["ihr", "könnt", "müsst", "wollt", "möchtet"], ["sie / Sie", "können", "müssen", "wollen", "möchten"]]},
+      "examples": [
+        {"text": "Ich möchte nach Wien fahren.", "translation": "Quiero ir a Viena."},
+        {"text": "Kannst du schwimmen?", "translation": "¿Sabes nadar?"},
+        {"text": "Der Bus kommt um zehn Uhr an.", "translation": "El autobús llega a las diez."}
+      ],
+      "tip": "Escucha la frase hasta el final: allí está muchas veces la parte más importante.",
+      "exercises": [
+        {"type": "gap", "text": "Er ___ sehr gut kochen.", "answers": ["kann"], "hint": "saber", "why": "Con *er*, *können* es *kann*, sin *-t*."},
+        {"type": "gap", "text": "Der Zug fährt um acht Uhr ___.", "answers": ["ab"], "hint": "abfahren", "why": "*Abfahren* se parte y *ab* va al final."},
+        {"type": "choice", "question": "Wir müssen heute ___.", "options": ["arbeitet", "arbeiten", "wir arbeiten"], "correct": 1, "why": "Detrás de *müssen*, el otro verbo va al final y en infinitivo."},
+        {"type": "choice", "question": "Wann ___ du auf?", "options": ["stehst", "aufstehst", "stehen"], "correct": 0, "why": "*Aufstehen* se parte: *Wann stehst du auf?*"},
+        {"type": "order", "answer": "Ich möchte ein Hotel buchen.", "also": ["Ein Hotel möchte ich buchen."], "translation": "Quiero reservar un hotel.", "why": "*Möchte* va en segundo lugar y *buchen*, al final."},
+        {"type": "fix", "text": "Ich muss lernen heute.", "answers": ["Ich muss heute lernen.", "Heute muss ich lernen."], "why": "El infinitivo va al final de la frase."},
+        {"type": "transform", "prompt": "Añade *müssen* a la frase.", "source": "Ich stehe früh auf.", "answers": ["Ich muss früh aufstehen."], "why": "Con *müssen*, las dos piezas se juntan al final: *aufstehen*."},
+        {"type": "transform", "prompt": "Cambia *ich* por *sie* (ella).", "source": "Ich will nach Hause gehen.", "answers": ["Sie will nach Hause gehen."], "why": "*Will* es igual con *ich* y con *sie*."}
+      ]
     }
   ]
 }

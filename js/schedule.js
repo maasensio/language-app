@@ -48,10 +48,17 @@ export function review(record, answer, today) {
   };
 }
 
+// 0 for the chosen level, then the ones above it, and last the ones below. The nearest go first.
+export function levelRank(own, chosen) {
+  const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
+  const distance = LEVELS.indexOf(own) - LEVELS.indexOf(chosen);
+  return distance >= 0 ? distance : LEVELS.length - distance;
+}
+
 // Cards for today: first the reviews, the oldest ones first, then the new cards.
-// New cards go in this order: the ones in "first" (the unit of the plan), the chosen level, the others.
+// New cards go in this order: the ones in "first" (the unit of the plan), the chosen level, the next ones, the previous ones.
 export function buildSession(cards, progress, today, level, first = []) {
-  const rank = (card) => (first.includes(card.id) ? 0 : card.level === level ? 1 : 2);
+  const rank = (card) => (first.includes(card.id) ? 0 : 1 + levelRank(card.level, level));
   const reviews = cards
     .filter(({ id }) => progress[id]?.due <= today)
     .sort((a, b) => progress[a.id].due.localeCompare(progress[b.id].due));

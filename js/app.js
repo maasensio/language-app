@@ -48,9 +48,10 @@ export const app = {
   cleanups: [],
   leaveWarning: null, // Question to ask before leaving the screen, if there is something to lose.
 
+  // "defaultLevel" keeps the level of whoever used the app before a lower one was added.
   get level() {
     const saved = this.settings.levels[this.course.id];
-    return this.course.levels.includes(saved) ? saved : this.course.levels[0];
+    return this.course.levels.includes(saved) ? saved : this.course.defaultLevel ?? this.course.levels[0];
   },
   today: () => toDay(new Date()),
 

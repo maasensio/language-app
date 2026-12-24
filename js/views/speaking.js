@@ -2,6 +2,7 @@
 import { SOURCE, topicName } from "../content.js";
 import { player } from "../exercises.js";
 import { canRecord, forget, startRecording, stopRecording } from "../recorder.js";
+import { levelRank } from "../schedule.js";
 import { stop } from "../speech.js";
 import { button, fill, h, heading, link, plural, shuffle, target } from "../ui.js";
 
@@ -11,7 +12,7 @@ const dialogues = ({ listening }) => listening.filter(({ lines }) => new Set(lin
 
 export function speaking(app) {
   const { course } = app;
-  const levels = [...course.levels].sort((a, b) => (b === app.level) - (a === app.level));
+  const levels = [...course.levels].sort((a, b) => levelRank(a, app.level) - levelRank(b, app.level));
   const list = levels.flatMap((level) => dialogues(course).filter((dialogue) => dialogue.level === level));
   const row = (href, title, detail) => h("li", {}, h("a", { href }, h("span", {}, h("strong", {}, title), h("small", {}, detail))));
   return h("div", {},

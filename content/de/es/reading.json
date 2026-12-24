@@ -1391,6 +1391,186 @@
           "why": "Pide repetir la «avería» *jedes Jahr*: ha entendido lo que pasó y quiere más lluvia."
         }
       ]
+    },
+    {
+      "id": "de-r19",
+      "level": "A1",
+      "topic": "relationships",
+      "title": "Jonas ist vierzig oder zehn",
+      "can": "Puedo entender la presentación sencilla de una persona.",
+      "text": ["Das ist Jonas. Er ist aus Köln und ist Lehrer. Jonas ist heute vierzig Jahre alt. Oder ist er zehn?", "Sein Geburtstag ist am 29. Februar. Diesen Tag gibt es nur alle vier Jahre. Heute hat Jonas also seinen zehnten Geburtstag.", "Seine Tochter Lea ist elf Jahre alt. Sie hat einen Kuchen für ihn. „Papa, du bist jetzt zehn“, sagt sie. „Ich bin elf. Du bist mein kleiner Bruder!“"],
+      "glossary": [
+        {"word": "heute", "translation": "hoy"},
+        {"word": "der Geburtstag", "translation": "el cumpleaños"},
+        {"word": "es gibt", "translation": "hay"},
+        {"word": "alle vier Jahre", "translation": "cada cuatro años"},
+        {"word": "also", "translation": "así que"},
+        {"word": "zehnten", "translation": "décimo"},
+        {"word": "für ihn", "translation": "para él"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿A qué se dedica Jonas?", "options": ["Es pastelero", "Es profesor", "Es estudiante"], "correct": 1, "why": "*Er ist aus Köln und ist Lehrer.*"},
+        {"type": "choice", "question": "¿Qué tiene de especial su cumpleaños?", "options": ["Es el mismo día que el de Lea", "Cae siempre en domingo", "No existe todos los años"], "correct": 2, "why": "El 29 de febrero *gibt es nur alle vier Jahre*."},
+        {"type": "choice", "question": "¿Cuántos años tiene Jonas en realidad?", "options": ["Cuarenta", "Diez", "Veintinueve"], "correct": 0, "why": "*Jonas ist heute vierzig Jahre alt.* Diez son los cumpleaños que ha podido celebrar en su día."},
+        {"type": "choice", "question": "¿Qué tiene Lea para Jonas?", "options": ["Una canción", "Un pastel", "Una carta"], "correct": 1, "why": "*Sie hat einen Kuchen für ihn.*"},
+        {"type": "choice", "question": "¿Por qué lo llama «hermano pequeño»?", "options": ["Porque es bajo", "Porque se porta como un niño", "Porque ella tiene once años y él, en broma, diez"], "correct": 2, "why": "Lea bromea: *du bist jetzt zehn*, y ella tiene once."}
+      ]
+    },
+    {
+      "id": "de-r20",
+      "level": "A1",
+      "topic": "food",
+      "title": "Die Überraschung im Café",
+      "can": "Puedo entender qué se ofrece en un café.",
+      "text": ["Das Café von Gerda ist klein und hat keine Speisekarte. An der Wand ist nur ein Bild: ein Kaffee, ein Tee, eine Suppe und ein Kuchen.", "Ein Gast fragt: „Ist das ein Apfelkuchen?“ Gerda sagt: „Nein, das ist kein Apfelkuchen. Das ist eine Überraschung.“ Die Überraschung kostet drei Euro.", "Der Gast isst ein Stück. Oh! Der Kuchen ist sehr salzig. Gerda lacht: „Das ist kein Zucker, das ist Salz! Heute ist die Überraschung auch für mich neu. Der Kuchen kostet heute nichts.“"],
+      "glossary": [
+        {"word": "die Speisekarte", "translation": "la carta"},
+        {"word": "an der Wand", "translation": "en la pared"},
+        {"word": "die Überraschung", "translation": "la sorpresa"},
+        {"word": "das Stück", "translation": "el trozo"},
+        {"word": "salzig", "translation": "salado"},
+        {"word": "das Salz", "translation": "la sal"},
+        {"word": "nichts", "translation": "nada"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué no tiene el café?", "options": ["Mesas", "Una carta", "Café"], "correct": 1, "why": "*Das Café von Gerda ist klein und hat keine Speisekarte.*"},
+        {"type": "choice", "question": "¿Qué se ve en la pared?", "options": ["Un dibujo con lo que hay para tomar", "Los precios", "Una foto de Gerda"], "correct": 0, "why": "Hay *ein Bild* con un café, un té, una sopa y un pastel."},
+        {"type": "choice", "question": "¿Cuánto cuesta normalmente la sorpresa?", "options": ["Nada", "Cuatro euros", "Tres euros"], "correct": 2, "why": "*Die Überraschung kostet drei Euro.* Hoy es gratis, pero es una excepción."},
+        {"type": "choice", "question": "¿Qué ha pasado con el pastel?", "options": ["Está quemado", "Lleva sal en lugar de azúcar", "Es del día anterior"], "correct": 1, "why": "*Das ist kein Zucker, das ist Salz!*"},
+        {"type": "choice", "question": "¿Cuánto cuesta hoy el pastel?", "options": ["Nada", "Tres euros", "La mitad"], "correct": 0, "why": "*Der Kuchen kostet heute nichts.*"}
+      ]
+    },
+    {
+      "id": "de-r21",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Der Mann im Waschsalon",
+      "can": "Puedo entender qué hacen distintas personas cada semana.",
+      "text": ["Emil arbeitet nicht mehr. Er hat viel Zeit und liest gern. Jeden Dienstag geht er in den Waschsalon. Er hat keine Wäsche. Er hat ein Buch.", "Die Waschmaschinen laufen vierzig Minuten. Emil sitzt auf einem Stuhl und liest laut eine Geschichte. Die Leute sprechen nicht. Alle hören zu.", "Eine Studentin kommt jede Woche. Heute ist ihre Wäsche schon sauber, aber die Geschichte ist noch nicht zu Ende. Was macht die Studentin? Sie wäscht die Wäsche noch einmal!"],
+      "glossary": [
+        {"word": "der Waschsalon", "translation": "la lavandería"},
+        {"word": "nicht mehr", "translation": "ya no"},
+        {"word": "die Wäsche", "translation": "la ropa para lavar"},
+        {"word": "die Geschichte", "translation": "la historia"},
+        {"word": "zu Ende", "translation": "terminado, terminada"},
+        {"word": "laufen", "translation": "funcionar (aquí)"},
+        {"word": "laut", "translation": "en voz alta"},
+        {"word": "alle hören zu", "translation": "todos escuchan"},
+        {"word": "sauber", "translation": "limpio, limpia"},
+        {"word": "noch einmal", "translation": "otra vez"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Para qué va Emil a la lavandería?", "options": ["Para lavar", "Para trabajar", "Para leer a los demás"], "correct": 2, "why": "*Er hat keine Wäsche. Er hat ein Buch.* Allí lee una historia en voz alta."},
+        {"type": "choice", "question": "¿Cuándo va?", "options": ["Los martes", "Los jueves", "Todos los días"], "correct": 0, "why": "*Jeden Dienstag geht er in den Waschsalon.* *Dienstag* es martes."},
+        {"type": "choice", "question": "¿Cuánto tarda la lavadora?", "options": ["Catorce minutos", "Cuarenta minutos", "Una hora"], "correct": 1, "why": "*Die Waschmaschinen laufen vierzig Minuten.* *Vierzehn* sería catorce."},
+        {"type": "choice", "question": "¿Qué hace la gente mientras Emil lee?", "options": ["Habla", "Duerme", "Escucha"], "correct": 2, "why": "*Die Leute sprechen nicht. Alle hören zu.*"},
+        {"type": "choice", "question": "¿Por qué lava la estudiante dos veces?", "options": ["Porque la ropa sigue sucia", "Porque quiere oír el final", "Porque la máquina se para"], "correct": 1, "why": "La ropa ya está limpia, pero la historia *ist noch nicht zu Ende*."}
+      ]
+    },
+    {
+      "id": "de-r22",
+      "level": "A1",
+      "topic": "city",
+      "title": "Eine Bank für Fragen",
+      "can": "Puedo entender un texto sobre un lugar de la ciudad.",
+      "text": ["Im Stadtpark steht eine blaue Bank. Auf einem Schild steht: „Haben Sie eine Frage? Ich habe Zeit.“ Jeden Samstag sitzt dort Frau Wolf. Sie ist achtundsiebzig Jahre alt.", "Ein Tourist fragt: „Wo ist der Bahnhof?“ Ein Mädchen fragt: „Warum ist der Himmel blau?“ Ein Mann fragt nichts. Er sitzt nur neben Frau Wolf und trinkt Tee.", "Frau Wolf weiß nicht alles. Dann sagt sie laut: „Das weiß ich nicht. Wer weiß es?“ Und schon sprechen fünf Leute miteinander."],
+      "glossary": [
+        {"word": "die Bank", "translation": "el banco (para sentarse)"},
+        {"word": "das Schild", "translation": "el letrero"},
+        {"word": "der Himmel", "translation": "el cielo"},
+        {"word": "nichts", "translation": "nada"},
+        {"word": "neben", "translation": "al lado de"},
+        {"word": "ich weiß", "translation": "sé"},
+        {"word": "alles", "translation": "todo"},
+        {"word": "miteinander", "translation": "entre sí"},
+        {"word": "auf einem Schild steht", "translation": "en un letrero pone"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Qué ofrece la señora Wolf?", "options": ["Té", "Tiempo para responder preguntas", "Planos de la ciudad"], "correct": 1, "why": "En el letrero pone: *Haben Sie eine Frage? Ich habe Zeit.*"},
+        {"type": "choice", "question": "¿Cuándo está en el parque?", "options": ["Todos los días", "Los domingos", "Los sábados"], "correct": 2, "why": "*Jeden Samstag sitzt dort Frau Wolf.*"},
+        {"type": "choice", "question": "¿Qué quiere saber la niña?", "options": ["Por qué el cielo es azul", "Dónde está la estación", "Qué hora es"], "correct": 0, "why": "Pregunta: *Warum ist der Himmel blau?* Por la estación pregunta el turista."},
+        {"type": "choice", "question": "¿Qué hace el hombre?", "options": ["Pregunta muchas cosas", "Se sienta y no pregunta nada", "Vende té"], "correct": 1, "why": "*Ein Mann fragt nichts.* Se sienta al lado y toma té."},
+        {"type": "choice", "question": "¿Qué pasa cuando la señora Wolf no sabe la respuesta?", "options": ["Se va a casa", "La busca en un libro", "Pregunta a otras personas"], "correct": 2, "why": "Dice en voz alta *Wer weiß es?* y otras personas se ponen a hablar."}
+      ]
+    },
+    {
+      "id": "de-r23",
+      "level": "A1",
+      "topic": "family",
+      "title": "Zwölf Uhren und ein Hund",
+      "can": "Puedo entender una descripción de una familia y su casa.",
+      "text": ["Familie Roth hat ein kleines Haus und viele Uhren. Im Wohnzimmer sind acht Uhren, in der Küche drei und im Bad eine. Der Großvater liebt Uhren.", "Es gibt nur ein Problem: Alle Uhren gehen falsch. Die Kinder kommen zu spät, und die Eltern kommen zu früh.", "Aber die Familie hat auch Bruno, den Hund. Um sechs Uhr abends sitzt Bruno an der Tür. Er hat Hunger. Bruno ist immer pünktlich! Die Nachbarn fragen oft: „Wie spät ist es?“ Dann sehen alle den Hund an."],
+      "glossary": [
+        {"word": "die Uhr", "translation": "el reloj"},
+        {"word": "das Wohnzimmer", "translation": "el salón"},
+        {"word": "falsch gehen", "translation": "ir mal (un reloj)"},
+        {"word": "zu spät", "translation": "demasiado tarde"},
+        {"word": "zu früh", "translation": "demasiado pronto"},
+        {"word": "pünktlich", "translation": "puntual"},
+        {"word": "wie spät ist es?", "translation": "¿qué hora es?"},
+        {"word": "sehen… an", "translation": "miran"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Dónde hay más relojes?", "options": ["En la cocina", "En el baño", "En el salón"], "correct": 2, "why": "*Im Wohnzimmer sind acht Uhren.* En la cocina hay tres y en el baño, uno."},
+        {"type": "choice", "question": "¿A quién le encantan los relojes?", "options": ["Al abuelo", "A los niños", "A los vecinos"], "correct": 0, "why": "*Der Großvater liebt Uhren.*"},
+        {"type": "choice", "question": "¿Qué problema tienen los relojes?", "options": ["Hacen mucho ruido", "No dan la hora correcta", "Son muy caros"], "correct": 1, "why": "*Alle Uhren gehen falsch.*"},
+        {"type": "choice", "question": "¿Qué hace Bruno a las seis de la tarde?", "options": ["Sale a pasear solo", "Duerme", "Espera su comida junto a la puerta"], "correct": 2, "why": "*Um sechs Uhr abends sitzt Bruno an der Tür. Er hat Hunger.*"},
+        {"type": "choice", "question": "¿Por qué miran todos al perro?", "options": ["Porque ladra", "Porque les sirve de reloj", "Porque es muy bonito"], "correct": 1, "why": "Bruno es siempre puntual, así que lo miran para saber la hora."}
+      ]
+    },
+    {
+      "id": "de-r24",
+      "level": "A1",
+      "topic": "shopping",
+      "title": "Ein Laden ohne Geld",
+      "can": "Puedo entender cómo funciona una tienda sencilla.",
+      "text": ["In der Gartenstraße gibt es einen Laden ohne Geld. Man bringt eine Sache und nimmt eine Sache. So einfach ist das.", "Heute bringt Paul seinen Regenschirm. Er sucht eine Lampe und findet eine sehr schöne. Dann kommt eine Frau. Sie bringt drei Bücher und nimmt den Regenschirm.", "Paul möchte nach Hause gehen. Aber jetzt kommt der Regen! Er hat eine Lampe, aber keinen Regenschirm. Die Frau lacht und sagt: „Kommen Sie! Der Schirm ist groß.“"],
+      "glossary": [
+        {"word": "ohne", "translation": "sin"},
+        {"word": "man bringt", "translation": "se trae"},
+        {"word": "die Sache", "translation": "la cosa"},
+        {"word": "einfach", "translation": "fácil"},
+        {"word": "der Regenschirm, der Schirm", "translation": "el paraguas"},
+        {"word": "finden", "translation": "encontrar"},
+        {"word": "nach Hause", "translation": "a casa"},
+        {"word": "jetzt", "translation": "ahora"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Cómo se consigue algo en esta tienda?", "options": ["Con dinero", "Llevando otra cosa", "Trabajando allí"], "correct": 1, "why": "*Man bringt eine Sache und nimmt eine Sache.*"},
+        {"type": "choice", "question": "¿Qué se lleva Paul?", "options": ["Un libro", "Un paraguas", "Una lámpara"], "correct": 2, "why": "Busca *eine Lampe* y encuentra una muy bonita."},
+        {"type": "choice", "question": "¿Qué lleva la mujer a la tienda?", "options": ["Libros", "Un paraguas", "Una lámpara"], "correct": 0, "why": "*Sie bringt drei Bücher.* El paraguas es lo que se lleva."},
+        {"type": "choice", "question": "¿Qué problema tiene Paul al salir?", "options": ["La lámpara está rota", "Llueve y no tiene paraguas", "La tienda está cerrada"], "correct": 1, "why": "*Er hat eine Lampe, aber keinen Regenschirm.*"},
+        {"type": "choice", "question": "¿Qué propone la mujer?", "options": ["Devolverle el paraguas", "Esperar en la tienda", "Compartir el paraguas"], "correct": 2, "why": "*Kommen Sie! Der Schirm ist groß*: caben los dos."}
+      ]
+    },
+    {
+      "id": "de-r25",
+      "level": "A1",
+      "topic": "travel",
+      "title": "Zwanzig Minuten später",
+      "can": "Puedo entender qué pasa en una estación.",
+      "text": ["Der Zug nach Bremen fährt immer um neun Uhr ab. Aber heute fährt er nicht ab. Auf Gleis zwei sitzt ein Schwan. Er will nicht aufstehen.", "Die Leute steigen aus. Eine Frau möchte ein Foto machen. Ein Junge will dem Schwan sein Brot geben, aber das darf er nicht. Der Lokführer sagt: „Wir müssen warten.“", "Nach zwanzig Minuten kommt ein zweiter Schwan. Der erste Schwan steht auf, und beide gehen langsam weg. Alle steigen wieder ein. Auf der Tafel steht: „Zwanzig Minuten später. Grund: Liebe.“"],
+      "glossary": [
+        {"word": "der Schwan", "translation": "el cisne"},
+        {"word": "aussteigen", "translation": "bajar (de un tren)"},
+        {"word": "einsteigen", "translation": "subir"},
+        {"word": "das darf er nicht", "translation": "no está permitido"},
+        {"word": "der Lokführer", "translation": "el maquinista"},
+        {"word": "warten", "translation": "esperar"},
+        {"word": "beide", "translation": "los dos"},
+        {"word": "weggehen", "translation": "irse"},
+        {"word": "dem Schwan", "translation": "al cisne"},
+        {"word": "auf der Tafel steht", "translation": "en el panel pone"},
+        {"word": "der Grund", "translation": "el motivo"},
+        {"word": "die Liebe", "translation": "el amor"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "¿Por qué no sale el tren?", "options": ["Porque hay un animal en la vía", "Porque está roto", "Porque falta el maquinista"], "correct": 0, "why": "*Auf Gleis zwei sitzt ein Schwan.*"},
+        {"type": "choice", "question": "¿Qué quiere hacer el niño?", "options": ["Hacer una foto", "Dar de comer al cisne", "Bajar a la vía"], "correct": 1, "why": "Quiere darle *sein Brot*. La foto la quiere hacer una mujer."},
+        {"type": "choice", "question": "¿Qué decide el maquinista?", "options": ["Llamar a la policía", "Salir de otra vía", "Esperar"], "correct": 2, "why": "Dice: *Wir müssen warten.*"},
+        {"type": "choice", "question": "¿Cuándo se levanta el cisne?", "options": ["Cuando llega otro cisne", "Cuando le dan pan", "Cuando suena el tren"], "correct": 0, "why": "*Nach zwanzig Minuten kommt ein zweiter Schwan*, y entonces el primero se levanta."},
+        {"type": "choice", "question": "¿Qué tiene de gracioso el letrero?", "options": ["Tiene una falta", "Dice que el retraso es por amor", "Anuncia un tren para cisnes"], "correct": 1, "why": "*Grund: Liebe*: el motivo del retraso es el amor."}
+      ]
     }
   ]
 }

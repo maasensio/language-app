@@ -96,7 +96,7 @@ Schools order a course in units: a situation, the language it needs, practice an
   - French: *Inventaire linguistique des contenus clés des niveaux du CECRL* (Eaquals and CIEP, 2015).
   - Italian: guides of the CILS A1 and A2 exams (Università per Stranieri di Siena).
   - Romanian: *Descrierea minimală a limbii române* (Babeș-Bolyai University, Cluj).
-- **Limit:** none of these institutions has reviewed or endorsed the plans. The order of the grammar of German B1
+- **Limit:** none of these institutions has reviewed or endorsed the plans. The order of the grammar of German up to B1
   is our own. Where a plan differs from its source, the screen says so.
 
 ## No points, streaks or rankings

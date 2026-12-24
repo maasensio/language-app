@@ -4,6 +4,7 @@ import { player, recordAnswer, runExercises } from "../exercises.js";
 import { PASS, nextLesson } from "../session.js";
 import { addResult } from "../progress.js";
 import { button, h, hasTargetTitle, heading, lessonTitle, link, plural, rich, shuffle, target } from "../ui.js";
+import { levelRank } from "../schedule.js";
 import { clozeOf } from "../session.js";
 import { kindOf, wordsOf } from "../plan.js";
 import { writeExercise } from "./vocabulary.js";
@@ -18,7 +19,7 @@ export function resultText(result) {
 
 // List of lessons by level, the chosen level first.
 export function lessonList(app, { title, address, lessons, detail, lead }) {
-  const levels = [...app.course.levels].sort((a, b) => (b === app.level) - (a === app.level));
+  const levels = [...app.course.levels].sort((a, b) => levelRank(a, app.level) - levelRank(b, app.level));
   const next = nextLesson(lessons, app.progress.results, app.level);
   return h("div", {},
     heading(title, { back: "#/practicar", backText: "Practicar", lead }),

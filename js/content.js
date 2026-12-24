@@ -31,7 +31,9 @@ export async function loadCourse(language) {
   course.test = units.map(({ id, level, title }) => ({ id, level, title: `Prueba: ${title}` }));
   // From B1 on, questions about texts and audios are written in the language being learned.
   if (language.questionsInTarget) {
-    const sections = [...course.reading, ...course.listening, ...course.exams.flatMap((exam) => exam.sections)];
+    const fromB1 = ({ level }) => level >= "B1";
+    const sections = [...course.reading, ...course.listening].filter(fromB1);
+    sections.push(...course.exams.filter(fromB1).flatMap((exam) => exam.sections));
     for (const { skill, questions = [] } of sections) {
       if (skill !== "grammar") for (const question of questions) question.language = language.id;
     }

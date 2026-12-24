@@ -1,5 +1,12 @@
 {
   "units": [
+    {"id": "de-u21", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["de-g21", "de-r19", "de-l19", "de-w11"]},
+    {"id": "de-u22", "level": "A1", "title": "En el café", "topics": ["food"], "lessons": ["de-g22", "de-r20", "de-l20"]},
+    {"id": "de-u23", "level": "A1", "title": "Un día cualquiera", "topics": ["work", "leisure", "education", "sport"], "lessons": ["de-g23", "de-r21", "de-l21"]},
+    {"id": "de-u24", "level": "A1", "title": "Preguntar por la ciudad", "topics": ["city", "paperwork", "society", "technology"], "lessons": ["de-g24", "de-r22", "de-l22"]},
+    {"id": "de-u25", "level": "A1", "title": "La familia y la casa", "topics": ["family", "home", "nature"], "lessons": ["de-g25", "de-r23", "de-l23", "de-w12"]},
+    {"id": "de-u26", "level": "A1", "title": "Comprar", "topics": ["shopping", "health"], "lessons": ["de-g26", "de-r24", "de-l24"]},
+    {"id": "de-u27", "level": "A1", "title": "Planes y viajes", "topics": ["travel", "culture"], "lessons": ["de-g27", "de-r25", "de-l25", "de-w13"]},
     {"id": "de-u01", "level": "B1", "title": "Quedar con alguien", "topics": ["relationships", "leisure"], "lessons": ["de-g17", "de-l01", "de-w01"]},
     {"id": "de-u02", "level": "B1", "title": "Contar lo que ha pasado", "topics": ["city"], "lessons": ["de-g02", "de-r01", "de-l02"]},
     {"id": "de-u03", "level": "B1", "title": "Dar razones", "topics": ["health"], "lessons": ["de-g01", "de-r12", "de-l04"]},
@@ -26,5 +33,5 @@
     {"title": "Rahmencurriculum für Integrationskurse (BAMF y Goethe-Institut)", "url": "https://www.bamf.de/SharedDocs/Anlagen/DE/Integration/Integrationskurse/Kurstraeger/KonzepteLeitfaeden/rahmencurriculum-integrationskurs.pdf?__blob=publicationFile", "use": "Programa oficial de los cursos de alemán en Alemania hasta B1, con situaciones de la vida diaria."},
     {"title": "Temas y gramática de B2 (Asociación Alemana de Universidades Populares, DVV)", "url": "https://www.vhs-lernportal.de/wws/bin/4007242-4008690-2-dvv_grammatiklisten_b2.pdf", "use": "Gramática de un curso real de B2 orientado al trabajo: pasiva, genitivo, estilo indirecto. Nuestros temas son más generales."}
   ],
-  "note": "El programa de B1 organiza situaciones, no una lista de gramática: el orden de la gramática de B1 es nuestro."
+  "note": "El programa oficial organiza situaciones, no una lista de gramática: hasta B1, el orden de la gramática es nuestro."
 }

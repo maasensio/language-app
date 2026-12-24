@@ -42,6 +42,8 @@ test("keeps the progress of the first version of the app", async ({ page }) => {
   // Nobody who already used the app has to choose again.
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hoy");
   await expect(page.locator(".steps")).toContainText("1 frase");
+  // Adding lower levels does not move anybody down.
+  await expect(page.locator("button.language")).toHaveAccessibleName(/Alemán B1/);
   await page.goto("/#/repaso");
   await expect(page.locator(".prompt")).toHaveText(spanish(cards[1]));
   await answerCard(page, "right");

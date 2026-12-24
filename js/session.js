@@ -1,6 +1,6 @@
 // Decides what goes in the guided session of each day. It only calculates.
 import { pendingMistakes } from "./content.js";
-import { buildSession } from "./schedule.js";
+import { buildSession, levelRank } from "./schedule.js";
 
 export const MAX_REVIEWS = 12;
 export const MAX_MISTAKES = 3;
@@ -30,7 +30,7 @@ export function clozeOf({ sentence, noun }) {
 export function nextLesson(lessons, results, level) {
   const rank = ({ id, level: own }) => [
     results[id]?.best >= PASS ? 1 : 0,
-    own === level ? 0 : 1,
+    levelRank(own, level),
     results[id]?.day ?? "",
   ];
   return [...lessons].sort((a, b) => {

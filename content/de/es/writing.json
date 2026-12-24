@@ -306,6 +306,57 @@
         "¿He usado conectores como *jedoch*, *deshalb* o *außerdem*?",
         "¿He propuesto una condición o una alternativa concreta?"
       ]
+    },
+    {
+      "id": "de-w11",
+      "level": "A1",
+      "topic": "conversation",
+      "title": "Hallo, ich bin…",
+      "can": "Puedo presentarme en un mensaje corto.",
+      "task": "Vas a escribirte con una persona de Austria para practicar. Preséntate en un mensaje de 25 a 40 palabras.",
+      "points": ["Di tu nombre y tu edad.", "Di de dónde eres.", "Cuenta algo que tienes: familia, un animal, una afición…", "Termina con una pregunta."],
+      "useful": [
+        {"text": "Ich heiße…", "translation": "Me llamo…"},
+        {"text": "Ich bin … Jahre alt.", "translation": "Tengo … años."},
+        {"text": "Ich bin aus…", "translation": "Soy de…"},
+        {"text": "Und du?", "translation": "¿Y tú?"}
+      ],
+      "model": "Hallo! Ich heiße Alex und ich bin dreißig Jahre alt. Ich bin aus Spanien, aus Valencia. Ich habe eine Schwester und einen Hund. Der Hund ist klein und heißt Coco. Bist du aus Wien? Viele Grüße, Alex",
+      "checklist": ["¿Has dicho la edad con *sein*?", "¿Todos los verbos tienen sujeto (*ich*, *er*…)?", "¿Has escrito los nombres con mayúscula?", "¿Has terminado con una pregunta?"]
+    },
+    {
+      "id": "de-w12",
+      "level": "A1",
+      "topic": "home",
+      "title": "Meine Wohnung",
+      "can": "Puedo describir mi casa con frases sencillas.",
+      "task": "Una persona va a quedarse en tu casa una semana. Descríbesela en un mensaje de 30 a 45 palabras.",
+      "points": ["Di si es grande o pequeña y cuántas habitaciones tiene.", "Nombra dos cosas que hay.", "Di algo que no hay.", "Cuenta qué te gusta de tu casa."],
+      "useful": [
+        {"text": "Meine Wohnung hat…", "translation": "Mi piso tiene…"},
+        {"text": "Es gibt…", "translation": "Hay…"},
+        {"text": "Es gibt keinen Balkon / keine Küche / kein Bad.", "translation": "No hay balcón / cocina / baño."},
+        {"text": "Das Zimmer ist hell.", "translation": "La habitación es luminosa."}
+      ],
+      "model": "Hallo Kim! Meine Wohnung ist klein, aber schön. Sie hat zwei Zimmer, eine Küche und ein Bad. In der Küche sind ein Tisch und vier Stühle. Es gibt keinen Balkon. Das Wohnzimmer ist sehr hell. Dort lese ich gern. Bis bald!",
+      "checklist": ["¿Has usado el plural con los números (*zwei Zimmer*, *vier Stühle*)?", "¿El verbo está en segundo lugar?", "¿Has negado los nombres con *kein*?", "¿Has escrito los nombres con mayúscula?"]
+    },
+    {
+      "id": "de-w13",
+      "level": "A1",
+      "topic": "leisure",
+      "title": "Kommst du mit?",
+      "can": "Puedo invitar a alguien y proponer un plan.",
+      "task": "Quieres hacer una excursión el sábado. Invita a una persona conocida con un mensaje de 30 a 45 palabras.",
+      "points": ["Di qué quieres hacer.", "Indica a qué hora sale el tren o el autobús.", "Di qué hay que llevar.", "Pregunta si puede venir."],
+      "useful": [
+        {"text": "Ich möchte…", "translation": "Me gustaría…"},
+        {"text": "Der Zug fährt um … ab.", "translation": "El tren sale a las…"},
+        {"text": "Du musst … mitbringen.", "translation": "Tienes que traer…"},
+        {"text": "Kannst du mitkommen?", "translation": "¿Puedes venir conmigo?"}
+      ],
+      "model": "Hallo Eva! Am Samstag möchte ich an den See fahren. Der Zug fährt um neun Uhr ab. Wir können dort schwimmen und einen Spaziergang machen. Du musst nur ein Brot und Wasser mitbringen. Kannst du mitkommen? Liebe Grüße, Toni",
+      "checklist": ["¿Está el segundo verbo al final con *möchten*, *können* y *müssen*?", "¿Has separado bien *abfahren* (*fährt … ab*)?", "¿Aparecen el día y la hora?", "¿Has hecho una pregunta?"]
     }
   ]
 }

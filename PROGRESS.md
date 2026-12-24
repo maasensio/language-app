@@ -7,7 +7,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 
 | Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
 |---|---|---|---|---|---|---|---|
-| German B1-B2 | 300 | 20 | 18 | 18 | 10 | 2 | 8 |
+| German A1, B1, B2 | 400 | 27 | 25 | 25 | 13 | 3 | 8 |
 | French A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
 | Italian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
 | Romanian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
@@ -71,6 +71,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | No points, streaks, lives or rankings | Interest comes from variety, topics and visible progress |
 | Automatic tests with Playwright and axe, only for development | They cover Chromium (the engine of Edge and Chrome), WebKit and accessibility |
 | Language and level are changed with the flag, always in sight, and no longer in "Ajustes" | One tap from any screen, and a single place to do it |
+| Beginners of German start at A1, but whoever had no level saved stays in B1 | Adding lower levels must not move anybody |
 | The study plan is optional and nothing is locked | Some people want a guide and others prefer to choose |
 | Units reuse the existing lessons, words and exercises | One course to maintain; the test of the content checks that nothing is left out or repeated |
 | The plan states where it differs from its sources | Honest: for example, French and Romanian programmes introduce the past already in A1 |
