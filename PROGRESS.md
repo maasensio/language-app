@@ -7,7 +7,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 
 | Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
 |---|---|---|---|---|---|---|---|
-| German A1-B2 | 896 | 37 | 39 | 38 | 18 | 6 | 16 |
+| German A1-B2 | 896 | 37 | 39 | 38 | 22 | 6 | 16 |
 | French A1-A2 | 260 | 12 | 12 | 12 | 6 | 2 | 8 |
 | Italian A1-A2 | 260 | 12 | 12 | 12 | 6 | 2 | 8 |
 | Romanian A1-A2 | 260 | 12 | 12 | 12 | 6 | 2 | 7 |
@@ -35,7 +35,10 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Repository in English, interface in Spanish for now | Open to more people, while the first learners speak Spanish |
 | A folder per language, with lessons by source language (`content/de/es/`) | Adding a language needs no code, and explanations depend on what one already speaks |
 | Cards go from Spanish to the new language | Producing a language is harder than recognising it |
-| Each card highlights a noun with its article | Learn the gender inside a real sentence |
+| Each card highlights a noun with its article, or a verb with its preposition and its past | Learn what cannot be guessed inside a real sentence |
+| About one verb after every two or three nouns; level A1 shows only the present | Sentences need verbs, and beginners have not seen the past yet |
+| An activity left halfway changes if the level changes | The session of the day follows the chosen level |
+| An update waits while an exam is open | Reloading would lose the answers |
 | Genders and plurals checked against Wiktionary with scripts in `tools/` | Avoid teaching a wrong gender |
 | Ids are fixed, never changed or reused | Saved progress depends on them |
 | General contexts; work is a small part | Learn the language for any situation |

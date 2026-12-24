@@ -443,6 +443,79 @@
       ],
       "model": "Sehr geehrte Frau Ostrowski,\n\nich möchte Ihnen einen Vorschlag für unsere Bibliothek machen. Viele Leserinnen und Leser fragen nach einem Ort, an dem man sich leise unterhalten kann. Der kleine Raum im ersten Stock steht fast immer leer und käme dafür in Frage.\n\nWir könnten dort zwei Tische und einige alte Sessel aufstellen, die sich im Keller befinden. Der Raum wäre dienstags und donnerstags geöffnet. Zwar müsste jemand abends aufräumen, aber drei Kolleginnen haben schon angeboten, sich dabei abzuwechseln.\n\nZusätzliche Kosten entstehen nicht. Nach zwei Monaten ließe sich gut beurteilen, ob das Angebot genutzt wird, und wir könnten eine endgültige Entscheidung treffen.\n\nIch würde mich freuen, wenn wir darüber sprechen könnten. Für Rückfragen stehe ich Ihnen gern zur Verfügung.\n\nMit freundlichen Grüßen\nAndrea Falk",
       "checklist": ["¿Se entiende la propuesta desde el primer párrafo?", "¿He usado alguna combinación fija, como *in Frage kommen* o *eine Entscheidung treffen*?", "¿He respondido a un posible inconveniente?", "¿Es formal el tono de principio a fin?"]
+    },
+    {
+      "id": "de-w19",
+      "level": "B1",
+      "topic": "city",
+      "title": "Algo perdido, algo encontrado",
+      "can": "Puedo contar por escrito qué me ha pasado.",
+      "task": "Ayer encontraste en el tranvía una mochila con algo sorprendente dentro. Cuéntaselo a tu amigo Lukas en un correo de unas 80 palabras.",
+      "points": ["Di dónde y cuándo la encontraste.", "Describe qué había dentro.", "Cuenta qué hiciste después.", "Pregunta a Lukas qué habría hecho."],
+      "useful": [
+        {"text": "Stell dir vor, …", "translation": "Imagínate…"},
+        {"text": "Zuerst dachte ich, dass …", "translation": "Primero pensé que…"},
+        {"text": "auf dem Sitz neben mir", "translation": "en el asiento de al lado"},
+        {"text": "zum Fundbüro bringen", "translation": "llevar a la oficina de objetos perdidos"},
+        {"text": "Zum Glück …", "translation": "Por suerte…"},
+        {"text": "Was hättest du gemacht?", "translation": "¿Qué habrías hecho tú?"}
+      ],
+      "model": "Lieber Lukas,\n\nstell dir vor, was mir gestern passiert ist! Ich bin mit der Straßenbahn nach Hause gefahren, und auf dem Sitz neben mir stand ein roter Rucksack. Zuerst habe ich gewartet, aber niemand ist zurückgekommen. Dann habe ich ihn geöffnet: Darin war eine Schildkröte! Sie hat ganz ruhig ein Salatblatt gegessen. Ich bin sofort zum Fundbüro gelaufen. Dort saß schon ein Junge und weinte. Zum Glück war es seine Schildkröte! Am Ende hat er mir seine letzte Schokolade geschenkt.\n\nWas hättest du gemacht?\n\nLiebe Grüße\nKim",
+      "checklist": ["¿He tratado los cuatro puntos?", "¿He usado el Perfekt o el Präteritum con el auxiliar correcto?", "¿Se entiende el orden con palabras como *zuerst*, *dann*, *am Ende*?", "¿He puesto el verbo en segunda posición en las frases principales?"]
+    },
+    {
+      "id": "de-w20",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Una reserva con problemas",
+      "can": "Puedo escribir un correo formal para pedir una solución.",
+      "task": "Has reservado una habitación con vistas al lago, pero al llegar viste que daba al aparcamiento. Escribe al hotel un correo de unas 80 palabras.",
+      "points": ["Di cuándo estuviste y qué habías reservado.", "Explica el problema.", "Di qué te gustó a pesar de todo.", "Pide una solución concreta."],
+      "useful": [
+        {"text": "Sehr geehrte Damen und Herren,", "translation": "Estimadas señoras y señores:"},
+        {"text": "Leider musste ich feststellen, dass …", "translation": "Lamentablemente, comprobé que…"},
+        {"text": "Ich hatte … reserviert.", "translation": "Había reservado…"},
+        {"text": "einen Teil des Preises zurückzahlen", "translation": "devolver una parte del precio"},
+        {"text": "Ich freue mich auf Ihre Antwort.", "translation": "Quedo a la espera de su respuesta."}
+      ],
+      "model": "Sehr geehrte Damen und Herren,\n\nvom 3. bis zum 6. Mai war ich Gast in Ihrem Hotel. Ich hatte ein Zimmer mit Blick auf den See reserviert. Leider musste ich feststellen, dass man vom Fenster aus nur den Parkplatz sehen konnte. An der Rezeption sagte man mir, dass kein anderes Zimmer frei war.\n\nDas Frühstück war ausgezeichnet, und alle waren sehr freundlich. Aber für den Blick auf den See habe ich mehr bezahlt. Könnten Sie mir bitte einen Teil des Preises zurückzahlen?\n\nIch freue mich auf Ihre Antwort.\n\nMit freundlichen Grüßen\nAlex Roth",
+      "checklist": ["¿He tratado los cuatro puntos?", "¿Es formal el correo: *Sie*, saludo y despedida?", "¿Queda claro qué pido?", "¿He usado alguna subordinada con *weil*, *dass* u *obwohl*?"]
+    },
+    {
+      "id": "de-w21",
+      "level": "B1",
+      "topic": "food",
+      "title": "La receta de la casa",
+      "can": "Puedo explicar por escrito cómo se prepara un plato.",
+      "task": "Tu vecina Birte quiere cocinar un plato de tu infancia. Escríbele un mensaje de unas 80 palabras.",
+      "points": ["Di qué plato es y quién lo preparaba.", "Nombra los ingredientes más importantes.", "Explica los pasos en orden.", "Dale un consejo o avísale de un error típico."],
+      "useful": [
+        {"text": "Dafür brauchst du …", "translation": "Para ello necesitas…"},
+        {"text": "klein schneiden", "translation": "cortar en trozos pequeños"},
+        {"text": "etwa zwanzig Minuten kochen lassen", "translation": "dejar cocer unos veinte minutos"},
+        {"text": "Pass auf, dass …", "translation": "Asegúrate de que…"},
+        {"text": "Guten Appetit!", "translation": "¡Que aproveche!"}
+      ],
+      "model": "Liebe Birte,\n\nals Kind habe ich am liebsten die Linsensuppe von meinem Großvater gegessen. Sie ist ganz einfach! Du brauchst Linsen, zwei Karotten, eine Zwiebel, Knoblauch und etwas Paprikapulver. Schneide zuerst das Gemüse klein und brate es in Olivenöl an. Gib dann die Linsen und viel Wasser dazu und lass alles etwa vierzig Minuten kochen.\n\nPass auf, dass du das Salz erst am Ende dazugibst. Mein Großvater hat es immer zweimal hineingetan, weil er beim Kochen so gern Geschichten erzählte.\n\nGuten Appetit!\nNoa",
+      "checklist": ["¿He tratado los cuatro puntos?", "¿Se entiende el orden de los pasos?", "¿He dado instrucciones con *du*: *nimm*, *schneide*, *gib*?", "¿Llevan mayúscula todos los sustantivos?"]
+    },
+    {
+      "id": "de-w22",
+      "level": "B1",
+      "topic": "sport",
+      "title": "Probar algo nuevo",
+      "can": "Puedo dar consejos y animar a alguien por escrito.",
+      "task": "Tu amiga Swantje quiere hacer deporte, pero siempre lo deja a las dos semanas. Escríbele un correo de unas 80 palabras.",
+      "points": ["Di que entiendes su problema y por qué.", "Dale dos consejos.", "Cuenta qué te ayuda a ti.", "Propón hacer algo en común."],
+      "useful": [
+        {"text": "Das kenne ich gut.", "translation": "Sé muy bien lo que es."},
+        {"text": "An deiner Stelle würde ich …", "translation": "Yo en tu lugar…"},
+        {"text": "Du könntest …", "translation": "Podrías…"},
+        {"text": "Mir hilft es, wenn …", "translation": "A mí me ayuda que…"},
+        {"text": "Wie wäre es, wenn …?", "translation": "¿Qué te parece si…?"}
+      ],
+      "model": "Liebe Swantje,\n\ndas kenne ich gut! Am Anfang freut man sich, und nach zwei Wochen ist das Sofa wieder stärker. An deiner Stelle würde ich nicht jeden Tag trainieren, sondern nur zweimal in der Woche. Außerdem könntest du einen Sport suchen, der dir wirklich Spaß macht. Laufen finde ich zum Beispiel langweilig, aber beim Tanzen vergesse ich die Zeit.\n\nMir hilft es, wenn jemand auf mich wartet. Wie wäre es, wenn wir am Donnerstag zusammen zu einem Tanzkurs gehen? Die erste Stunde kostet nichts.\n\nLiebe Grüße\nRobin",
+      "checklist": ["¿He tratado los cuatro puntos?", "¿He dado los consejos con *könntest*, *würde* o *solltest*?", "¿He explicado algo con *weil* o *wenn*?", "¿Suena amable y no como una orden?"]
     }
   ]
 }
