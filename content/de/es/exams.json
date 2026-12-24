@@ -772,6 +772,247 @@
         {"skill": "grammar", "title": "Gramática", "instructions": "Completa, ordena o corrige las frases.", "questions": [{"type": "choice", "question": "Wir ___ gestern ins Kino gegangen.", "options": ["haben", "sind", "hatten"], "correct": 1, "why": "*Gehen* forma el *Perfekt* con *sein*."}, {"type": "gap", "text": "Ich habe einen Brief ___.", "answers": ["geschrieben"], "hint": "schreiben", "why": "El participio de *schreiben* es *geschrieben*."}, {"type": "choice", "question": "Sie fährt mit ___ Fahrrad zur Arbeit.", "options": ["das", "dem", "den"], "correct": 1, "why": "*Mit* lleva dativo: *das Fahrrad* pasa a *dem Fahrrad*."}, {"type": "gap", "text": "Können Sie ___ helfen? Ich verstehe das Formular nicht.", "answers": ["mir"], "hint": "a mí", "why": "*Helfen* lleva dativo: *mir*."}, {"type": "choice", "question": "Als Kind ___ ich nicht schwimmen.", "options": ["könnte", "kann", "konnte"], "correct": 2, "why": "El pasado de *können* es *konnte*."}, {"type": "transform", "prompt": "Une las dos frases con *weil*.", "source": "Ich nehme den Bus. Es regnet.", "answers": ["Ich nehme den Bus, weil es regnet.", "Weil es regnet, nehme ich den Bus."], "why": "Con *weil*, el verbo va al final."}, {"type": "gap", "text": "Der Rhein ist ___ als die Mosel.", "answers": ["länger"], "hint": "lang", "why": "*Lang* lleva diéresis: *länger*."}, {"type": "fix", "text": "Ich weiß, dass er kommt heute.", "answers": ["Ich weiß, dass er heute kommt."], "why": "Detrás de *dass*, el verbo va al final."}, {"type": "order", "answer": "Wenn ich Zeit habe, besuche ich dich.", "also": ["Ich besuche dich, wenn ich Zeit habe."], "translation": "Si tengo tiempo, te visito.", "why": "Detrás de la parte con *wenn*, la otra empieza por el verbo."}, {"type": "choice", "question": "Das ist Maria mit ___ Bruder.", "options": ["ihr", "ihrem", "ihren"], "correct": 1, "why": "El hermano es de Maria: *ihr*. Con *mit*, dativo: *ihrem*."}]},
         {"skill": "writing", "title": "Eine Einladung", "instructions": "Escribe un mensaje de 40 a 60 palabras.", "task": "Tu vecino Jan te ha invitado a cenar el viernes, pero no puedes ir. Contéstale.", "points": ["Da las gracias por la invitación.", "Explica por qué no puedes.", "Propón otro día.", "Di qué puedes llevar."], "model": "Lieber Jan, vielen Dank für deine Einladung! Leider kann ich am Freitag nicht kommen, weil ich bis neun Uhr arbeiten muss. Hast du am Sonntag Zeit? Wenn du willst, können wir bei dir im Garten essen. Ich bringe einen Salat und meine Gitarre mit. Letztes Mal war es so lustig! Viele Grüße\nMara", "checklist": ["¿Has respondido a los cuatro puntos?", "¿Está el verbo al final detrás de *weil* y *wenn*?", "¿Has propuesto un día concreto?", "¿Has revisado el dativo detrás de *mit*, *bei* y *zu*?"]}
       ]
+    },
+    {
+      "id": "de-e05",
+      "level": "B1",
+      "title": "Segundo examen de práctica B1",
+      "minutes": 40,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1",
+          "instructions": "Lee el texto y elige la respuesta correcta.",
+          "text": [
+            "Der Garten auf dem Parkplatz",
+            "Hinter unserem Supermarkt gab es einen Parkplatz, den fast niemand benutzte. Vor zwei Jahren fragte eine Gruppe aus dem Viertel den Besitzer, ob sie dort einen Garten anlegen darf. Er sagte sofort ja, hatte aber eine Bedingung: Ein Platz musste für sein altes Motorrad frei bleiben.",
+            "Weil man den Asphalt nicht kaputt machen wollte, wächst alles in großen Kisten. Ich habe mit Tomaten angefangen, obwohl ich von Pflanzen keine Ahnung hatte. Im ersten Sommer habe ich genau drei Stück geerntet. Meine Nachbarin Rosa, die früher Köchin war, hat daraus trotzdem eine Soße für acht Personen gemacht.",
+            "Inzwischen treffen wir uns jeden Mittwochabend. Nicht alle arbeiten im Garten: Manche bringen nur ihren Stuhl mit und unterhalten sich. Und der Besitzer? Er hat sein Motorrad im Frühling verkauft. Auf seinem Platz hat er jetzt zwei Kisten mit Erdbeeren bepflanzt. Er sagt, die brauchen wenigstens kein Benzin."
+          ],
+          "questions": [
+            {"type": "choice", "question": "Welche Bedingung hatte der Besitzer?", "options": ["Er wollte einen Teil der Ernte bekommen.", "Er wollte einen Platz für sich behalten.", "Er wollte beim Pflanzen helfen."], "correct": 1, "why": "Un sitio tenía que quedar libre para su moto: *Ein Platz musste für sein altes Motorrad frei bleiben.*"},
+            {"type": "choice", "question": "Warum wachsen die Pflanzen in Kisten?", "options": ["Der Boden sollte nicht beschädigt werden.", "So brauchen sie weniger Wasser.", "Man wollte sie im Winter ins Haus tragen."], "correct": 0, "why": "No querían romper el asfalto: *Weil man den Asphalt nicht kaputt machen wollte.*"},
+            {"type": "choice", "question": "Wie war die erste Tomatenernte der Person, die erzählt?", "options": ["Sehr groß", "Sehr klein", "Sie ist ganz ausgefallen."], "correct": 1, "why": "Recogió *genau drei Stück*, solo tres."},
+            {"type": "choice", "question": "Was machen die Leute am Mittwochabend?", "options": ["Alle müssen im Garten arbeiten.", "Sie kochen zusammen bei Rosa.", "Einige arbeiten, andere reden nur."], "correct": 2, "why": "*Manche bringen nur ihren Stuhl mit und unterhalten sich.*"},
+            {"type": "choice", "question": "Der Besitzer hat jetzt selbst etwas angepflanzt.", "options": ["Richtig", "Falsch"], "correct": 0, "why": "En su sitio hay ahora dos cajas con fresas, y bromea con que no gastan gasolina."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2",
+          "instructions": "Lee el correo y elige la respuesta correcta.",
+          "text": [
+            "Liebe Jasna,",
+            "seit drei Wochen wohne ich nun in der neuen Wohnung, und endlich habe ich Zeit, dir zu schreiben. Die Wohnung ist kleiner als die alte, aber viel heller. Morgens scheint die Sonne direkt auf den Küchentisch. Deshalb frühstücke ich jetzt länger als früher und komme manchmal zu spät zum Bus.",
+            "Der Umzug selbst war ein kleines Abenteuer. Das Sofa passte nicht durch die Tür. Wir haben es eine Stunde lang gedreht, bis ein Kind aus dem Haus fragte, warum wir nicht einfach die Füße abschrauben. Nach fünf Minuten stand das Sofa im Wohnzimmer!",
+            "Nur eine Sache fehlt mir: dein Klavier über mir. Früher habe ich mich darüber beschwert, das weiß ich. Jetzt ist es abends so still, dass ich nicht einschlafen kann. Könntest du mir vielleicht eine Aufnahme schicken? Aber bitte mit den Fehlern, sonst klingt es nicht echt.",
+            "Liebe Grüße",
+            "Milo"
+          ],
+          "questions": [
+            {"type": "choice", "question": "Was gefällt Milo an der neuen Wohnung?", "options": ["Sie ist größer als die alte.", "Sie liegt näher an der Haltestelle.", "Sie bekommt viel Licht."], "correct": 2, "why": "Es más pequeña, *aber viel heller* (mucho más luminosa)."},
+            {"type": "choice", "question": "Warum kommt Milo manchmal zu spät zum Bus?", "options": ["Er schläft schlecht und steht spät auf.", "Er sitzt länger beim Frühstück.", "Der Weg ist jetzt weiter."], "correct": 1, "why": "*Deshalb frühstücke ich jetzt länger als früher.*"},
+            {"type": "choice", "question": "Wie kam das Sofa in die Wohnung?", "options": ["Mit der Idee eines Kindes", "Mit der Hilfe einer Umzugsfirma", "Durch das Fenster"], "correct": 0, "why": "Un niño propuso desatornillar las patas: *die Füße abschrauben*."},
+            {"type": "choice", "question": "Woher kennen sich Milo und Jasna wahrscheinlich?", "options": ["Sie haben zusammen Musik gemacht.", "Sie arbeiten in derselben Firma.", "Sie haben im selben Haus gewohnt."], "correct": 2, "why": "El piano de Jasna sonaba *über mir*, encima de su antiguo piso."},
+            {"type": "choice", "question": "Worum bittet Milo?", "options": ["Um einen Besuch am Wochenende", "Um eine Aufnahme mit Musik", "Um Hilfe beim Einrichten"], "correct": 1, "why": "*Könntest du mir vielleicht eine Aufnahme schicken?*"}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 1",
+          "instructions": "Escucha el anuncio del museo y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Liebe Besucherinnen und Besucher, willkommen im Museum für Spielzeug! Leider ist der Aufzug heute außer Betrieb. Wer keine Treppen steigen kann, meldet sich bitte an der Kasse. Unser Team bringt Sie dann mit dem Lastenaufzug nach oben. Die Führung durch die Puppensammlung beginnt nicht um elf, sondern erst um halb zwölf. Treffpunkt ist der große Teddybär im Erdgeschoss. Im zweiten Stock dürfen Sie alles anfassen und ausprobieren. In den anderen Räumen bitten wir Sie, das nicht zu tun. Das Café schließt heute schon um sechzehn Uhr. Wir wünschen Ihnen viel Spaß!"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "Was soll man tun, wenn man keine Treppen steigen kann?", "options": ["An der Kasse Bescheid sagen", "An einem anderen Tag wiederkommen", "Im Erdgeschoss auf die Führung warten"], "correct": 0, "why": "*Wer keine Treppen steigen kann, meldet sich bitte an der Kasse.*"},
+            {"type": "choice", "question": "Wann beginnt die Führung?", "options": ["Um 11:00 Uhr", "Um 11:30 Uhr", "Um 12:30 Uhr"], "correct": 1, "why": "*Halb zwölf* son las once y media."},
+            {"type": "choice", "question": "Wo darf man die Spielsachen anfassen?", "options": ["In allen Räumen", "Im Erdgeschoss", "Nur im zweiten Stock"], "correct": 2, "why": "*Im zweiten Stock dürfen Sie alles anfassen*; en las demás salas piden no hacerlo."},
+            {"type": "choice", "question": "Was ist heute im Café anders?", "options": ["Es bleibt den ganzen Tag geschlossen.", "Es schließt früher als sonst.", "Es ist in einem anderen Stock."], "correct": 1, "why": "Cierra *heute schon um sechzehn Uhr*: *schon* indica que es antes de lo normal."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 2",
+          "instructions": "Escucha la conversación entre Mira y Jonas y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "Mira", "text": "Jonas, warum hast du einen Koffer dabei? Wir gehen doch nur wandern."},
+            {"speaker": "Jonas", "text": "Da ist unser Essen drin. Ich wollte, dass wir es unterwegs gemütlich haben."},
+            {"speaker": "Mira", "text": "In einem Koffer? Auf einen Berg?"},
+            {"speaker": "Jonas", "text": "Mein Rucksack ist bei meiner Schwester. Sie hat ihn sich für eine Reise geliehen."},
+            {"speaker": "Mira", "text": "Und was hast du alles eingepackt?"},
+            {"speaker": "Jonas", "text": "Brot, Käse, Kartoffelsalat und eine Melone."},
+            {"speaker": "Mira", "text": "Eine ganze Melone? Die ist doch viel zu schwer!"},
+            {"speaker": "Jonas", "text": "Der Koffer hat ja Räder."},
+            {"speaker": "Mira", "text": "Die nützen dir auf dem Waldweg aber nichts. Pass auf: Wir essen die Melone jetzt gleich hier am Bahnhof, und den Rest nehme ich in meinen Rucksack."},
+            {"speaker": "Jonas", "text": "Und der Koffer?"},
+            {"speaker": "Mira", "text": "Den schließen wir hier ein. Es gibt Schließfächer neben dem Kiosk."},
+            {"speaker": "Jonas", "text": "Gut. Hast du zufällig ein Messer?"},
+            {"speaker": "Mira", "text": "Du hast eine Melone dabei, aber kein Messer?"}
+          ],
+          "questions": [
+            {"type": "choice", "question": "Warum hat Jonas einen Koffer dabei?", "options": ["Er will nach der Wanderung verreisen.", "Sein Rucksack ist kaputt.", "Er hat seinen Rucksack verliehen."], "correct": 2, "why": "Se lo ha dejado a su hermana: *Sie hat ihn sich für eine Reise geliehen.*"},
+            {"type": "choice", "question": "Was denkt Mira über die Räder des Koffers?", "options": ["Auf diesem Weg helfen sie nicht.", "Sie sind sehr praktisch.", "Sie gehen bestimmt bald kaputt."], "correct": 0, "why": "*Die nützen dir auf dem Waldweg aber nichts*: en el camino del bosque no sirven."},
+            {"type": "choice", "question": "Was passiert mit der Melone?", "options": ["Sie bleibt im Koffer.", "Sie wird noch vor der Wanderung gegessen.", "Mira trägt sie im Rucksack."], "correct": 1, "why": "*Wir essen die Melone jetzt gleich hier am Bahnhof.*"},
+            {"type": "choice", "question": "Welches Problem gibt es am Ende?", "options": ["Die Schließfächer sind alle besetzt.", "Der Zug ist schon weg.", "Jonas hat etwas Wichtiges vergessen."], "correct": 2, "why": "No tiene cuchillo para cortar el melón."}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o corrige las frases.",
+          "questions": [
+            {"type": "gap", "text": "Ich weiß nicht, ___ der Zug heute so spät kommt.", "answers": ["warum", "weshalb", "wieso"], "hint": "por qué", "why": "En una pregunta indirecta, el verbo va al final: *warum der Zug … kommt*."},
+            {"type": "choice", "question": "Als Kind ___ ich nie Spinat essen.", "options": ["will", "wollte", "gewollt", "wolle"], "correct": 1, "why": "*Als Kind* sitúa la frase en el pasado: Präteritum de *wollen*."},
+            {"type": "gap", "text": "Das Bild hängt jetzt über ___ Sofa.", "answers": ["dem"], "hint": "artículo definido (*das Sofa*)", "why": "*Hängt* indica dónde está, sin movimiento: *über* + dativo."},
+            {"type": "choice", "question": "Sie trägt heute ein ___ Kleid.", "options": ["blaue", "blauer", "blauen", "blaues"], "correct": 3, "why": "Tras *ein* con un neutro, el adjetivo marca el género: *-es*."},
+            {"type": "gap", "text": "An deiner Stelle ___ ich mit dem Chef sprechen.", "answers": ["würde"], "hint": "consejo con Konjunktiv II", "why": "*An deiner Stelle würde ich…* sirve para dar consejos.", "strict": true},
+            {"type": "choice", "question": "Die Frau, mit ___ ich gesprochen habe, kommt aus Graz.", "options": ["die", "den", "der", "deren"], "correct": 2, "why": "*Mit* pide dativo y *die Frau* es femenino: *mit der*."},
+            {"type": "order", "answer": "Ich interessiere mich schon lange für alte Karten.", "also": ["Ich interessiere mich für alte Karten schon lange.", "Ich interessiere mich lange schon für alte Karten."], "hint": "Empieza por *Ich*.", "translation": "Hace mucho que me interesan los mapas antiguos.", "why": "*Sich interessieren für* + acusativo."},
+            {"type": "fix", "text": "Obwohl es regnet, wir gehen spazieren.", "answers": ["Obwohl es regnet, gehen wir spazieren.", "Wir gehen spazieren, obwohl es regnet."], "why": "La subordinada ocupa la primera posición; después va el verbo: *gehen wir*."},
+            {"type": "gap", "text": "Die Brücke ___ vor hundert Jahren gebaut.", "answers": ["wurde"], "hint": "pasiva, pasado", "why": "Pasiva en Präteritum: *wurde* + participio."},
+            {"type": "transform", "prompt": "Une las frases con *nachdem*. Empieza por *Nachdem ich*.", "source": "Ich hatte gegessen. Dann ging ich ins Bett.", "answers": ["Nachdem ich gegessen hatte, ging ich ins Bett.", "Nachdem ich gegessen hatte, bin ich ins Bett gegangen."], "why": "Con *nachdem*, lo anterior va en Plusquamperfekt y el verbo conjugado al final."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe unas 80 palabras. Después, compara tu texto con el modelo y repasa la lista.",
+          "task": "Tu amiga Lene te ha invitado a su cumpleaños el sábado, pero no puedes ir. Escríbele un correo.",
+          "points": [
+            "Da las gracias por la invitación.",
+            "Explica por qué no puedes ir.",
+            "Discúlpate y deséale una buena fiesta.",
+            "Propón otro día y un plan."
+          ],
+          "checklist": [
+            "¿He tratado los cuatro puntos?",
+            "¿Queda claro el motivo?",
+            "¿He usado *weil*, *deshalb* u otro conector con el verbo en su sitio?",
+            "¿Hay una propuesta concreta, con día y plan?",
+            "¿He usado saludo y despedida para una amistad?"
+          ],
+          "model": "Liebe Lene,\n\nvielen Dank für die Einladung! Ich habe mich sehr darüber gefreut. Leider kann ich am Samstag nicht kommen, weil mein Bruder an diesem Tag umzieht und ich ihm schon vor Wochen meine Hilfe versprochen habe. Es tut mir wirklich leid, denn deine Feste sind immer die schönsten.\n\nIch wünsche dir eine schöne Feier und einen tollen Abend! Hättest du vielleicht am nächsten Mittwoch Zeit? Dann könnten wir zusammen ins Kino gehen und danach noch etwas essen. Ein Geschenk habe ich natürlich auch schon für dich.\n\nLiebe Grüße\nAlex"
+        }
+      ]
+    },
+    {
+      "id": "de-e06",
+      "level": "B2",
+      "title": "Segundo examen de práctica B2",
+      "minutes": 50,
+      "sections": [
+        {
+          "skill": "reading",
+          "title": "Lectura 1",
+          "instructions": "Lee el artículo de opinión y elige la respuesta correcta.",
+          "text": [
+            "Verlaufen erlaubt",
+            "Seit Jahren habe ich mich nicht mehr verlaufen. Das klingt nach einem Erfolg, doch ich fürchte, es ist ein Verlust. Mein Telefon führt mich zuverlässig um jede Baustelle herum, und wenn ich ankomme, könnte ich nicht sagen, woran ich vorbeigegangen bin.",
+            "Neulich war der Akku leer, mitten in einer Stadt, die ich zu kennen glaubte. Zunächst ärgerte ich mich, dann fragte ich einen Mann, der gerade seinen Laden schloss. Er schickte mich nach links, eine Radfahrerin wenig später nach rechts. Am Ende stand ich in einem Hinterhof, in dem jemand Trompete übte, und zwar erstaunlich schlecht. Ich blieb zwanzig Minuten.",
+            "Selbstverständlich möchte ich niemandem empfehlen, auf dem Weg ins Krankenhaus auf das Navi zu verzichten. Wer es eilig hat, soll den kürzesten Weg nehmen. Aber haben wir es wirklich immer eilig? Manchmal ist die Eile nur eine Gewohnheit, die das Gerät für uns pflegt.",
+            "Seither lasse ich mir einmal in der Woche den Weg nicht zeigen. Meistens geschieht nichts Besonderes. Die Trompete habe ich allerdings noch zweimal gefunden. Sie wird besser."
+          ],
+          "questions": [
+            {"type": "choice", "question": "Wie bewertet der Text, dass man sich heute kaum noch verläuft?", "options": ["Als großen Fortschritt für alle", "Eher als Verlust denn als Gewinn", "Als Gefahr für den Verkehr"], "correct": 1, "why": "*Das klingt nach einem Erfolg, doch ich fürchte, es ist ein Verlust.*"},
+            {"type": "choice", "question": "Was erfährt man über die Auskünfte auf der Straße?", "options": ["Sie widersprachen sich.", "Sie waren unfreundlich.", "Sie führten schnell zum Ziel."], "correct": 0, "why": "Una persona dijo a la izquierda; otra, a la derecha."},
+            {"type": "choice", "question": "Wozu dient das Beispiel mit dem Krankenhaus?", "options": ["Es zeigt, wie unzuverlässig die Geräte sind.", "Es beschreibt ein eigenes Erlebnis.", "Es schränkt die eigene Empfehlung ein."], "correct": 2, "why": "Reconoce que, con prisa de verdad, conviene usar el navegador: *Selbstverständlich möchte ich niemandem empfehlen…*"},
+            {"type": "choice", "question": "Was wird über die Eile gesagt?", "options": ["Sie ist in großen Städten nicht zu vermeiden.", "Sie ist nicht immer wirklich nötig.", "Sie macht Spaziergänge spannender."], "correct": 1, "why": "*Manchmal ist die Eile nur eine Gewohnheit.*"},
+            {"type": "choice", "question": "Was verrät der letzte Satz?", "options": ["Die neue Route ist kürzer.", "Die Person am Instrument hat inzwischen geübt.", "Der Hinterhof wurde renoviert."], "correct": 1, "why": "*Sie wird besser*: la trompeta, que sonaba fatal, va mejorando."}
+          ]
+        },
+        {
+          "skill": "reading",
+          "title": "Lectura 2",
+          "instructions": "Lee el reportaje y elige la respuesta correcta.",
+          "text": [
+            "Der Mann, der Uhren anhält",
+            "In der Werkstatt von Emil Brandner ticken über sechzig Uhren, und keine zwei zeigen dieselbe Zeit. Das sei Absicht, versichert er. Gingen alle gleich, schlügen sie auch alle gleichzeitig, und das halte niemand aus.",
+            "Brandner repariert, was andere längst weggeworfen hätten. Ein Geschäft im eigentlichen Sinne ist das nicht: Für manche Uhr sucht er monatelang ein einziges Zahnrad, verlangt am Ende aber kaum mehr als den Preis eines Abendessens. Leben kann er davon nur, weil ihm das Haus gehört.",
+            "Am meisten beschäftigt ihn ein Auftrag aus dem letzten Herbst. Eine Kundin brachte die Küchenuhr ihres verstorbenen Vaters, die seit dessen Tod stand. Nach zwei Tagen lief sie wieder. Als die Frau sie abholte, hörte sie eine Weile zu und bat ihn dann, die Uhr wieder anzuhalten. Er tat es, ohne nach dem Grund zu fragen, und nahm kein Geld.",
+            "Ob ihn das nicht geärgert habe? Brandner schüttelt den Kopf. „Sie wollte nicht wissen, wie spät es ist“, sagt er. „Sie wollte wissen, ob sie noch geht.“ Einen Nachfolger hat er bisher nicht. Allerdings kommt seit Kurzem jeden Freitag ein Mädchen aus der Nachbarschaft vorbei, das angeblich nur zuschauen will. Neulich fehlte danach ein Schraubenzieher. Brandner hat ihr am Freitag darauf den passenden Kasten dazu geschenkt."
+          ],
+          "questions": [
+            {"type": "choice", "question": "Warum zeigen die Uhren verschiedene Zeiten?", "options": ["Die meisten sind noch nicht repariert.", "Sonst wäre es zu bestimmten Zeiten sehr laut.", "Sie gehören Leuten aus verschiedenen Ländern."], "correct": 1, "why": "Si fueran a la vez, darían la hora todas juntas, *und das halte niemand aus*."},
+            {"type": "choice", "question": "Was erfährt man über Brandners Einkommen?", "options": ["Seine Arbeit ist teuer, aber gefragt.", "Er lebt vom Verkauf alter Uhren.", "Ohne eigenes Haus würde das Geld nicht reichen."], "correct": 2, "why": "*Leben kann er davon nur, weil ihm das Haus gehört.*"},
+            {"type": "choice", "question": "Worum bat die Kundin am Ende?", "options": ["Die Uhr sollte wieder stillstehen.", "Die Uhr sollte leiser ticken.", "Die Uhr sollte in der Werkstatt bleiben."], "correct": 0, "why": "*… bat ihn dann, die Uhr wieder anzuhalten.*"},
+            {"type": "choice", "question": "Wie reagierte Brandner auf diese Bitte?", "options": ["Er wollte den Grund erfahren.", "Er war enttäuscht.", "Er zeigte Verständnis."], "correct": 2, "why": "Lo hizo sin preguntar y sin cobrar; después explica qué quería ella."},
+            {"type": "choice", "question": "Was deutet der Schluss an?", "options": ["Brandner traut dem Mädchen nicht mehr.", "Brandner fördert das Interesse des Mädchens.", "Das Mädchen hat den Schraubenzieher verloren."], "correct": 1, "why": "En lugar de enfadarse, le regala la caja que va con el destornillador."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 1",
+          "instructions": "Escucha la entrevista con Selma Aydin, que pone voz a los anuncios de las estaciones, y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "Frau Aydin, Millionen Menschen kennen Ihre Stimme, aber niemand kennt Ihr Gesicht. Stört Sie das?"},
+            {"speaker": "B", "text": "Im Gegenteil. Ich kann in Ruhe einkaufen. Nur wenn ich an der Kasse etwas sage, drehen sich manche um und schauen auf die Uhr."},
+            {"speaker": "A", "text": "Wie entstehen die Ansagen? Lesen Sie jeden Satz einzeln vor?"},
+            {"speaker": "B", "text": "Nein, das wäre unmöglich. Ich habe Zahlen, Orte und Satzteile aufgenommen, jeweils in mehreren Tonlagen. Ein Programm setzt sie zusammen. Allein für die Uhrzeiten brauchten wir drei Tage."},
+            {"speaker": "A", "text": "Was war dabei am schwierigsten?"},
+            {"speaker": "B", "text": "Das Wort „leider“. Klingt man zu fröhlich, fühlen sich die Leute verspottet. Klingt man zu traurig, denken sie, es sei etwas Schlimmes passiert."},
+            {"speaker": "A", "text": "Und wie reagieren Sie, wenn Ihr eigener Zug Verspätung hat?"},
+            {"speaker": "B", "text": "Dann höre ich mir selbst zu, wie ich mich entschuldige. Und jedes Mal glaube ich mir ein bisschen weniger."}
+          ],
+          "questions": [
+            {"type": "choice", "question": "Wie findet Frau Aydin es, dass man ihr Gesicht nicht kennt?", "options": ["Angenehm", "Schade", "Ungerecht"], "correct": 0, "why": "*Im Gegenteil. Ich kann in Ruhe einkaufen.*"},
+            {"type": "choice", "question": "Wie werden die Ansagen hergestellt?", "options": ["Frau Aydin spricht sie jeden Tag neu.", "Ein Computer ahmt ihre Stimme nach.", "Aufgenommene Teile werden verbunden."], "correct": 2, "why": "Grabó números, lugares y trozos de frases: *Ein Programm setzt sie zusammen.*"},
+            {"type": "choice", "question": "Warum war das Wort „leider“ schwierig?", "options": ["Es ist schwer auszusprechen.", "Der richtige Ton war schwer zu treffen.", "Es kam in zu vielen Sätzen vor."], "correct": 1, "why": "Demasiado alegre suena a burla; demasiado triste, a desgracia."},
+            {"type": "choice", "question": "Wie klingt ihre letzte Antwort?", "options": ["Selbstironisch", "Verärgert", "Stolz"], "correct": 0, "why": "Bromea sobre sí misma: cada vez se cree un poco menos sus propias disculpas."}
+          ]
+        },
+        {
+          "skill": "listening",
+          "title": "Escucha 2",
+          "instructions": "Escucha a una persona que cuenta en la radio lo que pasó en su edificio y elige la respuesta correcta.",
+          "lines": [
+            {"speaker": "A", "text": "In unserem Haus wohnen vierundzwanzig Parteien, und bis vor Kurzem kannte ich genau eine davon, nämlich den Hund aus dem dritten Stock. Dann ging die Heizung kaputt, mitten im Januar. Die Reparatur sollte zehn Tage dauern. Am zweiten Abend hing im Treppenhaus ein Zettel: „Bei uns steht ein Kachelofen. Tee ist da, Stühle bitte mitbringen.“ Ich ging nur hin, weil mir kalt war. Um acht saßen wir zu fünfzehnt in einem Wohnzimmer, das für vier gedacht ist. Man hätte meinen können, das würde unangenehm. Stattdessen stellte sich heraus, dass über mir seit sechs Jahren ein Zauberer wohnt, was die Tauben auf dem Balkon erklärt. Die Heizung war übrigens schon nach sechs Tagen wieder in Ordnung. Gemeldet hat das zunächst niemand. Wir hatten uns nämlich für den siebten Abend bereits zum Kartenspielen verabredet. Seitdem treffen wir uns jeden ersten Freitag im Monat, und zwar mit eigenen Stühlen."}
+          ],
+          "questions": [
+            {"type": "choice", "question": "Wie gut kannte die Person vorher ihre Nachbarschaft?", "options": ["Sie war mit vielen befreundet.", "Sie kannte praktisch niemanden.", "Sie hatte mit den meisten Streit."], "correct": 1, "why": "Solo conocía al perro del tercero, dice en broma."},
+            {"type": "choice", "question": "Warum ging die Person zum ersten Treffen?", "options": ["Aus Neugier auf die anderen", "Um sich aufzuwärmen", "Um sich zu beschweren"], "correct": 1, "why": "*Ich ging nur hin, weil mir kalt war.*"},
+            {"type": "choice", "question": "Was erfuhr sie an diesem Abend?", "options": ["Warum die Heizung kaputt war", "Wem der Hund gehört", "Woher die Vögel auf dem Balkon kommen"], "correct": 2, "why": "El vecino de arriba es mago, *was die Tauben auf dem Balkon erklärt*."},
+            {"type": "choice", "question": "Warum sagte zunächst niemand, dass die Heizung wieder lief?", "options": ["Man wollte die Treffen nicht beenden.", "Man hatte es noch nicht bemerkt.", "Man traute der Reparatur nicht."], "correct": 0, "why": "Ya habían quedado para jugar a las cartas la séptima noche."}
+          ]
+        },
+        {
+          "skill": "grammar",
+          "title": "Gramática",
+          "instructions": "Completa, ordena o transforma las frases.",
+          "questions": [
+            {"type": "gap", "text": "Hätte ich das gewusst, ___ ich nicht gekommen.", "answers": ["wäre"], "hint": "condición irreal en el pasado", "why": "*Kommen* forma el pasado con *sein*: *wäre … gekommen*.", "strict": true},
+            {"type": "transform", "prompt": "Sustituye la frase de relativo por un participio. Empieza por *Der*.", "source": "Der Zug, der gerade ankommt, fährt nach Wien.", "answers": ["Der gerade ankommende Zug fährt nach Wien."], "why": "Participio I (*ankommend*) con la terminación del adjetivo: *der … ankommende Zug*."},
+            {"type": "choice", "question": "Er tut so, ___ er mich nicht gehört.", "options": ["als ob", "wie wenn", "als hätte", "als wäre"], "correct": 2, "why": "Sin *ob*, el verbo va justo después de *als*: *als hätte er…*"},
+            {"type": "gap", "text": "___ des starken Regens fand das Konzert statt.", "answers": ["Trotz", "Ungeachtet"], "hint": "a pesar de", "why": "*Trotz* + genitivo expresa que algo no impide el resultado."},
+            {"type": "choice", "question": "Weder der Bäcker ___ seine Frau erinnerte sich daran.", "options": ["oder", "und", "noch", "als auch"], "correct": 2, "why": "*Weder … noch* significa ‘ni … ni’."},
+            {"type": "gap", "text": "Ich habe mich noch nicht ___ gewöhnt, so früh aufzustehen.", "answers": ["daran"], "hint": "sich gewöhnen an", "why": "*Sich gewöhnen an*: ante una frase, *daran*."},
+            {"type": "fix", "text": "Der Brief ist gestern von meiner Schwester geschrieben geworden.", "answers": ["Der Brief ist gestern von meiner Schwester geschrieben worden.", "Der Brief wurde gestern von meiner Schwester geschrieben."], "why": "En la pasiva, el participio de *werden* es *worden*, sin *ge-*."},
+            {"type": "choice", "question": "Das ist das Dorf, ___ Kirche im Reiseführer steht.", "options": ["das", "dessen", "deren", "welches"], "correct": 1, "why": "*Das Dorf* es neutro: el relativo de posesión es *dessen*."},
+            {"type": "transform", "prompt": "Expresa lo mismo con *sein + zu*. Empieza por *Das Problem*.", "source": "Das Problem kann leicht gelöst werden.", "answers": ["Das Problem ist leicht zu lösen."], "why": "*Sein + zu* + infinitivo equivale a una pasiva con *können*."},
+            {"type": "order", "answer": "Anstatt zu warten, ging sie zu Fuß nach Hause.", "hint": "Empieza por *Anstatt*.", "translation": "En vez de esperar, se fue a casa a pie.", "why": "*Anstatt … zu* + infinitivo; después, el verbo principal."}
+          ]
+        },
+        {
+          "skill": "writing",
+          "title": "Escritura",
+          "instructions": "Escribe unas 130 palabras. Después, compara tu texto con el modelo y repasa la lista.",
+          "task": "Una revista en línea pregunta: «¿Deberían ser gratuitos los museos?». Escribe un comentario con tu opinión.",
+          "points": [
+            "Presenta el tema y tu postura.",
+            "Da dos razones, una con un ejemplo.",
+            "Reconoce un inconveniente y responde.",
+            "Termina con una propuesta."
+          ],
+          "checklist": [
+            "¿Se entiende mi postura desde el principio?",
+            "¿He dado dos razones y un ejemplo?",
+            "¿He respondido a un argumento contrario?",
+            "¿He usado conectores variados: *zwar … aber*, *außerdem*, *dennoch*?",
+            "¿Termino con una propuesta clara?"
+          ],
+          "model": "Sollten Museen kostenlos sein? Ich bin der Meinung, dass zumindest die staatlichen Häuser keinen Eintritt verlangen sollten.\n\nErstens gehören ihre Sammlungen uns allen, und niemand sollte aus finanziellen Gründen ausgeschlossen werden. Zweitens besucht man ein Museum anders, wenn es nichts kostet. Eine Bekannte von mir geht in ihrer Mittagspause oft für zehn Minuten ins Museum, nur um ein einziges Bild anzusehen. Für zwölf Euro würde sie das niemals tun.\n\nZwar fehlt den Museen dann ein Teil ihrer Einnahmen, aber viele Gäste geben das gesparte Geld im Café oder im Laden aus. Außerdem könnte man für Sonderausstellungen weiterhin Eintritt nehmen.\n\nAls ersten Schritt schlage ich deshalb vor, die Museen an zwei Tagen pro Woche kostenlos zu öffnen. Nach einem Jahr ließe sich prüfen, ob tatsächlich mehr und vor allem andere Menschen kommen."
+        }
+      ]
     }
   ]
 }
