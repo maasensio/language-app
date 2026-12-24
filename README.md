@@ -24,7 +24,7 @@ because the browser blocks reading the content file that way.
 
 ## Tests
 
-Tests need Node.js, Python and Microsoft Edge. The first time:
+Tests need Node.js and Microsoft Edge. The first time:
 
 ```
 npm install

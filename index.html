@@ -38,14 +38,15 @@
 
     <div id="audio" hidden>
       <button id="listen" type="button">Escuchar</button>
-      <p id="audio-message" role="status"></p>
+      <p id="message" role="status"></p>
     </div>
   </main>
 
-  <nav id="controls" aria-label="Cambiar de tarjeta" hidden>
-    <button id="previous" type="button">Anterior</button>
-    <button id="next" type="button">Siguiente</button>
-  </nav>
+  <div id="controls" role="group" aria-label="¿La sabías?" hidden>
+    <button id="wrong" type="button">No la sabía <small id="wrong-days"></small></button>
+    <button id="unsure" type="button">Con dudas <small id="unsure-days"></small></button>
+    <button id="right" type="button">La sabía <small id="right-days"></small></button>
+  </div>
 
   <script type="module" src="js/app.js"></script>
 </body>

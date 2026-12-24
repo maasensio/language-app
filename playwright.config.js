@@ -8,9 +8,8 @@ module.exports = defineConfig({
   reporter: "list",
   use: { baseURL: `http://127.0.0.1:${PORT}` },
   webServer: {
-    command: `python -m http.server ${PORT} --bind 127.0.0.1`,
+    command: `node tests/server.js ${PORT}`,
     port: PORT,
-    stderr: "ignore",
   },
   projects: [
     // Uses the Edge browser that comes with Windows.

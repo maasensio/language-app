@@ -44,13 +44,14 @@ test("can only listen after flipping the card", async ({ page }) => {
   await page.locator("#card").click();
   await expect(page.locator("#listen")).toBeEnabled();
   expect(await spoken(page)).toEqual([]);
-  await page.locator("#next").click();
+  await page.locator("#right").click();
   await expect(page.locator("#listen")).toBeDisabled();
 });
 
 test("says the German sentence with the best voice", async ({ page }) => {
   await openWithVoices(page, [SPANISH, AUSTRIAN, GERMAN_ONLINE, GERMAN_LOCAL]);
-  await page.locator("#next").click();
+  await page.locator("#card").click();
+  await page.locator("#right").click();
   await page.locator("#card").click();
   await page.locator("#listen").click();
   expect(await spoken(page)).toEqual([{ text: cards[1].sentence, lang: "de-DE", voice: "German local" }]);
@@ -74,10 +75,10 @@ test("explains it when there is no German voice, instead of using a Spanish one"
   await openWithVoices(page, [SPANISH]);
   await page.locator("#card").click();
   await page.locator("#listen").click();
-  await expect(page.locator("#audio-message")).toContainText("no tiene una voz");
+  await expect(page.locator("#message")).toContainText("no tiene una voz");
   expect(await spoken(page)).toEqual([]);
-  await page.locator("#next").click();
-  await expect(page.locator("#audio-message")).toBeEmpty();
+  await page.locator("#right").click();
+  await expect(page.locator("#message")).toBeEmpty();
 });
 
 test("restarts when pressed twice and stops when the card changes", async ({ page }) => {
@@ -87,7 +88,7 @@ test("restarts when pressed twice and stops when the card changes", async ({ pag
   await page.locator("#listen").click();
   expect(await spoken(page)).toHaveLength(2);
   expect(await page.evaluate(() => window.cancelled)).toBe(1);
-  await page.locator("#next").click();
+  await page.locator("#right").click();
   expect(await page.evaluate(() => window.cancelled)).toBe(2);
 });
 
@@ -96,9 +97,9 @@ test("reports real voice errors but not interruptions", async ({ page }) => {
   await page.locator("#card").click();
   await page.locator("#listen").click();
   await page.evaluate(() => window.utterance.onerror({ error: "interrupted" }));
-  await expect(page.locator("#audio-message")).toBeEmpty();
+  await expect(page.locator("#message")).toBeEmpty();
   await page.evaluate(() => window.utterance.onerror({ error: "synthesis-failed" }));
-  await expect(page.locator("#audio-message")).toContainText("No se ha podido");
+  await expect(page.locator("#message")).toContainText("No se ha podido");
 });
 
 test("cards still work in a browser without voice", async ({ page }) => {
@@ -108,7 +109,7 @@ test("cards still work in a browser without voice", async ({ page }) => {
   await page.goto("/");
   await page.locator("#card").click();
   await page.locator("#listen").click();
-  await expect(page.locator("#audio-message")).toContainText("no tiene una voz");
-  await page.locator("#next").click();
-  await expect(page.locator("#position")).toHaveText(`2 de ${cards.length}`);
+  await expect(page.locator("#message")).toContainText("no tiene una voz");
+  await page.locator("#right").click();
+  await expect(page.locator("#position")).toHaveText("Quedan 4");
 });

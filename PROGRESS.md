@@ -2,19 +2,19 @@
 
 ## Status
 
-Stages 0 to 2 are done. Stage 3 (audio) is published and waiting to be heard on a real iPhone.
+Stages 0 to 4 are done and covered by automatic tests. The German voice sounds right on a real iPhone.
 
 ## Next step
 
-Check the German voice on an iPhone. Then stage 4: spaced repetition and saved progress.
+Stage 5: export and import progress.
 
 ## Stages
 
 - [x] 0. Base: Git and progress log
 - [x] 1. Cards: 20 sentences that flip
 - [x] 2. Publish on GitHub Pages: <https://maasensio.github.io/language-app/>
-- [ ] 3. Audio with the browser voice
-- [ ] 4. Spaced repetition and saved progress
+- [x] 3. Audio with the browser voice
+- [x] 4. Spaced repetition and saved progress
 - [ ] 5. Manual backup: export and import progress
 - [ ] 6. Installation and offline use
 - [ ] 7. More content by topic
@@ -39,6 +39,9 @@ A second language comes after stage 7.
 | Intervals of 1, 3, 7, 14, 30, 60 and 120 days | Easy to understand and check |
 | Right moves forward, unsure repeats the interval, wrong starts again | Three clear answers |
 | 5 new cards a day | Sessions of 5 to 10 minutes |
+| Wrong cards come back at the end of the same session | A mistake gets a second try on the same day |
+| Reviews first, then new cards | Forgetting is a bigger problem than starting late |
+| Progress is saved with a format version | Later changes can convert old data instead of losing it |
 | Progress stays on each device, with a manual backup | No accounts or servers |
 | Importing a backup replaces progress, it does not merge | Simple and predictable |
 | Publish before adding audio | Audio and installation must be tested on a real iPhone |

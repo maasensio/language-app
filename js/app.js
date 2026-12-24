@@ -1,3 +1,5 @@
+import { loadProgress, requestPersistence, saveCard } from "./progress.js";
+import { buildSession, daysBetween, daysUntilNext, nextSessionDay, review, toDay } from "./schedule.js";
 import { speak, stop } from "./speech.js";
 
 // This file holds no sentences and knows nothing about a specific language:
@@ -8,34 +10,41 @@ const CONTENT_FILE = "content/de.json";
 // so this can become a user setting later.
 const SOURCE_LANGUAGE = "es";
 
+const ANSWERS = ["wrong", "unsure", "right"];
+
 const $ = (id) => document.getElementById(id);
 
 let content;
-let current = 0;
+let progress = {};
+let queue = []; // Cards left today. The first one is on screen.
+let sessionDay;
 
 function flip(showBack) {
   $("card").classList.toggle("flipped", showBack);
   // Screen readers must not read the face that is out of sight.
   $("front").setAttribute("aria-hidden", showBack);
   $("back").setAttribute("aria-hidden", !showBack);
-  // Listening before flipping would give the answer away.
+  // Listening or answering before flipping makes no sense.
   $("listen").disabled = !showBack;
+  for (const answer of ANSWERS) $(answer).disabled = !showBack;
 }
 
 function listen() {
-  const available = speak(content.cards[current].sentence, content.speechLocale, () => {
-    $("audio-message").textContent = "No se ha podido reproducir el audio. Inténtalo de nuevo.";
+  const available = speak(queue[0].sentence, content.speechLocale, () => {
+    $("message").textContent = "No se ha podido reproducir el audio. Inténtalo de nuevo.";
   });
-  $("audio-message").textContent = available
+  $("message").textContent = available
     ? ""
     : "Este dispositivo o navegador no tiene una voz para este idioma.";
 }
 
-function show(index) {
-  stop();
-  $("audio-message").textContent = "";
-  current = index;
-  const { topic, sentence, noun, translations } = content.cards[current];
+function daysText(days) {
+  if (days === 0) return "hoy";
+  return days === 1 ? "1 día" : `${days} días`;
+}
+
+function showCard() {
+  const { id, topic, sentence, noun, translations } = queue[0];
   const translation = translations[SOURCE_LANGUAGE];
 
   // Go back to the front face without animation when the card changes.
@@ -52,17 +61,53 @@ function show(index) {
   $("note").textContent = translation.note ?? "";
   $("note").hidden = !translation.note;
 
-  $("position").textContent = `${current + 1} de ${content.cards.length}`;
-  $("previous").disabled = current === 0;
-  $("next").disabled = current === content.cards.length - 1;
+  $("position").textContent = queue.length === 1 ? "Queda 1" : `Quedan ${queue.length}`;
+  for (const answer of ANSWERS) {
+    $(`${answer}-days`).textContent = daysText(daysUntilNext(progress[id], answer));
+  }
 
   $("card").offsetWidth; // Forces the browser to apply the change now.
   $("card").classList.remove("no-animation");
 }
 
-function move(steps) {
-  const target = current + steps;
-  if (target >= 0 && target < content.cards.length) show(target);
+function showEnd() {
+  const days = daysBetween(sessionDay, nextSessionDay(content.cards, progress, sessionDay));
+  $("position").textContent = "";
+  $("status").textContent = `Has terminado por hoy. Próxima sesión: ${days === 1 ? "mañana" : `en ${days} días`}.`;
+}
+
+// Shows the first card left, or the end of the session.
+function show() {
+  stop();
+  $("message").textContent = "";
+  const finished = queue.length === 0;
+  for (const id of ["card", "audio", "controls"]) $(id).hidden = finished;
+  $("status").hidden = !finished;
+  if (finished) showEnd();
+  else showCard();
+}
+
+function startSession() {
+  sessionDay = toDay(new Date());
+  progress = loadProgress(content.language);
+  queue = buildSession(content.cards, progress, sessionDay);
+  show();
+}
+
+function answerCard(answer) {
+  const card = queue.shift();
+  // The session day, not the clock, so a session that passes midnight stays consistent.
+  const record = review(progress[card.id], answer, sessionDay);
+  progress[card.id] = record;
+  const saved = saveCard(content.language, card.id, record);
+  if (answer === "wrong") queue.push(card);
+
+  show();
+  $("card").focus({ preventScroll: true });
+  if (!saved) {
+    $("message").textContent = "Este navegador no permite guardar tu progreso. Se perderá al cerrar la página.";
+  }
+  requestPersistence();
 }
 
 async function start() {
@@ -76,11 +121,7 @@ async function start() {
     $("answer").lang = content.language;
     $("headword").lang = content.language;
 
-    show(0);
-    $("status").hidden = true;
-    $("card").hidden = false;
-    $("audio").hidden = false;
-    $("controls").hidden = false;
+    startSession();
   } catch (error) {
     console.error(error);
     $("status").textContent = "No se han podido cargar las tarjetas. Recarga la página para intentarlo de nuevo.";
@@ -91,12 +132,20 @@ async function start() {
     flip(!$("card").classList.contains("flipped"));
   });
   $("listen").addEventListener("click", listen);
-  $("previous").addEventListener("click", () => move(-1));
-  $("next").addEventListener("click", () => move(1));
+  for (const answer of ANSWERS) $(answer).addEventListener("click", () => answerCard(answer));
+
+  // Keys 1, 2 and 3 answer. A disabled button ignores click(), so they need a flipped card.
   document.addEventListener("keydown", (event) => {
-    if (event.key === "ArrowLeft") move(-1);
-    if (event.key === "ArrowRight") move(1);
+    const answer = ANSWERS[Number(event.key) - 1];
+    if (answer && !event.repeat && queue.length > 0) $(answer).click();
   });
+
+  // Phones keep pages open for days: start again if the day has changed.
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && toDay(new Date()) !== sessionDay) startSession();
+  });
+  // Another tab has saved progress.
+  window.addEventListener("storage", startSession);
 }
 
 start();
