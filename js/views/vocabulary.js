@@ -1,7 +1,7 @@
 // Vocabulary: spaced cards, writing the word, articles, plurals and the list of words.
 import { SOURCE, topicName } from "../content.js";
 import { player, runExercises } from "../exercises.js";
-import { cardMode, clozeOf, wordOf } from "../session.js";
+import { cardMode, clozeOf, paceOf, wordOf } from "../session.js";
 import { INTERVALS, buildSession, daysUntilNext, review as schedule } from "../schedule.js";
 import { stop } from "../speech.js";
 import { button, genderName, h, heading, link, nounTag, plural, rich, showEnd, shuffle, target } from "../ui.js";
@@ -168,7 +168,7 @@ const usableCards = ({ course, progress, level }, make) =>
 
 export function vocabulary(app) {
   const { course, progress } = app;
-  const session = buildSession(course.cards, progress.cards, app.today(), app.level, app.guide?.words);
+  const session = buildSession(course.cards, progress.cards, app.today(), app.level, app.guide?.words, paceOf(app.settings.pace).fresh);
   const learning = course.cards.filter(({ id }) => progress.cards[id]).length;
   return h("div", {},
     heading("Vocabulario", { back: "#/practicar", backText: "Practicar",
@@ -263,7 +263,7 @@ function list(app) {
 
 // Cards of today outside the guided session.
 export function review(app) {
-  const cards = buildSession(app.course.cards, app.progress.cards, app.today(), app.level, app.guide?.words);
+  const cards = buildSession(app.course.cards, app.progress.cards, app.today(), app.level, app.guide?.words, paceOf(app.settings.pace).fresh);
   const box = h("div", {});
   const end = () => showEnd(box,
     heading("Tarjetas", { back: "#/vocabulario", backText: "Vocabulario" }),

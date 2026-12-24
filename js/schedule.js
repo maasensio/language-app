@@ -57,7 +57,7 @@ export function levelRank(own, chosen) {
 
 // Cards for today: first the reviews, the oldest ones first, then the new cards.
 // New cards go in this order: the ones in "first" (the unit of the plan), the chosen level, the next ones, the previous ones.
-export function buildSession(cards, progress, today, level, first = []) {
+export function buildSession(cards, progress, today, level, first = [], limit = NEW_CARDS_PER_DAY) {
   const rank = (card) => (first.includes(card.id) ? 0 : 1 + levelRank(card.level, level));
   const reviews = cards
     .filter(({ id }) => progress[id]?.due <= today)
@@ -66,7 +66,7 @@ export function buildSession(cards, progress, today, level, first = []) {
   const newCards = cards
     .filter(({ id }) => !progress[id])
     .sort((a, b) => rank(a) - rank(b))
-    .slice(0, Math.max(0, NEW_CARDS_PER_DAY - startedToday));
+    .slice(0, Math.max(0, limit - startedToday));
   return [...reviews, ...newCards];
 }
 

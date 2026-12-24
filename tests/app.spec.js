@@ -559,6 +559,14 @@ test("changing a setting keeps what another tab changed", async ({ page }) => {
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")))).toMatchObject({ theme: "dark", guided: { de: true } });
 });
 
+test("the pace of each day can be raised in the settings", async ({ page }) => {
+  await open(page, "#/ajustes");
+  await expect(page.getByRole("radio", { name: /Suave/ })).toBeChecked();
+  await page.getByRole("radio", { name: /Medio/ }).check();
+  await page.locator("#nav").getByRole("link", { name: "Hoy" }).click();
+  await expect(page.locator(".steps")).toContainText("Aprender 10 frases nuevas");
+});
+
 test("following a plan keeps the plan another tab chose for another language", async ({ page }) => {
   await open(page, "#/plan");
   await page.evaluate(() => {

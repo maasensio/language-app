@@ -1,8 +1,14 @@
 // Decides what goes in the guided session of each day. It only calculates.
 import { pendingMistakes } from "./content.js";
-import { buildSession, levelRank } from "./schedule.js";
+import { NEW_CARDS_PER_DAY, buildSession, levelRank } from "./schedule.js";
 
-export const MAX_REVIEWS = 12;
+// How much to do each day, chosen in the settings. More new sentences bring more reviews later.
+export const PACES = {
+  calm: { fresh: NEW_CARDS_PER_DAY, reviews: 12 },
+  steady: { fresh: 10, reviews: 24 },
+  intense: { fresh: 15, reviews: 36 },
+};
+export const paceOf = (name) => PACES[name] ?? PACES.calm;
 export const MAX_MISTAKES = 3;
 export const PASS = 0.8; // From this score on, an activity counts as learned.
 
@@ -53,8 +59,9 @@ export function pickActivity(course, results, level) {
 }
 
 // "guide" comes from nextInPlan() when the learner follows the study plan.
-export function planToday(course, progress, level, today, guide = null) {
-  const cards = buildSession(course.cards, progress.cards, today, level, guide?.words);
+export function planToday(course, progress, level, today, guide = null, pace = "calm") {
+  const most = paceOf(pace);
+  const cards = buildSession(course.cards, progress.cards, today, level, guide?.words, most.fresh);
   const due = cards.filter(({ id }) => progress.cards[id]);
   const saved = progress.today?.day === today ? progress.today : null;
   const lesson = saved?.activity && course[saved.activity.kind]?.find(({ id }) => id === saved.activity.id);
@@ -63,8 +70,8 @@ export function planToday(course, progress, level, today, guide = null) {
   const activity = keep ? saved.activity : guide?.activity ?? pickActivity(course, progress.results, level);
   const activityDone = Boolean(keep && saved.activityDone);
   const plan = {
-    reviews: due.slice(0, MAX_REVIEWS),
-    moreReviews: Math.max(0, due.length - MAX_REVIEWS),
+    reviews: due.slice(0, most.reviews),
+    moreReviews: Math.max(0, due.length - most.reviews),
     // Mistakes from earlier days: repeating them at once would only test short-term memory.
     mistakes: pendingMistakes(course, progress.mistakes).filter((key) => progress.mistakes[key] < today).slice(0, MAX_MISTAKES),
     fresh: cards.filter(({ id }) => !progress.cards[id]),

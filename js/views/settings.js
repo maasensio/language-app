@@ -1,9 +1,16 @@
 // Settings: appearance, backup, installation and information.
 import { SOURCE } from "../content.js";
 import { createBackup, dataBeforeRestore, readBackup, restoreBackup, undoRestore } from "../progress.js";
+import { PACES } from "../session.js";
 import { button, h, heading, plural } from "../ui.js";
 
 const THEMES = [["auto", "Como el dispositivo"], ["light", "Claro"], ["dark", "Oscuro"]];
+
+const PACE_TEXTS = [
+  ["calm", `Suave: ${PACES.calm.fresh} frases nuevas, unos 10 minutos`],
+  ["steady", `Medio: ${PACES.steady.fresh} frases nuevas, unos 20 minutos`],
+  ["intense", `Intenso: ${PACES.intense.fresh} frases nuevas, unos 30 minutos`],
+];
 
 const options = (name, legend, values, chosen, onchange) => h("fieldset", { class: "options" },
   h("legend", {}, legend),
@@ -77,6 +84,7 @@ export function settings(app) {
   const { course } = app;
   return h("div", {},
     heading("Ajustes", { lead: "Para cambiar de idioma o de nivel, pulsa la bandera de arriba." }),
+    options("pace", "Ritmo de cada día", PACE_TEXTS, app.settings.pace ?? "calm", (pace) => app.changeSettings({ pace })),
     options("theme", "Aspecto", THEMES, app.settings.theme, (theme) => app.changeSettings({ theme })),
     backupSection(app),
     !isInstalled() && h("section", {}, h("h2", {}, "Instalar la app"),

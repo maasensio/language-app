@@ -1,7 +1,7 @@
 // "Hoy" and the guided session: reviews, earlier mistakes, new sentences and one activity.
 import { findExercise, pendingMistakes } from "../content.js";
 import { recordAnswer, runExercises } from "../exercises.js";
-import { MAX_REVIEWS, PASS, planToday } from "../session.js";
+import { PASS, planToday } from "../session.js";
 import { daysBetween, nextSessionDay } from "../schedule.js";
 import { h, heading, icon, lessonTitle, link, plural, scene } from "../ui.js";
 import { contextOf, lessonFor } from "./lessons.js";
@@ -9,7 +9,7 @@ import { runCards } from "./vocabulary.js";
 
 const KINDS = { grammar: "Un tema de gramática", listening: "Una escucha", reading: "Una lectura", writing: "Un texto tuyo", test: "La prueba de la unidad" };
 
-const planFor = (app, day = app.today()) => planToday(app.course, app.progress, app.level, day, app.guide);
+const planFor = (app, day = app.today()) => planToday(app.course, app.progress, app.level, day, app.guide, app.settings.pace);
 const activityOf = (app, { activity }) => activity && app.course[activity.kind].find(({ id }) => id === activity.id);
 
 function markToday(app, day, changes) {
@@ -106,7 +106,7 @@ export function session(app) {
     const isReview = plan.reviews.length > 0 && !practised.includes("reviews");
     if (isReview) {
       practised.push("reviews");
-      return stage("Repasar", runCards(app, plan.reviews.slice(0, MAX_REVIEWS), { onEnd: next, onCard: countCard, day }));
+      return stage("Repasar", runCards(app, plan.reviews, { onEnd: next, onCard: countCard, day }));
     }
     if (plan.mistakes.length > 0 && !practised.includes("mistakes")) {
       practised.push("mistakes");

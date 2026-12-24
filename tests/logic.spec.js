@@ -44,14 +44,17 @@ test("shows which words are wrong, compared with the closest answer", async () =
 });
 
 test("the daily session mixes reviews, mistakes, new cards and one activity", async () => {
-  const { planToday, MAX_REVIEWS } = await import("../js/session.js");
+  const { planToday } = await import("../js/session.js");
   const cards = Object.fromEntries(course.cards.slice(0, 15).map(({ id }) => [id, { step: 1, due: DAY, started: "2027-01-01" }]));
   const plan = planToday(course, progress({ cards, mistakes: { "gone:0": "2027-01-01", "g1:7": "2027-01-01", "g1:0": "2027-01-29", "g1:1": DAY } }), "B2", DAY);
-  expect(plan.reviews.length).toBe(MAX_REVIEWS);
+  expect(plan.reviews.length).toBe(12);
   expect(plan.moreReviews).toBe(3);
   expect(plan.mistakes).toEqual(["g1:0"]);
   expect(plan.fresh.map(({ level }) => level)).toEqual(["B2", "B2", "B2", "B2", "B2"]);
   expect(plan.activity).toEqual({ kind: "grammar", id: "g2" });
+  const faster = planToday(course, progress({ cards }), "B2", DAY, null, "steady");
+  expect([faster.reviews.length, faster.moreReviews, faster.fresh.length]).toEqual([15, 0, 10]);
+  expect(planToday(course, progress({ cards }), "B2", DAY, null, "unknown").fresh).toHaveLength(5);
 });
 
 test("the activity changes of skill, and stays the same during the day", async () => {

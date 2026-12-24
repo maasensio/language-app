@@ -46,6 +46,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Intervals of 1, 3, 7, 14, 30, 60 and 120 days | Easy to understand and check |
 | Right moves forward, unsure repeats the interval, wrong starts again | Three clear answers |
 | Today: up to 12 reviews, 3 mistakes, 5 new cards and one activity | About 10 minutes; the rest of the reviews stay available |
+| The pace can be raised to 10 or 15 new cards, with 24 or 36 reviews | With over a thousand cards, some people want to go faster; the calm pace stays the default |
 | The activity is of the skill practised the longest ago | All skills get their turn without configuring anything |
 | Mistakes come back from the next day on | Repeating at once only tests short-term memory |
 | Known cards alternate the whole sentence and writing the word | Writing is a stronger test, and the change avoids boredom |
