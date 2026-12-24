@@ -1,81 +1,85 @@
-// Este archivo no contiene frases ni sabe nada de un idioma concreto:
-// solo lee un archivo de «contenido/» y muestra sus tarjetas.
-const ARCHIVO_DE_CONTENIDO = "contenido/de.json";
+// This file holds no sentences and knows nothing about a specific language:
+// it only reads a file from "content/" and shows its cards.
+const CONTENT_FILE = "content/de.json";
+
+// Language the learner already speaks. Each card can hold several translations,
+// so this can become a user setting later.
+const SOURCE_LANGUAGE = "es";
 
 const $ = (id) => document.getElementById(id);
 
-let tarjetas = [];
-let actual = 0;
+let content;
+let current = 0;
 
-function girar(mostrarDetras) {
-  $("tarjeta").classList.toggle("girada", mostrarDetras);
-  // La cara que no se ve tampoco debe leerla un lector de pantalla.
-  $("delante").setAttribute("aria-hidden", mostrarDetras);
-  $("detras").setAttribute("aria-hidden", !mostrarDetras);
+function flip(showBack) {
+  $("card").classList.toggle("flipped", showBack);
+  // Screen readers must not read the face that is out of sight.
+  $("front").setAttribute("aria-hidden", showBack);
+  $("back").setAttribute("aria-hidden", !showBack);
 }
 
-function mostrar(posicion) {
-  actual = posicion;
-  const { tema, es, frase, palabra, nota } = tarjetas[actual];
+function show(index) {
+  current = index;
+  const { topic, sentence, noun, translations } = content.cards[current];
+  const translation = translations[SOURCE_LANGUAGE];
 
-  // Al cambiar de tarjeta se vuelve a la cara delantera sin animación.
-  // Con ella, la respuesta nueva se vería un instante durante el giro.
-  $("tarjeta").classList.add("sin-animacion");
-  girar(false);
+  // Go back to the front face without animation when the card changes.
+  // Otherwise the new answer would be visible for a moment during the turn.
+  $("card").classList.add("no-animation");
+  flip(false);
 
-  $("tema").textContent = tema;
-  $("frase-es").textContent = es;
-  $("frase").textContent = frase;
-  $("sustantivo").textContent = `${palabra.articulo} ${palabra.texto}`;
-  $("significado").textContent = palabra.es;
-  $("plural").textContent = `Plural: ${palabra.plural}`;
-  $("nota").textContent = nota ?? "";
-  $("nota").hidden = !nota;
+  $("topic").textContent = content.topics[topic][SOURCE_LANGUAGE];
+  $("prompt").textContent = translation.sentence;
+  $("answer").textContent = sentence;
+  $("headword").textContent = `${noun.article} ${noun.singular}`;
+  $("meaning").textContent = translation.noun;
+  $("plural").textContent = `Plural: ${noun.plural}`;
+  $("note").textContent = translation.note ?? "";
+  $("note").hidden = !translation.note;
 
-  $("posicion").textContent = `${actual + 1} de ${tarjetas.length}`;
-  $("anterior").disabled = actual === 0;
-  $("siguiente").disabled = actual === tarjetas.length - 1;
+  $("position").textContent = `${current + 1} de ${content.cards.length}`;
+  $("previous").disabled = current === 0;
+  $("next").disabled = current === content.cards.length - 1;
 
-  $("tarjeta").offsetWidth; // Obliga al navegador a aplicar el cambio ya.
-  $("tarjeta").classList.remove("sin-animacion");
+  $("card").offsetWidth; // Forces the browser to apply the change now.
+  $("card").classList.remove("no-animation");
 }
 
-function mover(pasos) {
-  const destino = actual + pasos;
-  if (destino >= 0 && destino < tarjetas.length) mostrar(destino);
+function move(steps) {
+  const target = current + steps;
+  if (target >= 0 && target < content.cards.length) show(target);
 }
 
-async function iniciar() {
+async function start() {
   try {
-    const respuesta = await fetch(ARCHIVO_DE_CONTENIDO);
-    if (!respuesta.ok) throw new Error(`Respuesta ${respuesta.status}`);
-    const contenido = await respuesta.json();
+    const response = await fetch(CONTENT_FILE);
+    if (!response.ok) throw new Error(`Response ${response.status}`);
+    content = await response.json();
 
-    tarjetas = contenido.tarjetas;
-    $("idioma").textContent = contenido.nombre;
-    // Indica el idioma de la frase para que se pronuncie y divida bien.
-    $("frase").lang = contenido.idioma;
-    $("sustantivo").lang = contenido.idioma;
+    $("language").textContent = content.names[SOURCE_LANGUAGE];
+    // Tells the browser which language to use for pronunciation and hyphenation.
+    $("answer").lang = content.language;
+    $("headword").lang = content.language;
 
-    mostrar(0);
-    $("aviso").hidden = true;
-    $("tarjeta").hidden = false;
-    $("controles").hidden = false;
+    show(0);
+    $("status").hidden = true;
+    $("card").hidden = false;
+    $("controls").hidden = false;
   } catch (error) {
     console.error(error);
-    $("aviso").textContent = "No se han podido cargar las tarjetas. Recarga la página para intentarlo de nuevo.";
+    $("status").textContent = "No se han podido cargar las tarjetas. Recarga la página para intentarlo de nuevo.";
     return;
   }
 
-  $("tarjeta").addEventListener("click", () => {
-    girar(!$("tarjeta").classList.contains("girada"));
+  $("card").addEventListener("click", () => {
+    flip(!$("card").classList.contains("flipped"));
   });
-  $("anterior").addEventListener("click", () => mover(-1));
-  $("siguiente").addEventListener("click", () => mover(1));
-  document.addEventListener("keydown", (evento) => {
-    if (evento.key === "ArrowLeft") mover(-1);
-    if (evento.key === "ArrowRight") mover(1);
+  $("previous").addEventListener("click", () => move(-1));
+  $("next").addEventListener("click", () => move(1));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "ArrowLeft") move(-1);
+    if (event.key === "ArrowRight") move(1);
   });
 }
 
-iniciar();
+start();

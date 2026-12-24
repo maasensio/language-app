@@ -5,41 +5,41 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tarjetas de idiomas</title>
   <link rel="icon" href="data:,">
-  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <header>
-    <h1 id="idioma">Tarjetas</h1>
-    <p id="posicion"></p>
+    <h1 id="language">Tarjetas</h1>
+    <p id="position"></p>
   </header>
 
   <main>
-    <p id="aviso" role="status">Cargando tarjetas…</p>
+    <p id="status" role="status">Cargando tarjetas…</p>
 
-    <!-- La tarjeta entera es un botón: así funciona con ratón, dedo y teclado. -->
-    <button id="tarjeta" type="button" hidden>
-      <span class="interior">
-        <span class="cara delante" id="delante">
-          <span class="tema" id="tema"></span>
-          <span class="frase" id="frase-es"></span>
-          <span class="pista">Piénsala en alemán y gira para comprobar</span>
+    <!-- The whole card is a button, so it works with mouse, touch and keyboard. -->
+    <button id="card" type="button" hidden>
+      <span class="inner">
+        <span class="face front" id="front">
+          <span class="topic" id="topic"></span>
+          <span class="sentence" id="prompt"></span>
+          <span class="hint">Piensa la traducción y gira para comprobar</span>
         </span>
-        <span class="cara detras" id="detras">
-          <span class="frase" id="frase"></span>
-          <span class="palabra">
-            <span class="sustantivo" id="sustantivo"></span>
-            <span id="significado"></span>
+        <span class="face back" id="back">
+          <span class="sentence" id="answer"></span>
+          <span class="noun">
+            <span class="headword" id="headword"></span>
+            <span id="meaning"></span>
             <span id="plural"></span>
           </span>
-          <span class="nota" id="nota"></span>
+          <span class="note" id="note"></span>
         </span>
       </span>
     </button>
   </main>
 
-  <nav id="controles" aria-label="Cambiar de tarjeta" hidden>
-    <button id="anterior" type="button">Anterior</button>
-    <button id="siguiente" type="button">Siguiente</button>
+  <nav id="controls" aria-label="Cambiar de tarjeta" hidden>
+    <button id="previous" type="button">Anterior</button>
+    <button id="next" type="button">Siguiente</button>
   </nav>
 
   <script type="module" src="js/app.js"></script>
