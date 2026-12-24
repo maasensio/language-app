@@ -456,6 +456,17 @@ test("verbs: the card shows preposition and past, and the past can be practised"
   await expect(page.locator(".feedback.ok")).toBeVisible();
 });
 
+test("beginners learn verbs in the present, without practice of the past", async ({ page }) => {
+  const card = cards.find(({ verb, level }) => verb && level === "A1");
+  await open(page, "#/repaso", { level: "A1", progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } } } });
+  await button(page, "Ver la respuesta").click();
+  await expect(page.locator(".details")).toContainText(`Presente: ${card.verb.present}`);
+  await expect(page.locator(".details")).not.toContainText("Pasado");
+  await page.goto("/#/vocabulario");
+  await expect(page.getByRole("link", { name: /Plural/ })).toBeVisible();
+  await expect(page.getByRole("link", { name: /Pasado/ })).toHaveCount(0);
+});
+
 test("reviews that end after midnight do not bring new cards again and again", async ({ page }) => {
   const [card] = cards;
   await open(page, "#/hoy", { progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } }, results: {}, mistakes: {} } });

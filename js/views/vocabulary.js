@@ -21,11 +21,11 @@ const wordTag = (course, { noun, verb }) => (noun ? nounTag(course.id, noun)
 const wordDetails = (course, card) => h("div", { class: "details" },
   h("p", { class: "headword" }, wordTag(course, card)),
   h("p", {}, meaning(card)),
-  card.verb
-    ? h("p", {}, "Pasado: ", target(course.id, `${card.verb.past}, ${card.verb.perfect}`))
-    : card.noun.plural
-      ? h("p", {}, "Plural: ", target(course.id, card.noun.plural))
-      : h("p", {}, "Sin plural habitual"),
+  card.verb?.present && h("p", {}, "Presente: ", target(course.id, card.verb.present)),
+  card.verb?.perfect && h("p", {}, "Pasado: ", target(course.id, `${card.verb.past}, ${card.verb.perfect}`)),
+  card.noun && (card.noun.plural
+    ? h("p", {}, "Plural: ", target(course.id, card.noun.plural))
+    : h("p", {}, "Sin plural habitual")),
   card.translations[SOURCE].note && h("p", { class: "note" }, rich(card.translations[SOURCE].note, course.id)));
 
 // Goes through the cards and saves when each one comes back. Wrong ones return at the end.
@@ -143,8 +143,8 @@ const pluralExercise = ({ noun, translations }) => {
 };
 
 const perfectExercise = (card) => ({
-  type: "transform", prompt: `Escribe el Perfekt con *er* (${meaning(card)})`, source: card.verb.infinitive,
-  answers: [`er ${card.verb.perfect}`, card.verb.perfect],
+  type: "transform", prompt: `Escribe el Perfekt con *er* o *es* (${meaning(card)})`, source: card.verb.infinitive,
+  answers: [`er ${card.verb.perfect}`, `es ${card.verb.perfect}`, card.verb.perfect],
   why: `Las tres formas: *${card.verb.infinitive}*, *${card.verb.past}*, *${card.verb.perfect}*.`,
 });
 
@@ -152,8 +152,12 @@ const PRACTICE = {
   escribir: ["Escribir la palabra", "Completa frases con la palabra que falta", (card) => clozeOf(card) && writeExercise(card)],
   articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun?.article) && articleExercise(course, card)],
   plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun?.plural && pluralExercise(card)],
-  pasado: ["Pasado", "Escribe el Perfekt de cada verbo", (card) => card.verb && perfectExercise(card)],
+  pasado: ["Pasado", "Escribe el Perfekt de cada verbo", (card) => card.verb?.perfect && perfectExercise(card)],
 };
+
+// Words already seen and, until there are enough, some of the chosen level.
+const usableCards = ({ course, progress, level }, make) =>
+  course.cards.filter((card) => (progress.cards[card.id] || card.level === level) && make(card, course));
 
 export function vocabulary(app) {
   const { course, progress } = app;
@@ -164,7 +168,7 @@ export function vocabulary(app) {
       lead: `Has empezado ${learning} de ${course.cards.length} frases.` }),
     h("ul", { class: "index" },
       session.length > 0 && item("#/repaso", "Tarjetas", `${plural(session.length, "frase", "frases")} para hoy, entre repasos y nuevas`),
-      Object.entries(PRACTICE).filter(([, [, , make]]) => course.cards.some((card) => make(card, course))).map(([id, [title, detail]]) => item(`#/vocabulario/${id}`, title, detail)),
+      Object.entries(PRACTICE).filter(([, [, , make]]) => usableCards(app, make).length > 0).map(([id, [title, detail]]) => item(`#/vocabulario/${id}`, title, detail)),
       item("#/vocabulario/lista", "Lista de palabras", "Todas las palabras por temas, con lo que ya sabes")),
     h("p", { class: "aside" }, "Solo las tarjetas cambian tus repasos. El resto es práctica libre."));
 }
@@ -178,11 +182,10 @@ export function words(app, id) {
   if (!PRACTICE[id]) return null;
   const { course, progress } = app;
   const [title, , make] = PRACTICE[id];
-  const usable = course.cards.filter((card) => make(card, course));
-  if (usable.length === 0) return null; // Only German has verbs for now.
+  const usable = usableCards(app, make);
+  if (usable.length === 0) return null; // Not every language and level has verbs in the past.
   const seen = usable.filter((card) => progress.cards[card.id]);
-  // Until there are enough words seen, some of the chosen level join in.
-  const others = usable.filter((card) => !progress.cards[card.id] && card.level === app.level);
+  const others = usable.filter((card) => !progress.cards[card.id]);
   const cards = shuffle([...shuffle(seen), ...others].slice(0, SET));
   const box = h("div", {});
   box.append(heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
