@@ -3,7 +3,7 @@ import { dictation, findExercise, pendingMistakes, topicName } from "../content.
 import { player, recordAnswer, runExercises } from "../exercises.js";
 import { PASS, nextLesson } from "../session.js";
 import { addResult } from "../progress.js";
-import { button, h, hasTargetTitle, heading, lessonTitle, link, plural, rich, shuffle, target } from "../ui.js";
+import { button, h, hasTargetTitle, heading, lessonTitle, link, plural, rich, showEnd, shuffle, target } from "../ui.js";
 import { levelRank } from "../schedule.js";
 import { clozeOf } from "../session.js";
 import { kindOf, wordsOf } from "../plan.js";
@@ -78,8 +78,11 @@ function grammarLesson(app, lesson, options) {
   const practise = () => {
     explanation.open = false;
     startRow.remove();
-    box.append(exercisesOf(app, lesson, lesson.exercises.map((exercise, index) => ({ key: `${lesson.id}:${index}`, exercise })), options));
-    box.lastChild.scrollIntoView({ block: "start" });
+    const exercises = exercisesOf(app, lesson, lesson.exercises.map((exercise, index) => ({ key: `${lesson.id}:${index}`, exercise })), options);
+    exercises.tabIndex = -1;
+    box.append(exercises);
+    exercises.focus({ preventScroll: true });
+    exercises.scrollIntoView({ block: "start" });
   };
   const explanation = h("details", { class: "explanation", open: true },
     h("summary", {}, "Explicación"),
@@ -192,7 +195,7 @@ export function mistakes(app) {
     onAnswer: (key, ok) => recordAnswer(app, key, ok),
     onEnd: (score) => {
       const left = pendingMistakes(app.course, app.progress.mistakes).length;
-      box.replaceChildren(heading("Mis errores", { back: "#/practicar", backText: "Practicar" }),
+      showEnd(box, heading("Mis errores", { back: "#/practicar", backText: "Practicar" }),
         h("section", { class: "panel done" },
           h("p", { class: "display" }, `${Math.round(score * items.length)} de ${items.length} corregidos`),
           h("div", { class: "row" },

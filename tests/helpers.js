@@ -40,6 +40,7 @@ const FAKE_VOICES = {
   spanish: { name: "Spanish", lang: "es-ES", localService: true },
   austrian: { name: "Austrian", lang: "de-AT", localService: true },
   online: { name: "German online", lang: "de-DE", localService: false },
+  odd: { name: "Eddy (German (Germany))", lang: "de-DE", localService: true },
   local: { name: "German local", lang: "de_DE", localService: true },
 };
 

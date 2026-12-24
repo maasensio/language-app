@@ -63,8 +63,12 @@ function recording() {
   return canRecord() ? h("div", { class: "recording" }, h("div", { class: "row" }, record), own, message) : null;
 }
 
-const finished = (app, text) => h("div", { class: "panel done" }, h("p", { class: "display" }, text),
-  h("div", { class: "row" }, button("Repetir", () => app.show(), { kind: "light" }), link("Volver a Voz", "#/voz", { kind: "ghost" })));
+const finish = (app, box, text) => {
+  const panel = h("div", { class: "panel done", tabindex: "-1" }, h("p", { class: "display" }, text),
+    h("div", { class: "row" }, button("Repetir", () => app.show(), { kind: "light" }), link("Volver a Voz", "#/voz", { kind: "ghost" })));
+  fill(box, panel);
+  panel.focus({ preventScroll: true });
+};
 
 const ROUND = 5;
 
@@ -77,7 +81,7 @@ function repeating(app) {
   const show = (index) => {
     stop();
     forget();
-    if (index >= cards.length) return fill(box, finished(app, "Ronda terminada"));
+    if (index >= cards.length) return finish(app, box, "Ronda terminada");
     const card = cards[index];
     const isLast = index === cards.length - 1;
     const next = button(isLast ? "Terminar" : "Siguiente", () => show(index + 1), { kind: "primary" });
@@ -104,7 +108,7 @@ function rolePlay(app, { title, situation, lines }) {
   const show = (index) => {
     stop();
     forget();
-    if (index >= lines.length) return fill(box, finished(app, "Diálogo terminado"));
+    if (index >= lines.length) return finish(app, box, "Diálogo terminado");
     const { speaker, text } = lines[index];
     const isOwn = speaker === own;
     if (isOwn) done += 1;

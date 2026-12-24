@@ -76,10 +76,12 @@ export const app = {
     else this.warn("Este navegador no permite guardar tu progreso. Se perderá al cerrar la página.");
   },
   canSave: true,
+  settingsSaved: true,
 
   changeSettings(changes) {
-    this.settings = { ...this.settings, ...changes };
-    saveSettings(this.settings);
+    // Another tab may have changed something else in the meantime.
+    this.settings = { ...(this.settingsSaved ? loadSettings() : this.settings), ...changes };
+    this.settingsSaved = saveSettings(this.settings);
     applyTheme();
   },
   warn(message) {
@@ -204,7 +206,7 @@ async function start() {
     }
   });
   window.addEventListener("storage", refresh);
-  watchForUpdates();
+  watchForUpdates(app);
 }
 
 start();

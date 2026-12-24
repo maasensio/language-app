@@ -4,7 +4,7 @@ import { player, runExercises } from "../exercises.js";
 import { cardMode, clozeOf } from "../session.js";
 import { INTERVALS, buildSession, daysUntilNext, review as schedule } from "../schedule.js";
 import { stop } from "../speech.js";
-import { button, genderName, h, heading, link, nounTag, plural, rich, shuffle, target } from "../ui.js";
+import { button, genderName, h, heading, link, nounTag, plural, rich, showEnd, shuffle, target } from "../ui.js";
 
 const ANSWERS = [["wrong", "No la sabía"], ["unsure", "Con dudas"], ["right", "La sabía"]];
 export const KNOWN_STEP = INTERVALS.indexOf(14); // Remembered after at least a week.
@@ -21,10 +21,10 @@ const nounDetails = (course, { noun, translations }) => h("div", { class: "detai
   translations[SOURCE].note && h("p", { class: "note" }, rich(translations[SOURCE].note, course.id)));
 
 // Goes through the cards and saves when each one comes back. Wrong ones return at the end.
-export function runCards(app, cards, { onEnd, onCard }) {
+// "day" is when it started, in case it passes midnight.
+export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
   const { course } = app;
   const box = h("section", { class: "cards", "aria-label": "Tarjetas" });
-  const day = app.today(); // The day it started, in case it passes midnight.
   let queue = cards.map((card) => ({ card, again: false }));
 
   const answer = (item, result) => {
@@ -63,6 +63,7 @@ export function runCards(app, cards, { onEnd, onCard }) {
 
     if (!item.again && cardMode(card, record) === "write") {
       box.replaceChildren(top, writeCard(card, item));
+      if (box.isConnected) box.querySelector("input").focus({ preventScroll: true });
       return;
     }
 
@@ -170,7 +171,7 @@ export function words(app, id) {
   const box = h("div", {});
   box.append(heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
     runExercises(cards.map((card) => ({ key: card.id, exercise: make(card, course) })), course, {
-      onEnd: (score) => box.replaceChildren(
+      onEnd: (score) => showEnd(box,
         heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
         h("section", { class: "panel done" },
           h("p", { class: "display" }, `${Math.round(score * cards.length)} de ${cards.length}`),
@@ -206,7 +207,7 @@ function list(app) {
 export function review(app) {
   const cards = buildSession(app.course.cards, app.progress.cards, app.today(), app.level, app.guide?.words);
   const box = h("div", {});
-  const end = () => box.replaceChildren(
+  const end = () => showEnd(box,
     heading("Tarjetas", { back: "#/vocabulario", backText: "Vocabulario" }),
     h("section", { class: "panel done" },
       h("p", { class: "display" }, "No quedan tarjetas para hoy"),

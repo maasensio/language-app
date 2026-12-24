@@ -106,7 +106,7 @@ export function session(app) {
     const isReview = plan.reviews.length > 0 && !practised.includes("reviews");
     if (isReview) {
       practised.push("reviews");
-      return stage("Repasar", runCards(app, plan.reviews.slice(0, MAX_REVIEWS), { onEnd: next, onCard: countCard }));
+      return stage("Repasar", runCards(app, plan.reviews.slice(0, MAX_REVIEWS), { onEnd: next, onCard: countCard, day }));
     }
     if (plan.mistakes.length > 0 && !practised.includes("mistakes")) {
       practised.push("mistakes");
@@ -118,13 +118,13 @@ export function session(app) {
       }
     }
     if (plan.fresh.length > 0) {
-      return stage("Aprender frases nuevas", runCards(app, plan.fresh, { onEnd: next, onCard: countCard }));
+      return stage("Aprender frases nuevas", runCards(app, plan.fresh, { onEnd: next, onCard: countCard, day }));
     }
     const activity = activityOf(app, plan);
     if (activity && !plan.activityDone) {
       return stage(KINDS[plan.activity.kind], lessonFor(app, plan.activity.kind, activity, {
         onEnd: () => {
-          markToday(app, day, { activityDone: true });
+          markToday(app, day, { activity: plan.activity, activityDone: true });
           next();
         },
       }));

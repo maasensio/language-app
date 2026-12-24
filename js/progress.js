@@ -99,8 +99,10 @@ export function loadSettings() {
 export function saveSettings(settings) {
   try {
     localStorage.setItem(SETTINGS, JSON.stringify(settings));
+    return true;
   } catch (error) {
     console.error(error);
+    return false;
   }
 }
 

@@ -6,12 +6,15 @@ export const SLOW = 0.7;
 let utterances = []; // Kept here so the browser does not discard them while speaking.
 let onStop;
 
+// Apple lists these before the natural ones in some languages, and they sound like a robot or a joke.
+const ODD_VOICE = /^(Eddy|Flo|Grandma|Grandpa|Reed|Rocko|Sandy|Shelley)\b/;
+
 // Finds the voices for a locale such as "de-DE". Best option first:
 // same country on the device, same country online, then same language.
 function findVoices(voices, locale) {
   const normalise = (lang) => lang.replace("_", "-").toLowerCase();
   const wanted = normalise(locale);
-  const rank = (voice) => (normalise(voice.lang) === wanted ? 0 : 2) + (voice.localService ? 0 : 1);
+  const rank = (voice) => (normalise(voice.lang) === wanted ? 0 : 2) + (voice.localService ? 0 : 1) + (ODD_VOICE.test(voice.name) ? 4 : 0);
   return voices
     .filter((voice) => normalise(voice.lang).split("-")[0] === wanted.split("-")[0])
     .sort((a, b) => rank(a) - rank(b));
@@ -52,7 +55,7 @@ export function speak(content, locale, { rate = 1, onEnd, onError } = {}) {
     if (voices[0]) utterance.voice = voices[0];
     // The second person sounds different: another voice of the same country, or a lower one.
     if (turn === 1) {
-      if (voices[1]?.lang === voices[0]?.lang && voices[1]?.localService) utterance.voice = voices[1];
+      if (voices[1]?.lang === voices[0]?.lang && voices[1]?.localService && !ODD_VOICE.test(voices[1].name)) utterance.voice = voices[1];
       else utterance.pitch = 0.75;
     }
     utterance.onerror = ({ error }) => {

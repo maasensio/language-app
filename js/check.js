@@ -4,7 +4,8 @@ const PUNCTUATION = /[.,;:!?¿¡"„“”»«…()]/g;
 const JOINERS = /['’‘`\-–—]/g; // They become spaces: "l'ami" and "l’ami" are the same.
 
 const words = (text) =>
-  text.normalize("NFC").replace(PUNCTUATION, " ").replace(JOINERS, " ").trim().split(/\s+/).filter(Boolean);
+  // Old Romanian keyboards write a cedilla instead of a comma.
+  text.normalize("NFC").replace(/[şţŞŢ]/g, (letter) => ({ ş: "ș", ţ: "ț", Ş: "Ș", Ţ: "Ț" })[letter]).replace(PUNCTUATION, " ").replace(JOINERS, " ").trim().split(/\s+/).filter(Boolean);
 
 const spelling = (word) =>
   word.toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").replace(/œ/g, "oe").replace(/æ/g, "ae");

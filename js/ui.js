@@ -97,6 +97,13 @@ export const hasTargetTitle = (course, lesson) => course.reading.includes(lesson
 export const lessonTitle = (course, lesson, tag, className) =>
   (!hasTargetTitle(course, lesson) ? h(tag, { class: className }, rich(lesson.title, course.id)) : target(course.id, lesson.title, tag, className));
 
+// Shows the end of an activity and moves the focus to its title.
+export function showEnd(box, ...content) {
+  box.replaceChildren(...content);
+  box.querySelector("h1").focus({ preventScroll: true });
+  window.scrollTo(0, 0);
+}
+
 // Title of a screen, with the way back to the previous level.
 export const heading = (title, { back, backText, lead, language } = {}) =>
   h("header", { class: "heading" },

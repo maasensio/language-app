@@ -21,9 +21,10 @@ export function cardMode(card, record) {
 // The sentence with a gap instead of the noun, or null if the noun appears in another form.
 export function clozeOf({ sentence, noun }) {
   const escaped = noun.singular.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-  const match = sentence.match(new RegExp(`(?<!\\p{L})${escaped}(?!\\p{L})`, "iu"));
+  // Without "(?<!": iPhones before iOS 16.4 do not understand it.
+  const match = sentence.match(new RegExp(`(^|[^\\p{L}])${escaped}(?!\\p{L})`, "iu"));
   if (!match) return null;
-  return `${sentence.slice(0, match.index)}___${sentence.slice(match.index + match[0].length)}`;
+  return `${sentence.slice(0, match.index)}${match[1]}___${sentence.slice(match.index + match[0].length)}`;
 }
 
 // Next lesson of one kind: first the chosen level, first the ones not learned, first the oldest.
@@ -52,9 +53,9 @@ export function planToday(course, progress, level, today, guide = null) {
   const cards = buildSession(course.cards, progress.cards, today, level, guide?.words);
   const due = cards.filter(({ id }) => progress.cards[id]);
   const saved = progress.today?.day === today ? progress.today : null;
-  const exists = saved?.activity && course[saved.activity.kind]?.some(({ id }) => id === saved.activity.id);
-  // With a plan, an activity that was not finished gives way to the next step of the plan.
-  const keep = exists && (saved.activityDone || !guide?.activity);
+  const lesson = saved?.activity && course[saved.activity.kind]?.find(({ id }) => id === saved.activity.id);
+  // An activity that was not finished gives way to the next step of the plan, or to another one if the level changes.
+  const keep = lesson && (saved.activityDone || (!guide?.activity && lesson.level === level));
   const activity = keep ? saved.activity : guide?.activity ?? pickActivity(course, progress.results, level);
   const activityDone = Boolean(keep && saved.activityDone);
   const plan = {

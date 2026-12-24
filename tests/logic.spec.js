@@ -31,6 +31,7 @@ test("forgives accents in other languages with a note, unless they are the point
   expect(checkText("si", ["sì"], "it", true).ok).toBe(false);
   expect(checkText("ma soeur", ["ma sœur"], "fr").ok).toBe(true);
   expect(checkText("oras", ["oraș"], "ro").ok).toBe(true);
+  expect(checkText("oraş", ["oraș"], "ro", true)).toMatchObject({ ok: true, notes: [] });
 });
 
 test("shows which words are wrong, compared with the closest answer", async () => {
@@ -61,6 +62,7 @@ test("the activity changes of skill, and stays the same during the day", async (
   expect(planToday(course, progress({ results }), "B1", DAY).activity).toEqual({ kind: "grammar", id: "g2" });
   const activity = { kind: "writing", id: "w1" };
   expect(planToday(course, progress({ today: { day: DAY, activity } }), "B1", DAY).activity).toEqual(activity);
+  expect(planToday(course, progress({ today: { day: DAY, activity } }), "B2", DAY).activity, "another level").not.toEqual(activity);
   const removed = { kind: "writing", id: "gone" };
   expect(planToday(course, progress({ today: { day: DAY, activity: removed } }), "B1", DAY).activity.kind).toBe("grammar");
 });

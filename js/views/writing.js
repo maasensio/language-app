@@ -27,12 +27,14 @@ export function writingLesson(app, lesson, { onEnd, endText }) {
   let timer;
   const keep = () => {
     clearTimeout(timer);
+    if (app.course.id !== course.id) return; // The language has just been changed.
     if (area.value !== (app.progress.drafts[lesson.id] ?? "")) app.save((progress) => { progress.drafts[lesson.id] = area.value; });
   };
   area.addEventListener("input", () => {
     clearTimeout(timer);
     timer = setTimeout(keep, 800);
   });
+  area.addEventListener("change", keep); // On leaving the field.
   app.onLeave(keep);
 
   const compare = button("Comparar con el modelo", () => {

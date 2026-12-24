@@ -1,20 +1,26 @@
 // Keeps the app available offline and tells when there is a new version.
 import { button, h } from "./ui.js";
 
-function offer(worker) {
+function offer(app, worker) {
   const bar = document.getElementById("update");
   bar.replaceChildren(
     h("p", {}, "Hay una versión nueva."),
-    button("Actualizar", () => worker.postMessage("activate"), { kind: "primary" }));
+    button("Actualizar", () => {
+      if (app.leaveWarning && !confirm(app.leaveWarning)) return;
+      app.leaveWarning = null;
+      worker.postMessage("activate");
+    }, { kind: "primary" }));
   bar.hidden = false;
 }
 
-export async function watchForUpdates() {
+export async function watchForUpdates(app) {
   if (!("serviceWorker" in navigator)) return;
   // The first visit also gets a worker, but nothing has to be reloaded then.
   let hadWorker = Boolean(navigator.serviceWorker.controller);
   navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (hadWorker) location.reload();
+    // Another tab can start the update: an exam in progress is finished first.
+    if (hadWorker && app.leaveWarning) app.onLeave(() => setTimeout(() => location.reload()));
+    else if (hadWorker) location.reload();
     hadWorker = true;
   });
   try {
@@ -23,7 +29,7 @@ export async function watchForUpdates() {
       if (!worker) return;
       const check = () => {
         // Waiting while another one works: it is an update, not the first visit.
-        if (registration.waiting === worker && registration.active) offer(worker);
+        if (registration.waiting === worker && registration.active) offer(app, worker);
       };
       worker.addEventListener("statechange", check);
       check();

@@ -209,6 +209,13 @@ test("voices: another country is fine, another language is not, and errors are t
   await expect(page.locator(".player .message")).toContainText("No se ha podido");
 });
 
+test("voices that sound like a robot are the last choice", async ({ page }) => {
+  await fakeVoices(page, ["odd", "local"]);
+  await open(page, "#/voz/repetir");
+  await button(page, "Escuchar").click();
+  expect((await page.evaluate(() => window.spoken))[0].voice).toBe("German local");
+});
+
 test("without a voice for the language, it says so", async ({ page }) => {
   await fakeVoices(page, ["spanish"]);
   await open(page, "#/voz/repetir");
@@ -433,6 +440,38 @@ test("a session that passes midnight still belongs to its day", async ({ page })
   for (let i = 0; i < 5; i++) await answerCard(page, "right");
   await expect(page.locator("h1")).toHaveText("Un texto tuyo");
   expect((await saved(page)).today).toMatchObject({ day: TODAY, count: 5, activity });
+});
+
+test("reviews that end after midnight do not bring new cards again and again", async ({ page }) => {
+  const [card] = cards;
+  await open(page, "#/hoy", { progress: { cards: { [card.id]: { step: 0, due: TODAY, started: "2027-01-01" } }, results: {}, mistakes: {} } });
+  await page.goto("/#/sesion");
+  await expect(page.locator("h1")).toHaveText("Repasar");
+  await setDay(page, "2027-01-31");
+  for (let i = 0; i < 6; i++) await answerCard(page, "right");
+  await expect(page.locator(".lesson")).toBeVisible();
+  expect(Object.keys((await saved(page)).cards)).toHaveLength(6);
+});
+
+test("changing a setting keeps what another tab changed", async ({ page }) => {
+  await open(page, "#/ajustes");
+  await page.evaluate(() => {
+    const settings = JSON.parse(localStorage.getItem("language-app:settings"));
+    localStorage.setItem("language-app:settings", JSON.stringify({ ...settings, guided: { de: true } }));
+  });
+  await page.getByRole("radio", { name: "Oscuro" }).check();
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")))).toMatchObject({ theme: "dark", guided: { de: true } });
+});
+
+test("the end of an activity takes the focus to its title", async ({ page }) => {
+  await open(page, "#/vocabulario/articulos");
+  for (let i = 0; i < 10; i++) {
+    await page.locator(".exercise input").first().check();
+    await button(page, "Comprobar").click();
+    await page.locator(".exercise .button.primary").click();
+  }
+  await expect(page.locator(".panel.done")).toBeVisible();
+  await expect(page.locator("h1")).toBeFocused();
 });
 
 test("the microphone is switched off when leaving, even if permission comes late", async ({ page }) => {
