@@ -126,6 +126,18 @@ test("a synonym listed in the card is a right answer", async ({ page }) => {
   await expect(page.locator(".feedback.ok")).toBeVisible();
 });
 
+test("opposites can be practised in every language", async ({ page }) => {
+  for (const language of ["de", "fr", "it", "ro"]) {
+    await open(page, "#/vocabulario", { language, level: "A2" });
+    await page.getByRole("link", { name: /Contrario/ }).click();
+    const word = await page.locator(".exercise .sentence").innerText();
+    const { cards } = require(`../content/${language}/cards.json`);
+    await page.locator(".exercise input, .exercise textarea").first().fill(cards.find((item) => item.word?.base === word && item.word.opposite).word.opposite);
+    await button(page, "Comprobar").click();
+    await expect(page.locator(".feedback.ok")).toBeVisible();
+  }
+});
+
 test("free vocabulary practice does not change the reviews", async ({ page }) => {
   await open(page, "#/vocabulario/articulos");
   for (let i = 0; i < 10; i++) {

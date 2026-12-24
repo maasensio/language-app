@@ -49,6 +49,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | The pace can be raised to 10 or 15 new cards, with 24 or 36 reviews | With over a thousand cards, some people want to go faster; the calm pace stays the default |
 | The activity is of the skill practised the longest ago | All skills get their turn without configuring anything |
 | Mistakes come back from the next day on | Repeating at once only tests short-term memory |
+| Opposites are written, with the first letter given, instead of chosen from a list | Several options of a list could be right |
 | Known cards alternate the whole sentence and writing the word | Writing is a stronger test, and the change avoids boredom |
 | Beginners (A levels) see and hear a new sentence before being asked | One cannot recall what one has never seen; from B1 on, trying first is a useful challenge |
 | Dialogues of the listening section are reused for role play | Speaking practice without AI or new content |

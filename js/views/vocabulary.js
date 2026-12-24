@@ -155,10 +155,18 @@ const pastExercise = ({ past: { name, subjects } }, card) => ({
   why: `Apréndelos juntos: ${[card.verb.infinitive, card.verb.past, card.verb.perfect].filter(Boolean).map((form) => `*${form}*`).join(", ")}.`,
 });
 
+// The first letter rules out other opposites that would also fit.
+const oppositeExercise = ({ word, sentence, translations }) => ({
+  type: "transform", prompt: `Escribe lo contrario de «${translations[SOURCE].word}». Empieza por *${word.opposite[0]}*`, source: word.base,
+  answers: [word.opposite],
+  why: `*${word.base}* (${translations[SOURCE].word}) es lo contrario de *${word.opposite}*. Ejemplo: *${sentence}*`,
+});
+
 const PRACTICE = {
   escribir: ["Escribir la palabra", "Completa frases con la palabra que falta", (card) => clozeOf(card) && writeExercise(card)],
   articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun?.article) && articleExercise(course, card)],
   plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun?.plural && pluralExercise(card)],
+  contrarios: ["Contrario", "Escribe lo contrario de cada palabra", (card) => card.word?.opposite && oppositeExercise(card)],
   pasado: ["Pasado", "Escribe cada verbo en pasado", (card, course) => card.verb?.perfect && pastExercise(course, card)],
 };
 
