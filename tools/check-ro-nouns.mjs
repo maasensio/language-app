@@ -1,5 +1,5 @@
 // Compares the gender and plural of every Romanian card with the English Wiktionary.
-// Usage: node tools/check-ro-nouns.mjs   (needs an internet connection)
+// Usage: node tools/check-ro-nouns.mjs [100]   (100 checks only the last 100; needs an internet connection)
 import { readFile } from 'node:fs/promises';
 
 const API = 'https://en.wiktionary.org/w/api.php';
@@ -7,7 +7,7 @@ const BATCH = 25;
 const DETERMINERS = { m: ['un', 'doi'], f: ['o', 'două'], n: ['un', 'două'] };
 
 const file = new URL('../content/ro/cards.json', import.meta.url);
-const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun).slice(-(process.argv[2] ?? 0));
 
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 

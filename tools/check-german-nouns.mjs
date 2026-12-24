@@ -1,5 +1,5 @@
 // Compares the article and plural of every German card with the German Wiktionary.
-// Usage: node tools/check-german-nouns.mjs   (needs an internet connection)
+// Usage: node tools/check-german-nouns.mjs [100]   (100 checks only the last 100; needs an internet connection)
 import { readFile } from 'node:fs/promises';
 
 const API = 'https://de.wiktionary.org/w/api.php';
@@ -7,7 +7,7 @@ const BATCH = 50;
 const ARTICLES = { m: 'der', f: 'die', n: 'das' };
 
 const file = new URL('../content/de/cards.json', import.meta.url);
-const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun).slice(-(process.argv[2] ?? 0));
 
 async function fetchEntries(titles) {
   const query = new URLSearchParams({

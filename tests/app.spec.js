@@ -138,6 +138,18 @@ test("opposites can be practised in every language", async ({ page }) => {
   }
 });
 
+test("German prepositions are practised in their sentence, and only when they are known by the course", async ({ page }) => {
+  await open(page, "#/vocabulario/preposiciones", { level: "B2" });
+  const infinitive = (await page.locator(".exercise .hint").first().innerText());
+  const card = cards.find(({ verb, word }) => (verb ?? word)?.with && infinitive.includes(verb?.infinitive ?? word.base));
+  await page.locator(".exercise input").fill((card.verb ?? card.word).with.split(" ")[0]);
+  await button(page, "Comprobar").click();
+  await expect(page.locator(".feedback.ok")).toBeVisible();
+  await expect(page.locator(".why")).toContainText("Apréndelos juntos");
+  await open(page, "#/vocabulario", { language: "it", level: "A1" });
+  await expect(page.getByRole("link", { name: /Preposición/ })).toHaveCount(0);
+});
+
 test("free vocabulary practice does not change the reviews", async ({ page }) => {
   await open(page, "#/vocabulario/articulos");
   for (let i = 0; i < 10; i++) {

@@ -1,5 +1,5 @@
 // Compares the gender and plural of every French card with the English Wiktionary.
-// Usage: node tools/check-fr-nouns.mjs   (needs an internet connection)
+// Usage: node tools/check-fr-nouns.mjs [100]   (100 checks only the last 100; needs an internet connection)
 import { readFile } from 'node:fs/promises';
 
 const API = 'https://en.wiktionary.org/w/api.php';
@@ -8,7 +8,7 @@ const ARTICLES = { m: 'un', f: 'une' };
 const pause = (seconds) => new Promise((resolve) => setTimeout(resolve, seconds * 1000));
 
 const file = new URL('../content/fr/cards.json', import.meta.url);
-const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun).slice(-(process.argv[2] ?? 0));
 
 async function fetchEntries(titles, tries = 5) {
   const query = new URLSearchParams({

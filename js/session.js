@@ -29,8 +29,12 @@ export const wordOf = ({ noun, verb, word }) => (noun ? noun.singular : (verb ??
 
 // The sentence with a gap instead of the word, or null if a noun appears in another form.
 export function clozeOf(card) {
-  const { sentence } = card;
-  const escaped = wordOf(card).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return withGap(card.sentence, wordOf(card));
+}
+
+// Null if the word is not there in that form.
+export function withGap(sentence, word) {
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   // Without "(?<!": iPhones before iOS 16.4 do not understand it.
   const match = sentence.match(new RegExp(`(^|[^\\p{L}])${escaped}(?!\\p{L})`, "iu"));
   if (!match) return null;

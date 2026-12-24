@@ -1,7 +1,7 @@
 // Vocabulary: spaced cards, writing the word, articles, plurals and the list of words.
 import { SOURCE, topicName } from "../content.js";
 import { player, runExercises } from "../exercises.js";
-import { cardMode, clozeOf, paceOf, wordOf } from "../session.js";
+import { cardMode, clozeOf, paceOf, withGap, wordOf } from "../session.js";
 import { INTERVALS, buildSession, daysUntilNext, review as schedule } from "../schedule.js";
 import { stop } from "../speech.js";
 import { button, genderName, h, heading, link, nounTag, plural, rich, showEnd, shuffle, target } from "../ui.js";
@@ -162,11 +162,23 @@ const oppositeExercise = ({ word, sentence, translations }) => ({
   why: `*${word.base}* (${translations[SOURCE].word}) es lo contrario de *${word.opposite}*. Ejemplo: *${sentence}*`,
 });
 
+// In its own sentence, because only one preposition fits there. Contractions such as "vom" are left out.
+const prepositionExercise = (card) => {
+  const { base, infinitive, with: rule } = card.word ?? card.verb ?? {};
+  const [, preposition] = rule?.match(/^(\p{L}+) \+ (?:Dativ|Akkusativ)$/u) ?? [];
+  const text = preposition && withGap(card.sentence, preposition);
+  return text && {
+    type: "gap", question: "Escribe la preposición que falta", text, answers: [preposition],
+    hint: base ?? infinitive, translation: card.translations[SOURCE].sentence, why: `Apréndelos juntos: *${base ?? infinitive} ${rule}*.`,
+  };
+};
+
 const PRACTICE = {
   escribir: ["Escribir la palabra", "Completa frases con la palabra que falta", (card) => clozeOf(card) && writeExercise(card)],
   articulos: ["Artículo", "Elige el artículo de cada palabra", (card, course) => course.articles.includes(card.noun?.article) && articleExercise(course, card)],
   plurales: ["Plural", "Escribe el plural de cada palabra", (card) => card.noun?.plural && pluralExercise(card)],
   contrarios: ["Contrario", "Escribe lo contrario de cada palabra", (card) => card.word?.opposite && oppositeExercise(card)],
+  preposiciones: ["Preposición", "Completa cada verbo o adjetivo con su preposición", prepositionExercise],
   pasado: ["Pasado", "Escribe cada verbo en pasado", (card, course) => card.verb?.perfect && pastExercise(course, card)],
 };
 
