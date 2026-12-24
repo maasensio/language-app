@@ -2431,6 +2431,806 @@
       "sentence": "La alegeri a votat tot satul.",
       "verb": { "infinitive": "a vota", "present": "votează", "perfect": "a votat", "used": "votat" },
       "translations": { "es": { "sentence": "En las elecciones votó todo el pueblo.", "verb": "votar" } }
+    },
+    {
+      "id": "ro-311",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Am un tată care cântă mereu la duș.",
+      "noun": { "article": "un", "singular": "tată", "plural": "doi tați", "gender": "m" },
+      "translations": { "es": { "sentence": "Tengo un padre que siempre canta en la ducha.", "noun": "el padre", "note": "Es masculino aunque acaba en *-ă*. Con artículo: *tatăl* o *tata*." } }
+    },
+    {
+      "id": "ro-312",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Ionuț are un bunic de nouăzeci de ani.",
+      "noun": { "article": "un", "singular": "bunic", "plural": "doi bunici", "gender": "m" },
+      "translations": { "es": { "sentence": "Ionuț tiene un abuelo de noventa años.", "noun": "el abuelo", "note": "El plural *bunici* significa «abuelos», pero también es el plural de *bunică*." } }
+    },
+    {
+      "id": "ro-313",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "La cină vine și o mătușă, sora mamei.",
+      "noun": { "article": "o", "singular": "mătușă", "plural": "două mătuși", "gender": "f" },
+      "translations": { "es": { "sentence": "A la cena viene también una tía, la hermana de mi madre.", "noun": "la tía" } }
+    },
+    {
+      "id": "ro-314",
+      "level": "A1",
+      "topic": "relationships",
+      "sentence": "Elena are un soț care gătește foarte bine.",
+      "noun": { "article": "un", "singular": "soț", "plural": "doi soți", "gender": "m" },
+      "translations": { "es": { "sentence": "Elena tiene un marido que cocina muy bien.", "noun": "el marido", "note": "El femenino es *soție*: la esposa." } }
+    },
+    {
+      "id": "ro-315",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Suntem o familie mare: opt copii și două pisici.",
+      "noun": { "article": "o", "singular": "familie", "plural": "două familii", "gender": "f" },
+      "translations": { "es": { "sentence": "Somos una familia grande: ocho niños y dos gatos.", "noun": "la familia" } }
+    },
+    {
+      "id": "ro-316",
+      "level": "A1",
+      "topic": "family",
+      "sentence": "Ei au o fată și un băiat de cinci ani.",
+      "noun": { "article": "un", "singular": "băiat", "plural": "doi băieți", "gender": "m" },
+      "translations": { "es": { "sentence": "Tienen una niña y un niño de cinco años.", "noun": "el niño, el chico", "note": "Plural irregular: *băieți*." } }
+    },
+    {
+      "id": "ro-317",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "În clasă sunt zece băieți și o singură fată.",
+      "noun": { "article": "o", "singular": "fată", "plural": "două fete", "gender": "f" },
+      "translations": { "es": { "sentence": "En la clase hay diez chicos y una sola chica.", "noun": "la chica, la niña", "note": "También se usa para «hija»: *fata mea*." } }
+    },
+    {
+      "id": "ro-318",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Vara beau doi litri de apă pe zi.",
+      "noun": { "article": "o", "singular": "apă", "plural": "două ape", "gender": "f" },
+      "translations": { "es": { "sentence": "En verano bebo dos litros de agua al día.", "noun": "el agua" } }
+    },
+    {
+      "id": "ro-319",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Pisica mea bea lapte în fiecare dimineață.",
+      "noun": { "article": "un", "singular": "lapte", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Mi gata bebe leche todas las mañanas.", "noun": "la leche", "note": "En rumano no es femenino: *laptele este rece*." } }
+    },
+    {
+      "id": "ro-320",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Vreau o plăcintă cu brânză, vă rog.",
+      "noun": { "article": "o", "singular": "brânză", "plural": "două brânzeturi", "gender": "f" },
+      "translations": { "es": { "sentence": "Quiero una empanada de queso, por favor.", "noun": "el queso", "note": "Es femenino. Plural irregular *brânzeturi*: tipos de queso." } }
+    },
+    {
+      "id": "ro-321",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Pun o roșie coaptă și un castravete în salată.",
+      "noun": { "article": "o", "singular": "roșie", "plural": "două roșii", "gender": "f" },
+      "translations": { "es": { "sentence": "Pongo un tomate maduro y un pepino en la ensalada.", "noun": "el tomate", "note": "Es la misma palabra que *roșie*, «roja»." } }
+    },
+    {
+      "id": "ro-322",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Fac piure dintr-un cartof mare și puțin lapte.",
+      "noun": { "article": "un", "singular": "cartof", "plural": "doi cartofi", "gender": "m" },
+      "translations": { "es": { "sentence": "Hago puré con una patata grande y un poco de leche.", "noun": "la patata", "note": "En rumano es masculino." } }
+    },
+    {
+      "id": "ro-323",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Storc o portocală pentru sucul de dimineață.",
+      "noun": { "article": "o", "singular": "portocală", "plural": "două portocale", "gender": "f" },
+      "translations": { "es": { "sentence": "Exprimo una naranja para el zumo de la mañana.", "noun": "la naranja" } }
+    },
+    {
+      "id": "ro-324",
+      "level": "A1",
+      "topic": "food",
+      "sentence": "Vreau un pahar cu apă rece, vă rog.",
+      "noun": { "article": "un", "singular": "pahar", "plural": "două pahare", "gender": "n" },
+      "translations": { "es": { "sentence": "Quiero un vaso de agua fría, por favor.", "noun": "el vaso" } }
+    },
+    {
+      "id": "ro-325",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Avem o grădină cu flori și doi pomi.",
+      "noun": { "article": "o", "singular": "grădină", "plural": "două grădini", "gender": "f" },
+      "translations": { "es": { "sentence": "Tenemos un jardín con flores y dos árboles frutales.", "noun": "el jardín", "note": "En rumano es femenino." } }
+    },
+    {
+      "id": "ro-326",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Dușul este într-o baie mică, fără fereastră.",
+      "noun": { "article": "o", "singular": "baie", "plural": "două băi", "gender": "f" },
+      "translations": { "es": { "sentence": "La ducha está en un baño pequeño, sin ventana.", "noun": "el baño", "note": "Es femenino. En el plural cambia la vocal: *băi*." } }
+    },
+    {
+      "id": "ro-327",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "E un ceas vechi, dar arată ora exactă.",
+      "noun": { "article": "un", "singular": "ceas", "plural": "două ceasuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Es un reloj viejo, pero da la hora exacta.", "noun": "el reloj" } }
+    },
+    {
+      "id": "ro-328",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Hainele mele stau într-un dulap mare.",
+      "noun": { "article": "un", "singular": "dulap", "plural": "două dulapuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Mi ropa está en un armario grande.", "noun": "el armario" } }
+    },
+    {
+      "id": "ro-329",
+      "level": "A1",
+      "topic": "home",
+      "sentence": "Pisica doarme într-o cutie de carton.",
+      "noun": { "article": "o", "singular": "cutie", "plural": "două cutii", "gender": "f" },
+      "translations": { "es": { "sentence": "El gato duerme en una caja de cartón.", "noun": "la caja" } }
+    },
+    {
+      "id": "ro-330",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Cafeaua e scumpă și nu am niciun ban.",
+      "noun": { "article": "un", "singular": "ban", "plural": "doi bani", "gender": "m" },
+      "translations": { "es": { "sentence": "El café es caro y no tengo nada de dinero.", "noun": "el dinero", "note": "Un *ban* es la centésima parte de un leu. «El dinero» se dice en plural: *banii*." } }
+    },
+    {
+      "id": "ro-331",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Caut o rochie lungă pentru nuntă.",
+      "noun": { "article": "o", "singular": "rochie", "plural": "două rochii", "gender": "f" },
+      "translations": { "es": { "sentence": "Busco un vestido largo para la boda.", "noun": "el vestido", "note": "En rumano es femenino." } }
+    },
+    {
+      "id": "ro-332",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Bunica îmi tricotează un pulover roșu de lână.",
+      "noun": { "article": "un", "singular": "pulover", "plural": "două pulovere", "gender": "n" },
+      "translations": { "es": { "sentence": "Mi abuela me está tejiendo un jersey rojo de lana.", "noun": "el jersey" } }
+    },
+    {
+      "id": "ro-333",
+      "level": "A1",
+      "topic": "shopping",
+      "sentence": "Iarna nu ies fără o haină groasă.",
+      "noun": { "article": "o", "singular": "haină", "plural": "două haine", "gender": "f" },
+      "translations": { "es": { "sentence": "En invierno no salgo sin una prenda de abrigo.", "noun": "la prenda, el abrigo", "note": "El plural *haine* significa «ropa»." } }
+    },
+    {
+      "id": "ro-334",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Au o mașină mică, cu doar două uși.",
+      "noun": { "article": "o", "singular": "mașină", "plural": "două mașini", "gender": "f" },
+      "translations": { "es": { "sentence": "Tienen un coche pequeño, con solo dos puertas.", "noun": "el coche", "note": "También significa «máquina»: *mașină de spălat*, «lavadora»." } }
+    },
+    {
+      "id": "ro-335",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Locuiesc într-un bloc cu zece etaje.",
+      "noun": { "article": "un", "singular": "bloc", "plural": "două blocuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Vivo en un bloque de diez plantas.", "noun": "el bloque de pisos" } }
+    },
+    {
+      "id": "ro-336",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "E târziu, chemăm un taxi până acasă?",
+      "noun": { "article": "un", "singular": "taxi", "plural": "două taxiuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Es tarde, ¿llamamos a un taxi para ir a casa?", "noun": "el taxi" } }
+    },
+    {
+      "id": "ro-337",
+      "level": "A1",
+      "topic": "city",
+      "sentence": "Cumpăr pâine caldă de la o brutărie mică.",
+      "noun": { "article": "o", "singular": "brutărie", "plural": "două brutării", "gender": "f" },
+      "translations": { "es": { "sentence": "Compro pan caliente en una panadería pequeña.", "noun": "la panadería" } }
+    },
+    {
+      "id": "ro-338",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Girafa are un cap mic cu două urechi.",
+      "noun": { "article": "un", "singular": "cap", "plural": "două capete", "gender": "n" },
+      "translations": { "es": { "sentence": "La jirafa tiene una cabeza pequeña con dos orejas.", "noun": "la cabeza", "note": "Plural irregular: *capete*." } }
+    },
+    {
+      "id": "ro-339",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Pisica doarme cu un ochi deschis.",
+      "noun": { "article": "un", "singular": "ochi", "plural": "doi ochi", "gender": "m" },
+      "translations": { "es": { "sentence": "El gato duerme con un ojo abierto.", "noun": "el ojo", "note": "El plural es igual. *Ochiuri* son los huevos fritos." } }
+    },
+    {
+      "id": "ro-340",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Câinele meu are o ureche albă și una neagră.",
+      "noun": { "article": "o", "singular": "ureche", "plural": "două urechi", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi perro tiene una oreja blanca y otra negra.", "noun": "la oreja", "note": "También significa «oído»." } }
+    },
+    {
+      "id": "ro-341",
+      "level": "A1",
+      "topic": "health",
+      "sentence": "Clovnul are un nas mare și roșu.",
+      "noun": { "article": "un", "singular": "nas", "plural": "două nasuri", "gender": "n" },
+      "translations": { "es": { "sentence": "El payaso tiene una nariz grande y roja.", "noun": "la nariz" } }
+    },
+    {
+      "id": "ro-342",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "În clasă este un elev nou din Spania.",
+      "noun": { "article": "un", "singular": "elev", "plural": "doi elevi", "gender": "m" },
+      "translations": { "es": { "sentence": "En la clase hay un alumno nuevo de España.", "noun": "el alumno", "note": "Se usa en el colegio; en la universidad se dice *student*." } }
+    },
+    {
+      "id": "ro-343",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Sunt douăzeci de elevi în fiecare clasă.",
+      "noun": { "article": "o", "singular": "clasă", "plural": "două clase", "gender": "f" },
+      "translations": { "es": { "sentence": "Hay veinte alumnos en cada clase.", "noun": "la clase", "note": "Es el grupo o el aula. La clase que se da es *oră* o *lecție*." } }
+    },
+    {
+      "id": "ro-344",
+      "level": "A1",
+      "topic": "education",
+      "sentence": "Ai un pix albastru? Trebuie să semnez aici.",
+      "noun": { "article": "un", "singular": "pix", "plural": "două pixuri", "gender": "n" },
+      "translations": { "es": { "sentence": "¿Tienes un boli azul? Tengo que firmar aquí.", "noun": "el bolígrafo" } }
+    },
+    {
+      "id": "ro-345",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "Scuzați, mai este un loc liber aici?",
+      "noun": { "article": "un", "singular": "loc", "plural": "două locuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Perdone, ¿queda un sitio libre aquí?", "noun": "el sitio, el lugar", "note": "Falso amigo: no significa «loco», que es *nebun*." } }
+    },
+    {
+      "id": "ro-346",
+      "level": "A1",
+      "topic": "travel",
+      "sentence": "România este o țară frumoasă din Europa.",
+      "noun": { "article": "o", "singular": "țară", "plural": "două țări", "gender": "f" },
+      "translations": { "es": { "sentence": "Rumanía es un país bonito de Europa.", "noun": "el país", "note": "Es femenino. En el plural cambia la vocal: *țări*." } }
+    },
+    {
+      "id": "ro-347",
+      "level": "A1",
+      "topic": "sport",
+      "sentence": "Duminica jucăm fotbal cu vecinii în parc.",
+      "noun": { "article": "un", "singular": "fotbal", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Los domingos jugamos al fútbol con los vecinos en el parque.", "noun": "el fútbol", "note": "Se dice *a juca fotbal*, sin preposición." } }
+    },
+    {
+      "id": "ro-348",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "În povești, prințul vine pe un cal alb.",
+      "noun": { "article": "un", "singular": "cal", "plural": "doi cai", "gender": "m" },
+      "translations": { "es": { "sentence": "En los cuentos, el príncipe llega en un caballo blanco.", "noun": "el caballo", "note": "Plural irregular: *cai*." } }
+    },
+    {
+      "id": "ro-349",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "La fermă este o vacă albă cu pete negre.",
+      "noun": { "article": "o", "singular": "vacă", "plural": "două vaci", "gender": "f" },
+      "translations": { "es": { "sentence": "En la granja hay una vaca blanca con manchas negras.", "noun": "la vaca" } }
+    },
+    {
+      "id": "ro-350",
+      "level": "A1",
+      "topic": "nature",
+      "sentence": "Astăzi este soare și mergem la plajă.",
+      "noun": { "article": "un", "singular": "soare", "plural": null, "gender": "m" },
+      "translations": { "es": { "sentence": "Hoy hace sol y vamos a la playa.", "noun": "el sol" } }
+    },
+    {
+      "id": "ro-351",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Februarie este o lună foarte scurtă.",
+      "noun": { "article": "o", "singular": "lună", "plural": "două luni", "gender": "f" },
+      "translations": { "es": { "sentence": "Febrero es un mes muy corto.", "noun": "el mes", "note": "También significa «luna». *Luni*, además del plural, es «lunes»." } }
+    },
+    {
+      "id": "ro-352",
+      "level": "A1",
+      "topic": "culture",
+      "sentence": "Diseară vedem o comedie la un teatru mic.",
+      "noun": { "article": "un", "singular": "teatru", "plural": "două teatre", "gender": "n" },
+      "translations": { "es": { "sentence": "Esta noche vemos una comedia en un teatro pequeño.", "noun": "el teatro" } }
+    },
+    {
+      "id": "ro-353",
+      "level": "A1",
+      "topic": "society",
+      "sentence": "E un om bun și ajută pe toată lumea.",
+      "noun": { "article": "un", "singular": "om", "plural": "doi oameni", "gender": "m" },
+      "translations": { "es": { "sentence": "Es una buena persona y ayuda a todo el mundo.", "noun": "la persona, el hombre", "note": "Plural irregular *oameni*: también «gente»." } }
+    },
+    {
+      "id": "ro-354",
+      "level": "A1",
+      "topic": "society",
+      "sentence": "Un bărbat și o femeie dansează în stradă.",
+      "noun": { "article": "o", "singular": "femeie", "plural": "două femei", "gender": "f" },
+      "translations": { "es": { "sentence": "Un hombre y una mujer bailan en la calle.", "noun": "la mujer" } }
+    },
+    {
+      "id": "ro-355",
+      "level": "A1",
+      "topic": "leisure",
+      "sentence": "Dansez prin bucătărie când aud muzică veselă.",
+      "noun": { "article": "o", "singular": "muzică", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Bailo por la cocina cuando oigo música alegre.", "noun": "la música" } }
+    },
+    {
+      "id": "ro-356",
+      "level": "A1",
+      "topic": "technology",
+      "sentence": "Bunicul ascultă știrile la un radio vechi.",
+      "noun": { "article": "un", "singular": "radio", "plural": "două radiouri", "gender": "n" },
+      "translations": { "es": { "sentence": "El abuelo escucha las noticias en una radio vieja.", "noun": "la radio" } }
+    },
+    {
+      "id": "ro-357",
+      "level": "A1",
+      "topic": "feelings",
+      "sentence": "Ai mare noroc cu vecinii tăi.",
+      "noun": { "article": "un", "singular": "noroc", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Tienes mucha suerte con tus vecinos.", "noun": "la suerte", "note": "*Noroc!* también es «¡salud!» al brindar." } }
+    },
+    {
+      "id": "ro-358",
+      "level": "A1",
+      "topic": "work",
+      "sentence": "Am un șef care face cafea pentru toți.",
+      "noun": { "article": "un", "singular": "șef", "plural": "doi șefi", "gender": "m" },
+      "translations": { "es": { "sentence": "Tengo un jefe que hace café para todos.", "noun": "el jefe" } }
+    },
+    {
+      "id": "ro-359",
+      "level": "A1",
+      "topic": "paperwork",
+      "sentence": "Scrieți aici un nume și o adresă.",
+      "noun": { "article": "o", "singular": "adresă", "plural": "două adrese", "gender": "f" },
+      "translations": { "es": { "sentence": "Escriba aquí un nombre y una dirección.", "noun": "la dirección", "note": "Es la dirección postal; «dirección» como rumbo es *direcție*." } }
+    },
+    {
+      "id": "ro-360",
+      "level": "A1",
+      "topic": "conversation",
+      "sentence": "Un minut are șaizeci de secunde.",
+      "noun": { "article": "un", "singular": "minut", "plural": "două minute", "gender": "n" },
+      "translations": { "es": { "sentence": "Un minuto tiene sesenta segundos.", "noun": "el minuto" } }
+    },
+    {
+      "id": "ro-361",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Vara viitoare vom merge pe o insulă fără mașini.",
+      "noun": { "article": "o", "singular": "insulă", "plural": "două insule", "gender": "f" },
+      "translations": { "es": { "sentence": "El verano que viene iremos a una isla sin coches.", "noun": "la isla" } }
+    },
+    {
+      "id": "ro-362",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "Echipa noastră a pierdut un jucător în pădure.",
+      "noun": { "article": "un", "singular": "jucător", "plural": "doi jucători", "gender": "m" },
+      "translations": { "es": { "sentence": "Nuestro equipo ha perdido a un jugador en el bosque.", "noun": "el jugador" } }
+    },
+    {
+      "id": "ro-363",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "Am găsit într-o carte o scrisoare de dragoste.",
+      "noun": { "article": "o", "singular": "scrisoare", "plural": "două scrisori", "gender": "f" },
+      "translations": { "es": { "sentence": "He encontrado una carta de amor dentro de un libro.", "noun": "la carta", "note": "*Carte* es un falso amigo: significa «libro»." } }
+    },
+    {
+      "id": "ro-364",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Sora mea are un iubit care îi scrie poezii.",
+      "noun": { "article": "un", "singular": "iubit", "plural": "doi iubiți", "gender": "m" },
+      "translations": { "es": { "sentence": "Mi hermana tiene un novio que le escribe poemas.", "noun": "el novio", "note": "El femenino es *iubită*." } }
+    },
+    {
+      "id": "ro-365",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "La miezul nopții mi s-a făcut poftă de ciocolată.",
+      "noun": { "article": "o", "singular": "poftă", "plural": "două pofte", "gender": "f" },
+      "translations": { "es": { "sentence": "A medianoche me entraron ganas de chocolate.", "noun": "las ganas, el antojo", "note": "*Poftă bună!* significa «¡que aproveche!»." } }
+    },
+    {
+      "id": "ro-366",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Bunica a învățat să înoate la o vârstă înaintată.",
+      "noun": { "article": "o", "singular": "vârstă", "plural": "două vârste", "gender": "f" },
+      "translations": { "es": { "sentence": "La abuela aprendió a nadar a una edad avanzada.", "noun": "la edad" } }
+    },
+    {
+      "id": "ro-367",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Mirosul de cozonac îmi trezește o amintire din copilărie.",
+      "noun": { "article": "o", "singular": "amintire", "plural": "două amintiri", "gender": "f" },
+      "translations": { "es": { "sentence": "El olor a bizcocho me trae un recuerdo de la infancia.", "noun": "el recuerdo", "note": "En rumano es femenino." } }
+    },
+    {
+      "id": "ro-368",
+      "level": "A2",
+      "topic": "family",
+      "sentence": "Trebuie să semneze un părinte, mama sau tata.",
+      "noun": { "article": "un", "singular": "părinte", "plural": "doi părinți", "gender": "m" },
+      "translations": { "es": { "sentence": "Tiene que firmar uno de los padres, la madre o el padre.", "noun": "el padre o la madre", "note": "*Părinți* son «los padres», los dos. *Părinte* también es «cura»." } }
+    },
+    {
+      "id": "ro-369",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Am mâncat o ciocolată întreagă și nu regret nimic.",
+      "noun": { "article": "o", "singular": "ciocolată", "plural": "două ciocolate", "gender": "f" },
+      "translations": { "es": { "sentence": "Me he comido una tableta de chocolate entera y no me arrepiento de nada.", "noun": "el chocolate", "note": "En rumano es femenino." } }
+    },
+    {
+      "id": "ro-370",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Am tăiat o ceapă și am plâns toți.",
+      "noun": { "article": "o", "singular": "ceapă", "plural": "două cepe", "gender": "f" },
+      "translations": { "es": { "sentence": "Corté una cebolla y lloramos todos.", "noun": "la cebolla", "note": "En el plural cambia la vocal: *cepe*." } }
+    },
+    {
+      "id": "ro-371",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Cred că ai pus sare de două ori în supă.",
+      "noun": { "article": "o", "singular": "sare", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Creo que le has echado sal dos veces a la sopa.", "noun": "la sal" } }
+    },
+    {
+      "id": "ro-372",
+      "level": "A2",
+      "topic": "food",
+      "sentence": "Am mâncat pâine prăjită cu unt și miere.",
+      "noun": { "article": "un", "singular": "unt", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "He comido pan tostado con mantequilla y miel.", "noun": "la mantequilla" } }
+    },
+    {
+      "id": "ro-373",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Ne-am așezat pe iarbă, pe o pătură veche.",
+      "noun": { "article": "o", "singular": "pătură", "plural": "două pături", "gender": "f" },
+      "translations": { "es": { "sentence": "Nos sentamos en la hierba, sobre una manta vieja.", "noun": "la manta" } }
+    },
+    {
+      "id": "ro-374",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "Am ajuns la piscină fără prosop și fără ochelari.",
+      "noun": { "article": "un", "singular": "prosop", "plural": "două prosoape", "gender": "n" },
+      "translations": { "es": { "sentence": "Llegué a la piscina sin toalla y sin gafas.", "noun": "la toalla", "note": "Plural irregular: *prosoape*." } }
+    },
+    {
+      "id": "ro-375",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "M-am spălat pe mâini cu un săpun de lavandă.",
+      "noun": { "article": "un", "singular": "săpun", "plural": "două săpunuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Me lavé las manos con un jabón de lavanda.", "noun": "el jabón" } }
+    },
+    {
+      "id": "ro-376",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Anul acesta vom crește roșii pe un balcon mic.",
+      "noun": { "article": "un", "singular": "balcon", "plural": "două balcoane", "gender": "n" },
+      "translations": { "es": { "sentence": "Este año cultivaremos tomates en un balcón pequeño.", "noun": "el balcón" } }
+    },
+    {
+      "id": "ro-377",
+      "level": "A2",
+      "topic": "home",
+      "sentence": "Liftul nu mergea și am urcat până la ultimul etaj.",
+      "noun": { "article": "un", "singular": "etaj", "plural": "două etaje", "gender": "n" },
+      "translations": { "es": { "sentence": "El ascensor no funcionaba y subí hasta la última planta.", "noun": "la planta, el piso", "note": "Es la planta del edificio; la vivienda es *apartament*." } }
+    },
+    {
+      "id": "ro-378",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Aveți rochia aceasta într-o mărime mai mare?",
+      "noun": { "article": "o", "singular": "mărime", "plural": "două mărimi", "gender": "f" },
+      "translations": { "es": { "sentence": "¿Tiene este vestido en una talla más grande?", "noun": "la talla" } }
+    },
+    {
+      "id": "ro-379",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Am stat la coadă o oră pentru două bilete.",
+      "noun": { "article": "o", "singular": "coadă", "plural": "două cozi", "gender": "f" },
+      "translations": { "es": { "sentence": "Hice cola una hora para comprar dos entradas.", "noun": "la cola", "note": "También es la cola de un animal. Plural irregular: *cozi*." } }
+    },
+    {
+      "id": "ro-380",
+      "level": "A2",
+      "topic": "shopping",
+      "sentence": "Am pierdut cheile pentru că am un buzunar rupt.",
+      "noun": { "article": "un", "singular": "buzunar", "plural": "două buzunare", "gender": "n" },
+      "translations": { "es": { "sentence": "He perdido las llaves porque tengo un bolsillo roto.", "noun": "el bolsillo" } }
+    },
+    {
+      "id": "ro-381",
+      "level": "A2",
+      "topic": "city",
+      "sentence": "Ne-am mutat într-un cartier cu multe parcuri.",
+      "noun": { "article": "un", "singular": "cartier", "plural": "două cartiere", "gender": "n" },
+      "translations": { "es": { "sentence": "Nos hemos mudado a un barrio con muchos parques.", "noun": "el barrio", "note": "Falso amigo: no es «cartero», que es *poștaș*." } }
+    },
+    {
+      "id": "ro-382",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "Doctorul a spus că am o inimă sănătoasă.",
+      "noun": { "article": "o", "singular": "inimă", "plural": "două inimi", "gender": "f" },
+      "translations": { "es": { "sentence": "El médico ha dicho que tengo un corazón sano.", "noun": "el corazón", "note": "En rumano es femenino." } }
+    },
+    {
+      "id": "ro-383",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "M-am tăiat la un deget când găteam.",
+      "noun": { "article": "un", "singular": "deget", "plural": "două degete", "gender": "n" },
+      "translations": { "es": { "sentence": "Me hice un corte en un dedo cocinando.", "noun": "el dedo" } }
+    },
+    {
+      "id": "ro-384",
+      "level": "A2",
+      "topic": "health",
+      "sentence": "După răceală mi-a rămas o tuse urâtă.",
+      "noun": { "article": "o", "singular": "tuse", "plural": null, "gender": "f" },
+      "translations": { "es": { "sentence": "Después del resfriado me ha quedado una tos fea.", "noun": "la tos" } }
+    },
+    {
+      "id": "ro-385",
+      "level": "A2",
+      "topic": "relationships",
+      "sentence": "Diseară vom avea un musafir la cină.",
+      "noun": { "article": "un", "singular": "musafir", "plural": "doi musafiri", "gender": "m" },
+      "translations": { "es": { "sentence": "Esta noche tendremos un invitado a cenar.", "noun": "el invitado" } }
+    },
+    {
+      "id": "ro-386",
+      "level": "A2",
+      "topic": "education",
+      "sentence": "Am luat o notă bună la matematică, în sfârșit!",
+      "noun": { "article": "o", "singular": "notă", "plural": "două note", "gender": "f" },
+      "translations": { "es": { "sentence": "¡Por fin he sacado una buena nota en matemáticas!", "noun": "la nota" } }
+    },
+    {
+      "id": "ro-387",
+      "level": "A2",
+      "topic": "conversation",
+      "sentence": "La telefon a răspuns o voce de copil.",
+      "noun": { "article": "o", "singular": "voce", "plural": "două voci", "gender": "f" },
+      "translations": { "es": { "sentence": "Al teléfono contestó una voz de niño.", "noun": "la voz" } }
+    },
+    {
+      "id": "ro-388",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Ne-au verificat pașapoartele la graniță.",
+      "noun": { "article": "o", "singular": "graniță", "plural": "două granițe", "gender": "f" },
+      "translations": { "es": { "sentence": "Nos revisaron los pasaportes en la frontera.", "noun": "la frontera" } }
+    },
+    {
+      "id": "ro-389",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Am plecat o lună doar cu un rucsac mic.",
+      "noun": { "article": "un", "singular": "rucsac", "plural": "două rucsacuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Me fui un mes con una mochila pequeña y nada más.", "noun": "la mochila" } }
+    },
+    {
+      "id": "ro-390",
+      "level": "A2",
+      "topic": "travel",
+      "sentence": "Am petrecut o noapte întreagă în aeroport.",
+      "noun": { "article": "o", "singular": "noapte", "plural": "două nopți", "gender": "f" },
+      "translations": { "es": { "sentence": "Pasé una noche entera en el aeropuerto.", "noun": "la noche", "note": "En el plural cambia la vocal: *nopți*." } }
+    },
+    {
+      "id": "ro-391",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "A terminat ultimul, dar a primit o medalie.",
+      "noun": { "article": "o", "singular": "medalie", "plural": "două medalii", "gender": "f" },
+      "translations": { "es": { "sentence": "Terminó el último, pero recibió una medalla.", "noun": "la medalla" } }
+    },
+    {
+      "id": "ro-392",
+      "level": "A2",
+      "topic": "sport",
+      "sentence": "M-am înscris la o sală și am mers o dată.",
+      "noun": { "article": "o", "singular": "sală", "plural": "două săli", "gender": "f" },
+      "translations": { "es": { "sentence": "Me apunté a un gimnasio y fui una vez.", "noun": "el gimnasio, la sala", "note": "Es la forma corta de *sală de sport*. También significa «sala»." } }
+    },
+    {
+      "id": "ro-393",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Am înotat într-un lac foarte rece, la munte.",
+      "noun": { "article": "un", "singular": "lac", "plural": "două lacuri", "gender": "n" },
+      "translations": { "es": { "sentence": "Nadamos en un lago muy frío, en la montaña.", "noun": "el lago" } }
+    },
+    {
+      "id": "ro-394",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Toamna trecută mi-a căzut pe cap o frunză galbenă.",
+      "noun": { "article": "o", "singular": "frunză", "plural": "două frunze", "gender": "f" },
+      "translations": { "es": { "sentence": "El otoño pasado me cayó en la cabeza una hoja amarilla.", "noun": "la hoja", "note": "Es la hoja de una planta; la de papel es *foaie*." } }
+    },
+    {
+      "id": "ro-395",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Toată noaptea a bătut un vânt puternic.",
+      "noun": { "article": "un", "singular": "vânt", "plural": "două vânturi", "gender": "n" },
+      "translations": { "es": { "sentence": "Toda la noche sopló un viento fuerte.", "noun": "el viento", "note": "Se dice *bate vântul*: «sopla el viento»." } }
+    },
+    {
+      "id": "ro-396",
+      "level": "A2",
+      "topic": "nature",
+      "sentence": "Aseară a fost o furtună cu tunete și fulgere.",
+      "noun": { "article": "o", "singular": "furtună", "plural": "două furtuni", "gender": "f" },
+      "translations": { "es": { "sentence": "Anoche hubo una tormenta con truenos y relámpagos.", "noun": "la tormenta", "note": "Falso amigo: «fortuna» es *avere* o *noroc*." } }
+    },
+    {
+      "id": "ro-397",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Paștele este o sărbătoare importantă în România.",
+      "noun": { "article": "o", "singular": "sărbătoare", "plural": "două sărbători", "gender": "f" },
+      "translations": { "es": { "sentence": "La Pascua es una fiesta importante en Rumanía.", "noun": "la fiesta, la festividad", "note": "Una fiesta con amigos es *petrecere*." } }
+    },
+    {
+      "id": "ro-398",
+      "level": "A2",
+      "topic": "culture",
+      "sentence": "Am văzut un spectacol de dans și am aplaudat mult.",
+      "noun": { "article": "un", "singular": "spectacol", "plural": "două spectacole", "gender": "n" },
+      "translations": { "es": { "sentence": "Vimos un espectáculo de danza y aplaudimos mucho.", "noun": "el espectáculo" } }
+    },
+    {
+      "id": "ro-399",
+      "level": "A2",
+      "topic": "leisure",
+      "sentence": "După cină am făcut o plimbare pe lângă râu.",
+      "noun": { "article": "o", "singular": "plimbare", "plural": "două plimbări", "gender": "f" },
+      "translations": { "es": { "sentence": "Después de cenar dimos un paseo junto al río.", "noun": "el paseo", "note": "En rumano es femenino." } }
+    },
+    {
+      "id": "ro-400",
+      "level": "A2",
+      "topic": "feelings",
+      "sentence": "Ai avut curaj să cânți în fața tuturor.",
+      "noun": { "article": "un", "singular": "curaj", "plural": null, "gender": "n" },
+      "translations": { "es": { "sentence": "Tuviste valor para cantar delante de todos.", "noun": "el valor, la valentía", "note": "*Curaj!* también sirve para animar: «¡ánimo!»." } }
+    },
+    {
+      "id": "ro-401",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Parlamentul a votat o lege pentru protecția animalelor.",
+      "noun": { "article": "o", "singular": "lege", "plural": "două legi", "gender": "f" },
+      "translations": { "es": { "sentence": "El Parlamento ha votado una ley para la protección de los animales.", "noun": "la ley" } }
+    },
+    {
+      "id": "ro-402",
+      "level": "A2",
+      "topic": "society",
+      "sentence": "Am cerut ajutor și au venit toți vecinii.",
+      "noun": { "article": "un", "singular": "ajutor", "plural": "două ajutoare", "gender": "n" },
+      "translations": { "es": { "sentence": "Pedí ayuda y vinieron todos los vecinos.", "noun": "la ayuda", "note": "*Ajutor!* también es «¡socorro!»." } }
+    },
+    {
+      "id": "ro-403",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Am cumpărat o imprimantă, dar nu avem hârtie.",
+      "noun": { "article": "o", "singular": "imprimantă", "plural": "două imprimante", "gender": "f" },
+      "translations": { "es": { "sentence": "Hemos comprado una impresora, pero no tenemos papel.", "noun": "la impresora" } }
+    },
+    {
+      "id": "ro-404",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Am instalat pe telefon o aplicație care numără pașii.",
+      "noun": { "article": "o", "singular": "aplicație", "plural": "două aplicații", "gender": "f" },
+      "translations": { "es": { "sentence": "He instalado en el móvil una aplicación que cuenta los pasos.", "noun": "la aplicación" } }
+    },
+    {
+      "id": "ro-405",
+      "level": "A2",
+      "topic": "technology",
+      "sentence": "Am apăsat pe un buton și s-a stins lumina.",
+      "noun": { "article": "un", "singular": "buton", "plural": "două butoane", "gender": "n" },
+      "translations": { "es": { "sentence": "Pulsé un botón y se apagó la luz.", "noun": "el botón", "note": "Es el botón de un aparato; el de la ropa es *nasture*." } }
+    },
+    {
+      "id": "ro-406",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Săptămâna viitoare voi deschide un cont la bancă.",
+      "noun": { "article": "un", "singular": "cont", "plural": "două conturi", "gender": "n" },
+      "translations": { "es": { "sentence": "La semana que viene abriré una cuenta en el banco.", "noun": "la cuenta", "note": "La cuenta del restaurante es *nota de plată*." } }
+    },
+    {
+      "id": "ro-407",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Am primit o amendă pentru că am parcat prost.",
+      "noun": { "article": "o", "singular": "amendă", "plural": "două amenzi", "gender": "f" },
+      "translations": { "es": { "sentence": "Me pusieron una multa porque aparqué mal.", "noun": "la multa", "note": "En el plural cambia la consonante: *amenzi*." } }
+    },
+    {
+      "id": "ro-408",
+      "level": "A2",
+      "topic": "paperwork",
+      "sentence": "Faceți o copie după pașaport, vă rog.",
+      "noun": { "article": "o", "singular": "copie", "plural": "două copii", "gender": "f" },
+      "translations": { "es": { "sentence": "Haga una copia del pasaporte, por favor.", "noun": "la copia", "note": "El plural *copii* se escribe igual que *copii*, «niños», pero suena distinto: en «copias» el acento va en la *o*, y en «niños», en la *i*." } }
+    },
+    {
+      "id": "ro-409",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "După două ore am făcut o pauză de cafea.",
+      "noun": { "article": "o", "singular": "pauză", "plural": "două pauze", "gender": "f" },
+      "translations": { "es": { "sentence": "Después de dos horas hicimos una pausa para el café.", "noun": "la pausa, el descanso" } }
+    },
+    {
+      "id": "ro-410",
+      "level": "A2",
+      "topic": "work",
+      "sentence": "Vărul meu și-a găsit o slujbă la o cofetărie.",
+      "noun": { "article": "o", "singular": "slujbă", "plural": "două slujbe", "gender": "f" },
+      "translations": { "es": { "sentence": "Mi primo ha encontrado un trabajo en una pastelería.", "noun": "el trabajo, el empleo", "note": "También significa «misa»." } }
     }
   ]
 }

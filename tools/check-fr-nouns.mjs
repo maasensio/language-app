@@ -8,7 +8,7 @@ const ARTICLES = { m: 'un', f: 'une' };
 const pause = (seconds) => new Promise((resolve) => setTimeout(resolve, seconds * 1000));
 
 const file = new URL('../content/fr/cards.json', import.meta.url);
-const { cards } = JSON.parse(await readFile(file, 'utf8'));
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
 
 async function fetchEntries(titles, tries = 5) {
   const query = new URLSearchParams({

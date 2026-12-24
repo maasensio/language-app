@@ -2059,6 +2059,140 @@
         {"type": "choice", "question": "Was ist an dem Satz „Ich habe nichts gemalt“ lustig?", "options": ["Er steht ganz oben.", "Er steht selbst auf dem Bild.", "Ein Kind hat ihn geschrieben."], "correct": 1, "why": "Quien lo escribió también pintó en el cuadro."},
         {"type": "choice", "question": "Was zeigt die Geschichte mit dem zweiten Bild?", "options": ["Weiße Bilder sind langweilig.", "Das Museum braucht mehr Stifte.", "Ein Verbot macht manchmal neugierig."], "correct": 2, "why": "Con la prohibición pintaron; con el permiso, *bis heute hat sich keiner getraut*."}
       ]
+    },
+    {
+      "id": "de-r44",
+      "level": "B2",
+      "topic": "technology",
+      "title": "Winken für Licht",
+      "can": "Puedo entender un relato con humor sobre la tecnología en casa.",
+      "text": [
+        "Seit mein Bruder unsere Wohnung „intelligent“ gemacht hat, lese ich abends mit erhobenem Arm. Der Bewegungsmelder im Wohnzimmer spart nämlich Strom, indem er das Licht ausschaltet, sobald sich fünf Minuten lang niemand rührt. Wer liest, gilt als abwesend. Ohne zu winken, schafft man kein einziges Kapitel.",
+        "Zuerst versuchte ich es mit Vernunft. Statt das Gerät einfach abzuschrauben, las ich die Anleitung, hundertvierzig Seiten, ohne dass ich danach klüger gewesen wäre. Dann rief ich beim Kundendienst an. Eine freundliche Stimme riet mir, beim Lesen öfter mit den Beinen zu wippen. Das sei ohnehin gesund.",
+        "Jeder ging anders mit dem Problem um. Mein Bruder löste es dadurch, dass er auf dem Sofa zu stricken begann. Unsere Gäste gewöhnten sich an, beim Reden mit den Händen zu fuchteln, und gelten seitdem als temperamentvoll. Sogar der Vorhang half eine Zeit lang mit, indem er vor dem offenen Fenster flatterte. Dann kam der November.",
+        "Die Rettung fand ich auf dem Flohmarkt, für acht Euro: eine goldene Plastikkatze, die ununterbrochen mit der Pfote winkt. Nun kann ich lesen, ohne einen Finger zu bewegen. Leider winkt sie auch nachts und wenn niemand zu Hause ist. Unsere Stromrechnung war noch nie so hoch. Mein Bruder sucht jetzt nach einem Gerät, das die Katze ausschaltet, ohne dass jemand aufstehen muss."
+      ],
+      "glossary": [
+        {"word": "der Bewegungsmelder", "translation": "el detector de movimiento"},
+        {"word": "sich rühren", "translation": "moverse"},
+        {"word": "abwesend", "translation": "ausente"},
+        {"word": "winken", "translation": "saludar con la mano, hacer señas"},
+        {"word": "abschrauben", "translation": "desatornillar, desmontar"},
+        {"word": "der Kundendienst", "translation": "el servicio de atención al cliente"},
+        {"word": "wippen", "translation": "balancear, mover arriba y abajo"},
+        {"word": "stricken", "translation": "hacer punto"},
+        {"word": "fuchteln", "translation": "gesticular, agitar las manos"},
+        {"word": "flattern", "translation": "ondear, agitarse"},
+        {"word": "die Rettung", "translation": "la salvación"},
+        {"word": "ununterbrochen", "translation": "sin parar"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum hebt die erzählende Person beim Lesen den Arm?", "options": ["Weil sie sich dabei besser konzentriert", "Damit das Licht nicht ausgeht", "Um ihren Bruder zu rufen"], "correct": 1, "why": "El detector apaga la luz *sobald sich fünf Minuten lang niemand rührt*."},
+        {"type": "choice", "question": "Was brachte das Lesen der Anleitung?", "options": ["Den Rat, die Beine zu bewegen", "Eine Methode, das Gerät abzuschrauben", "Keine Lösung"], "correct": 2, "why": "Leyó ciento cuarenta páginas *ohne dass ich danach klüger gewesen wäre*. El consejo de las piernas se lo dieron por teléfono."},
+        {"type": "choice", "question": "Warum wirken die Gäste temperamentvoll?", "options": ["Weil sie sich beim Sprechen viel bewegen", "Weil sie sich über das Licht aufregen", "Weil sie lauter sprechen als früher"], "correct": 0, "why": "Se acostumbraron a *beim Reden mit den Händen zu fuchteln* para que no se apagara la luz."},
+        {"type": "choice", "question": "Was änderte sich vermutlich im November?", "options": ["Der Bruder hörte auf zu stricken.", "Das Gerät ging kaputt.", "Das Fenster blieb zu."], "correct": 2, "why": "La cortina ayudaba *vor dem offenen Fenster*. Con el frío ya no se abre, y la cortina deja de moverse."},
+        {"type": "choice", "question": "Welche Folge hat der Kauf auf dem Flohmarkt?", "options": ["Das Licht geht abends öfter aus.", "Es wird mehr Strom verbraucht als je zuvor.", "Der Bruder kann nicht mehr schlafen."], "correct": 1, "why": "La gata saluda también cuando no hay nadie, así que la luz sigue encendida: *Unsere Stromrechnung war noch nie so hoch.*"}
+      ]
+    },
+    {
+      "id": "de-r45",
+      "level": "B2",
+      "topic": "travel",
+      "title": "Urlaub nach Paragrafen",
+      "can": "Puedo entender un relato de viaje con reglas, condiciones y excepciones.",
+      "text": [
+        "Im letzten Sommer hatten wir wegen eines Zeltplatzes zwei Tage lang nicht miteinander gesprochen. Deshalb machte Wiebke im Frühjahr einen ungewöhnlichen Vorschlag: Wir vier könnten gern wieder zusammen verreisen, vorausgesetzt, alle unterschreiben vorher einen Vertrag.",
+        "Es wurde ein langer Abend. Am Ende standen sieben Paragrafen auf dem Papier. Museen werden nur besucht, sofern mindestens zwei Personen freiwillig mitgehen. Niemand weckt die anderen vor acht, es sei denn, das Haus brennt. Sollte es drei Tage lang regnen, darf jeder einmal laut jammern, aber höchstens zehn Minuten. Und falls wir uns verfahren, ist der Satz „Ich habe es doch gleich gesagt“ verboten.",
+        "In Slowenien hielt der Vertrag genau bis zum vierten Tag. Um halb sechs morgens klopfte Bastian an alle Türen. Es brannte nicht. Über dem See aber lag dichter Nebel, aus dem nur die Berggipfel ragten, und der Himmel wurde langsam rosa. In Decken gewickelt saßen wir auf dem Steg, und niemand sagte ein Wort. Hätte sich Bastian an die Regeln gehalten, hätten wir das alles verschlafen.",
+        "Beim Frühstück wurde trotzdem verhandelt, denn Vertrag ist Vertrag. Bastian musste bis zum Ende der Reise abwaschen. Außerdem bekam Paragraf zwei einen Zusatz: Wecken ist nun auch bei besonders schönem Himmel erlaubt, sofern der Kaffee schon fertig ist. Diese Bedingung stammt übrigens von Wiebke. Sie hat die Berge erst nach der zweiten Tasse bemerkt."
+      ],
+      "glossary": [
+        {"word": "der Vertrag", "translation": "el contrato"},
+        {"word": "freiwillig", "translation": "por voluntad propia"},
+        {"word": "jammern", "translation": "quejarse, lamentarse"},
+        {"word": "sich verfahren", "translation": "perderse (en coche)"},
+        {"word": "der Nebel", "translation": "la niebla"},
+        {"word": "der Berggipfel", "translation": "la cumbre"},
+        {"word": "ragen", "translation": "sobresalir, asomar"},
+        {"word": "der Steg", "translation": "el embarcadero"},
+        {"word": "verschlafen", "translation": "perderse algo por dormir"},
+        {"word": "verhandeln", "translation": "negociar"},
+        {"word": "der Zusatz", "translation": "el añadido"},
+        {"word": "die Bedingung", "translation": "la condición"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum schlug Wiebke einen Vertrag vor?", "options": ["Weil es auf der letzten Reise Streit gegeben hatte", "Weil die letzte Reise zu teuer gewesen war", "Weil der Zeltplatz ihn verlangte"], "correct": 0, "why": "El verano anterior estuvieron dos días sin hablarse por culpa de un camping: *zwei Tage lang nicht miteinander gesprochen*."},
+        {"type": "choice", "question": "Welche Regel gilt für Museen?", "options": ["Man besucht sie nur bei Regen.", "Alle vier müssen mitkommen.", "Mindestens zwei müssen Lust darauf haben."], "correct": 2, "why": "Solo se visitan *sofern mindestens zwei Personen freiwillig mitgehen*."},
+        {"type": "choice", "question": "Warum weckte Bastian die anderen so früh?", "options": ["Weil es im Haus brannte", "Weil er ihnen etwas Schönes zeigen wollte", "Weil sie weiterfahren mussten"], "correct": 1, "why": "No había fuego: quería que vieran la niebla sobre el lago y el cielo rosa."},
+        {"type": "choice", "question": "Wie sieht die erzählende Person den Regelbruch im Nachhinein?", "options": ["Sie ärgert sich noch immer darüber.", "Er hat ihr den Urlaub verdorben.", "Sie ist froh darüber."], "correct": 2, "why": "*Hätte sich Bastian an die Regeln gehalten, hätten wir das alles verschlafen.*"},
+        {"type": "choice", "question": "Was änderte sich am Vertrag?", "options": ["Bastian darf niemanden mehr wecken.", "Es gibt nun eine weitere Ausnahme.", "Der zweite Paragraf wurde gestrichen."], "correct": 1, "why": "También se puede despertar a los demás *bei besonders schönem Himmel*, si ya hay café."}
+      ]
+    },
+    {
+      "id": "de-r46",
+      "level": "B2",
+      "topic": "health",
+      "title": "Vierzehn Vorschriften",
+      "can": "Puedo entender avisos formales y lo que significan en lenguaje sencillo.",
+      "text": [
+        "Im Hallenbad von Ellerbach hing jahrelang eine Tafel mit vierzehn Vorschriften. „Bei Unwohlsein ist das Becken unverzüglich zu verlassen“, stand da, oder: „Vor Benutzung der Sauna ist gründliches Duschen erforderlich.“ Gelesen hat das kaum jemand. Eines Morgens aber klebte unter jedem Satz ein rosa Zettel. Auf dem ersten stand: „Wenn dir schwindlig wird, komm raus und sag Bescheid.“",
+        "Die Stadtverwaltung ließ die Zettel wegen fehlender Genehmigung entfernen. Am nächsten Tag hingen neue da, diesmal wasserfest. Dem Bademeister fiel bald etwas auf: Trotz der Ferien und des vollen Beckens musste er kaum noch jemanden ermahnen. Vor den Duschen bildete sich sogar eine Schlange.",
+        "Verraten hat sich die Unbekannte schließlich selbst, als sie an der Kasse um Klebeband bat. Gudrun Taler, 81, war früher Krankenschwester. „Vor einer Operation habe ich nie gesagt: Die Aufnahme von Nahrung ist zu unterlassen“, erklärt sie. „Ich habe gesagt: Heute gibt es kein Frühstück. Das hat jeder verstanden.“",
+        "Nach einem langen Gespräch im Rathaus durfte sie die ganze Tafel neu schreiben. Nur ein Satz stammt noch von der Verwaltung, er steht jetzt ganz unten: „Das Anbringen privater Hinweise ist untersagt.“ Seit letzter Woche klebt darunter ein rosa Zettel: „Bitte keine Zettel aufhängen. Der hier ist eine Ausnahme.“"
+      ],
+      "glossary": [
+        {"word": "die Vorschrift", "translation": "la norma"},
+        {"word": "das Unwohlsein", "translation": "el malestar"},
+        {"word": "unverzüglich", "translation": "de inmediato"},
+        {"word": "erforderlich", "translation": "necesario"},
+        {"word": "jemandem wird schwindlig", "translation": "alguien se marea"},
+        {"word": "die Genehmigung", "translation": "la autorización"},
+        {"word": "der Bademeister", "translation": "el socorrista"},
+        {"word": "ermahnen", "translation": "llamar la atención"},
+        {"word": "das Klebeband", "translation": "la cinta adhesiva"},
+        {"word": "etwas unterlassen", "translation": "abstenerse de algo"},
+        {"word": "untersagen", "translation": "prohibir"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was war das Problem mit der alten Tafel?", "options": ["Sie hing an der falschen Stelle.", "Die Leute beachteten sie nicht.", "Mehrere wichtige Regeln fehlten."], "correct": 1, "why": "*Gelesen hat das kaum jemand.*"},
+        {"type": "choice", "question": "Warum ließ die Stadt die ersten Zettel entfernen?", "options": ["Sie waren vom Wasser unlesbar geworden.", "Die Gäste hatten sich darüber beschwert.", "Niemand hatte sie erlaubt."], "correct": 2, "why": "Los quitaron *wegen fehlender Genehmigung*: no había autorización."},
+        {"type": "choice", "question": "Was bemerkte der Bademeister?", "options": ["Die Gäste hielten sich besser an die Regeln.", "Es kamen weniger Gäste als sonst.", "Die Gäste duschten nicht mehr."], "correct": 0, "why": "Casi no tenía que llamar la atención a nadie, aunque la piscina estaba llena."},
+        {"type": "choice", "question": "Was zeigt Gudrun Talers Beispiel aus dem Krankenhaus?", "options": ["Vor einer Operation haben viele Angst.", "Kranke brauchen strenge Regeln.", "Einfache Sätze kommen besser an."], "correct": 2, "why": "En vez de una frase formal decía *Heute gibt es kein Frühstück*, y lo entendía todo el mundo."},
+        {"type": "choice", "question": "Was ist am letzten Zettel komisch?", "options": ["Er ist komplizierter als die Vorschrift.", "Er verstößt gegen die Regel, die er erklärt.", "Er stammt von der Stadtverwaltung."], "correct": 1, "why": "Pide que nadie cuelgue notas, y él mismo es una nota."}
+      ]
+    },
+    {
+      "id": "de-r47",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "Frei übersetzt",
+      "can": "Puedo entender un relato con humor sobre malentendidos en la familia.",
+      "text": [
+        "Meine Großmutter sprach nur Deutsch, mein Schwiegervater Aarno nur Finnisch. Wenn sie sich trafen, saß ich dazwischen und übersetzte. Schon beim ersten Abendessen erklärte Oma, so eine versalzene Suppe habe sie zuletzt 1958 gegessen. „Sie fragt nach dem Rezept“, übersetzte ich. Aarno strahlte und füllte ihren Teller noch einmal.",
+        "So ging es jahrelang weiter. Widersprach er ihr, machte ich daraus eine höfliche Frage. Unterbrach sie ihn, entschuldigte ich mich in ihrem Namen. Jedes gefährliche Thema umging ich mit einem Satz über das Wetter. Zum Abschied umarmten sich die beiden jedes Mal ein wenig länger, und ich war stolz auf meine Arbeit.",
+        "Im August musste ich während des Essens kurz telefonieren. Als ich zurückkam, hörte ich durch die Tür Omas Stimme. Sie sprach langsam und mit starkem Akzent, aber es war Finnisch: „Die Suppe ist wieder zu salzig.“ Aarno antwortete auf Deutsch: „Ich weiß. Nimm trotzdem noch.“ Dann lachten beide, bis der Hund aufwachte.",
+        "Sie hätten vor drei Jahren heimlich angefangen zu lernen, gaben sie zu. Meine Übersetzungen seien ihnen nämlich immer viel zu lang oder viel zu kurz vorgekommen. Warum sie mir nichts gesagt hätten, wollte ich wissen. Oma legte mir die Hand auf den Arm. „Wir wollten dich nicht verletzen“, sagte sie. „Du hast dir doch so viel Mühe gegeben.“"
+      ],
+      "glossary": [
+        {"word": "der Schwiegervater", "translation": "el suegro"},
+        {"word": "versalzen", "translation": "demasiado salado"},
+        {"word": "strahlen", "translation": "sonreír de oreja a oreja"},
+        {"word": "widersprechen", "translation": "llevar la contraria"},
+        {"word": "unterbrechen", "translation": "interrumpir"},
+        {"word": "umgehen", "translation": "esquivar, evitar"},
+        {"word": "umarmen", "translation": "abrazar"},
+        {"word": "heimlich", "translation": "a escondidas"},
+        {"word": "zugeben", "translation": "reconocer, admitir"},
+        {"word": "jemandem vorkommen", "translation": "parecerle a alguien"},
+        {"word": "verletzen", "translation": "herir"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was hielt die Großmutter beim ersten Essen von der Suppe?", "options": ["Sie wollte sie selbst kochen.", "Sie hätte gern mehr davon gehabt.", "Sie schmeckte ihr nicht."], "correct": 2, "why": "Dijo que no comía una sopa tan salada desde 1958. Lo de la receta fue un invento de la traducción."},
+        {"type": "choice", "question": "Wie übersetzte die erzählende Person?", "options": ["Sie machte die Sätze freundlicher.", "Sie übersetzte Wort für Wort.", "Sie ließ die höflichen Sätze weg."], "correct": 0, "why": "De una crítica hacía una pregunta amable o una disculpa."},
+        {"type": "choice", "question": "Was hörte sie im August durch die Tür?", "options": ["Einen Streit über das Wetter", "Ein Gespräch, das ohne ihre Hilfe funktionierte", "Ein Telefongespräch auf Finnisch"], "correct": 1, "why": "La abuela hablaba finés y Aarno respondía en alemán, sin ayuda."},
+        {"type": "choice", "question": "Was hatte die beiden misstrauisch gemacht?", "options": ["Der starke Akzent der erzählenden Person", "Ein Hinweis aus der Familie", "Die Länge der Übersetzungen"], "correct": 2, "why": "Las traducciones les parecían *immer viel zu lang oder viel zu kurz*."},
+        {"type": "choice", "question": "Warum hatten sie nichts gesagt?", "options": ["Sie schämten sich für ihre Fehler.", "Sie wollten Rücksicht nehmen.", "Sie hatten noch zu wenig gelernt."], "correct": 1, "why": "*Wir wollten dich nicht verletzen.*"}
+      ]
     }
   ]
 }

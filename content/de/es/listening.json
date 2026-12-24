@@ -2652,6 +2652,188 @@
         {"type": "choice", "question": "Was verlangt Frau Brandt für den Schal?", "options": ["Geld für das Altersheim", "Ein warmes Büro", "Ein Schild für die Statue"], "correct": 2, "why": "A cambio pide *ein Schild mit dem Namen der Lehrerin*."}
       ],
       "dictation": ["Ich habe ihn stricken lassen.", "Es gibt Regeln.", "Das brauchen Sie nicht zu tun."]
+    },
+    {
+      "id": "de-l43",
+      "level": "B2",
+      "topic": "technology",
+      "title": "Die Tür, die alles weiß",
+      "situation": "Una persona se encuentra a su vecina Henrike sentada en la escalera del edificio.",
+      "can": "Puedo seguir una conversación sobre un aparato que da problemas.",
+      "lines": [
+        {"speaker": "A", "text": "Nanu, Henrike, warum sitzt du denn hier auf der Treppe?"},
+        {"speaker": "B", "text": "Ich komme nicht in meine Wohnung. Seit gestern habe ich ein elektronisches Schloss."},
+        {"speaker": "A", "text": "Und wie funktioniert das?"},
+        {"speaker": "B", "text": "Ganz einfach: Man öffnet die Tür, indem man das Handy an das Schloss hält. Nur ist mein Akku leer."},
+        {"speaker": "A", "text": "Dann lade es doch bei mir auf!"},
+        {"speaker": "B", "text": "Das geht nicht. Dein Ladekabel passt nicht, das haben wir neulich schon probiert."},
+        {"speaker": "A", "text": "Und wo ist dein alter Schlüssel?"},
+        {"speaker": "B", "text": "Den habe ich weggeworfen, ohne lange nachzudenken. Ich wollte modern sein."},
+        {"speaker": "A", "text": "Statt modern zu sein, könntest du jetzt gemütlich auf dem Sofa sitzen."},
+        {"speaker": "B", "text": "Sehr hilfreich! Dafür ist das Schloss sicher. Niemand kommt herein, ohne dass ich sofort eine Nachricht bekomme."},
+        {"speaker": "A", "text": "Auf dein leeres Handy? Sag mal, hast du eigentlich schon auf die Klinke gedrückt?"},
+        {"speaker": "B", "text": "Wozu denn? Die Tür verriegelt sich doch dadurch, dass man … Oh. Sie ist offen. Erzähl das bitte niemandem!"}
+      ],
+      "glossary": [
+        {"word": "das Schloss", "translation": "la cerradura"},
+        {"word": "der Akku", "translation": "la batería"},
+        {"word": "aufladen", "translation": "cargar"},
+        {"word": "das Ladekabel", "translation": "el cable de carga"},
+        {"word": "neulich", "translation": "hace poco"},
+        {"word": "wegwerfen", "translation": "tirar (a la basura)"},
+        {"word": "gemütlich", "translation": "a gusto, con comodidad"},
+        {"word": "die Klinke", "translation": "el picaporte"},
+        {"word": "sich verriegeln", "translation": "bloquearse, cerrarse"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum kann Henrike das Schloss nicht bedienen?", "options": ["Sie hat das Passwort vergessen.", "Sie hat ihr Handy verloren.", "Ihr Handy hat keinen Strom mehr."], "correct": 2, "why": "La puerta se abre con el móvil, y está sin batería: *Nur ist mein Akku leer.*"},
+        {"type": "choice", "question": "Warum nimmt Henrike die angebotene Hilfe nicht an?", "options": ["Das Kabel ist für ihr Handy nicht geeignet.", "Sie möchte niemanden stören.", "Das Aufladen würde zu lange dauern."], "correct": 0, "why": "*Dein Ladekabel passt nicht*: ya lo habían probado hace poco."},
+        {"type": "choice", "question": "Was ist mit dem alten Schlüssel passiert?", "options": ["Er liegt in der Wohnung.", "Henrike hat ihn nicht behalten.", "Er ist im Schloss abgebrochen."], "correct": 1, "why": "*Den habe ich weggeworfen, ohne lange nachzudenken.*"},
+        {"type": "choice", "question": "Was will A mit der Frage nach dem leeren Handy zeigen?", "options": ["Dass Henrike ein neues Handy braucht", "Dass Einbrecher das Handy stehlen könnten", "Dass die Warnung im Moment nichts nützt"], "correct": 2, "why": "El aviso llega al móvil, y sin batería Henrike no puede verlo."},
+        {"type": "choice", "question": "Was stellt sich am Ende heraus?", "options": ["Die Tür war gar nicht abgeschlossen.", "Jemand ist in die Wohnung eingebrochen.", "Das Schloss lässt sich nur von innen öffnen."], "correct": 0, "why": "Henrike prueba el picaporte y dice: *Oh. Sie ist offen.*"}
+      ],
+      "dictation": [
+        "Dann lade es doch bei mir auf!",
+        "Und wo ist dein alter Schlüssel?",
+        "Ich wollte modern sein."
+      ]
+    },
+    {
+      "id": "de-l44",
+      "level": "B2",
+      "topic": "travel",
+      "title": "Anton denkt nach",
+      "situation": "Una persona llega a una granja para alquilar un burro y hacer una ruta a pie.",
+      "can": "Puedo entender las condiciones de un alquiler y los consejos para una excursión.",
+      "lines": [
+        {"speaker": "A", "text": "Guten Tag! Ich würde gern für zwei Tage einen Esel mieten. Geht das?"},
+        {"speaker": "B", "text": "Sicher, vorausgesetzt, Anton mag Sie. Halten Sie ihm mal den Arm hin. Sehen Sie, er frisst Ihren Ärmel! Ein gutes Zeichen."},
+        {"speaker": "A", "text": "Äh, schön. Trägt er auch mein Gepäck?"},
+        {"speaker": "B", "text": "Ja, sofern es nicht mehr als dreißig Kilo wiegt. Sie selbst gehen aber zu Fuß."},
+        {"speaker": "A", "text": "Und was mache ich, falls er stehen bleibt?"},
+        {"speaker": "B", "text": "Warten. Ziehen hilft nicht. Er geht weiter, sobald er fertig nachgedacht hat."},
+        {"speaker": "A", "text": "Wie lange dauert das denn?"},
+        {"speaker": "B", "text": "Höchstens fünf Minuten, es sei denn, am Weg wachsen Disteln. Dann können Sie in Ruhe ein Buch lesen."},
+        {"speaker": "A", "text": "Auf der Karte ist auch ein Bach. Geht er da durch?"},
+        {"speaker": "B", "text": "Nur wenn Sie vorangehen. Er will zuerst sehen, wie nass Sie werden."},
+        {"speaker": "A", "text": "Und sollte es ein Gewitter geben?"},
+        {"speaker": "B", "text": "Dann dreht er um und läuft nach Hause. Gehen Sie ihm einfach nach! Hätte ich seinen Orientierungssinn, bräuchte ich keine Karte."}
+      ],
+      "glossary": [
+        {"word": "der Esel", "translation": "el burro"},
+        {"word": "mieten", "translation": "alquilar"},
+        {"word": "der Ärmel", "translation": "la manga"},
+        {"word": "das Gepäck", "translation": "el equipaje"},
+        {"word": "die Distel", "translation": "el cardo"},
+        {"word": "der Bach", "translation": "el arroyo"},
+        {"word": "vorangehen", "translation": "ir delante"},
+        {"word": "das Gewitter", "translation": "la tormenta"},
+        {"word": "umdrehen", "translation": "dar la vuelta"},
+        {"word": "der Orientierungssinn", "translation": "el sentido de la orientación"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Woran sieht man, dass Anton den Gast mag?", "options": ["Er legt sich vor ihn hin.", "Er knabbert an seiner Kleidung.", "Er läuft sofort los."], "correct": 1, "why": "*Er frisst Ihren Ärmel! Ein gutes Zeichen.*"},
+        {"type": "choice", "question": "Was gilt für das Tragen?", "options": ["Anton trägt nur eine begrenzte Last.", "Anton trägt auch müde Menschen.", "Anton trägt überhaupt nichts."], "correct": 0, "why": "Lleva el equipaje *sofern es nicht mehr als dreißig Kilo wiegt*; la persona va a pie."},
+        {"type": "choice", "question": "Was soll man tun, wenn Anton nicht weitergeht?", "options": ["Ihn vorsichtig ziehen", "Ihm etwas zu fressen geben", "Geduld haben"], "correct": 2, "why": "*Warten. Ziehen hilft nicht.*"},
+        {"type": "choice", "question": "Wann dauert eine Pause besonders lange?", "options": ["Wenn Anton etwas zu fressen findet", "Wenn ein Bach den Weg kreuzt", "Wenn das Gepäck zu schwer ist"], "correct": 0, "why": "Son cinco minutos como mucho, *es sei denn, am Weg wachsen Disteln*."},
+        {"type": "choice", "question": "Welchen Rat gibt B für ein Gewitter?", "options": ["Unter einem Baum zu warten", "Auf der Karte ein Dorf zu suchen", "Sich auf den Esel zu verlassen"], "correct": 2, "why": "Anton sabe volver a casa: *Gehen Sie ihm einfach nach!*"}
+      ],
+      "dictation": [
+        "Trägt er auch mein Gepäck?",
+        "Er geht weiter, sobald er fertig nachgedacht hat.",
+        "Gehen Sie ihm einfach nach!"
+      ]
+    },
+    {
+      "id": "de-l45",
+      "level": "B2",
+      "topic": "health",
+      "title": "Schluckauf",
+      "situation": "Dos personas esperan antes de una boda y una de ellas tiene un problema.",
+      "can": "Puedo seguir una conversación con consejos leídos en voz alta.",
+      "lines": [
+        {"speaker": "A", "text": "Das darf doch nicht wahr sein! Seit dem Frühstück habe ich Schluckauf, und bei der Trauung soll ich ein Gedicht vorlesen."},
+        {"speaker": "B", "text": "Ganz ruhig, ich schaue mal nach. Hier steht: Bei Schluckauf hilft oft das Anhalten des Atems."},
+        {"speaker": "A", "text": "Das habe ich schon dreimal versucht. Danach war mir nur schwindlig."},
+        {"speaker": "B", "text": "Dann vielleicht das hier: langsames Trinken von kaltem Wasser."},
+        {"speaker": "A", "text": "Auch schon. Trotz der zwei Flaschen ist er noch da. Und jetzt muss ich ständig auf die Toilette."},
+        {"speaker": "B", "text": "Das schaffst du noch vor der Trauung. Sag mal, du hast doch die Ringe, oder?"},
+        {"speaker": "A", "text": "Ich? Nein, die hast du! Ich habe sie dir gestern nach dem Essen gegeben!"},
+        {"speaker": "B", "text": "Mir? Daran kann ich mich überhaupt nicht erinnern."},
+        {"speaker": "A", "text": "Das ist eine Katastrophe! Wir müssen sofort zurück ins Hotel. Wo ist der Autoschlüssel?"},
+        {"speaker": "B", "text": "Warte mal. Hörst du das?"},
+        {"speaker": "A", "text": "Nein, ich höre gar nichts."},
+        {"speaker": "B", "text": "Eben. Dein Schluckauf ist weg. Und die Ringe sind hier in meiner Tasche. Zur Behandlung gehört manchmal auch ein kleiner Schreck."}
+      ],
+      "glossary": [
+        {"word": "der Schluckauf", "translation": "el hipo"},
+        {"word": "die Trauung", "translation": "la ceremonia de boda"},
+        {"word": "das Gedicht", "translation": "el poema"},
+        {"word": "nachschauen", "translation": "mirar, consultar"},
+        {"word": "den Atem anhalten", "translation": "contener la respiración"},
+        {"word": "ständig", "translation": "todo el rato"},
+        {"word": "sich erinnern an", "translation": "acordarse de"},
+        {"word": "die Behandlung", "translation": "el tratamiento"},
+        {"word": "der Schreck", "translation": "el susto"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Warum ist der Schluckauf gerade heute so unangenehm?", "options": ["A muss später noch Auto fahren.", "A soll vor den Gästen etwas vortragen.", "A hat einen Termin beim Arzt."], "correct": 1, "why": "*Bei der Trauung soll ich ein Gedicht vorlesen.*"},
+        {"type": "choice", "question": "Was passierte, als A die Luft anhielt?", "options": ["Der Schluckauf wurde stärker.", "Der Schluckauf hörte kurz auf.", "A fühlte sich nicht gut."], "correct": 2, "why": "*Danach war mir nur schwindlig*: solo consiguió marearse."},
+        {"type": "choice", "question": "Was will A wegen der Ringe tun?", "options": ["Neue Ringe kaufen", "Zum Hotel zurückfahren", "Die Trauung absagen"], "correct": 1, "why": "*Wir müssen sofort zurück ins Hotel.*"},
+        {"type": "choice", "question": "Wo sind die Ringe in Wirklichkeit?", "options": ["Bei B", "Im Hotel", "Im Auto"], "correct": 0, "why": "B dice al final: *Die Ringe sind hier in meiner Tasche.*"},
+        {"type": "choice", "question": "Warum hat B nach den Ringen gefragt?", "options": ["B hatte sie im Hotel gesucht.", "B wollte sie vor der Trauung noch einmal sehen.", "B wollte A absichtlich erschrecken."], "correct": 2, "why": "B tenía los anillos: el susto era parte del *tratamiento* contra el hipo."}
+      ],
+      "dictation": [
+        "Das habe ich schon dreimal versucht.",
+        "Wir müssen sofort zurück ins Hotel.",
+        "Dein Schluckauf ist weg."
+      ]
+    },
+    {
+      "id": "de-l46",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "Zwölf Kartons",
+      "situation": "Dos personas han quedado para cenar, pero una de ellas llega con guantes de trabajo.",
+      "can": "Puedo entender cómo se aclara un malentendido entre dos personas.",
+      "lines": [
+        {"speaker": "A", "text": "Da bist du ja! Aber warum trägst du Arbeitshandschuhe? Wir wollten doch essen gehen."},
+        {"speaker": "B", "text": "Essen? Unten steht ein Transporter mit zwölf leeren Kartons. Wo fangen wir an?"},
+        {"speaker": "A", "text": "Womit denn?"},
+        {"speaker": "B", "text": "Na, mit deinem Umzug! Du hast mir vorhin geschrieben: Ich ziehe schnell um, dann können wir los."},
+        {"speaker": "A", "text": "Oh nein, da fehlt ein Wort! Ich wollte schreiben: Ich ziehe mich schnell um. Eine frische Hose, mehr nicht."},
+        {"speaker": "B", "text": "Eine Hose? Und ich habe unterwegs fast geweint!"},
+        {"speaker": "A", "text": "Weshalb das denn?"},
+        {"speaker": "B", "text": "Weil ich dachte, du gehst fort, ohne dich zu verabschieden."},
+        {"speaker": "A", "text": "Ach, komm her, lass dich umarmen! Ich habe nicht vor, auszuziehen. Und ab heute lese ich jede Nachricht noch einmal durch, bevor ich sie abschicke."},
+        {"speaker": "B", "text": "Gut. Und was machen wir jetzt mit dem Transporter?"},
+        {"speaker": "A", "text": "Im Keller steht doch das alte Sofa, das du schon immer haben wolltest. Das bringen wir jetzt zu dir."},
+        {"speaker": "B", "text": "Dann hat sich das Missverständnis ja gelohnt! Aber zieh dich bitte noch einmal um. Diese Hose ist zu schön für den Keller."}
+      ],
+      "glossary": [
+        {"word": "der Karton", "translation": "la caja de cartón"},
+        {"word": "der Transporter", "translation": "la furgoneta"},
+        {"word": "der Umzug", "translation": "la mudanza"},
+        {"word": "umziehen", "translation": "mudarse de casa"},
+        {"word": "sich umziehen", "translation": "cambiarse de ropa"},
+        {"word": "sich verabschieden", "translation": "despedirse"},
+        {"word": "vorhaben", "translation": "tener la intención de"},
+        {"word": "abschicken", "translation": "enviar"},
+        {"word": "das Missverständnis", "translation": "el malentendido"},
+        {"word": "sich lohnen", "translation": "valer la pena"}
+      ],
+      "questions": [
+        {"type": "choice", "question": "Was hatte A für den Abend geplant?", "options": ["Einen Restaurantbesuch", "Einen Umzug", "Einen Abend zu Hause"], "correct": 0, "why": "*Wir wollten doch essen gehen.*"},
+        {"type": "choice", "question": "Wie kam es zu dem Missverständnis?", "options": ["B hat die Nachricht zu spät gelesen.", "In der Nachricht von A fehlte ein Wort.", "A hat sich im Tag geirrt."], "correct": 1, "why": "Faltaba *mich*: *ich ziehe um* es mudarse de casa y *ich ziehe mich um*, cambiarse de ropa."},
+        {"type": "choice", "question": "Warum war B unterwegs so traurig?", "options": ["B hatte mit A gestritten.", "B wollte nicht beim Tragen helfen.", "B glaubte, A gehe ohne Abschied weg."], "correct": 2, "why": "*Ich dachte, du gehst fort, ohne dich zu verabschieden.*"},
+        {"type": "choice", "question": "Was will A in Zukunft anders machen?", "options": ["Nachrichten vor dem Senden prüfen", "Wichtige Dinge nur am Telefon sagen", "Sich früher umziehen"], "correct": 0, "why": "*Ab heute lese ich jede Nachricht noch einmal durch, bevor ich sie abschicke.*"},
+        {"type": "choice", "question": "Wozu wird der Transporter doch noch gebraucht?", "options": ["Um Kartons in den Keller zu bringen", "Um ein Möbelstück zu B zu bringen", "Um neue Möbel für A zu holen"], "correct": 1, "why": "Van a llevar a casa de B el viejo sofá del sótano."}
+      ],
+      "dictation": [
+        "Wir wollten doch essen gehen.",
+        "Ich habe nicht vor, auszuziehen.",
+        "Diese Hose ist zu schön für den Keller."
+      ]
     }
   ]
 }

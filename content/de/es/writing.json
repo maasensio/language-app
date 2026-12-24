@@ -1054,6 +1054,114 @@
         "¿Aparece la partícula *denn* solo en preguntas y van las partículas en el centro de la frase?",
         "¿Suena natural el diálogo al leerlo en voz alta?"
       ]
+    },
+    {
+      "id": "de-w43",
+      "level": "B2",
+      "topic": "technology",
+      "title": "Una máquina con carácter",
+      "can": "Puedo explicar cómo se usa un aparato y qué hay que evitar.",
+      "task": "Tu amigo Falk va a cuidar de tu casa mientras viajas. Escríbele una nota de unas 130 palabras para explicarle cómo se usa un aparato viejo que tiene sus manías.",
+      "points": [
+        "Di qué aparato es y por qué es especial.",
+        "Explica cómo se pone en marcha.",
+        "Avisa de un problema: su causa y la forma de resolverlo.",
+        "Di qué no debe hacer nunca y cuándo tiene que llamarte."
+      ],
+      "useful": [
+        {"text": "Du startest das Gerät, indem du …", "translation": "Para poner en marcha el aparato, tienes que…"},
+        {"text": "Das kommt dadurch, dass …", "translation": "Eso se debe a que…"},
+        {"text": "Statt … zu …, solltest du …", "translation": "En lugar de…, deberías…"},
+        {"text": "Lass das Gerät nie laufen, ohne dass …", "translation": "No dejes nunca el aparato en marcha sin que…"}
+      ],
+      "model": "Lieber Falk,\n\nwährend ich weg bin, darfst du gern meine Waschmaschine benutzen. Sie ist dreißig Jahre alt und hat ihren eigenen Kopf.\n\nDu startest sie, indem du den Knopf drückst und gleichzeitig mit dem Knie leicht gegen die Tür stößt. Statt das Sparprogramm zu wählen, solltest du immer das kurze nehmen. Das andere läuft nämlich bis zum nächsten Morgen.\n\nBeim Schleudern wandert die Maschine durchs Bad. Das kommt dadurch, dass der Boden schief ist. Du kannst sie bremsen, indem du mein dickstes Kochbuch unter den linken Fuß schiebst.\n\nLass sie bitte nie laufen, ohne dass jemand zu Hause ist! Letztes Jahr hat sie von innen die Badezimmertür blockiert.\n\nWenn sie laut pfeift, ist alles in Ordnung. Ruf mich erst an, wenn sie still ist, ohne fertig zu sein.\n\nViele Grüße\nSmilla",
+      "checklist": [
+        "¿Podría usar el aparato alguien que no lo haya visto nunca?",
+        "¿He usado *indem* para explicar cómo se hace algo, con el verbo al final?",
+        "¿He usado *ohne* o *statt* con *zu* si el sujeto es el mismo, y con *dass* si cambia?",
+        "¿Queda claro qué es normal y qué es un problema de verdad?"
+      ]
+    },
+    {
+      "id": "de-w44",
+      "level": "B2",
+      "topic": "travel",
+      "title": "Te la presto, pero…",
+      "can": "Puedo prestar algo poniendo condiciones con amabilidad.",
+      "task": "Tu amiga Inken quiere irse de vacaciones con tu vieja furgoneta camper. Escríbele un correo de unas 130 palabras para decirle que sí, pero con condiciones.",
+      "points": [
+        "Di que se la prestas y pon la condición principal.",
+        "Explica qué puede hacer la furgoneta y qué no.",
+        "Di qué debe hacer si surge algún problema.",
+        "Termina con un deseo y con lo que esperas a la vuelta."
+      ],
+      "useful": [
+        {"text": "…, vorausgesetzt, du …", "translation": "…, con la condición de que…"},
+        {"text": "…, es sei denn, du …", "translation": "…, a no ser que…"},
+        {"text": "Sollte unterwegs …, ruf mich bitte an.", "translation": "Si por el camino…, llámame, por favor."},
+        {"text": "Hätte ich Urlaub, würde ich …", "translation": "Si tuviera vacaciones, …"}
+      ],
+      "model": "Liebe Inken,\n\nnatürlich leihe ich dir meinen Campingbus, vorausgesetzt, du behandelst ihn wie einen alten Onkel: mit Geduld und ohne Eile.\n\nEr fährt überallhin, sofern es nicht zu steil bergauf geht. Fahr bitte nicht schneller als neunzig, es sei denn, du magst seltsame Geräusche. Falls die Schiebetür klemmt, hilft ein freundlicher Tritt unten rechts.\n\nSollte unterwegs die rote Lampe leuchten, halte sofort an und ruf mich an. Bei der gelben brauchst du dir keine Sorgen zu machen. Die leuchtet seit elf Jahren.\n\nHätte ich Urlaub, würde ich am liebsten mitkommen. So habe ich nur zwei Bitten: Bring den Bus mit vollem Tank zurück und schick mir ein Foto von ihm am Strand! Er hat nämlich noch nie das Meer gesehen.\n\nGute Fahrt wünscht dir\ndeine Merle",
+      "checklist": [
+        "¿Queda claro qué se puede hacer y qué no?",
+        "¿He usado al menos tres formas distintas de poner condiciones, como *falls*, *sofern* o *vorausgesetzt*?",
+        "¿He escrito alguna condición sin *wenn*, con *sollte* o *hätte* al principio?",
+        "¿Suena amable el correo, aunque ponga condiciones?"
+      ]
+    },
+    {
+      "id": "de-w45",
+      "level": "B2",
+      "topic": "health",
+      "title": "En forma sin querer",
+      "can": "Puedo escribir una noticia breve con el estilo de un periódico.",
+      "task": "La revista de tu barrio publica noticias curiosas sobre la vida sana. Escribe una de unas 130 palabras sobre un cambio inesperado que puso en movimiento a un grupo de personas.",
+      "points": [
+        "Pon un titular y di qué pasó y por qué.",
+        "Cuenta cómo reaccionó la gente al principio y después.",
+        "Recoge las palabras de una persona.",
+        "Termina con la situación actual."
+      ],
+      "useful": [
+        {"text": "Wegen der Reparatur …", "translation": "Debido a la reparación de…"},
+        {"text": "Nach anfänglichem Ärger …", "translation": "Tras el enfado inicial…"},
+        {"text": "Zur Stärkung gab es …", "translation": "Para reponer fuerzas había…"},
+        {"text": "Trotz seiner … Jahre …", "translation": "A pesar de sus … años…"}
+      ],
+      "model": "Sechs Wochen ohne Aufzug: Ein Haus kommt in Form\n\nWegen der Reparatur des Aufzugs mussten alle in der Gartenstraße 12 sechs Wochen lang Treppen steigen. Nach anfänglichem Ärger geschah jedoch etwas Überraschendes: Das Treppenhaus wurde zum Treffpunkt.\n\nIm dritten Stock standen plötzlich Stühle. Zur Stärkung gab es Wasser und Äpfel. Beim Ausruhen kamen Nachbarn ins Gespräch, die sich vorher nur vom Sehen gekannt hatten. Trotz seiner 79 Jahre stieg Herr Wieland sogar freiwillig zweimal täglich bis unters Dach. „Am Anfang habe ich geschnauft wie eine Lokomotive“, erzählt er. „Jetzt überhole ich meinen Enkel.“\n\nSeit Montag fährt der Aufzug wieder. Vor der ersten Fahrt wurde ein kleines Fest gefeiert, natürlich auf der Treppe. Benutzt wird der Aufzug seitdem allerdings kaum. Meistens fahren nur die Einkäufe nach oben, und ihre Besitzer laufen nebenher.",
+      "checklist": [
+        "¿Se entiende la noticia sin conocer el lugar ni a las personas?",
+        "¿He usado *wegen* o *trotz* con genitivo?",
+        "¿He usado *bei*, *nach*, *vor* o *zu* con un nombre en lugar de una frase con verbo?",
+        "¿Suenan las palabras citadas más naturales que el resto, como al hablar?"
+      ]
+    },
+    {
+      "id": "de-w46",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "No era eso lo que quería decir",
+      "can": "Puedo aclarar por escrito un malentendido y proponer una reconciliación.",
+      "task": "Un malentendido te ha distanciado de una persona a la que aprecias. Escríbele una carta de unas 130 palabras para aclararlo, con sinceridad y algo de humor.",
+      "points": [
+        "Di por qué escribes y desde cuándo notas la distancia.",
+        "Explica qué se entendió mal y cómo lo descubriste.",
+        "Reconoce algo que hiciste mal.",
+        "Propón un encuentro y promete algo concreto."
+      ],
+      "useful": [
+        {"text": "Ich habe dich missverstanden.", "translation": "Te entendí mal."},
+        {"text": "Du hattest mich gebeten, …", "translation": "Me habías pedido que…"},
+        {"text": "Ich hatte mir vorgenommen, …", "translation": "Me había propuesto…"},
+        {"text": "Ich verspreche, dich nicht zu unterbrechen.", "translation": "Prometo no interrumpirte."}
+      ],
+      "model": "Liebe Romy,\n\nseit deinem Geburtstag antwortest du mir kaum noch, und inzwischen weiß ich, warum: Ich habe dich missverstanden.\n\nDu hattest mich gebeten, deine Gäste zu unterhalten, bis du mit der Torte zurückkommst. Also habe ich mich mit ihnen unterhalten, und zwar eine Stunde lang über meine Steuererklärung. Erst gestern hat mir dein Bruder erklärt, dass du an Musik und Spiele gedacht hattest. Kein Wunder, dass zwei Leute eingeschlafen sind!\n\nLeider habe ich dir danach auch noch widersprochen, statt dir zuzuhören. Das tut mir leid. Ich hatte mir vorgenommen, dich gleich anzurufen, habe es aber immer wieder aufgeschoben.\n\nHast du am Sonntag Zeit für ein langes Frühstück? Ich bringe die Torte mit und verspreche, dich nicht zu unterbrechen. Über Steuern reden wir nur, wenn du nicht einschlafen kannst.\n\nLass dich umarmen!\nCarla",
+      "checklist": [
+        "¿Queda claro qué se entendió mal y por qué?",
+        "¿He formado bien los participios, con *ge-* en medio (*aufgeschoben*) o sin *ge-* (*missverstanden*)?",
+        "¿He puesto *zu* en su sitio: *anzurufen*, pero *zu unterbrechen*?",
+        "¿Suena la carta sincera, sin echar la culpa a la otra persona?"
+      ]
     }
   ]
 }

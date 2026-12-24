@@ -7,7 +7,7 @@ const BATCH = 25;
 const DETERMINERS = { m: ['un', 'doi'], f: ['o', 'două'], n: ['un', 'două'] };
 
 const file = new URL('../content/ro/cards.json', import.meta.url);
-const { cards } = JSON.parse(await readFile(file, 'utf8'));
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
 
 const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 

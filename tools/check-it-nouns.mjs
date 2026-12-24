@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 
 const API = 'https://en.wiktionary.org/w/api.php';
 const file = new URL('../content/it/cards.json', import.meta.url);
-const { cards } = JSON.parse(await readFile(file, 'utf8'));
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
 
 // Rules of the definite article: they depend on the gender and on the first letters.
 const VOWEL = /^h?[aeiouàèéìòù]/i;

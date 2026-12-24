@@ -1,7 +1,7 @@
 // Study plan: the course in units, for those who prefer to be guided as in a language school.
 import { SOURCE } from "../content.js";
 import { nextInPlan, nextStep, stepsOf, unitDone, unitMinutes, wordsOf } from "../plan.js";
-import { NEW_CARDS_PER_DAY } from "../schedule.js";
+import { paceOf } from "../session.js";
 import { button, h, heading, icon, lessonTitle, link, plural, rich } from "../ui.js";
 import { resultText, unitTest } from "./lessons.js";
 import { runCards } from "./vocabulary.js";
@@ -110,11 +110,11 @@ function words(app, own) {
       h("p", { class: "display" }, left > 0 ? "Por hoy, suficiente" : "Todas empezadas"),
       h("p", {}, left > 0 ? `Quedan ${plural(left, "palabra", "palabras")}. Es mejor aprender unas pocas cada día.` : "Volverán en tus repasos para que no se olviden."),
       h("div", { class: "row" }, link("Volver a la unidad", `#/plan/${own.id}`, { kind: "light" }),
-        left > 0 && button(`Otras ${Math.min(left, NEW_CARDS_PER_DAY)}`, () => app.show(), { kind: "ghost" }))));
+        left > 0 && button(`Otras ${Math.min(left, paceOf(app.settings.pace).fresh)}`, () => app.show(), { kind: "ghost" }))));
     box.querySelector("h1").focus({ preventScroll: true });
   };
   if (pending.length === 0) end();
-  else box.append(runCards(app, pending.slice(0, NEW_CARDS_PER_DAY), { onEnd: end }));
+  else box.append(runCards(app, pending.slice(0, paceOf(app.settings.pace).fresh), { onEnd: end }));
   return box;
 }
 

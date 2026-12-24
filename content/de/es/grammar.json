@@ -2355,6 +2355,118 @@
         {"type": "gap", "text": "Erkläre es ihm langsam, ___ er es versteht.", "answers": ["damit"], "hint": "para que", "why": "Dos sujetos: tú explicas y él entiende."},
         {"type": "transform", "prompt": "Une las frases con *um … zu*. Empieza por *Sie*.", "source": "Sie steht früh auf. Sie will den Sonnenaufgang sehen.", "answers": ["Sie steht früh auf, um den Sonnenaufgang zu sehen."], "why": "El mismo sujeto: *um … zu*, sin *will*."}
       ]
+    },
+    {
+      "id": "de-g42",
+      "level": "B2",
+      "title": "Decir cómo: indem, dadurch dass, ohne zu, statt zu",
+      "can": "Puedo explicar cómo se hace algo, qué falta y qué se hace en su lugar.",
+      "explanation": [
+        "*Indem* explica el medio: cómo se consigue algo. En español solemos usar el gerundio: *Sie spart Strom, indem sie das Licht ausschaltet* («ahorra luz apagando la lámpara»). El verbo va al final y, normalmente, las dos partes tienen el mismo sujeto.",
+        "*Dadurch, dass* indica el medio o la causa, y los sujetos pueden ser distintos: *Dadurch, dass der Akku fast leer war, ging die Uhr falsch*. También se puede separar: *Der Fehler kam dadurch, dass ein Kabel locker war*.",
+        "*Ohne* («sin») y *statt* o *anstatt* («en lugar de») llevan *zu* + infinitivo si el sujeto es el mismo: *Er ging, ohne zu grüßen*. Si cambia el sujeto, usa *dass* y pon el verbo al final: *Er ging, ohne dass ich es merkte*."
+      ],
+      "table": {"head": ["Forma", "Ejemplo"], "rows": [["indem", "Man öffnet es, indem man hier drückt."], ["dadurch, dass", "Es ging dadurch kaputt, dass Wasser hineinlief."], ["ohne … zu", "Sie klickt, ohne zu lesen."], ["ohne dass", "Es startet, ohne dass man etwas tut."], ["(an)statt … zu", "Er rät, statt zu fragen."], ["(an)statt dass", "Ich koche, statt dass wir etwas bestellen."]]},
+      "examples": [
+        {"text": "Du kannst Akku sparen, indem du den Bildschirm dunkler stellst.", "translation": "Puedes ahorrar batería oscureciendo la pantalla."},
+        {"text": "Das Gerät schaltet sich ab, ohne dass man einen Knopf drückt.", "translation": "El aparato se apaga sin que haya que pulsar ningún botón."},
+        {"text": "Statt die Anleitung zu lesen, drückte er auf alle Knöpfe.", "translation": "En lugar de leer las instrucciones, pulsó todos los botones."}
+      ],
+      "tip": "No confundas *indem* con *in dem*, en dos palabras: *das Haus, in dem ich wohne* («la casa en la que vivo»).",
+      "exercises": [
+        {"type": "choice", "question": "Man startet das Programm, ___ man zweimal auf das Bild klickt.", "options": ["damit", "ohne", "indem"], "correct": 2, "why": "El doble clic es el medio para abrir el programa: *indem*."},
+        {"type": "gap", "text": "Er hat das Regal aufgebaut, ___ ein einziges Mal in die Anleitung zu schauen.", "answers": ["ohne"], "hint": "sin", "why": "*Ohne* … *zu* + infinitivo: el sujeto es el mismo en las dos partes."},
+        {"type": "transform", "prompt": "Une las dos frases con *indem*.", "source": "Sie lernt neue Wörter. Sie hört jeden Tag Lieder.", "answers": ["Sie lernt neue Wörter, indem sie jeden Tag Lieder hört.", "Indem sie jeden Tag Lieder hört, lernt sie neue Wörter."], "why": "Escuchar canciones es el medio. Con *indem*, el verbo va al final."},
+        {"type": "choice", "question": "Mitten in der Nacht ging der Drucker an, ___ ihn jemand berührt hatte.", "options": ["ohne", "ohne dass", "anstatt"], "correct": 1, "why": "Los sujetos son distintos (*der Drucker*, *jemand*) y hay un verbo conjugado al final: *ohne dass*."},
+        {"type": "transform", "prompt": "Une las dos frases con *statt* … *zu*.", "source": "Er fragt nicht nach dem Weg. Er fährt im Kreis.", "answers": ["Statt nach dem Weg zu fragen, fährt er im Kreis.", "Anstatt nach dem Weg zu fragen, fährt er im Kreis.", "Er fährt im Kreis, statt nach dem Weg zu fragen.", "Er fährt im Kreis, anstatt nach dem Weg zu fragen.", "Er fährt, statt nach dem Weg zu fragen, im Kreis.", "Er fährt, anstatt nach dem Weg zu fragen, im Kreis."], "why": "Lo que no hace va con *statt* … *zu*, y *nicht* desaparece."},
+        {"type": "gap", "text": "Der Fehler ließ sich ___ beheben, dass wir das Gerät neu starteten.", "answers": ["dadurch"], "hint": "da(r)- + durch", "why": "*Dadurch* anuncia la frase con *dass*, que explica el medio."},
+        {"type": "fix", "text": "Sie spart Strom, indem sie schaltet nachts alle Geräte aus.", "answers": ["Sie spart Strom, indem sie nachts alle Geräte ausschaltet.", "Sie spart Strom, indem sie alle Geräte nachts ausschaltet."], "why": "*Indem* manda el verbo al final, y *ausschalten* se escribe entonces en una sola palabra."},
+        {"type": "order", "answer": "Die Katze verließ das Haus, ohne dass wir es merkten.", "also": ["Ohne dass wir es merkten, verließ die Katze das Haus.", "Die Katze verließ, ohne dass wir es merkten, das Haus.", "Das Haus verließ die Katze, ohne dass wir es merkten."], "translation": "La gata salió de casa sin que nos diéramos cuenta.", "why": "Hay dos sujetos, *die Katze* y *wir*: por eso se usa *ohne dass*, con el verbo al final."}
+      ]
+    },
+    {
+      "id": "de-g43",
+      "level": "B2",
+      "title": "Condiciones: falls, sofern, es sei denn, sollte…",
+      "can": "Puedo poner condiciones y excepciones, también sin usar wenn.",
+      "explanation": [
+        "*Falls* significa «en caso de que» y presenta algo que quizá no ocurra. *Sofern* («siempre que») suena más formal. Las dos mandan el verbo al final: *Falls du Hunger hast, halten wir an*.",
+        "*Vorausgesetzt* («con la condición de que») puede llevar *dass*, con el verbo al final, o una frase con el orden normal: *vorausgesetzt, dass du fährst* o *vorausgesetzt, du fährst*. *Es sei denn* («a no ser que») suele llevar el orden normal: *Wir gehen zu Fuß, es sei denn, es regnet*.",
+        "También puedes quitar *wenn* y empezar por el verbo: *Hätte ich Zeit, würde ich mitfahren*. Con *sollte* la condición parece menos probable: *Sollte es regnen, bleiben wir hier* («si llegara a llover, nos quedamos aquí»)."
+      ],
+      "table": {"head": ["Forma", "Ejemplo"], "rows": [["falls", "Falls der Bus ausfällt, laufen wir."], ["sofern", "Sofern Plätze frei sind, dürfen Sie mitfahren."], ["vorausgesetzt, dass", "Ich komme mit, vorausgesetzt, dass ich vorne sitze."], ["vorausgesetzt", "Ich komme mit, vorausgesetzt, ich sitze vorne."], ["es sei denn", "Ich komme mit, es sei denn, ich bin krank."], ["sin *wenn*", "Sollte der Bus ausfallen, laufen wir."]]},
+      "examples": [
+        {"text": "Falls du deinen Pass nicht findest, schau in der Küche nach.", "translation": "Si no encuentras el pasaporte, mira en la cocina."},
+        {"text": "Wir fahren morgen ans Meer, es sei denn, das Auto streikt wieder.", "translation": "Mañana vamos a la playa, a no ser que el coche vuelva a fallar."},
+        {"text": "Hätten wir eine Karte dabei, wüssten wir jetzt, wo wir sind.", "translation": "Si lleváramos un mapa, ahora sabríamos dónde estamos."}
+      ],
+      "tip": "*Es sei denn* ya contiene la negación: *Wir fahren, es sei denn, es schneit* equivale a *Wir fahren, wenn es nicht schneit*. Por eso, al pasar de una forma a la otra, *nicht* desaparece.",
+      "exercises": [
+        {"type": "choice", "question": "Wir schlafen heute im Zelt, ___, es gibt ein Gewitter.", "options": ["vorausgesetzt", "es sei denn", "sofern"], "correct": 1, "why": "La tormenta es la excepción: *es sei denn* significa «a no ser que»."},
+        {"type": "gap", "text": "___ ich mehr Zeit, würde ich mit dem Schiff reisen.", "answers": ["Hätte"], "hint": "haben", "why": "Sin *wenn*, el verbo abre la frase. Es una situación irreal: *hätte*."},
+        {"type": "transform", "prompt": "Quita *wenn* y empieza por el verbo.", "source": "Wenn der Zug ausfallen sollte, nehmen wir den Bus.", "answers": ["Sollte der Zug ausfallen, nehmen wir den Bus.", "Sollte der Zug ausfallen, dann nehmen wir den Bus.", "Sollte der Zug ausfallen, so nehmen wir den Bus."], "why": "Al quitar *wenn*, *sollte* pasa del final al principio."},
+        {"type": "choice", "question": "„Hunde dürfen mitfahren, sofern sie an der Leine bleiben.“ Was bedeutet das?", "options": ["Hunde dürfen nur mit Leine mitfahren.", "Hunde dürfen mitfahren, auch ohne Leine.", "Hunde dürfen auf keinen Fall mitfahren."], "correct": 0, "why": "*Sofern* introduce la condición que hay que cumplir."},
+        {"type": "transform", "prompt": "Usa *es sei denn*.", "source": "Wir gehen zu Fuß, wenn es nicht schneit.", "answers": ["Wir gehen zu Fuß, es sei denn, es schneit.", "Wir gehen zu Fuß, es sei denn, dass es schneit."], "why": "*Es sei denn* ya incluye la negación, así que *nicht* desaparece."},
+        {"type": "gap", "text": "Du kannst mein Fahrrad haben, vorausgesetzt, ___ du es morgen zurückbringst.", "answers": ["dass"], "hint": "el verbo va al final", "why": "Con el verbo al final hace falta *dass*. Sin *dass* sería: *vorausgesetzt, du bringst es morgen zurück*."},
+        {"type": "fix", "text": "Falls das Flugzeug hat Verspätung, rufe ich dich an.", "answers": ["Falls das Flugzeug Verspätung hat, rufe ich dich an.", "Hat das Flugzeug Verspätung, rufe ich dich an.", "Sollte das Flugzeug Verspätung haben, rufe ich dich an."], "why": "*Falls* manda el verbo conjugado al final."},
+        {"type": "order", "answer": "Hätten wir reserviert, müssten wir nicht im Gang stehen.", "also": ["Wir müssten nicht im Gang stehen, hätten wir reserviert.", "Im Gang müssten wir nicht stehen, hätten wir reserviert.", "Hätten wir reserviert, müssten wir im Gang nicht stehen."], "translation": "Si hubiéramos reservado, no tendríamos que ir de pie en el pasillo.", "why": "Sin *wenn*, la condición empieza por el verbo: *hätten wir reserviert*."}
+      ]
+    },
+    {
+      "id": "de-g44",
+      "level": "B2",
+      "title": "Del verbo al nombre: wegen, trotz, bei, nach, vor, zu",
+      "can": "Puedo decir lo mismo con una frase con verbo o con un nombre.",
+      "explanation": [
+        "Al hablar, el alemán prefiere frases con verbo: *weil es regnet*. Los avisos, las noticias y los textos formales prefieren una preposición con un nombre: *wegen des Regens*. Significa lo mismo, pero ocupa menos y suena más serio.",
+        "Cada conector tiene su preposición. Con genitivo: *weil → wegen, obwohl → trotz*. Con dativo: *wenn → bei, nachdem → nach, bevor → vor, um … zu → zu*. Recuerda las contracciones *beim, zum* y *zur*.",
+        "El verbo se convierte en nombre: *ankommen → die Ankunft, sich erholen → die Erholung*. También sirve el infinitivo con mayúscula, siempre neutro: *beim Lesen*. El sujeto o el objeto suele pasar a genitivo: *Der Zug kommt an → die Ankunft des Zuges*."
+      ],
+      "table": {"head": ["Con verbo", "Con nombre"], "rows": [["weil es stark regnet", "wegen des starken Regens"], ["obwohl sie Schmerzen hat", "trotz ihrer Schmerzen"], ["wenn man Fieber hat", "bei Fieber"], ["nachdem wir gegessen haben", "nach dem Essen"], ["bevor man schlafen geht", "vor dem Schlafengehen"], ["um sich zu erholen", "zur Erholung"]]},
+      "examples": [
+        {"text": "Wegen einer Erkältung sagte die Sängerin das Konzert ab.", "translation": "A causa de un resfriado, la cantante canceló el concierto."},
+        {"text": "Trotz des Regens ging er barfuß spazieren.", "translation": "A pesar de la lluvia, salió a pasear sin zapatos."},
+        {"text": "Beim Gähnen halten wir die Hand vor den Mund.", "translation": "Al bostezar nos ponemos la mano delante de la boca."}
+      ],
+      "tip": "En la conversación se oye mucho *wegen* y *trotz* con dativo: *wegen dem Regen*. Al escribir, usa el genitivo: *wegen des Regens*.",
+      "exercises": [
+        {"type": "choice", "question": "Weil es neblig ist, fällt der Lauf aus. → ___ des Nebels fällt der Lauf aus.", "options": ["Trotz", "Während", "Wegen"], "correct": 2, "why": "*Weil* expresa la causa, y su preposición es *wegen* + genitivo."},
+        {"type": "gap", "text": "Obwohl er Muskelkater hatte, ging er tanzen. → ___ seines Muskelkaters ging er tanzen.", "answers": ["Trotz", "Ungeachtet"], "hint": "a pesar de", "why": "*Obwohl* equivale a *trotz* + genitivo."},
+        {"type": "transform", "prompt": "Empieza con *Vor* y usa *schwimmen* como nombre.", "source": "Bevor wir schwimmen, duschen wir.", "answers": ["Vor dem Schwimmen duschen wir.", "Vorm Schwimmen duschen wir."], "why": "*Bevor* pasa a *vor* + dativo, y el infinitivo se convierte en un nombre neutro: *dem Schwimmen*."},
+        {"type": "gap", "text": "Nachdem sie angekommen war, legte sie sich hin. → Nach ihrer ___ legte sie sich hin.", "answers": ["Ankunft"], "hint": "nombre de ankommen", "why": "De *ankommen* sale *die Ankunft*. Con *nach* va en dativo: *nach ihrer Ankunft*."},
+        {"type": "choice", "question": "„Zur Beruhigung trinkt sie einen Tee.“ Was bedeutet das?", "options": ["Sie trinkt Tee, um sich zu beruhigen.", "Sie trinkt Tee, weil sie ganz ruhig ist.", "Sie trinkt Tee, nachdem sie sich beruhigt hat."], "correct": 0, "why": "*Zu* + nombre expresa la finalidad, como *um … zu*."},
+        {"type": "transform", "prompt": "Empieza con *Wegen* y usa el nombre *die Krankheit*.", "source": "Weil die Trainerin krank ist, fällt der Kurs aus.", "answers": ["Wegen der Krankheit der Trainerin fällt der Kurs aus.", "Wegen Krankheit der Trainerin fällt der Kurs aus."], "why": "*Wegen* lleva genitivo, y el sujeto *die Trainerin* también pasa a genitivo."},
+        {"type": "fix", "text": "Trotz sie Angst hat, springt sie ins Wasser.", "answers": ["Obwohl sie Angst hat, springt sie ins Wasser.", "Sie springt ins Wasser, obwohl sie Angst hat.", "Trotz ihrer Angst springt sie ins Wasser.", "Sie springt trotz ihrer Angst ins Wasser."], "why": "*Trotz* va con un nombre. Con un verbo se usa *obwohl*."},
+        {"type": "order", "answer": "Beim Lachen bewegt man viele Muskeln.", "also": ["Man bewegt beim Lachen viele Muskeln.", "Man bewegt viele Muskeln beim Lachen.", "Viele Muskeln bewegt man beim Lachen."], "translation": "Al reír se mueven muchos músculos.", "why": "*Beim* + infinitivo con mayúscula equivale a *wenn man lacht*. El verbo va en segundo lugar."}
+      ]
+    },
+    {
+      "id": "de-g45",
+      "level": "B2",
+      "title": "Prefijos que se separan y que no: umziehen, umarmen",
+      "can": "Puedo reconocer por el acento si un verbo se separa y formar bien su participio.",
+      "explanation": [
+        "Si el acento cae en el prefijo, el verbo se separa: *ANkommen → Sie kommt an*. Si cae en el verbo, no se separa: *verSTEHEN → Sie versteht*. Los prefijos *be-, emp-, ent-, er-, ge-, ver-* y *zer-* nunca se separan.",
+        "*Wider-* casi nunca se separa: *widersprechen*. Con *durch-, über-, um-, unter-* y *wieder-* hay verbos de los dos tipos, y a veces la misma palabra significa dos cosas: *ÜBERsetzen* es cruzar a la otra orilla y *überSETZEN*, traducir; *UMfahren* es derribar con un vehículo y *umFAHREN*, rodear.",
+        "En los separables, *ge-* y *zu* van en medio: *umgezogen, umzuziehen*. Los inseparables no llevan *ge-*, y *zu* va delante, como palabra aparte: *umarmt, zu umarmen*."
+      ],
+      "table": {"head": ["Forma", "Se separa: UMziehen", "No se separa: umARMEN"], "rows": [["presente", "Wir ziehen um.", "Wir umarmen dich."], ["participio", "Wir sind umgezogen.", "Wir haben dich umarmt."], ["con zu", "Wir hoffen, bald umzuziehen.", "Wir hoffen, dich bald zu umarmen."], ["con weil", "weil wir umziehen", "weil wir dich umarmen"]]},
+      "examples": [
+        {"text": "Der Fährmann setzt uns über, und seine Tochter übersetzt seine Witze.", "translation": "El barquero nos cruza a la otra orilla y su hija traduce sus chistes."},
+        {"text": "Sie hat mich zum Abschied lange umarmt.", "translation": "Al despedirse me dio un largo abrazo."},
+        {"text": "Bitte hör auf, mich ständig zu unterbrechen!", "translation": "¡Deja de interrumpirme todo el rato, por favor!"}
+      ],
+      "tip": "*Missverstehen* es especial: el acento va en *miss-*, pero no se separa. *Ich missverstehe dich oft*; *Ich habe dich missverstanden*. Con *zu* se dice *misszuverstehen*.",
+      "exercises": [
+        {"type": "choice", "question": "Mein Cousin hat den Liebesbrief ins Deutsche ___.", "options": ["übergesetzt", "übersetzt", "geübersetzt"], "correct": 1, "why": "*ÜberSETZEN* («traducir») no se separa y no lleva *ge-*."},
+        {"type": "gap", "text": "Letzten Sommer sind meine Nachbarn nach Leipzig ___.", "answers": ["umgezogen"], "hint": "umziehen", "why": "*UMziehen* se separa: *ge-* va entre el prefijo y el verbo."},
+        {"type": "choice", "question": "„Der Bus hat das Schild umgefahren.“ Was ist passiert?", "options": ["Der Bus ist um das Schild herumgefahren.", "Der Bus hat vor dem Schild angehalten.", "Das Schild liegt jetzt am Boden."], "correct": 2, "why": "El participio con *-ge-* es de *UMfahren*, derribar. De *umFAHREN*, rodear, sería *umfahren*."},
+        {"type": "transform", "prompt": "Empieza con *Sie versucht,* y usa *zu*.", "source": "Sie überrascht ihren Bruder.", "answers": ["Sie versucht, ihren Bruder zu überraschen."], "why": "*ÜberRASCHEN* no se separa: *zu* va delante, como palabra aparte."},
+        {"type": "gap", "text": "Es ist nicht leicht, mit drei Katzen ___.", "answers": ["umzuziehen"], "hint": "umziehen, con zu", "why": "En los separables, *zu* va en medio y todo se escribe junto: *umzuziehen*."},
+        {"type": "fix", "text": "Du hast mir schon wieder widergesprochen.", "answers": ["Du hast mir schon wieder widersprochen."], "why": "*WiderSPRECHEN* («llevar la contraria») no se separa: el participio no lleva *ge-*."},
+        {"type": "choice", "question": "Bei welchem Verb betont man die Vorsilbe?", "options": ["umsteigen", "unterschreiben", "übernachten"], "correct": 0, "why": "*UMsteigen* se separa: *Ich steige um*. En *unterSCHREIBEN* y *überNACHTEN*, el acento va después del prefijo."},
+        {"type": "order", "answer": "Zum Abschied umarmt sie alle ihre Nachbarn.", "also": ["Sie umarmt zum Abschied alle ihre Nachbarn.", "Sie umarmt alle ihre Nachbarn zum Abschied.", "Alle ihre Nachbarn umarmt sie zum Abschied."], "translation": "Para despedirse, abraza a todos sus vecinos.", "why": "*Umarmen* no se separa: va entero en segundo lugar."}
+      ]
     }
   ]
 }

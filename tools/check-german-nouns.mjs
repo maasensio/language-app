@@ -7,7 +7,7 @@ const BATCH = 50;
 const ARTICLES = { m: 'der', f: 'die', n: 'das' };
 
 const file = new URL('../content/de/cards.json', import.meta.url);
-const { cards } = JSON.parse(await readFile(file, 'utf8'));
+const cards = JSON.parse(await readFile(file, 'utf8')).cards.filter(({ noun }) => noun);
 
 async function fetchEntries(titles) {
   const query = new URLSearchParams({
