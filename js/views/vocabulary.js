@@ -63,7 +63,7 @@ export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
       }, { kind: "primary" });
       box.replaceChildren(top,
         h("article", { class: "card" }, target(course.id, card.sentence, "p", "sentence"),
-          h("p", {}, card.translations[SOURCE].sentence), nounDetails(course, card), player(card.sentence, course, { compact: true }),
+          h("p", {}, card.translations[SOURCE].sentence), wordDetails(course, card), player(card.sentence, course, { compact: true }),
           h("p", { class: "hint" }, "Escúchala y repítela en voz alta. Luego te la preguntaré.")), next);
       if (box.isConnected) next.focus({ preventScroll: true });
       return;
