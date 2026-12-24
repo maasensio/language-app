@@ -140,8 +140,8 @@ test("opposites can be practised in every language", async ({ page }) => {
 
 test("German prepositions are practised in their sentence, and only when they are known by the course", async ({ page }) => {
   await open(page, "#/vocabulario/preposiciones", { level: "B2" });
-  const infinitive = (await page.locator(".exercise .hint").first().innerText());
-  const card = cards.find(({ verb, word }) => (verb ?? word)?.with && infinitive.includes(verb?.infinitive ?? word.base));
+  const infinitive = (await page.locator(".exercise .hint").first().innerText()).replace("Pista: ", "").trim();
+  const card = cards.find(({ verb, word }) => (verb ?? word)?.with && infinitive === (verb?.infinitive ?? word.base));
   await page.locator(".exercise input").fill((card.verb ?? card.word).with.split(" ")[0]);
   await button(page, "Comprobar").click();
   await expect(page.locator(".feedback.ok")).toBeVisible();
