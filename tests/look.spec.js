@@ -5,7 +5,7 @@ const { cards } = require("../content/de/cards.json");
 const { languages } = require("../content/index.json");
 const { TODAY, open } = require("./helpers.js");
 
-const SCREENS = ["hoy", "sesion", "practicar", "progreso", "ajustes", "vocabulario", "vocabulario/lista", "vocabulario/articulos",
+const SCREENS = ["hoy", "sesion", "plan", "plan/de-u01", "plan/de-u01-palabras", "plan/de-u02-prueba", "practicar", "progreso", "ajustes", "vocabulario", "vocabulario/lista", "vocabulario/articulos",
   "repaso", "gramatica", "gramatica/de-g01", "escucha", "escucha/de-l01", "lectura", "lectura/de-r01", "escritura",
   "escritura/de-w01", "voz", "voz/repetir", "voz/de-l02", "examenes", "examenes/de-e01", "videos", "videos/de-v01", "errores"];
 const progress = {
@@ -46,7 +46,7 @@ test("works on a narrow phone with large text", async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 });
   await open(page, "#/hoy", { progress });
   await page.evaluate(() => { document.documentElement.style.fontSize = "125%"; });
-  for (const screen of ["hoy", "repaso", "gramatica/de-g04", "progreso", "ajustes"]) {
+  for (const screen of ["hoy", "plan", "plan/de-u05", "repaso", "gramatica/de-g04", "progreso", "ajustes"]) {
     await page.evaluate((address) => { location.hash = `#/${address}`; }, screen);
     await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth), { message: screen }).toBeLessThanOrEqual(320);
   }
@@ -97,6 +97,9 @@ test("the pictures of each country exist and have their name", async ({ page }) 
 test("changing the language changes the look at once", async ({ page }) => {
   await open(page, "#/ajustes");
   await expect(page.locator("html")).toHaveAttribute("data-language", "de");
-  await page.getByRole("radio", { name: "Italiano" }).check();
+  await page.locator("button.language").click();
+  const { violations } = await problems(page, "light");
+  expect(violations.map(({ id, nodes }) => `${id}: ${nodes[0].html}`)).toEqual([]);
+  await page.getByRole("button", { name: /Italiano A2/ }).click();
   await expect(page.locator("html")).toHaveAttribute("data-language", "it");
 });

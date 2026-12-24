@@ -144,3 +144,24 @@ test("the offline list is up to date (npm run build)", async () => {
   const text = (file) => fs.readFileSync(path.join(__dirname, "..", file), "utf8").replaceAll("\r\n", "\n");
   expect(text("sw.js")).toBe(buildWorker());
 });
+
+test("the study plan of each language uses every lesson and topic once, in its level", () => {
+  const { languages: all } = require("../content/index.json");
+  for (const { id, levels } of all) {
+    const read = (name) => require(`../content/${id}/${name}.json`);
+    const { units, sources, note } = read("es/plan");
+    const lessons = [...read("es/grammar").topics, ...read("es/reading").texts, ...read("es/listening").audios, ...read("es/writing").tasks];
+    expect(units.flatMap((unit) => unit.lessons).sort(), id).toEqual(lessons.map((lesson) => lesson.id).sort());
+    expect(new Set(units.map((unit) => unit.id)).size, id).toBe(units.length);
+    for (const unit of units) {
+      expect(unit.lessons[0], unit.id).toMatch(/-g\d+$/); // The new structure first, then using it.
+      for (const lesson of unit.lessons) expect(lessons.find((each) => each.id === lesson).level, lesson).toBe(unit.level);
+    }
+    for (const level of levels) {
+      const topics = new Set(read("cards").cards.filter((card) => card.level === level).map(({ topic }) => topic));
+      expect(units.filter((unit) => unit.level === level).flatMap((unit) => unit.topics).sort(), `${id} ${level}`).toEqual([...topics].sort());
+    }
+    expect(note.length).toBeGreaterThan(20);
+    for (const { url } of sources) expect(url).toMatch(/^https:\/\//);
+  }
+});

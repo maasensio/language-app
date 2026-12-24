@@ -11,8 +11,10 @@ Courses for Spanish speakers: see `content/index.json`. The interface is in Span
 ## What it does
 
 - **Hoy** (today): a guided session of 5 to 10 minutes with reviews, earlier mistakes, new sentences and one activity.
+- **Plan** (study plan): units in order with goals, lessons and a final check, for those who prefer to be guided. Based on recognised programmes.
 - **Practicar** (practice): vocabulary, grammar, listening, reading, writing, speaking (with role play), videos and practice exams.
 - **Progreso** (progress): what is learned by skill, and what the learner can already do.
+- The flag at the top changes language and level. Each language has the look of its country.
 - Works offline once opened (except videos), and can be installed on phones and computers.
 
 How it teaches and why: [docs/LEARNING.md](docs/LEARNING.md).
@@ -29,7 +31,7 @@ Then open <http://localhost:8000>. Opening `index.html` with a double click does
 
 - `content/`: the courses. No code. The format is in [docs/CONTENT.md](docs/CONTENT.md).
 - `js/`: the app, in plain JavaScript modules. No sentences of any language to learn.
-  - Only calculate: `schedule.js` (reviews), `session.js` (daily session), `check.js` (correction).
+  - Only calculate: `schedule.js` (reviews), `session.js` (daily session), `plan.js` (study plan), `check.js` (correction).
   - Data: `content.js` (reads courses), `progress.js` (saves progress, settings and backups).
   - Device: `speech.js` (voices), `recorder.js` (microphone), `updates.js` (offline and new versions).
   - Screens: `app.js` (addresses and menu), `exercises.js`, `ui.js` and `views/`.

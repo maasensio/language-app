@@ -110,7 +110,7 @@ export function runCards(app, cards, { onEnd, onCard }) {
   return box;
 }
 
-const writeExercise = (card) => ({
+export const writeExercise = (card) => ({
   type: "gap", question: "Escribe la palabra que falta", text: clozeOf(card), answers: [card.noun.singular, ...(card.noun.also ?? [])],
   translation: card.translations[SOURCE].sentence,
   // The first letter rules out synonyms that would also fit.
@@ -141,7 +141,7 @@ const PRACTICE = {
 
 export function vocabulary(app) {
   const { course, progress } = app;
-  const session = buildSession(course.cards, progress.cards, app.today(), app.level);
+  const session = buildSession(course.cards, progress.cards, app.today(), app.level, app.guide?.words);
   const learning = course.cards.filter(({ id }) => progress.cards[id]).length;
   return h("div", {},
     heading("Vocabulario", { back: "#/practicar", backText: "Practicar",
@@ -204,7 +204,7 @@ function list(app) {
 
 // Cards of today outside the guided session.
 export function review(app) {
-  const cards = buildSession(app.course.cards, app.progress.cards, app.today(), app.level);
+  const cards = buildSession(app.course.cards, app.progress.cards, app.today(), app.level, app.guide?.words);
   const box = h("div", {});
   const end = () => box.replaceChildren(
     heading("Tarjetas", { back: "#/vocabulario", backText: "Vocabulario" }),

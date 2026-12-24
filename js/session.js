@@ -9,7 +9,7 @@ export const PASS = 0.8; // From this score on, an activity counts as learned.
 // Kinds of activity and the part of the course they come from, in order of preference.
 export const ACTIVITIES = ["grammar", "listening", "reading", "writing"];
 
-const MINUTES = { review: 0.35, fresh: 0.6, mistake: 0.4, grammar: 4, listening: 4, reading: 5, writing: 6 };
+const MINUTES = { review: 0.35, fresh: 0.6, mistake: 0.4, grammar: 4, listening: 4, reading: 5, writing: 6, test: 4 };
 
 // How to show a card: "meet", "flip" or "write". Known cards alternate recognising the whole sentence and writing the word.
 export function cardMode(card, record) {
@@ -47,13 +47,16 @@ export function pickActivity(course, results, level) {
   return kind ? { kind, id: nextLesson(course[kind], results, level).id } : null;
 }
 
-export function planToday(course, progress, level, today) {
-  const cards = buildSession(course.cards, progress.cards, today, level);
+// "guide" comes from nextInPlan() when the learner follows the study plan.
+export function planToday(course, progress, level, today, guide = null) {
+  const cards = buildSession(course.cards, progress.cards, today, level, guide?.words);
   const due = cards.filter(({ id }) => progress.cards[id]);
   const saved = progress.today?.day === today ? progress.today : null;
   const exists = saved?.activity && course[saved.activity.kind]?.some(({ id }) => id === saved.activity.id);
-  const activity = exists ? saved.activity : pickActivity(course, progress.results, level);
-  const activityDone = Boolean(exists && saved.activityDone);
+  // With a plan, an activity that was not finished gives way to the next step of the plan.
+  const keep = exists && (saved.activityDone || !guide?.activity);
+  const activity = keep ? saved.activity : guide?.activity ?? pickActivity(course, progress.results, level);
+  const activityDone = Boolean(keep && saved.activityDone);
   const plan = {
     reviews: due.slice(0, MAX_REVIEWS),
     moreReviews: Math.max(0, due.length - MAX_REVIEWS),

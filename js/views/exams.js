@@ -20,7 +20,7 @@ export function exam(app, id) {
   const lesson = app.course.exams.find((each) => each.id === id);
   if (!lesson) return null;
   const { course } = app;
-  const head = () => heading(lesson.title, { back: "#/examenes", backText: "Exámenes" });
+  const head = () => heading(lesson.title, app.backTo("#/examenes", "Exámenes"));
   const box = h("div", { class: "exam" });
   const questions = lesson.sections.reduce((sum, section) => sum + (section.questions?.length ?? 0), 0);
   const result = app.progress.results[id];

@@ -88,6 +88,15 @@ numbers that a voice could read in several ways. `dictation` has 3 short sentenc
 
 Original practice exams inspired by the CEFR levels. They are never presented as official.
 
+## `plan.json`
+
+`{ "units": [ { "id": "de-u01", "level", "title", "topics": ["food"], "lessons": ["de-g17", "de-l01"] } ],
+"sources": [ { "title", "url", "use" } ], "note" }`
+
+Every lesson (grammar, texts, audios and writing) and every topic with cards appears once in its level.
+The first lesson of a unit is its grammar. `sources` are recognised programmes that were consulted, never copied,
+and `note` says where the plan differs from them.
+
 ## `videos.json`
 
 `{ "videos": [ { "id": "de-v01", "youtube": "video id", "level", "kind", "title", "channel", "channelUrl",

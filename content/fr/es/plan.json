@@ -1,0 +1,21 @@
+{
+  "units": [
+    {"id": "fr-u01", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["fr-g01", "fr-l04", "fr-w01"]},
+    {"id": "fr-u02", "level": "A1", "title": "En el café", "topics": ["food"], "lessons": ["fr-g02", "fr-l01"]},
+    {"id": "fr-u03", "level": "A1", "title": "Un día cualquiera", "topics": ["leisure", "sport", "culture", "work"], "lessons": ["fr-g03", "fr-r04"]},
+    {"id": "fr-u04", "level": "A1", "title": "Preguntar por la ciudad", "topics": ["city", "paperwork", "society", "technology"], "lessons": ["fr-g04", "fr-l02"]},
+    {"id": "fr-u05", "level": "A1", "title": "La familia y la casa", "topics": ["family", "home", "nature"], "lessons": ["fr-g05", "fr-r01", "fr-l03"]},
+    {"id": "fr-u06", "level": "A1", "title": "La compra y las vacaciones", "topics": ["shopping", "travel", "health", "education"], "lessons": ["fr-g06", "fr-r02", "fr-r03", "fr-w02", "fr-w03"]},
+    {"id": "fr-u07", "level": "A2", "title": "Hacer planes", "topics": ["relationships", "conversation", "education"], "lessons": ["fr-g07", "fr-l07", "fr-w05"]},
+    {"id": "fr-u08", "level": "A2", "title": "Contar lo que ha pasado", "topics": ["travel", "leisure", "culture"], "lessons": ["fr-g08", "fr-r05"]},
+    {"id": "fr-u09", "level": "A2", "title": "Antes y ahora", "topics": ["family", "home", "feelings"], "lessons": ["fr-g09", "fr-r07", "fr-w04"]},
+    {"id": "fr-u10", "level": "A2", "title": "Elegir y devolver", "topics": ["shopping", "technology", "work", "paperwork"], "lessons": ["fr-g10", "fr-l06"]},
+    {"id": "fr-u11", "level": "A2", "title": "Ir, volver y tener", "topics": ["city", "society", "food"], "lessons": ["fr-g11", "fr-r06", "fr-l05"]},
+    {"id": "fr-u12", "level": "A2", "title": "Más, menos, igual", "topics": ["sport", "nature", "health"], "lessons": ["fr-g12", "fr-r08", "fr-l08", "fr-w06"]}
+  ],
+  "sources": [
+    {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
+    {"title": "Inventaire linguistique des contenus clés des niveaux du CECRL (Eaquals y CIEP, 2015)", "url": "https://www.eaquals.org/resources/inventaire-des-contenus-cles-aux-niveaux-du-cecr/", "use": "Situaciones, vocabulario y gramática de cada nivel."}
+  ],
+  "note": "El inventario presenta el futuro próximo y algunos pasados ya en A1. Aquí se practican a fondo en A2."
+}

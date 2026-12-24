@@ -111,3 +111,30 @@ test("tests and tools never open the installed Edge", () => {
     expect.soft(readFileSync(file, "utf8"), file).not.toMatch(/channel["']?\s*:/);
   }
 });
+
+test("the plan holds the check until its words are started, and goes on meanwhile", async () => {
+  const { nextInPlan } = await import("../js/plan.js");
+  const { planToday } = await import("../js/session.js");
+  const card = (id, topic) => ({ id, topic, level: "A1" });
+  const small = {
+    cards: [card("fr-001", "food"), card("fr-002", "home")], writing: [], listening: [], reading: [],
+    grammar: [{ id: "fr-g01", level: "A1", exercises: [] }, { id: "fr-g02", level: "A1", exercises: [] }],
+    test: [{ id: "fr-u01", level: "A1" }, { id: "fr-u02", level: "A1" }],
+    plan: [{ id: "fr-u01", level: "A1", topics: ["food"], lessons: ["fr-g01"] }, { id: "fr-u02", level: "A1", topics: ["home"], lessons: ["fr-g02"] }],
+  };
+  const good = { best: 1, times: 1 };
+  const progress = (cards, results, today = null) => ({ cards, results, mistakes: {}, today });
+  const next = (...data) => nextInPlan(small, progress(...data), "A1");
+  expect(next({}, {}).activity.id).toBe("fr-g01");
+  expect(next({}, { "fr-g01": good })).toMatchObject({ unit: { id: "fr-u01" }, step: { kind: "words" }, activity: { id: "fr-g02" } });
+  const started = { "fr-001": { step: 0, due: "2030-01-01" } };
+  expect(next(started, { "fr-g01": good }).activity).toEqual({ kind: "test", id: "fr-u01" });
+  expect(next(started, { "fr-g01": good, "fr-u01": { best: 0.2, times: 2 } }).unit.id).toBe("fr-u02");
+  const all = { "fr-g01": good, "fr-g02": good, "fr-u01": good, "fr-u02": good };
+  expect(next({ ...started, "fr-002": started["fr-001"] }, all)).toBeNull();
+  // An activity left without finishing gives way to the plan; a finished one stays.
+  const saved = (activityDone) => progress({}, {}, { day: "2027-01-30", activity: { kind: "grammar", id: "fr-g02" }, activityDone });
+  const planned = (activityDone) => planToday(small, saved(activityDone), "A1", "2027-01-30", nextInPlan(small, saved(activityDone), "A1")).activity.id;
+  expect(planned(false)).toBe("fr-g01");
+  expect(planned(true)).toBe("fr-g02");
+});

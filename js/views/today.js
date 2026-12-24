@@ -7,9 +7,9 @@ import { h, heading, icon, lessonTitle, link, plural, scene } from "../ui.js";
 import { contextOf, lessonFor } from "./lessons.js";
 import { runCards } from "./vocabulary.js";
 
-const KINDS = { grammar: "Un tema de gramática", listening: "Una escucha", reading: "Una lectura", writing: "Un texto tuyo" };
+const KINDS = { grammar: "Un tema de gramática", listening: "Una escucha", reading: "Una lectura", writing: "Un texto tuyo", test: "La prueba de la unidad" };
 
-const planFor = (app, day = app.today()) => planToday(app.course, app.progress, app.level, day);
+const planFor = (app, day = app.today()) => planToday(app.course, app.progress, app.level, day, app.guide);
 const activityOf = (app, { activity }) => activity && app.course[activity.kind].find(({ id }) => id === activity.id);
 
 function markToday(app, day, changes) {
@@ -56,7 +56,7 @@ export function today(app) {
   ].filter(([needed]) => needed);
 
   return h("div", { class: "today" },
-    heading("Hoy"),
+    heading("Hoy", { lead: app.guide && `Siguiendo el plan: ${app.guide.unit.title}` }),
     h("section", { class: "panel pictured" }, scene(app.course), h("div", { class: "inside" },
       activity && !plan.activityDone && h("p", { class: "theme" }, KINDS[plan.activity.kind]),
       activity && !plan.activityDone && lessonTitle(app.course, activity, "p", "display"),
@@ -137,7 +137,7 @@ export function session(app) {
     const count = app.progress.today.count ?? 0;
     const score = activity && app.progress.results[activity.id]?.last;
     const isWriting = app.course.writing.includes(activity);
-    const can = score >= PASS ? activity.can : null;
+    const can = score >= PASS ? activity.can : null; // The check of a unit has none.
     stage("Sesión terminada", h("section", { class: "panel done" },
       activity && lessonTitle(app.course, activity, "p", "display"),
       h("p", {}, workedText(count, activity)),

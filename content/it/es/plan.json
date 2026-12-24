@@ -1,0 +1,22 @@
+{
+  "units": [
+    {"id": "it-u01", "level": "A1", "title": "Presentarse", "topics": ["conversation", "relationships", "feelings"], "lessons": ["it-g01", "it-r01", "it-w01"]},
+    {"id": "it-u02", "level": "A1", "title": "En el bar", "topics": ["food", "culture"], "lessons": ["it-g02", "it-l01"]},
+    {"id": "it-u03", "level": "A1", "title": "Un día cualquiera", "topics": ["leisure", "sport", "work", "health"], "lessons": ["it-g03", "it-r02", "it-l04"]},
+    {"id": "it-u04", "level": "A1", "title": "Preguntar por la ciudad", "topics": ["city", "paperwork", "society", "education"], "lessons": ["it-g04", "it-r04", "it-l02"]},
+    {"id": "it-u05", "level": "A1", "title": "En familia", "topics": ["family", "shopping", "technology"], "lessons": ["it-g05", "it-r03", "it-l03"]},
+    {"id": "it-u06", "level": "A1", "title": "La casa y las vacaciones", "topics": ["home", "travel", "nature"], "lessons": ["it-g06", "it-w02", "it-w03"]},
+    {"id": "it-u07", "level": "A2", "title": "Contar lo que ha pasado", "topics": ["travel", "leisure"], "lessons": ["it-g07", "it-r06", "it-w04"]},
+    {"id": "it-u08", "level": "A2", "title": "Buscar y comprar", "topics": ["shopping", "technology", "city"], "lessons": ["it-g08", "it-l07"]},
+    {"id": "it-u09", "level": "A2", "title": "Resolver problemas", "topics": ["health", "home", "work", "paperwork"], "lessons": ["it-g09", "it-l05", "it-l06", "it-w05"]},
+    {"id": "it-u10", "level": "A2", "title": "Cuando era más joven", "topics": ["family", "feelings", "culture"], "lessons": ["it-g10", "it-r05", "it-w06"]},
+    {"id": "it-u11", "level": "A2", "title": "Comparar", "topics": ["sport", "education", "relationships"], "lessons": ["it-g11", "it-r08", "it-l08"]},
+    {"id": "it-u12", "level": "A2", "title": "Ir, volver y tener", "topics": ["nature", "food", "society", "conversation"], "lessons": ["it-g12", "it-r07"]}
+  ],
+  "sources": [
+    {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
+    {"title": "Guía del examen CILS A1 (Universidad para Extranjeros de Siena)", "url": "https://iicbuenosaires.esteri.it/wp-content/uploads/2025/05/Contenuti-Livello-A1.pdf", "use": "Estructuras y situaciones de A1."},
+    {"title": "Guía del examen CILS A2 (Universidad para Extranjeros de Siena)", "url": "https://iicbuenosaires.esteri.it/wp-content/uploads/2025/05/Contenuti-Livello-A2.pdf", "use": "Estructuras y situaciones de A2."}
+  ],
+  "note": "La guía presenta el pasado compuesto ya en A1, y no menciona los comparativos ni *ci* y *ne*. Aquí van en A2."
+}

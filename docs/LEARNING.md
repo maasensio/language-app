@@ -87,6 +87,18 @@ The Council of Europe describes each level (A1 to C2) by what a person can do.
 - **In the app:** each lesson has an "I can..." goal, and progress is shown that way.
 - **Limit:** the levels of the content and the exams are our own estimate. They are not official.
 
+## 10. A guided path for those who want it
+
+Schools order a course in units: a situation, the language it needs, practice and a check.
+
+- **In the app:** "Plan" does the same with our lessons. The order of topics and grammar was compared with public programmes:
+  - German: the official *Rahmencurriculum für Integrationskurse* (BAMF, up to B1), which orders situations instead of grammar, and the B2 grammar list of the German adult education centres (DVV).
+  - French: *Inventaire linguistique des contenus clés des niveaux du CECRL* (Eaquals and CIEP, 2015).
+  - Italian: guides of the CILS A1 and A2 exams (Università per Stranieri di Siena).
+  - Romanian: *Descrierea minimală a limbii române* (Babeș-Bolyai University, Cluj).
+- **Limit:** none of these institutions has reviewed or endorsed the plans. The order of the grammar of German B1
+  is our own. Where a plan differs from its source, the screen says so.
+
 ## No points, streaks or rankings
 
 This is a product decision, not a scientific claim. Interest comes from variety, topics and visible progress.

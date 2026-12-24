@@ -26,11 +26,11 @@ test("first visit: choose language and level", async ({ page }) => {
   await expect(page.locator("#nav")).toBeHidden();
   await page.getByRole("button", { name: /Deutsch/ }).click();
   await page.getByRole("button", { name: /B2/ }).click();
+  await page.getByRole("button", { name: /A mi aire/ }).click();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hoy");
   await page.reload();
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Hoy");
-  await page.goto("/#/ajustes");
-  await expect(page.locator('input[name="level"][value="B2"]')).toBeChecked();
+  await expect(page.locator("button.language")).toHaveAccessibleName(/Alemán B2/);
 });
 
 test("keeps the progress of the first version of the app", async ({ page }) => {
@@ -284,6 +284,7 @@ test("exports and imports progress, asking first, and it can be undone", async (
   const backup = JSON.parse(require("fs").readFileSync(await download.path(), "utf8"));
   expect(backup.progress.de.cards[cards[0].id].step).toBe(3);
 
+  backup.settings.guided = { de: true };
   // A backup made from version 1 data is also valid.
   backup.progress.de = { version: 1, cards: { [cards[4].id]: card(5), [cards[5].id]: card(5) } };
   const file = (text) => ({ name: "copia.json", mimeType: "application/json", buffer: Buffer.from(text) });
@@ -299,6 +300,7 @@ test("exports and imports progress, asking first, and it can be undone", async (
   const back = button(page, "Volver a los datos de antes de importar");
   await back.waitFor();
   expect(Object.keys((await saved(page)).cards)).toEqual([cards[4].id, cards[5].id]);
+  expect(await page.evaluate(() => JSON.parse(localStorage.getItem("language-app:settings")).guided)).toEqual({ de: true });
   // Going back also asks first, and what is replaced is kept.
   await back.click();
   await expect(page.locator(".confirm")).toContainText("1 frase.");
@@ -354,9 +356,10 @@ test("each language opens its own course and keeps its own progress", async ({ p
   await open(page, "#/repaso");
   await answerCard(page, "right");
   for (const { id, names } of languages.slice(1)) {
-    await page.goto("/#/ajustes");
-    await page.getByRole("radio", { name: names.es }).check();
-    await expect(page.locator(".brand")).toHaveText(names.es);
+    await page.locator("button.language").click();
+    await page.getByRole("group", { name: names.es }).getByRole("button").first().click();
+    await expect(page.locator("dialog")).toHaveCount(0);
+    await expect(page.locator("button.language")).toHaveAccessibleName(new RegExp(names.es));
     expect(await saved(page, id)).toBeNull();
   }
   expect(Object.keys((await saved(page)).cards)).toHaveLength(1);
@@ -456,4 +459,46 @@ test("the microphone is switched off when leaving, even if permission comes late
   await expect(page.locator("h1")).toHaveText("Hoy");
   await page.evaluate(() => window.allow());
   await expect.poll(() => page.evaluate(() => window.tracks.map(({ on }) => on))).toEqual([false, false]);
+});
+
+test("the study plan guides the session of the day and remembers where to go on", async ({ page }) => {
+  await open(page, "#/plan");
+  await expect(page.locator(".panel")).toContainText("Unidad 1 de 12");
+  await button(page, "Seguir este plan").click();
+  await expect(button(page, "Dejar de seguir el plan")).toBeVisible();
+  await page.goto("/#/hoy");
+  await expect(page.locator(".lead")).toContainText("Quedar con alguien");
+  await expect(page.locator(".panel .display")).toContainText("orden de la frase");
+  await page.goto("/#/sesion");
+  // The new words belong to the unit.
+  const { units } = require("../content/de/es/plan.json");
+  const [first] = cards.filter(({ level, topic }) => level === "B1" && units[0].topics.includes(topic));
+  await expect(page.locator(".prompt")).toHaveText(spanish(first));
+});
+
+test("a lesson opened from the plan goes back to its unit, and a finished step is marked", async ({ page }) => {
+  const done = { best: 1, last: 1, day: "2027-01-29", times: 1 };
+  await open(page, "#/plan/de-u01", { progress: { results: { "de-g17": done } } });
+  await expect(page.locator(".units .learned")).toHaveCount(1);
+  await page.getByRole("link", { name: /Das Picknick zieht um/ }).click();
+  await page.locator(".back").click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Quedar con alguien");
+  // From its own section, the same lesson goes back there.
+  await page.goto("/#/escucha");
+  await page.getByRole("link", { name: /Das Picknick zieht um/ }).click();
+  await expect(page.locator(".back")).toHaveText("Escucha");
+});
+
+test("the check of a unit mixes ten questions and saves its result", async ({ page }) => {
+  await open(page, "#/plan/de-u01-prueba");
+  await expect(page.locator(".runner")).toContainText("1 de 10");
+  for (let i = 0; i < 10; i++) {
+    await page.getByRole("button", { name: "No lo sé" }).click();
+    await next(page).click();
+  }
+  await expect(page.locator(".panel")).toContainText("0 % de aciertos");
+  const data = await saved(page);
+  expect(data.results["de-u01"].times).toBe(1);
+  // Words of the check are not mistakes of a lesson.
+  expect(Object.keys(data.mistakes).every((key) => /^de-[gl]\d+:/.test(key))).toBe(true);
 });

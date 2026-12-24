@@ -69,7 +69,7 @@ export function writingLesson(app, lesson, { onEnd, endText }) {
 export function task(app, id) {
   const lesson = app.course.writing.find((each) => each.id === id);
   if (!lesson) return null;
-  const head = () => heading(lesson.title, { back: "#/escritura", backText: "Escritura" });
+  const head = () => heading(lesson.title, app.backTo("#/escritura", "Escritura"));
   const box = h("div", {}, head());
   box.append(writingLesson(app, lesson, {
     endText: "Guardar mi revisión",
@@ -77,7 +77,7 @@ export function task(app, id) {
       box.replaceChildren(head(), h("section", { class: "panel done" },
         h("p", { class: "display" }, score >= 0.8 ? "Texto revisado" : "Ya sabes qué mejorar"),
         h("p", {}, "Tu texto queda guardado en este dispositivo. Puedes volver y mejorarlo otro día."),
-        h("div", { class: "row" }, button("Seguir editando", () => app.show(), { kind: "light" }), link("Otros textos", "#/escritura", { kind: "ghost" }))));
+        h("div", { class: "row" }, button("Seguir editando", () => app.show(), { kind: "light" }), app.origin ? link("Volver al plan", app.origin, { kind: "ghost" }) : link("Otros textos", "#/escritura", { kind: "ghost" }))));
       box.querySelector("h1").focus();
     },
   }));

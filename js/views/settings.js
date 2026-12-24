@@ -1,16 +1,15 @@
-// Settings: language, level, appearance, backup, installation and information.
+// Settings: appearance, backup, installation and information.
 import { SOURCE } from "../content.js";
 import { createBackup, dataBeforeRestore, readBackup, restoreBackup, undoRestore } from "../progress.js";
-import { button, flag, h, heading, plural } from "../ui.js";
-import { levelText } from "./welcome.js";
+import { button, h, heading, plural } from "../ui.js";
 
 const THEMES = [["auto", "Como el dispositivo"], ["light", "Claro"], ["dark", "Oscuro"]];
 
 const options = (name, legend, values, chosen, onchange) => h("fieldset", { class: "options" },
   h("legend", {}, legend),
-  values.map(([value, text, image]) => h("label", {},
+  values.map(([value, text]) => h("label", {},
     h("input", { type: "radio", name, value, checked: value === chosen, onchange: () => onchange(value) }),
-    image, h("span", {}, text))));
+    h("span", {}, text))));
 
 const isInstalled = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 
@@ -76,25 +75,8 @@ function backupSection(app) {
 
 export function settings(app) {
   const { course } = app;
-  const changeLanguage = async (language) => {
-    app.changeSettings({ language });
-    try {
-      await app.openCourse();
-      app.show();
-      // Stay on the same option, so the arrow keys can keep choosing.
-      document.querySelector('input[name="language"]:checked').focus();
-    } catch (error) {
-      console.error(error);
-      app.changeSettings({ language: course.id });
-      app.warn("No se ha podido cargar ese idioma. Comprueba la conexión.");
-    }
-  };
   return h("div", {},
-    heading("Ajustes"),
-    app.languages.length > 1 && options("language", "Idioma que aprendo",
-      app.languages.map((language) => [language.id, language.names[SOURCE], flag(language)]), course.id, changeLanguage),
-    course.levels.length > 1 && options("level", "Nivel", course.levels.map((level) => [level, `${level}: ${levelText(level).toLowerCase()}`]),
-      app.level, (level) => app.changeSettings({ levels: { ...app.settings.levels, [course.id]: level } })),
+    heading("Ajustes", { lead: "Para cambiar de idioma o de nivel, pulsa la bandera de arriba." }),
     options("theme", "Aspecto", THEMES, app.settings.theme, (theme) => app.changeSettings({ theme })),
     backupSection(app),
     !isInstalled() && h("section", {}, h("h2", {}, "Instalar la app"),

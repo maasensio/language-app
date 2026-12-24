@@ -87,7 +87,7 @@ export function addResult(progress, id, score, day) {
 export function loadSettings() {
   try {
     const settings = JSON.parse(localStorage.getItem(SETTINGS));
-    if (isObject(settings)) return { levels: {}, theme: "auto", ...settings };
+    if (isObject(settings)) return { levels: {}, guided: {}, theme: "auto", ...settings };
     // Progress from before settings existed: that person was learning German.
     if (localStorage.getItem(progressKey("de")) !== null) return { language: "de", levels: {}, theme: "auto" };
   } catch (error) {
@@ -125,10 +125,11 @@ export function readBackup(text) {
     if (!/^[a-z]{2}$/.test(language)) throw new Error("Not a backup");
     progress[language] = migrate(data);
   }
-  const { language, levels, theme } = isObject(backup.settings) ? backup.settings : {};
+  const { language, levels, guided, theme } = isObject(backup.settings) ? backup.settings : {};
   const settings = {
     ...(typeof language === "string" && { language }),
     levels: isObject(levels) ? levels : {},
+    guided: isObject(guided) ? guided : {},
     theme: ["auto", "light", "dark"].includes(theme) ? theme : "auto",
   };
   return { ...backup, settings, progress };

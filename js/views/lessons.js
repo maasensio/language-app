@@ -3,7 +3,10 @@ import { dictation, findExercise, pendingMistakes, topicName } from "../content.
 import { player, recordAnswer, runExercises } from "../exercises.js";
 import { PASS, nextLesson } from "../session.js";
 import { addResult } from "../progress.js";
-import { button, h, hasTargetTitle, heading, lessonTitle, link, plural, rich, target } from "../ui.js";
+import { button, h, hasTargetTitle, heading, lessonTitle, link, plural, rich, shuffle, target } from "../ui.js";
+import { clozeOf } from "../session.js";
+import { kindOf, wordsOf } from "../plan.js";
+import { writeExercise } from "./vocabulary.js";
 import { writingLesson } from "./writing.js";
 
 const percent = (score) => `${Math.round(score * 100)} %`;
@@ -109,7 +112,29 @@ function listeningLesson(app, lesson, options) {
     glossary(app, lesson.glossary), text, exercisesOf(app, lesson, items, options));
 }
 
-const LESSONS = { grammar: grammarLesson, reading: readingLesson, listening: listeningLesson, writing: writingLesson };
+// Check of a unit: words, grammar and understanding mixed, ten questions different each time.
+export function unitTest(app, unit, options) {
+  const { course } = app;
+  const pick = (list, count) => shuffle(list).slice(0, count);
+  const exercisesIn = (kinds) => unit.lessons.filter((id) => kinds.includes(kindOf(id))).flatMap((id) => {
+    const lesson = course[kindOf(id)].find((each) => each.id === id);
+    return (lesson.exercises ?? lesson.questions).map((_, index) => `${id}:${index}`);
+  }).map((key) => ({ key, ...findExercise(course, key) })).map((item) => ({ ...item, before: contextOf(app, item) }));
+  const understanding = pick(exercisesIn(["reading", "listening"]), 3);
+  const words = pick(wordsOf(course, unit).filter(clozeOf), 3).map((card) => ({ key: card.id, exercise: writeExercise(card) }));
+  const items = [...words, ...pick(exercisesIn(["grammar"]), 10 - words.length - understanding.length), ...understanding];
+  return runExercises(items, course, {
+    endText: options.endText,
+    onAnswer: (key, ok) => { if (!words.some((word) => word.key === key)) recordAnswer(app, key, ok); },
+    onEnd: (score) => {
+      app.save((progress) => addResult(progress, unit.id, score, app.today()));
+      options.onEnd(score);
+    },
+  });
+}
+const testLesson = (app, { id }, options) => unitTest(app, app.course.plan.find((unit) => unit.id === id), options);
+
+const LESSONS = { grammar: grammarLesson, reading: readingLesson, listening: listeningLesson, writing: writingLesson, test: testLesson };
 export const lessonFor = (app, kind, lesson, { onEnd }) => h("div", {},
   lessonTitle(app.course, lesson, "h2"),
   LESSONS[kind](app, lesson, { onEnd, endText: "Continuar" }));
@@ -119,7 +144,7 @@ const lessonScreen = (kind, list, address, name) => (app, id) => {
   const lesson = app.course[list].find((each) => each.id === id);
   if (!lesson) return null;
   const head = () => heading(lesson.title.replaceAll("*", ""), {
-    back: `#/${address}`, backText: name, language: hasTargetTitle(app.course, lesson) ? app.course.id : null });
+    ...app.backTo(`#/${address}`, name), language: hasTargetTitle(app.course, lesson) ? app.course.id : null });
   const box = h("div", {}, head());
   const end = (score) => {
     const next = nextLesson(app.course[list].filter((each) => each !== lesson), app.progress.results, app.level);
@@ -129,7 +154,7 @@ const lessonScreen = (kind, list, address, name) => (app, id) => {
         ? lesson.can
         : "Los fallos están en «Mis errores» y volverán en tus próximas sesiones."}`),
       h("div", { class: "row" },
-        next && link("Siguiente", `#/${address}/${next.id}`, { kind: "light" }),
+        app.origin ? link("Volver al plan", app.origin, { kind: "light" }) : next && link("Siguiente", `#/${address}/${next.id}`, { kind: "light" }),
         button("Repetir", () => app.show(), { kind: "ghost" }))));
     box.querySelector("h1").focus({ preventScroll: true });
     window.scrollTo(0, 0);

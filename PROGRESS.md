@@ -3,7 +3,7 @@
 ## Status
 
 The flashcards have become a complete app: guided daily session, vocabulary, grammar, listening,
-reading, writing, speaking, videos, practice exams, progress by skill, backups and offline use.
+reading, writing, speaking, videos, practice exams, a study plan by units, progress by skill, backups and offline use.
 
 | Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
 |---|---|---|---|---|---|---|---|
@@ -22,6 +22,7 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 - No native speaker has reviewed any content. A second reviewer solved every exercise and corrected mistakes.
 - The levels (A1, A2, B1, B2) are our own estimate.
 - Real voices, the microphone and installation on an iPhone: automatic tests use fake voices.
+- The institutions cited in the study plans have not reviewed or endorsed them.
 - Videos: existence and channel were checked, but nobody watched them. Tasks are open for that reason.
 
 ## Decisions
@@ -69,6 +70,11 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 | Blue, red and green labels with different shapes for the genders | A habit of German schools; the shape helps those who do not tell colours apart |
 | No points, streaks, lives or rankings | Interest comes from variety, topics and visible progress |
 | Automatic tests with Playwright and axe, only for development | They cover Chromium (the engine of Edge and Chrome), WebKit and accessibility |
+| Language and level are changed with the flag, always in sight, and no longer in "Ajustes" | One tap from any screen, and a single place to do it |
+| The study plan is optional and nothing is locked | Some people want a guide and others prefer to choose |
+| Units reuse the existing lessons, words and exercises | One course to maintain; the test of the content checks that nothing is left out or repeated |
+| The plan states where it differs from its sources | Honest: for example, French and Romanian programmes introduce the past already in A1 |
+| Words of a unit do not hold back its lessons | They are learned a few each day |
 | The tests never open the installed Edge | Each hidden Edge causes a failed Windows sign-in, and ten of them lock the account |
 
 ## Ideas for later

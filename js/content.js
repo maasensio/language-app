@@ -24,6 +24,11 @@ export async function loadCourse(language) {
   ]);
   const course = { ...language, topics: vocabulary.topics, cards: vocabulary.cards };
   names.forEach((name, index) => { course[name] = lessons[index][LESSONS[name]]; });
+  const { units, ...basis } = await readJson(`${folder}/${SOURCE}/plan.json`);
+  course.plan = units;
+  course.planBasis = basis;
+  // The check of each unit behaves like one more lesson in the daily session.
+  course.test = units.map(({ id, level, title }) => ({ id, level, title: `Prueba: ${title}` }));
   // From B1 on, questions about texts and audios are written in the language being learned.
   if (language.questionsInTarget) {
     const sections = [...course.reading, ...course.listening, ...course.exams.flatMap((exam) => exam.sections)];

@@ -18,7 +18,7 @@ const progress = {
 };
 const reveal = (page) => page.getByRole("button", { name: /Ver la respuesta|No lo sé/ }).first().click();
 const SCREENS = [
-  ["hoy"], ["sesion", reveal], ["practicar"], ["progreso"], ["ajustes"], ["vocabulario/articulos", reveal], [`gramatica/${id("g")}`],
+  ["hoy"], ["plan"], [`plan/${language}-u01`], ["sesion", reveal], ["practicar"], ["progreso"], ["ajustes"], ["vocabulario/articulos", reveal], [`gramatica/${id("g")}`],
   [`gramatica/${id("g")}`, async (page) => { await page.getByRole("button", { name: /Practicar con/ }).click(); await reveal(page); }],
   [`lectura/${id("r")}`], [`escucha/${id("l")}`], [`escritura/${id("w")}`], ["voz"],
   [`examenes/${id("e")}`, (page) => page.getByRole("button", { name: "Empezar el examen" }).click()], [`videos/${id("v")}`],

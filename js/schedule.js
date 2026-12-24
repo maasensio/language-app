@@ -49,15 +49,16 @@ export function review(record, answer, today) {
 }
 
 // Cards for today: first the reviews, the oldest ones first, then the new cards.
-// New cards of the chosen level go before the others.
-export function buildSession(cards, progress, today, level) {
+// New cards go in this order: the ones in "first" (the unit of the plan), the chosen level, the others.
+export function buildSession(cards, progress, today, level, first = []) {
+  const rank = (card) => (first.includes(card.id) ? 0 : card.level === level ? 1 : 2);
   const reviews = cards
     .filter(({ id }) => progress[id]?.due <= today)
     .sort((a, b) => progress[a.id].due.localeCompare(progress[b.id].due));
   const startedToday = Object.values(progress).filter(({ started }) => started === today).length;
   const newCards = cards
     .filter(({ id }) => !progress[id])
-    .sort((a, b) => (b.level === level) - (a.level === level))
+    .sort((a, b) => rank(a) - rank(b))
     .slice(0, Math.max(0, NEW_CARDS_PER_DAY - startedToday));
   return [...reviews, ...newCards];
 }
