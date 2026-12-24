@@ -11,7 +11,7 @@ Courses for Spanish speakers: see `content/index.json`. The interface is in Span
 ## What it does
 
 - **Hoy** (today): a guided session of 5 to 10 minutes with reviews, earlier mistakes, new sentences and one activity.
-- **Plan** (study plan): units in order with goals, lessons and a final check, for those who prefer to be guided. Based on recognised programmes.
+- **Plan** (study plan): units in order with goals, lessons and a final check, for those who prefer to be guided. Based on recognised programmes, with links to free podcasts and channels.
 - **Practicar** (practice): vocabulary, grammar, listening, reading, writing, speaking (with role play), videos and practice exams.
 - **Progreso** (progress): what is learned by skill, and what the learner can already do.
 - The flag at the top changes language and level. Each language has the look of its country.

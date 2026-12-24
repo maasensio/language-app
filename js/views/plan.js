@@ -52,13 +52,21 @@ export function plan(app) {
       }),
       exam && h("li", { class: progress.results[exam.id]?.best >= 0.6 ? "learned" : null }, h("a", { href: `#/examenes/${exam.id}` },
         h("span", {}, h("strong", {}, `Examen de ${level}`), h("small", {}, "Para terminar: todas las destrezas, con tiempo")))))),
-    basis(course));
+    media(course, level), basis(course));
 }
+
+const outside = (title, url) => h("a", { href: url, target: "_blank", rel: "noopener" }, title);
+
+const media = (course, level) => h("section", {}, h("h2", {}, "Para escuchar fuera de la app"),
+  h("p", {}, "Pódcast y canales gratuitos de otras personas e instituciones. Se abren en otra página, con sus propias normas y publicidad, solo si pulsas el enlace."),
+  h("ul", { class: "sources" }, course.planBasis.media.filter((each) => each.level === level).map(({ title, by, url, kind, use, start }) => h("li", {},
+    outside(title, url), h("small", {}, ` ${by === title ? "" : `${by}. `}${kind}. ${use}`),
+    start && h("p", { class: "start" }, "Para empezar: ", outside(start.title, start.url))))));
 
 const basis = (course) => h("section", {}, h("h2", {}, "En qué se basa"),
   h("p", {}, "Los temas y su orden se apoyan en estos programas reconocidos. El plan, los textos y los ejercicios son nuestros: ninguna de estas instituciones los ha revisado ni los avala."),
   h("ul", { class: "sources" }, course.planBasis.sources.map(({ title, url, use }) => h("li", {},
-    h("a", { href: url, target: "_blank", rel: "noopener" }, title), h("small", {}, ` ${use}`)))),
+    outside(title, url), h("small", {}, ` ${use}`)))),
   h("p", { class: "aside" }, rich(course.planBasis.note, course.id)));
 
 export function unit(app, address) {

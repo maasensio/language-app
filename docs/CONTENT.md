@@ -91,11 +91,16 @@ Original practice exams inspired by the CEFR levels. They are never presented as
 ## `plan.json`
 
 `{ "units": [ { "id": "de-u01", "level", "title", "topics": ["food"], "lessons": ["de-g17", "de-l01"] } ],
+"media": [ { "level", "title", "by", "url", "kind", "use", "start": { "title", "url" } } ],
 "sources": [ { "title", "url", "use" } ], "note" }`
 
 Every lesson (grammar, texts, audios and writing) and every topic with cards appears once in its level.
 The first lesson of a unit is its grammar. `sources` are recognised programmes that were consulted, never copied,
 and `note` says where the plan differs from them.
+
+`media` are free podcasts and channels of other people, on their official pages, at least one per level. They are plain
+links: nothing loads until they are pressed. `start` is a good first episode. `use` says when the explanations are in
+another language, when something is paid and when it is harder than the level.
 
 ## `videos.json`
 

@@ -13,6 +13,12 @@
     {"id": "it-u11", "level": "A2", "title": "Comparar", "topics": ["sport", "education", "relationships"], "lessons": ["it-g11", "it-r08", "it-l08"]},
     {"id": "it-u12", "level": "A2", "title": "Ir, volver y tener", "topics": ["nature", "food", "society", "conversation"], "lessons": ["it-g12", "it-r07", "it-l12"]}
   ],
+  "media": [
+    {"level": "A1", "title": "Coffee Break Italian", "by": "Coffee Break Languages", "url": "https://coffeebreaklanguages.com/coffeebreakitalian/", "kind": "Pódcast", "use": "Clases de unos 20 minutos desde cero. Las explicaciones son en inglés.", "start": {"title": "Saying hello and goodbye in Italian", "url": "https://shows.acast.com/coffeebreakitalian/episodes/d19ffe38-fc9b-4bbf-a270-f4b9bb1d61b9"}},
+    {"level": "A1", "title": "Podcast Italiano Principiante", "by": "Podcast Italiano", "url": "https://www.podcastitaliano.com/podcast/principiante", "kind": "Pódcast", "use": "Italiano lento y con transcripción. Su web sitúa este episodio en A1-A2.", "start": {"title": "Cartolina da Roma", "url": "https://www.podcastitaliano.com/podcast-episode/20-cartolina-da-roma"}},
+    {"level": "A2", "title": "Podcast Italiano Principiante", "by": "Podcast Italiano", "url": "https://www.podcastitaliano.com/podcast/principiante", "kind": "Pódcast", "use": "Una historia por capítulos, con transcripción. Su web la sitúa entre A2 y B1.", "start": {"title": "La storia di Italo, capítulo 1", "url": "https://www.podcastitaliano.com/podcast-episode/26-la-storia-di-italo-cap-1-versione-2023"}},
+    {"level": "A2", "title": "Easy Italian", "by": "Easy Italian", "url": "https://www.easyitalian.fm/", "kind": "Pódcast", "use": "Dos personas hablan de su vida a velocidad normal. Es un reto: escucha pocos minutos cada vez.", "start": {"title": "Un napoletano a Bologna", "url": "https://www.easyitalian.fm/250"}}
+  ],
   "sources": [
     {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
     {"title": "Guía del examen CILS A1 (Universidad para Extranjeros de Siena)", "url": "https://iicbuenosaires.esteri.it/wp-content/uploads/2025/05/Contenuti-Livello-A1.pdf", "use": "Estructuras y situaciones de A1."},

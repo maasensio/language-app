@@ -13,6 +13,11 @@
     {"id": "ro-u11", "level": "A2", "title": "Gustos y regalos", "topics": ["shopping", "food", "health"], "lessons": ["ro-g11", "ro-r07", "ro-l08"]},
     {"id": "ro-u12", "level": "A2", "title": "¿De quién es?", "topics": ["relationships", "family", "feelings", "conversation", "paperwork"], "lessons": ["ro-g12", "ro-r08", "ro-l12"]}
   ],
+  "media": [
+    {"level": "A1", "title": "Natalia's Romanian", "by": "Natalia", "url": "https://podcasts.apple.com/us/podcast/natalias-romanian/id6811091177", "kind": "Pódcast", "use": "Lecciones de uno a tres minutos con palabras básicas. Las explicaciones son en inglés.", "start": {"title": "Pronouns", "url": "https://podcasts.apple.com/us/podcast/episode-1-pronouns/id6811091177?i=1000789058662"}},
+    {"level": "A2", "title": "Learn Romanian With Amanda", "by": "Amanda R. Aparaschivei", "url": "https://podcasts.apple.com/us/podcast/learn-romanian-with-amanda-podcast/id1530404816", "kind": "Pódcast", "use": "Rumano hablado despacio sobre cultura y costumbres. Está pensado para nivel intermedio: es un reto.", "start": {"title": "Romanian Superstitions", "url": "https://podcasts.apple.com/us/podcast/romanian-superstitions/id1530404816?i=1000491038513"}},
+    {"level": "A2", "title": "Acum înțeleg!", "by": "Camelia", "url": "https://podcasts.apple.com/us/podcast/acum-%C3%AEn%C8%9Beleg-the-old-learn-romanian-podcast/id1765124472", "kind": "Pódcast", "use": "Todo en rumano, para quien ya llega a B1. Sirve para acostumbrar el oído.", "start": {"title": "3 gesturi românești pe care e bine să le știi", "url": "https://podcasts.apple.com/us/podcast/67-3-gesturi-rom%C3%A2ne%C8%99ti-pe-care-e-bine-s%C4%83-le-%C8%99tii/id1765124472?i=1000784893998"}}
+  ],
   "sources": [
     {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
     {"title": "Descrierea minimală a limbii române, A1-B2 (Universidad Babeș-Bolyai de Cluj)", "url": "https://video.elearning.ubbcluj.ro/wp-content/uploads/2016/09/Descrierea-minimala-a-limbii-romane-12-IULIE-2016.pdf", "use": "Temas y gramática de cada nivel."}

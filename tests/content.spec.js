@@ -149,7 +149,7 @@ test("the study plan of each language uses every lesson and topic once, in its l
   const { languages: all } = require("../content/index.json");
   for (const { id, levels } of all) {
     const read = (name) => require(`../content/${id}/${name}.json`);
-    const { units, sources, note } = read("es/plan");
+    const { units, sources, note, media } = read("es/plan");
     const lessons = [...read("es/grammar").topics, ...read("es/reading").texts, ...read("es/listening").audios, ...read("es/writing").tasks];
     expect(units.flatMap((unit) => unit.lessons).sort(), id).toEqual(lessons.map((lesson) => lesson.id).sort());
     expect(new Set(units.map((unit) => unit.id)).size, id).toBe(units.length);
@@ -160,6 +160,11 @@ test("the study plan of each language uses every lesson and topic once, in its l
     for (const level of levels) {
       const topics = new Set(read("cards").cards.filter((card) => card.level === level).map(({ topic }) => topic));
       expect(units.filter((unit) => unit.level === level).flatMap((unit) => unit.topics).sort(), `${id} ${level}`).toEqual([...topics].sort());
+    }
+    for (const level of levels) expect(media.some((each) => each.level === level), `media of ${id} ${level}`).toBe(true);
+    for (const { level, title, by, kind, use, url, start } of media) {
+      expect.soft(levels.includes(level) && Boolean(title && by && kind) && use.length > 20, title).toBe(true);
+      for (const address of [url, start?.url].filter(Boolean)) expect.soft(address).toMatch(/^https:\/\//);
     }
     expect(note.length).toBeGreaterThan(20);
     for (const { url } of sources) expect(url).toMatch(/^https:\/\//);

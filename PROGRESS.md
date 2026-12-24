@@ -23,6 +23,8 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 - The levels (A1, A2, B1, B2) are our own estimate.
 - Real voices, the microphone and installation on an iPhone: automatic tests use fake voices.
 - The institutions cited in the study plans have not reviewed or endorsed them.
+- Podcasts and channels of the plans: every link was opened, but nobody listened to the episodes. The levels come from
+  their pages or are our estimate. No Romanian audio course by an official institution was found.
 - Videos: existence and channel were checked, but nobody watched them. Tasks are open for that reason.
 
 ## Decisions
@@ -75,6 +77,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | The study plan is optional and nothing is locked | Some people want a guide and others prefer to choose |
 | Units reuse the existing lessons, words and exercises | One course to maintain; the test of the content checks that nothing is left out or repeated |
 | The plan states where it differs from its sources | Honest: for example, French and Romanian programmes introduce the past already in A1 |
+| Podcasts and channels are plain links to their own pages, chosen by level | Real language from outside, without loading anything or copying it |
 | Words of a unit do not hold back its lessons | They are learned a few each day |
 | The tests never open the installed Edge | Each hidden Edge causes a failed Windows sign-in, and ten of them lock the account |
 

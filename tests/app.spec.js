@@ -344,7 +344,9 @@ test("no external request until a video is loaded", async ({ page }) => {
     outside.push(route.request().url());
     return route.abort();
   });
-  await open(page, "#/videos");
+  await open(page, "#/plan");
+  await expect(page.getByRole("link", { name: "Nicos Weg A1" }).or(page.getByRole("link", { name: "Top-Thema" }))).toHaveAttribute("rel", "noopener");
+  await page.goto("/#/videos");
   const video = page.locator(".index a").first();
   test.skip((await video.count()) === 0, "no videos yet");
   await video.click();

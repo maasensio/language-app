@@ -230,6 +230,7 @@ body:has(#update:not([hidden])) main { padding-bottom: calc(11rem + env(safe-are
 .units a::before { content: counter(unit); flex: none; width: 1.5rem; font-family: var(--display); font-weight: var(--display-weight); font-size: 1.25rem; text-align: center; color: var(--icon); }
 .units [aria-current] strong { text-decoration: underline 3px var(--mark); text-underline-offset: 0.25em; }
 .sources { display: grid; gap: 0.625rem; }
+.sources .start { margin: 0.25rem 0 0; }
 .panel a.button { flex: none; }
 
 /* --- Cards --- */
