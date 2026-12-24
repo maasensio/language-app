@@ -7,10 +7,10 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 
 | Course | Cards | Grammar | Texts | Audios | Writing | Exams | Videos |
 |---|---|---|---|---|---|---|---|
-| German A1-B2 | 500 | 33 | 31 | 31 | 16 | 4 | 8 |
-| French A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
-| Italian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
-| Romanian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 4 |
+| German A1-B2 | 700 | 33 | 31 | 31 | 16 | 4 | 16 |
+| French A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 8 |
+| Italian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 8 |
+| Romanian A1-A2 | 200 | 12 | 12 | 12 | 6 | 2 | 7 |
 
 ## Next step
 

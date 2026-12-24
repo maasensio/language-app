@@ -89,6 +89,94 @@
         "Ordena en italiano tres momentos del día de Brody.",
         "Describe el día de un animal que conozcas o que te inventes, en tres frases."
       ]
+    },
+    {
+      "id": "it-v05",
+      "youtube": "_LaculyEdxA",
+      "level": "A2",
+      "kind": "Italiano lento",
+      "title": "11 Minute Conversation in Slow Italian: Vacations",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Katie y Matteo hablan despacio de sus planes para el verano.",
+      "before": [
+        "¿Qué harás en tus próximas vacaciones? Piensa en tres frases.",
+        "Escribe en italiano cuatro palabras relacionadas con el verano."
+      ],
+      "during": [
+        "Anota los planes de cada persona.",
+        "Apunta las formas de futuro que reconozcas."
+      ],
+      "after": [
+        "Cuenta tus planes en italiano durante un minuto.",
+        "¿Con quién irías de vacaciones, con Katie o con Matteo? Explica por qué."
+      ]
+    },
+    {
+      "id": "it-v06",
+      "youtube": "pMuI9y2eAiw",
+      "level": "A2",
+      "kind": "Italiano lento",
+      "title": "More and Less: How to Compare Things in Italian",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Comparaciones con *più* y *meno*, explicadas con ejemplos.",
+      "before": [
+        "Compara en italiano dos personas o cosas que tengas cerca.",
+        "¿Cuándo dirías *di* y cuándo *che*? Haz una apuesta."
+      ],
+      "during": [
+        "Escribe tres comparaciones que oigas.",
+        "Fíjate en si llevan *di* o *che*."
+      ],
+      "after": [
+        "Escribe cinco comparaciones sobre tu familia o tu ciudad.",
+        "Comprueba tu apuesta con el tema de gramática."
+      ]
+    },
+    {
+      "id": "it-v07",
+      "youtube": "eQgM57aXm_o",
+      "level": "A2",
+      "kind": "Italiano lento",
+      "title": "Walk Through our Neighborhood in Slow Italian",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Paseo por el barrio de Milán donde viven Katie y Matteo.",
+      "before": [
+        "Haz una lista en italiano de seis lugares de un barrio.",
+        "¿Qué le enseñarías a alguien que visita el tuyo?"
+      ],
+      "during": [
+        "Marca los lugares de tu lista que aparezcan.",
+        "Anota qué se puede hacer en dos de ellos."
+      ],
+      "after": [
+        "Describe tu barrio en italiano con cinco frases.",
+        "Di qué te gustaría que hubiera en tu barrio."
+      ]
+    },
+    {
+      "id": "it-v08",
+      "youtube": "6NhdY1yIrKo",
+      "level": "A2",
+      "kind": "Italiano lento",
+      "title": "A Day in the Life of Matteo in Slow Italian",
+      "channel": "Easy Italian",
+      "channelUrl": "https://www.youtube.com/@EasyItalian",
+      "about": "Un día cualquiera de Matteo, contado en italiano lento.",
+      "before": [
+        "Escribe en italiano cinco cosas que haces todos los días.",
+        "Repasa los verbos reflexivos, como *svegliarsi*."
+      ],
+      "during": [
+        "Ordena las actividades de Matteo según las oyes.",
+        "Anota los verbos reflexivos."
+      ],
+      "after": [
+        "Cuenta en pasado qué hizo Matteo ese día.",
+        "Compara su día con el tuyo en tres frases."
+      ]
     }
   ]
 }

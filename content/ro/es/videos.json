@@ -89,6 +89,72 @@
         "Describe en rumano a un animal real o inventado con dos frases.",
         "Dibuja una mascota y ponle tres etiquetas en rumano."
       ]
+    },
+    {
+      "id": "ro-v05",
+      "youtube": "NNTkvDzsW2k",
+      "level": "A2",
+      "kind": "Frases útiles",
+      "title": "15 Romanian wishes",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "Quince frases en rumano para desear algo a alguien. Dura menos de dos minutos.",
+      "before": [
+        "¿Qué se dice en rumano antes de comer o en un cumpleaños? Escribe lo que sepas.",
+        "Piensa en cuatro momentos en los que se desea algo."
+      ],
+      "during": [
+        "Para después de cada frase y repítela.",
+        "Anota las tres que más te vayan a servir."
+      ],
+      "after": [
+        "Escribe una tarjeta de cumpleaños en rumano.",
+        "Relaciona cada frase que has anotado con una situación."
+      ]
+    },
+    {
+      "id": "ro-v06",
+      "youtube": "k5LiYK8ro1U",
+      "level": "A2",
+      "kind": "Frases útiles",
+      "title": "15 Romanian idioms",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "Quince expresiones que no suelen aparecer en los libros. Dura menos de dos minutos.",
+      "before": [
+        "¿Qué expresiones de tu idioma confundirían a quien lo aprende?",
+        "Prueba a adivinar qué significa *floare la ureche*: «flor en la oreja»."
+      ],
+      "during": [
+        "Elige tres expresiones y escribe qué imagen usan.",
+        "Comprueba tu apuesta sobre *floare la ureche*."
+      ],
+      "after": [
+        "Busca una expresión parecida en español para dos de ellas.",
+        "Usa una en una frase tuya."
+      ]
+    },
+    {
+      "id": "ro-v07",
+      "youtube": "docG4XRsQ-w",
+      "level": "A2",
+      "kind": "Entrevista en la calle",
+      "title": "What is it like to live abroad?",
+      "channel": "Easy Languages",
+      "channelUrl": "https://www.youtube.com/@easylanguages",
+      "about": "La gente habla en rumano de vivir en otro país. Es habla real: capta la idea general.",
+      "before": [
+        "¿Qué es lo más difícil de vivir en otro país? Escribe dos ideas.",
+        "Repasa en rumano los nombres de cinco países."
+      ],
+      "during": [
+        "Apunta los países y ciudades que se nombren.",
+        "¿Hablan bien o mal de la experiencia? Anota una palabra que lo demuestre."
+      ],
+      "after": [
+        "Di en rumano dónde te gustaría vivir y por qué.",
+        "Compara tus dos ideas con lo que has entendido."
+      ]
     }
   ]
 }

@@ -89,6 +89,94 @@
         "Di en francés dos cosas que te gusten y una que no.",
         "Prepara dos preguntas en francés para hablar de aficiones con otra persona."
       ]
+    },
+    {
+      "id": "fr-v05",
+      "youtube": "3jdRN1LZvSg",
+      "level": "A2",
+      "kind": "Francés lento",
+      "title": "At a Typical French Market in Slow French",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Visita a un mercado francés, en francés lento.",
+      "before": [
+        "Haz en francés una lista de seis alimentos.",
+        "¿Cómo pedirías una cantidad de cada uno?"
+      ],
+      "during": [
+        "Marca los productos de tu lista que aparezcan.",
+        "Anota dos frases para pedir o para preguntar el precio."
+      ],
+      "after": [
+        "Escribe un diálogo de seis frases en un puesto del mercado.",
+        "Compara este mercado con uno que conozcas, en tres frases."
+      ]
+    },
+    {
+      "id": "fr-v06",
+      "youtube": "VidF6hKAiZo",
+      "level": "A2",
+      "kind": "Francés lento",
+      "title": "Slow French Conversation: Making Plans",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Conversación lenta para hacer planes.",
+      "before": [
+        "¿Qué planes tienes para esta semana? Piensa en dos.",
+        "Repasa cómo se habla del futuro con *aller* y otro verbo."
+      ],
+      "during": [
+        "Apunta cómo se propone un plan y cómo se acepta o se rechaza.",
+        "Anota los días y las horas que oigas."
+      ],
+      "after": [
+        "Escribe un mensaje en francés para proponer un plan.",
+        "Contesta a tu mensaje: primero acepta y después di que no, con una excusa."
+      ]
+    },
+    {
+      "id": "fr-v07",
+      "youtube": "KeFJN46cQ_c",
+      "level": "A2",
+      "kind": "Francés lento",
+      "title": "How To Talk About Pain in Slow French",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Cómo decir qué te duele, en francés lento.",
+      "before": [
+        "Señala seis partes del cuerpo y dilas en francés.",
+        "¿Cómo dirías que te duele la cabeza?"
+      ],
+      "during": [
+        "Fíjate en si detrás de *avoir mal* va *au*, *à la* o *aux*.",
+        "Anota dos expresiones nuevas."
+      ],
+      "after": [
+        "Escribe cuatro frases con *avoir mal* y partes distintas del cuerpo.",
+        "Imagina una consulta médica y explica qué te pasa."
+      ]
+    },
+    {
+      "id": "fr-v08",
+      "youtube": "UsW1bR2oWj4",
+      "level": "A2",
+      "kind": "Francés lento",
+      "title": "Slow French Conversations About Weather",
+      "channel": "Easy French",
+      "channelUrl": "https://www.youtube.com/@EasyFrench",
+      "about": "Conversaciones lentas sobre el tiempo.",
+      "before": [
+        "Mira por la ventana y describe el tiempo en francés.",
+        "Escribe tres expresiones que ya conozcas con *il fait*."
+      ],
+      "during": [
+        "Anota las expresiones del tiempo que no conocías.",
+        "¿Qué opinan del tiempo las personas que hablan?"
+      ],
+      "after": [
+        "Escribe el pronóstico de mañana en francés, con tres frases.",
+        "Cuenta qué tiempo hacía en tus últimas vacaciones."
+      ]
     }
   ]
 }
