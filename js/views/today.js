@@ -3,7 +3,7 @@ import { findExercise, pendingMistakes } from "../content.js";
 import { recordAnswer, runExercises } from "../exercises.js";
 import { MAX_REVIEWS, PASS, planToday } from "../session.js";
 import { daysBetween, nextSessionDay } from "../schedule.js";
-import { button, h, heading, icon, lessonTitle, link, plural } from "../ui.js";
+import { h, heading, icon, lessonTitle, link, plural, scene } from "../ui.js";
 import { contextOf, lessonFor } from "./lessons.js";
 import { runCards } from "./vocabulary.js";
 
@@ -40,11 +40,11 @@ export function today(app) {
   if (plan.finished) {
     return h("div", { class: "today" },
       heading("Hoy"),
-      h("section", { class: "panel done" },
+      h("section", { class: "panel pictured done" }, scene(app.course), h("div", { class: "inside" },
         h("h2", {}, "Sesión de hoy terminada"),
         activity && lessonTitle(app.course, activity, "p", "display"),
         h("p", {}, `${workedText(learned, activity)} ${nextText(app)}`),
-        link("Seguir practicando", "#/practicar", { kind: "light" })),
+        link("Seguir practicando", "#/practicar", { kind: "light" }))),
       extras(app, plan));
   }
 
@@ -57,13 +57,13 @@ export function today(app) {
 
   return h("div", { class: "today" },
     heading("Hoy"),
-    h("section", { class: "panel" },
+    h("section", { class: "panel pictured" }, scene(app.course), h("div", { class: "inside" },
       activity && !plan.activityDone && h("p", { class: "theme" }, KINDS[plan.activity.kind]),
       activity && !plan.activityDone && lessonTitle(app.course, activity, "p", "display"),
       h("ol", { class: "steps" }, steps.map(([, verb, what]) => h("li", {}, h("strong", {}, verb), " ", what))),
       h("div", { class: "row" },
         link(started ? "Continuar" : "Empezar", "#/sesion", { kind: "light" }),
-        h("span", {}, `Unos ${plan.minutes} min`))),
+        h("span", {}, `Unos ${plan.minutes} min`)))),
     extras(app, plan));
 }
 

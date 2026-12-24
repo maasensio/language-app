@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import { chromium } from "@playwright/test";
 
 const svg = readFileSync("icons/icon.svg", "utf8");
-const browser = await chromium.launch({ channel: "msedge" });
+const browser = await chromium.launch();
 // iPhone and Android cut the corners themselves, so those icons fill the whole square.
 const ICONS = [["icon-180", 180, true, 0], ["icon-192", 192, false, 0], ["icon-512", 512, false, 0], ["icon-maskable-512", 512, true, 0.1]];
 for (const [name, size, filled, margin] of ICONS) {

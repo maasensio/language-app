@@ -45,13 +45,13 @@ Then open <http://localhost:8000>. Opening `index.html` with a double click does
 
 ## Tests
 
-Tests need Node.js and Microsoft Edge. The first time:
+Tests need Node.js. The first time:
 
 ```
 npm install
-npx playwright install webkit
+npx playwright install --only-shell chromium webkit
 ```
 
-`npm test` checks the content and uses the app in Edge and in WebKit, the engine behind Safari.
+`npm test` checks the content and uses the app in Chromium, the engine of Edge and Chrome, and in WebKit, the engine behind Safari.
 `npm run test:fast` does the same in several parts at once. The real voices, the microphone and
 the installation on an iPhone still have to be checked by a person.

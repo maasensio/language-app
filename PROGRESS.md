@@ -62,10 +62,14 @@ reading, writing, speaking, videos, practice exams, progress by skill, backups a
 | Videos load only after pressing a button, from youtube-nocookie.com | Nothing external without permission |
 | Audio uses the voices of the device | Free, with nothing to download or host |
 | No voice for the language means a message, not another accent | It would teach a wrong pronunciation |
-| Literata for the new language, Atkinson Hyperlegible for Spanish | The typeface tells which language one is reading |
+| Literata for the new language, Atkinson Hyperlegible for Spanish; titles use the typeface of the theme | The typeface tells which language one is reading |
+| Each language has the look of its country: Bauhaus, Paris street signs, Italian lemons and tiles, Romanian embroidery | More personality, and one knows at a glance which course is open |
+| Themes change colours, titles, shapes and pictures, never the position of anything | Nothing has to be learned again when changing language |
+| Pictures show their name in the language | They teach too |
 | Blue, red and green labels with different shapes for the genders | A habit of German schools; the shape helps those who do not tell colours apart |
 | No points, streaks, lives or rankings | Interest comes from variety, topics and visible progress |
-| Automatic tests with Playwright and axe, only for development | They cover Edge, WebKit and accessibility |
+| Automatic tests with Playwright and axe, only for development | They cover Chromium (the engine of Edge and Chrome), WebKit and accessibility |
+| The tests never open the installed Edge | Each hidden Edge causes a failed Windows sign-in, and ten of them lock the account |
 
 ## Ideas for later
 

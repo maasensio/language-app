@@ -2,7 +2,9 @@
 
 Each language to learn has a folder in `content/`. The code never contains sentences.
 
-- `content/index.json`: list of languages, their levels, voice and articles.
+- `content/index.json`: list of languages, their levels, voice, articles and pictures (`file`, `name`, `es`).
+- `themes/<language>/`: original drawings of the country: `scene.svg` (640 × 240), `frieze.svg` (strip that
+  repeats, 24 high) and one square SVG per picture. Colours and typeface are in `css/themes.css`.
 - `content/<language>/cards.json`: vocabulary cards. Translations are stored by language code.
 - `content/<language>/<source>/*.json`: lessons written for speakers of one language
   (`es` = Spanish), because explanations depend on what the learner already speaks.

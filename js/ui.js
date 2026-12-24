@@ -76,6 +76,15 @@ export function icon(name) {
 // Flags are drawn by hand: Windows does not show the flag emoji.
 export const flag = ({ id }) => h("img", { class: "flag", src: `icons/flags/${id}.svg`, alt: "", width: "30", height: "20" });
 
+// Landscape of the country, and one of its places, dishes or traditions with its name.
+export const scene = ({ id }) => h("img", { class: "scene", src: `themes/${id}/scene.svg`, alt: "", width: "640", height: "240" });
+export function art({ id, pictures }, turn) {
+  const { file, name, es } = pictures[turn % pictures.length];
+  return h("figure", { class: "art" },
+    h("img", { src: `themes/${id}/${file}.svg`, alt: "", width: "88", height: "88" }),
+    h("figcaption", {}, target(id, name), h("small", {}, es)));
+}
+
 export const button = (text, onclick, { kind = "secondary", iconName, ...props } = {}) =>
   h("button", { type: "button", class: `button ${kind}`, onclick, ...props }, iconName && icon(iconName), h("span", {}, text));
 

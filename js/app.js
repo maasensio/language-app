@@ -2,9 +2,9 @@
 import { loadCourse, loadLanguages } from "./content.js";
 import { loadProgress, loadSettings, requestPersistence, saveSettings, updateProgress } from "./progress.js";
 import { forget } from "./recorder.js";
-import { toDay } from "./schedule.js";
+import { daysBetween, toDay } from "./schedule.js";
 import { stop } from "./speech.js";
-import { flag, h, icon } from "./ui.js";
+import { art, flag, h, icon } from "./ui.js";
 import { watchForUpdates } from "./updates.js";
 import { exam, exams } from "./views/exams.js";
 import { audio, grammar, listening, mistakes, reading, text, topic } from "./views/lessons.js";
@@ -28,6 +28,9 @@ const SCREENS = {
 
 const MENU = [["hoy", "Hoy", "today"], ["practicar", "Practicar", "practice"], ["progreso", "Progreso", "progress"], ["ajustes", "Ajustes", "settings"]];
 const IN_MENU = { sesion: "hoy", hoy: "hoy", progreso: "progreso", ajustes: "ajustes" };
+
+// Screens with a picture of the country next to the title. Each day they show a different one.
+const WITH_ART = ["practicar", "vocabulario", "gramatica", "escucha", "lectura", "escritura", "voz", "videos", "examenes", "progreso", "errores", "ajustes"];
 
 const main = document.getElementById("main");
 const nav = document.getElementById("nav");
@@ -76,6 +79,7 @@ export const app = {
     if (!language) return false;
     this.course = await loadCourse(language);
     this.progress = loadProgress(language.id);
+    applyTheme();
     return true;
   },
   go(address) {
@@ -85,10 +89,19 @@ export const app = {
   show: () => show(),
 };
 
+const darkDevice = window.matchMedia("(prefers-color-scheme: dark)");
+
+// The look depends on the language (css/themes.css) and on light or dark.
 function applyTheme() {
-  const { theme } = app.settings;
+  const { theme, language } = app.settings;
+  const { dataset } = document.documentElement;
+  if (app.course ?? language) dataset.language = app.course?.id ?? language;
+  dataset.scheme = theme === "auto" ? (darkDevice.matches ? "dark" : "light") : theme;
   if (theme === "auto") delete document.documentElement.dataset.theme;
   else document.documentElement.dataset.theme = theme;
+  // Colour of the bar of the phone.
+  const colour = getComputedStyle(document.documentElement).getPropertyValue("--paper").trim();
+  for (const meta of document.querySelectorAll('meta[name="theme-color"]')) meta.content = colour;
 }
 
 function drawMenu(screen) {
@@ -123,7 +136,12 @@ function show() {
   drawMenu(name);
   if (app.course) app.progress = app.canSave ? loadProgress(app.course.id) : app.progress;
   document.body.dataset.screen = name;
-  main.replaceChildren((id && detail && detail(app, id)) || list(app));
+  const inside = id && detail && detail(app, id);
+  main.replaceChildren(inside || list(app));
+  if (!inside && WITH_ART.includes(name)) {
+    const turn = WITH_ART.indexOf(name) + daysBetween("2020-01-01", app.today());
+    main.querySelector(".heading")?.append(art(app.course, turn));
+  }
   const title = main.querySelector("h1");
   document.title = title ? `${title.textContent} · Idiomas` : "Idiomas";
   window.scrollTo(0, 0);
@@ -132,6 +150,7 @@ function show() {
 
 async function start() {
   applyTheme();
+  darkDevice.addEventListener("change", applyTheme);
   // The address is used by the screens, so this link moves the focus instead.
   document.getElementById("skip").addEventListener("click", (event) => {
     event.preventDefault();

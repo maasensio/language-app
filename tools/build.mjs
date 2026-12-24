@@ -4,7 +4,7 @@ import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { pathToFileURL } from "node:url";
 
 const { languages } = JSON.parse(readFileSync("content/index.json", "utf8"));
-const FOLDERS = ["css", "js", "fonts", "icons", ...languages.map(({ id }) => `content/${id}`)];
+const FOLDERS = ["css", "js", "fonts", "icons", "themes", ...languages.map(({ id }) => `content/${id}`)];
 
 export function buildWorker() {
   const files = ["index.html", "manifest.webmanifest", "content/index.json"];

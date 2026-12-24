@@ -63,3 +63,40 @@ test("every language has its screens", async ({ page }) => {
     }
   }
 });
+
+test("every language has its own look, readable in light and dark", async ({ page }) => {
+  test.setTimeout(120_000);
+  const looks = new Set();
+  for (const { id, levels } of languages) {
+    for (const theme of ["light", "dark"]) {
+      for (const screen of ["hoy", "sesion", "practicar", "ajustes", `lectura/${id}-r01`]) {
+        await open(page, `#/${screen}`, { language: id, level: levels[0], theme });
+        const { violations } = await problems(page, "dark");
+        expect.soft(violations.map(({ id: rule, nodes }) => `${rule}: ${nodes[0].html}`), `${id}, ${screen}, ${theme}`).toEqual([]);
+      }
+    }
+    looks.add(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--petrol")));
+  }
+  expect(looks.size).toBe(languages.length);
+});
+
+test("the pictures of each country exist and have their name", async ({ page }) => {
+  for (const { id, levels, pictures } of languages) {
+    expect(pictures.length, id).toBeGreaterThanOrEqual(6);
+    for (const file of ["scene", "frieze", ...pictures.map((picture) => picture.file)]) {
+      expect((await page.request.get(`/themes/${id}/${file}.svg`)).status(), `${id}/${file}`).toBe(200);
+    }
+    await open(page, "#/hoy", { language: id, level: levels[0] });
+    await expect.poll(() => page.locator(".scene").evaluate((image) => image.naturalWidth)).toBeGreaterThan(0);
+    await page.goto("/#/practicar");
+    await expect(page.locator(".art .target")).toHaveAttribute("lang", id);
+    expect(pictures.map(({ name }) => name)).toContain(await page.locator(".art .target").textContent());
+  }
+});
+
+test("changing the language changes the look at once", async ({ page }) => {
+  await open(page, "#/ajustes");
+  await expect(page.locator("html")).toHaveAttribute("data-language", "de");
+  await page.getByRole("radio", { name: "Italiano" }).check();
+  await expect(page.locator("html")).toHaveAttribute("data-language", "it");
+});

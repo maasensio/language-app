@@ -102,3 +102,12 @@ test("the corrector accepts every stored answer and rejects the sentence with th
     }
   }
 });
+
+// Hidden windows of the installed Edge cause failed Windows sign-ins and can lock the account.
+test("tests and tools never open the installed Edge", () => {
+  const { readFileSync, readdirSync } = require("node:fs");
+  const files = ["playwright.config.js", ...readdirSync("tools").map((name) => `tools/${name}`), ...readdirSync("tests").map((name) => `tests/${name}`)];
+  for (const file of files.filter((name) => /\.m?js$/.test(name))) {
+    expect.soft(readFileSync(file, "utf8"), file).not.toMatch(/channel["']?\s*:/);
+  }
+});

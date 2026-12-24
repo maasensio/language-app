@@ -7,17 +7,20 @@
         "es": "Alemán"
       },
       "nativeName": "Deutsch",
-      "articles": [
-        "der",
-        "die",
-        "das"
-      ],
-      "levels": [
-        "B1",
-        "B2"
-      ],
+      "articles": ["der", "die", "das"],
+      "levels": ["B1", "B2"],
       "questionsInTarget": true,
-      "reviewedByNatives": false
+      "reviewedByNatives": false,
+      "pictures": [
+        { "file": "brezel", "name": "die Brezel", "es": "el pretzel" },
+        { "file": "leuchtturm", "name": "der Leuchtturm", "es": "el faro" },
+        { "file": "haus", "name": "das Fachwerkhaus", "es": "la casa de entramado" },
+        { "file": "stern", "name": "der Herrnhuter Stern", "es": "la estrella de Herrnhut" },
+        { "file": "tor", "name": "das Brandenburger Tor", "es": "la Puerta de Brandeburgo" },
+        { "file": "herz", "name": "das Lebkuchenherz", "es": "el corazón de jengibre" },
+        { "file": "korb", "name": "der Strandkorb", "es": "el sillón de playa" },
+        { "file": "uhr", "name": "die Kuckucksuhr", "es": "el reloj de cuco" }
+      ]
     },
     {
       "id": "fr",
@@ -26,15 +29,19 @@
         "es": "Francés"
       },
       "nativeName": "Français",
-      "articles": [
-        "un",
-        "une"
-      ],
-      "levels": [
-        "A1",
-        "A2"
-      ],
-      "reviewedByNatives": false
+      "articles": ["un", "une"],
+      "levels": ["A1", "A2"],
+      "reviewedByNatives": false,
+      "pictures": [
+        { "file": "croissant", "name": "le croissant", "es": "el cruasán" },
+        { "file": "eiffel", "name": "la tour Eiffel", "es": "la torre Eiffel" },
+        { "file": "petanque", "name": "la pétanque", "es": "la petanca" },
+        { "file": "mont", "name": "le Mont-Saint-Michel", "es": "el Monte Saint-Michel" },
+        { "file": "fromage", "name": "le fromage", "es": "el queso" },
+        { "file": "montgolfiere", "name": "la montgolfière", "es": "el globo" },
+        { "file": "lavande", "name": "la lavande", "es": "la lavanda" },
+        { "file": "baguette", "name": "la baguette", "es": "la barra de pan" }
+      ]
     },
     {
       "id": "it",
@@ -43,17 +50,19 @@
         "es": "Italiano"
       },
       "nativeName": "Italiano",
-      "articles": [
-        "il",
-        "lo",
-        "la",
-        "l'"
-      ],
-      "levels": [
-        "A1",
-        "A2"
-      ],
-      "reviewedByNatives": false
+      "articles": ["il", "lo", "la", "l'"],
+      "levels": ["A1", "A2"],
+      "reviewedByNatives": false,
+      "pictures": [
+        { "file": "limone", "name": "il limone", "es": "el limón" },
+        { "file": "pisa", "name": "la torre di Pisa", "es": "la torre de Pisa" },
+        { "file": "maschera", "name": "la maschera", "es": "la máscara" },
+        { "file": "moka", "name": "la moka", "es": "la cafetera" },
+        { "file": "gondola", "name": "la gondola", "es": "la góndola" },
+        { "file": "gelato", "name": "il gelato", "es": "el helado" },
+        { "file": "colosseo", "name": "il Colosseo", "es": "el Coliseo" },
+        { "file": "pizza", "name": "la pizza", "es": "la pizza" }
+      ]
     },
     {
       "id": "ro",
@@ -62,15 +71,19 @@
         "es": "Rumano"
       },
       "nativeName": "Română",
-      "articles": [
-        "un",
-        "o"
-      ],
-      "levels": [
-        "A1",
-        "A2"
-      ],
-      "reviewedByNatives": false
+      "articles": ["un", "o"],
+      "levels": ["A1", "A2"],
+      "reviewedByNatives": false,
+      "pictures": [
+        { "file": "covrig", "name": "covrigul", "es": "la rosca de pan" },
+        { "file": "castel", "name": "Castelul Bran", "es": "el castillo de Bran" },
+        { "file": "martisor", "name": "mărțișorul", "es": "el amuleto de marzo" },
+        { "file": "ie", "name": "ia", "es": "la blusa bordada" },
+        { "file": "biserica", "name": "biserica de lemn", "es": "la iglesia de madera" },
+        { "file": "ou", "name": "oul încondeiat", "es": "el huevo pintado" },
+        { "file": "pelican", "name": "pelicanul", "es": "el pelícano" },
+        { "file": "urs", "name": "ursul", "es": "el oso" }
+      ]
     }
   ]
 }

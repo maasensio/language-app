@@ -25,7 +25,7 @@ const SCREENS = [
 ];
 const SIZES = [["phone", 390, 844, "light"], ["dark", 390, 844, "dark"], ["desktop", 1280, 800, "light"]];
 
-const browser = await chromium.launch({ channel: "msedge" });
+const browser = await chromium.launch();
 await Promise.all(SIZES.map(async ([name, width, height, theme]) => {
   const context = await browser.newContext({ viewport: { width, height }, serviceWorkers: "block" });
   await context.addInitScript(([lang, saved, theme]) => {
