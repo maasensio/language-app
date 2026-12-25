@@ -688,6 +688,1063 @@
         "He's next to the window.",
         "And you've just closed the door!"
       ]
+    },
+    {
+      "id": "en-l17",
+      "level": "B1",
+      "topic": "conversation",
+      "title": "The night the street went dark",
+      "situation": "Dos personas del mismo edificio, Rosa y Mr Bell, hablan en la escalera del apagón de anoche.",
+      "can": "Puedo entender dónde estaba cada persona cuando ocurrió algo.",
+      "lines": [
+        {"speaker":"A","text":"Good morning, Mr Bell! Where were you when the lights went out last night?"},
+        {"speaker":"B","text":"Good morning, Rosa. I was at home. And you?"},
+        {"speaker":"A","text":"I was in the lift! I was carrying three pizzas when it stopped between two floors."},
+        {"speaker":"B","text":"Oh dear. Were you there for a long time?"},
+        {"speaker":"A","text":"Forty minutes. I ate one of the pizzas while I was waiting. What were you doing?"},
+        {"speaker":"B","text":"Nothing special. I was sitting in the living room."},
+        {"speaker":"A","text":"In the dark?"},
+        {"speaker":"B","text":"No, no. I was testing my Christmas lights."},
+        {"speaker":"A","text":"Mr Bell, it's June!"},
+        {"speaker":"B","text":"I know, but I found another box while I was cleaning. I wanted to see all of them together."},
+        {"speaker":"A","text":"How many lights were you testing?"},
+        {"speaker":"B","text":"Two thousand. They were beautiful, Rosa. For one second."},
+        {"speaker":"A","text":"So it was you!"},
+        {"speaker":"B","text":"Please don't tell the others. Do you like pizza?"},
+        {"speaker":"A","text":"Not this week, thank you."}
+      ],
+      "glossary": [
+        {"word":"to go out","translation":"apagarse (una luz)"},
+        {"word":"a lift","translation":"un ascensor"},
+        {"word":"to carry","translation":"llevar (en las manos)"},
+        {"word":"between two floors","translation":"entre dos pisos"},
+        {"word":"oh dear","translation":"vaya por Dios"},
+        {"word":"in the dark","translation":"a oscuras"},
+        {"word":"to test","translation":"probar, comprobar"},
+        {"word":"together","translation":"juntos, a la vez"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Where was Rosa when the lights went out?","options":["In a pizza restaurant","In her living room","In the lift"],"correct":2,"why":"Lo dice ella: *I was in the lift!*"},
+        {"type":"choice","question":"What did Rosa do while she was waiting?","options":["She called Mr Bell.","She had some food.","She cleaned the lift."],"correct":1,"why":"Se comió una de las pizzas mientras esperaba."},
+        {"type":"choice","question":"What was Mr Bell doing?","options":["He was sleeping on the sofa.","He was trying his Christmas lights.","He was making dinner."],"correct":1,"why":"*I was testing my Christmas lights*: las estaba probando."},
+        {"type":"choice","question":"Why is Rosa surprised about the lights?","options":["Because it is summer.","Because they are very old.","Because he has only one box."],"correct":0,"why":"*It's June!* No es época de luces de Navidad."},
+        {"type":"choice","question":"What does Rosa understand at the end?","options":["The lift is still broken.","Mr Bell ate her pizza.","Mr Bell caused the problem."],"correct":2,"why":"Dos mil luces brillaron un segundo y todo se apagó: *So it was you!*"}
+      ],
+      "dictation": [
+        "Where were you when the lights went out last night?",
+        "I ate one of the pizzas while I was waiting.",
+        "I found another box while I was cleaning."
+      ]
+    },
+    {
+      "id": "en-l18",
+      "level": "B1",
+      "topic": "family",
+      "title": "Two weeks at the lake",
+      "situation": "Dos hermanos, Nina y Paul, encuentran una foto de cuando eran pequeños.",
+      "can": "Puedo entender a dos personas que recuerdan lo mismo de manera distinta.",
+      "lines": [
+        {"speaker":"A","text":"Paul, look! The house by the lake! I loved that summer."},
+        {"speaker":"B","text":"Really, Nina? I hated it. It used to rain every day."},
+        {"speaker":"A","text":"No, it didn't! We used to swim before breakfast."},
+        {"speaker":"B","text":"We swam once. The rest of the time we used to sit in the kitchen and play cards."},
+        {"speaker":"A","text":"And Dad used to make pancakes for us."},
+        {"speaker":"B","text":"Dad used to burn pancakes for us. The dog didn't use to eat them, and that dog ate shoes."},
+        {"speaker":"A","text":"But look at the photo. The sun is shining and we're all laughing."},
+        {"speaker":"B","text":"That's strange. Is there anything on the back?"},
+        {"speaker":"A","text":"Yes, it's Mum's writing. \"The lake, the twelfth of August. It stopped raining for an hour.\""},
+        {"speaker":"B","text":"You see? One hour!"},
+        {"speaker":"A","text":"Yes, but what a wonderful hour!"}
+      ],
+      "glossary": [
+        {"word":"by the lake","translation":"junto al lago"},
+        {"word":"once","translation":"una vez"},
+        {"word":"to play cards","translation":"jugar a las cartas"},
+        {"word":"to burn","translation":"quemar"},
+        {"word":"a pancake","translation":"una tortita"},
+        {"word":"to shine","translation":"brillar"},
+        {"word":"the back","translation":"el dorso, la parte de atrás"},
+        {"word":"writing","translation":"letra (de alguien)"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What does Paul remember about that summer?","options":["The bad weather","The long swims","The good food"],"correct":0,"why":"Para Paul llovía todos los días: *It used to rain every day*."},
+        {"type":"choice","question":"How often did they swim, in Paul's opinion?","options":["Every morning","Never","Only one time"],"correct":2,"why":"*We swam once.* La que recuerda baños diarios es Nina."},
+        {"type":"choice","question":"What does Paul say about the pancakes?","options":["The dog ate all of them.","Not even the dog wanted them.","Their mother used to make them."],"correct":1,"why":"El perro comía zapatos, pero no esas tortitas."},
+        {"type":"choice","question":"What is on the back of the photo?","options":["The address of the house","A drawing by Nina","A note from their mother"],"correct":2,"why":"Nina reconoce la letra de su madre y lee la nota."},
+        {"type":"choice","question":"What do we learn from the note?","options":["The sunny photo shows a short moment.","It never rained that August.","The photo is from another holiday."],"correct":0,"why":"Paró de llover una hora, y entonces hicieron la foto."}
+      ],
+      "dictation": [
+        "It used to rain every day.",
+        "We used to swim before breakfast.",
+        "It stopped raining for an hour."
+      ]
+    },
+    {
+      "id": "en-l19",
+      "level": "B1",
+      "topic": "home",
+      "title": "Nearly finished",
+      "situation": "Greta llama por teléfono a su amigo Oscar, que está pintando una habitación.",
+      "can": "Puedo entender qué está hecho y qué falta por hacer.",
+      "lines": [
+        {"speaker":"A","text":"Hi, Oscar! Have you finished the bedroom yet?"},
+        {"speaker":"B","text":"Nearly, Greta! I've already done the most difficult part."},
+        {"speaker":"A","text":"Great! So you've painted the ceiling?"},
+        {"speaker":"B","text":"No, not yet. I've chosen the colour."},
+        {"speaker":"A","text":"Oscar, you've had that paint for three weeks!"},
+        {"speaker":"B","text":"Well, I haven't bought the paint yet. But I've just found a very good brush."},
+        {"speaker":"A","text":"And have you moved the furniture?"},
+        {"speaker":"B","text":"I've moved the lamp. I did it yesterday, and then I needed a rest."},
+        {"speaker":"A","text":"I see. So what have you done since this morning?"},
+        {"speaker":"B","text":"I've made a list, and I've eaten two sandwiches. It's hard work, you know."},
+        {"speaker":"A","text":"Listen, have you heard the doorbell?"},
+        {"speaker":"B","text":"Yes, it has just rung. How do you know?"},
+        {"speaker":"A","text":"Because I'm at your door, with ten litres of paint. Open, please!"}
+      ],
+      "glossary": [
+        {"word":"nearly","translation":"casi"},
+        {"word":"the ceiling","translation":"el techo (por dentro)"},
+        {"word":"to choose, chosen","translation":"elegir, elegido"},
+        {"word":"a brush","translation":"una brocha, un pincel"},
+        {"word":"the furniture","translation":"los muebles (no tiene plural)"},
+        {"word":"a rest","translation":"un descanso"},
+        {"word":"the doorbell","translation":"el timbre"},
+        {"word":"to ring, rung","translation":"sonar, sonado"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What is \"the most difficult part\" for Oscar?","options":["Choosing a colour","Painting the ceiling","Moving the bed"],"correct":0,"why":"Cuando Greta pregunta, resulta que solo ha elegido el color."},
+        {"type":"choice","question":"What has Oscar moved?","options":["One lamp","All the furniture","Nothing at all"],"correct":0,"why":"*I've moved the lamp.* Y luego necesitó un descanso."},
+        {"type":"choice","question":"What does Oscar still need to buy?","options":["A brush","A lamp","The paint"],"correct":2,"why":"*I haven't bought the paint yet.* La brocha ya la tiene."},
+        {"type":"choice","question":"What has Oscar done today?","options":["He has painted one wall.","He has written a list and had some food.","He has slept all day."],"correct":1,"why":"Desde esta mañana ha hecho una lista y se ha comido dos bocadillos."},
+        {"type":"choice","question":"Where is Greta?","options":["At a paint shop","Outside Oscar's flat","At her own house"],"correct":1,"why":"Está en la puerta, con diez litros de pintura."}
+      ],
+      "dictation": [
+        "Have you finished the bedroom yet?",
+        "I haven't bought the paint yet.",
+        "I've just found a very good brush."
+      ]
+    },
+    {
+      "id": "en-l20",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "What are we waiting for?",
+      "situation": "Una periodista de una radio local habla con un hombre que está en una cola muy larga.",
+      "can": "Puedo entender una entrevista breve en la calle.",
+      "lines": [
+        {"speaker":"A","text":"Good afternoon! I'm from Radio Harbour. How long have you been standing in this queue?"},
+        {"speaker":"B","text":"For two hours. I've been here since lunchtime."},
+        {"speaker":"A","text":"Two hours! And what are you waiting for?"},
+        {"speaker":"B","text":"I don't know. I saw the queue, and I thought: this must be good."},
+        {"speaker":"A","text":"Have you asked anybody?"},
+        {"speaker":"B","text":"Yes. The lady in front of me has been waiting for concert tickets, and the boy behind me thinks it's free ice cream."},
+        {"speaker":"A","text":"Have you been getting bored?"},
+        {"speaker":"B","text":"Not at all! I've made four friends and I've learnt a card game."},
+        {"speaker":"A","text":"Well, I've just talked to the woman at the front."},
+        {"speaker":"B","text":"And? What is it? Tell me!"},
+        {"speaker":"A","text":"Nothing! She's been waiting for her husband. He's parking the car."},
+        {"speaker":"B","text":"Oh. Well, can you keep my place? I want to see his face when he arrives."}
+      ],
+      "glossary": [
+        {"word":"a queue","translation":"una cola, una fila"},
+        {"word":"to stand","translation":"estar de pie"},
+        {"word":"lunchtime","translation":"la hora de comer"},
+        {"word":"this must be good","translation":"esto tiene que ser bueno"},
+        {"word":"in front of","translation":"delante de"},
+        {"word":"behind","translation":"detrás de"},
+        {"word":"at the front","translation":"al principio (de la cola)"},
+        {"word":"to park","translation":"aparcar"},
+        {"word":"to keep a place","translation":"guardar un sitio"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How long has the man been in the queue?","options":["A few minutes","Two hours","Since the morning"],"correct":1,"why":"Lleva dos horas, desde la hora de comer."},
+        {"type":"choice","question":"Why did he join the queue?","options":["He saw a lot of people there.","He wanted an ice cream.","A friend invited him."],"correct":0,"why":"Vio la cola y pensó que tenía que ser algo bueno."},
+        {"type":"choice","question":"What does the boy behind him expect?","options":["A ticket for a concert","A card game","Something to eat"],"correct":2,"why":"El chico cree que hay helado gratis."},
+        {"type":"choice","question":"How has the man felt in the queue?","options":["He has been angry.","He has had a good time.","He has been very bored."],"correct":1,"why":"Ha hecho cuatro amistades y ha aprendido un juego de cartas."},
+        {"type":"choice","question":"What is the woman at the front doing?","options":["Selling tickets","Parking a car","Waiting for one person"],"correct":2,"why":"Espera a su marido, que está aparcando."}
+      ],
+      "dictation": [
+        "How long have you been standing in this queue?",
+        "I've been here since lunchtime.",
+        "She's been waiting for her husband."
+      ]
+    },
+    {
+      "id": "en-l21",
+      "level": "B1",
+      "topic": "paperwork",
+      "title": "One photo is missing",
+      "situation": "Una mujer presenta unos papeles en el mostrador de una oficina pública.",
+      "can": "Puedo entender instrucciones sobre un trámite.",
+      "lines": [
+        {"speaker":"A","text":"Next, please! Good morning. Do you have the form?"},
+        {"speaker":"B","text":"Yes, here it is. I had to fill it in twice, because I used a green pen the first time."},
+        {"speaker":"A","text":"That's right. You must use a black one. And where's the photo?"},
+        {"speaker":"B","text":"Oh! Do I have to bring a photo?"},
+        {"speaker":"A","text":"Yes, one photo. It has to be new, and you aren't allowed to wear a hat."},
+        {"speaker":"B","text":"He never wears hats."},
+        {"speaker":"A","text":"He? Isn't the passport for you?"},
+        {"speaker":"B","text":"No, it's for Bruno, my dog. We're going to Denmark."},
+        {"speaker":"A","text":"I see. He must look at the camera and he mustn't smile."},
+        {"speaker":"B","text":"But he always smiles! It's his face!"},
+        {"speaker":"A","text":"Madam, this is the office for people. The office for animals is upstairs."},
+        {"speaker":"B","text":"Oh no! Do I have to wait again?"},
+        {"speaker":"A","text":"No, you don't have to wait. Nobody ever goes there. They'll be very happy to see Bruno."}
+      ],
+      "glossary": [
+        {"word":"to be missing","translation":"faltar"},
+        {"word":"a form","translation":"un formulario"},
+        {"word":"to fill in","translation":"rellenar"},
+        {"word":"twice","translation":"dos veces"},
+        {"word":"to wear","translation":"llevar puesto"},
+        {"word":"to smile","translation":"sonreír"},
+        {"word":"madam","translation":"señora"},
+        {"word":"upstairs","translation":"arriba, en el piso de arriba"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why did the woman fill in the form two times?","options":["She lost the first form.","She wrote the wrong name.","The first pen was the wrong colour."],"correct":2,"why":"Usó un bolígrafo verde, y tiene que ser negro."},
+        {"type":"choice","question":"What did she forget?","options":["A picture","A pen","The form"],"correct":0,"why":"El formulario lo tiene; falta la foto."},
+        {"type":"choice","question":"Who is the passport for?","options":["Her pet","Her son","Herself"],"correct":0,"why":"Es para Bruno, su perro."},
+        {"type":"choice","question":"What is the problem with Bruno's face?","options":["He doesn't like cameras.","He is wearing a hat.","He looks happy all the time."],"correct":2,"why":"En la foto no se puede sonreír, y él siempre sonríe."},
+        {"type":"choice","question":"What does she have to do now?","options":["Wait in the same queue","Go to another office","Come back tomorrow"],"correct":1,"why":"La oficina para animales está arriba, y allí no hay que esperar."}
+      ],
+      "dictation": [
+        "You must use a black one.",
+        "He must look at the camera and he mustn't smile.",
+        "No, you don't have to wait."
+      ]
+    },
+    {
+      "id": "en-l22",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Ready for everything",
+      "situation": "Clara e Ivan preparan la maleta en casa antes de un viaje en avión.",
+      "can": "Puedo entender una conversación sobre planes y posibles problemas.",
+      "lines": [
+        {"speaker":"A","text":"Ivan, have you packed the medicine? You might get a headache."},
+        {"speaker":"B","text":"Yes, Clara. And the big umbrella, because it might rain."},
+        {"speaker":"A","text":"Good. If they lose our suitcases, we'll have clothes in the small bags."},
+        {"speaker":"B","text":"Don't worry about the streets. If we get lost, I'll use the paper map."},
+        {"speaker":"A","text":"What will we do if the hotel is closed?"},
+        {"speaker":"B","text":"We'll sleep in the tent. It's under the shoes."},
+        {"speaker":"A","text":"Perfect. Nothing can go wrong. We'll leave as soon as the taxi comes."},
+        {"speaker":"B","text":"There's no hurry. The flight isn't until seven, and it's only four in the afternoon."},
+        {"speaker":"A","text":"I'll check the tickets again. I won't be calm until I see them."},
+        {"speaker":"B","text":"You worry a lot, my love."},
+        {"speaker":"A","text":"Ivan, it says seven o'clock."},
+        {"speaker":"B","text":"You see?"},
+        {"speaker":"A","text":"Seven o'clock in the morning."}
+      ],
+      "glossary": [
+        {"word":"to pack","translation":"meter en la maleta, hacer la maleta"},
+        {"word":"a headache","translation":"un dolor de cabeza"},
+        {"word":"a suitcase","translation":"una maleta"},
+        {"word":"to get lost","translation":"perderse"},
+        {"word":"to go wrong","translation":"salir mal"},
+        {"word":"there's no hurry","translation":"no hay prisa"},
+        {"word":"a flight","translation":"un vuelo"},
+        {"word":"calm","translation":"tranquilo"},
+        {"word":"to worry","translation":"preocuparse"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why are they taking an umbrella?","options":["The hotel asked for it.","The weather might be bad.","Clara wants to sell it."],"correct":1,"why":"*It might rain*: puede que llueva."},
+        {"type":"choice","question":"What will they do if the hotel is closed?","options":["Look for another hotel","Use their tent","Go back home"],"correct":1,"why":"Dormirán en la tienda, que va debajo de los zapatos."},
+        {"type":"choice","question":"When do they plan to leave the house?","options":["When the taxi arrives","At seven o'clock","When the rain stops"],"correct":0,"why":"*We'll leave as soon as the taxi comes.*"},
+        {"type":"choice","question":"Why does Clara look at the tickets?","options":["Ivan has lost his.","The taxi driver needs them.","She wants to feel calm."],"correct":2,"why":"No estará tranquila hasta que los vea."},
+        {"type":"choice","question":"What is the real problem?","options":["They have no suitcases.","The plane has already left.","The taxi is late."],"correct":1,"why":"Son las cuatro de la tarde y el vuelo era a las siete de la mañana."}
+      ],
+      "dictation": [
+        "We'll leave as soon as the taxi comes.",
+        "I won't be calm until I see them.",
+        "If we get lost, I'll use the paper map."
+      ]
+    },
+    {
+      "id": "en-l23",
+      "level": "B1",
+      "topic": "feelings",
+      "title": "The present in the bag",
+      "situation": "Dos amigos, Leila y Max, se encuentran en un café. Max lleva una bolsa grande y tiene un problema.",
+      "can": "Puedo entender a alguien que pide consejo y las respuestas que recibe.",
+      "lines": [
+        {"speaker":"A","text":"Hi, Max! You look worried. What's the matter?"},
+        {"speaker":"B","text":"Hi, Leila. I need advice. If somebody gave you a terrible present, what would you do?"},
+        {"speaker":"A","text":"How terrible?"},
+        {"speaker":"B","text":"Imagine a lamp. It's a pink fish, it's one metre tall and it sings."},
+        {"speaker":"A","text":"Oh no! Well, I'd say thank you, and I'd put it in a cupboard."},
+        {"speaker":"B","text":"And if the person visited you every week?"},
+        {"speaker":"A","text":"Then I'd have an accident with it. A big one!"},
+        {"speaker":"B","text":"I couldn't do that. It was very expensive."},
+        {"speaker":"A","text":"I see. If I were you, I'd give it to somebody else."},
+        {"speaker":"B","text":"Really? Wouldn't you feel bad?"},
+        {"speaker":"A","text":"Not at all! If I found the right person, I'd feel great."},
+        {"speaker":"B","text":"You're right. I feel much better now."},
+        {"speaker":"A","text":"So, what's in the bag?"},
+        {"speaker":"B","text":"Happy birthday, Leila!"}
+      ],
+      "glossary": [
+        {"word":"What's the matter?","translation":"¿Qué te pasa?"},
+        {"word":"worried","translation":"preocupado"},
+        {"word":"advice","translation":"consejos (no tiene plural)"},
+        {"word":"one metre tall","translation":"de un metro de alto"},
+        {"word":"a cupboard","translation":"un armario"},
+        {"word":"expensive","translation":"caro"},
+        {"word":"to feel bad","translation":"sentirse mal"},
+        {"word":"not at all","translation":"en absoluto"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What is Max's problem?","options":["He has forgotten a birthday.","He has a present that he doesn't like.","He has broken an expensive lamp."],"correct":1,"why":"Le han regalado una lámpara horrible."},
+        {"type":"choice","question":"What is special about the lamp?","options":["It is very small.","It has a real fish in it.","It makes music."],"correct":2,"why":"Es un pez rosa de un metro que canta."},
+        {"type":"choice","question":"Why wouldn't Max break the lamp?","options":["It cost a lot of money.","It is made of metal.","He really loves it."],"correct":0,"why":"*I couldn't do that. It was very expensive.*"},
+        {"type":"choice","question":"How would Leila feel if she gave the lamp away?","options":["Happy","Guilty","Sad"],"correct":0,"why":"Se sentiría de maravilla si encontrara a la persona adecuada."},
+        {"type":"choice","question":"Why is the end funny?","options":["Max has bought a cake.","Leila gave Max the lamp.","Leila gets the terrible lamp."],"correct":2,"why":"Max sigue el consejo de Leila y le regala la lámpara a ella."}
+      ],
+      "dictation": [
+        "If I were you, I'd give it to somebody else.",
+        "If I found the right person, I'd feel great.",
+        "I'd say thank you, and I'd put it in a cupboard."
+      ]
+    },
+    {
+      "id": "en-l24",
+      "level": "B1",
+      "topic": "shopping",
+      "title": "Lost property",
+      "situation": "Un hombre va a la oficina de objetos perdidos de una estación.",
+      "can": "Puedo entender la descripción de un objeto y de dónde se perdió.",
+      "lines": [
+        {"speaker":"A","text":"Lost property, good morning. What have you lost?"},
+        {"speaker":"B","text":"Something that I need for work. I left it on the train that arrives at eight."},
+        {"speaker":"A","text":"Is it a phone? We've got forty."},
+        {"speaker":"B","text":"No. It's something people usually have two of."},
+        {"speaker":"A","text":"A glove! We've got a box which is full of gloves."},
+        {"speaker":"B","text":"No, it's bigger. It's a leg."},
+        {"speaker":"A","text":"I'm sorry?"},
+        {"speaker":"B","text":"A plastic leg. It's from the shop where I work. I'm the person who dresses the mannequins in the window."},
+        {"speaker":"A","text":"Oh, I see! Can you describe it?"},
+        {"speaker":"B","text":"It's a left leg, and it's wearing a red sock that has a hole in it."},
+        {"speaker":"A","text":"One moment, please. We have three legs here. Is it this one?"},
+        {"speaker":"B","text":"Yes! Thank you! But whose are the others?"},
+        {"speaker":"A","text":"We don't know. Nobody has ever asked for them."}
+      ],
+      "glossary": [
+        {"word":"lost property","translation":"objetos perdidos"},
+        {"word":"to leave, left","translation":"dejar, dejado"},
+        {"word":"a glove","translation":"un guante"},
+        {"word":"a leg","translation":"una pierna"},
+        {"word":"to dress","translation":"vestir"},
+        {"word":"a mannequin","translation":"un maniquí"},
+        {"word":"a sock","translation":"un calcetín"},
+        {"word":"a hole","translation":"un agujero"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Where did the man lose the object?","options":["At the shop","On a train","In the street"],"correct":1,"why":"La dejó en el tren que llega a las ocho."},
+        {"type":"choice","question":"What does the woman think of first?","options":["A glove","A phone","A sock"],"correct":1,"why":"Lo primero que pregunta es si se trata de un teléfono."},
+        {"type":"choice","question":"What is the man's job?","options":["He prepares a shop window.","He sells socks on trains.","He makes legs for a hospital."],"correct":0,"why":"Viste a los maniquíes del escaparate."},
+        {"type":"choice","question":"How can they recognise the leg?","options":["By the name on it","By its red shoe","By the sock on it"],"correct":2,"why":"Lleva un calcetín rojo con un agujero."},
+        {"type":"choice","question":"What is strange at the office?","options":["They have no gloves.","They have more than one leg.","They have never found a phone."],"correct":1,"why":"Tienen tres piernas y nadie ha preguntado por las otras."}
+      ],
+      "dictation": [
+        "I left it on the train that arrives at eight.",
+        "I'm the person who dresses the mannequins in the window.",
+        "We've got a box which is full of gloves."
+      ]
+    },
+    {
+      "id": "en-l25",
+      "level": "B1",
+      "topic": "technology",
+      "title": "The robot in the garden",
+      "situation": "Una presentadora de radio habla con Felix, un reportero que está en un parque.",
+      "can": "Puedo entender una noticia de radio sobre un invento.",
+      "lines": [
+        {"speaker":"A","text":"And now to Queen's Garden, where the flowers are watered by a robot. Felix, are you there?"},
+        {"speaker":"B","text":"Yes, Diane! The robot is called Gerald. He was made by students from the technical school."},
+        {"speaker":"A","text":"And how does he work?"},
+        {"speaker":"B","text":"He's sent out every night at ten. He looks for plants that are dry, and they are watered in a few seconds."},
+        {"speaker":"A","text":"That sounds perfect!"},
+        {"speaker":"B","text":"Well, there was a small problem. Last week some flowers were given water forty times."},
+        {"speaker":"A","text":"Forty times! Which flowers?"},
+        {"speaker":"B","text":"The ones outside the café. They're made of plastic, so they're always dry."},
+        {"speaker":"A","text":"Oh, poor Gerald!"},
+        {"speaker":"B","text":"And yesterday a man was watered too. He was sleeping on a bench."},
+        {"speaker":"A","text":"Was he angry?"},
+        {"speaker":"B","text":"Not at all. He says he feels much greener now."}
+      ],
+      "glossary": [
+        {"word":"to water","translation":"regar"},
+        {"word":"a robot","translation":"un robot"},
+        {"word":"a technical school","translation":"un instituto técnico"},
+        {"word":"to send out","translation":"hacer salir, enviar"},
+        {"word":"dry","translation":"seco"},
+        {"word":"a few seconds","translation":"unos segundos"},
+        {"word":"plastic","translation":"plástico"},
+        {"word":"a bench","translation":"un banco (para sentarse)"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Who made Gerald?","options":["The reporter","Some students","The people from the café"],"correct":1,"why":"*He was made by students from the technical school.*"},
+        {"type":"choice","question":"When does Gerald work?","options":["In the morning","At lunchtime","At night"],"correct":2,"why":"Sale todas las noches a las diez."},
+        {"type":"choice","question":"What does Gerald look for?","options":["Plants that need water","People who are sleeping","Flowers that are green"],"correct":0,"why":"Busca plantas secas para regarlas."},
+        {"type":"choice","question":"Why were some flowers watered so many times?","options":["They weren't real.","They were very big.","It was a very hot week."],"correct":0,"why":"Son de plástico y siempre están secas."},
+        {"type":"choice","question":"How did the man on the bench feel?","options":["He was very angry.","He was ill.","He thought it was funny."],"correct":2,"why":"No se enfadó y bromea: ahora se siente «más verde»."}
+      ],
+      "dictation": [
+        "He was made by students from the technical school.",
+        "Last week some flowers were given water forty times.",
+        "They're made of plastic, so they're always dry."
+      ]
+    },
+    {
+      "id": "en-l26",
+      "level": "B1",
+      "topic": "health",
+      "title": "The wrong room",
+      "situation": "Bruno e Irina hablan en un pasillo después de su primera clase en un centro deportivo.",
+      "can": "Puedo entender qué ha pasado en una clase y qué planes surgen.",
+      "lines": [
+        {"speaker":"A","text":"Irina, can we stop walking for a minute? My legs hurt!"},
+        {"speaker":"B","text":"Mine too, Bruno. I don't remember seeing the word \"salsa\" on the timetable."},
+        {"speaker":"A","text":"We wanted to do gentle stretching! For our backs!"},
+        {"speaker":"B","text":"I know. When the music started, I hoped to leave quietly."},
+        {"speaker":"A","text":"So why did you stay?"},
+        {"speaker":"B","text":"The teacher took my hand and refused to let it go. And you? You kept dancing!"},
+        {"speaker":"A","text":"I was trying to find the door. Everybody followed me!"},
+        {"speaker":"B","text":"They thought it was a new step. They all enjoyed copying you."},
+        {"speaker":"A","text":"How embarrassing! Did you ask about the other class?"},
+        {"speaker":"B","text":"Yes. The stretching is in room four. In room three it's always dancing."},
+        {"speaker":"A","text":"Good. So we know for next Thursday. We must remember to go to room four."},
+        {"speaker":"B","text":"Yes. But Bruno, has your back stopped hurting?"},
+        {"speaker":"A","text":"Wait. Yes, it has!"},
+        {"speaker":"B","text":"Mine too. See you on Thursday in room three?"}
+      ],
+      "glossary": [
+        {"word":"to hurt","translation":"doler"},
+        {"word":"a timetable","translation":"un horario"},
+        {"word":"gentle","translation":"suave"},
+        {"word":"stretching","translation":"estiramientos"},
+        {"word":"the back","translation":"la espalda"},
+        {"word":"to refuse","translation":"negarse"},
+        {"word":"to let go","translation":"soltar"},
+        {"word":"to follow","translation":"seguir"},
+        {"word":"a step","translation":"un paso"},
+        {"word":"embarrassing","translation":"que da vergüenza"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What class did they want to do?","options":["A salsa class","A running class","Something easy for their backs"],"correct":2,"why":"Querían estiramientos suaves para la espalda."},
+        {"type":"choice","question":"Why didn't Irina leave?","options":["She was enjoying the music.","The teacher was holding her hand.","The door was closed."],"correct":1,"why":"La persona que daba la clase no le soltaba la mano."},
+        {"type":"choice","question":"What was Bruno really doing?","options":["Teaching a new step","Looking for the way out","Copying the teacher"],"correct":1,"why":"Intentaba encontrar la puerta, y los demás lo imitaron."},
+        {"type":"choice","question":"What do they discover about their backs?","options":["They don't hurt any more.","They hurt more than before.","They need a doctor."],"correct":0,"why":"A los dos se les ha pasado el dolor."},
+        {"type":"choice","question":"What will they probably do next Thursday?","options":["Do the stretching class","Stay at home","Dance again"],"correct":2,"why":"Irina propone quedar en la sala tres, donde siempre se baila."}
+      ],
+      "dictation": [
+        "I was trying to find the door.",
+        "They all enjoyed copying you.",
+        "We must remember to go to room four."
+      ]
+    },
+    {
+      "id": "en-l27",
+      "level": "B1",
+      "topic": "education",
+      "title": "What Leo said",
+      "situation": "Una profesora y el padre de Leo, un alumno, se ven por primera vez en el colegio.",
+      "can": "Puedo entender quién dijo qué en una conversación.",
+      "lines": [
+        {"speaker":"A","text":"Good afternoon, Mr Novak. I'm Leo's teacher."},
+        {"speaker":"B","text":"Good afternoon. I. Am. Leo's. Father."},
+        {"speaker":"A","text":"Leo told me that you didn't believe in homework."},
+        {"speaker":"B","text":"Sorry? I never said that! He told me that you never gave any homework."},
+        {"speaker":"A","text":"I give homework every day! He said that your dog was ill and that you needed him at home."},
+        {"speaker":"B","text":"We don't have a dog. He told us that the school was closed on Fridays."},
+        {"speaker":"A","text":"Closed! He said he had a piano lesson on Fridays."},
+        {"speaker":"B","text":"We don't have a piano. What did he say about this meeting?"},
+        {"speaker":"A","text":"He asked me if we could cancel it. He said that you were very shy."},
+        {"speaker":"B","text":"And he told me that you only spoke Finnish."},
+        {"speaker":"A","text":"Finnish? Is that why you were speaking slowly?"},
+        {"speaker":"B","text":"Yes, I'm very sorry. Well, he has a great imagination."},
+        {"speaker":"A","text":"He does. He told me he wanted to be a writer."},
+        {"speaker":"B","text":"At last, something true!"}
+      ],
+      "glossary": [
+        {"word":"to believe in","translation":"creer en"},
+        {"word":"homework","translation":"deberes (no tiene plural)"},
+        {"word":"a meeting","translation":"una reunión"},
+        {"word":"to cancel","translation":"cancelar"},
+        {"word":"shy","translation":"tímido"},
+        {"word":"Finnish","translation":"finés, finlandés"},
+        {"word":"imagination","translation":"imaginación"},
+        {"word":"a writer","translation":"un escritor, una escritora"},
+        {"word":"at last","translation":"por fin"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What did Leo tell his father about homework?","options":["It was very difficult.","He did it at school.","The teacher didn't give any."],"correct":2,"why":"*He told me that you never gave any homework.*"},
+        {"type":"choice","question":"What did the teacher hear about the dog?","options":["It ate the homework.","It was not well.","It played the piano."],"correct":1,"why":"Leo dijo que el perro estaba enfermo, pero no tienen perro."},
+        {"type":"choice","question":"What did Leo want to do with this meeting?","options":["Come to it too","Have it on a Friday","Stop it from happening"],"correct":2,"why":"Preguntó si se podía cancelar."},
+        {"type":"choice","question":"Why was the father speaking slowly at first?","options":["He thought the teacher didn't know his language.","He was very shy.","He was learning Finnish."],"correct":0,"why":"Leo le había dicho que ella solo hablaba finés."},
+        {"type":"choice","question":"What do they both believe at the end?","options":["Leo really wants to write.","Leo needs a piano.","Leo should change school."],"correct":0,"why":"Que quiera ser escritor les parece, por fin, verdad."}
+      ],
+      "dictation": [
+        "He told me that you never gave any homework.",
+        "He asked me if we could cancel it.",
+        "He told me he wanted to be a writer."
+      ]
+    },
+    {
+      "id": "en-l28",
+      "level": "B1",
+      "topic": "food",
+      "title": "The cake in the window",
+      "situation": "Una clienta se queja a un camarero en una cafetería.",
+      "can": "Puedo entender una queja y cómo se resuelve.",
+      "lines": [
+        {"speaker":"A","text":"Excuse me. I'm sorry, but I have a problem with this table."},
+        {"speaker":"B","text":"Oh dear. What's wrong, madam?"},
+        {"speaker":"A","text":"It's too low, and the music is so loud that I can't hear my husband."},
+        {"speaker":"B","text":"I'll turn it down. Is that quiet enough?"},
+        {"speaker":"A","text":"Yes, thank you. But the real problem is the cake. It's too hard to cut!"},
+        {"speaker":"B","text":"The cake? But I haven't brought your cake yet."},
+        {"speaker":"A","text":"I know. You were so busy that I took one myself, from the window."},
+        {"speaker":"B","text":"From the window? The pink one, with the strawberries?"},
+        {"speaker":"A","text":"Yes. It was such a beautiful cake that I couldn't wait."},
+        {"speaker":"B","text":"Madam, that cake is made of soap. It's been there for two years."},
+        {"speaker":"A","text":"Soap! That's why my husband is so quiet!"},
+        {"speaker":"B","text":"How much did he eat?"},
+        {"speaker":"A","text":"Enough. There are bubbles when he laughs."},
+        {"speaker":"B","text":"I'll bring him some water, and two pieces of real cake. You don't have to pay for anything."}
+      ],
+      "glossary": [
+        {"word":"low","translation":"bajo"},
+        {"word":"loud","translation":"alto, fuerte (sonido)"},
+        {"word":"to turn down","translation":"bajar (el volumen)"},
+        {"word":"hard","translation":"duro"},
+        {"word":"a strawberry","translation":"una fresa"},
+        {"word":"soap","translation":"jabón"},
+        {"word":"that's why","translation":"por eso"},
+        {"word":"a bubble","translation":"una burbuja, una pompa"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What does the waiter do about the music?","options":["He makes it quieter.","He turns it off.","He changes the song."],"correct":0,"why":"*I'll turn it down*: baja el volumen, no la quita."},
+        {"type":"choice","question":"Where did the cake come from?","options":["The waiter brought it.","Her husband made it.","The customer took it herself."],"correct":2,"why":"La cogió ella del escaparate porque el camarero estaba muy ocupado."},
+        {"type":"choice","question":"Why was the cake so hard?","options":["It was too cold.","It wasn't real food.","It was from last week."],"correct":1,"why":"Es de jabón y lleva dos años en el escaparate."},
+        {"type":"choice","question":"What has happened to the husband?","options":["He has gone home.","He has eaten some soap.","He has broken a tooth."],"correct":1,"why":"Comió «suficiente», y le salen pompas cuando se ríe."},
+        {"type":"choice","question":"How does the waiter solve the problem?","options":["He offers them free cake.","He asks them to leave.","He sells them the pink cake."],"correct":0,"why":"Trae agua y dos trozos de tarta de verdad, sin cobrar nada."}
+      ],
+      "dictation": [
+        "It's too low, and the music is so loud that I can't hear my husband.",
+        "It was such a beautiful cake that I couldn't wait.",
+        "You don't have to pay for anything."
+      ]
+    },
+    {
+      "id": "en-l29",
+      "level": "B2",
+      "topic": "leisure",
+      "title": "A guest at midnight",
+      "situation": "Una periodista entrevista a un hombre que lleva un refugio de montaña.",
+      "can": "Puedo entender una anécdota contada por alguien que la vivió.",
+      "lines": [
+        {"speaker":"A","text":"You've been looking after this mountain hut for twelve summers. Which guest do you remember best?"},
+        {"speaker":"B","text":"Oh, that's easy. Beatriz. She knocked on the door at midnight, in the pouring rain. She'd been climbing since breakfast, and she was carrying the biggest rucksack I'd ever seen."},
+        {"speaker":"A","text":"What had she brought? A tent?"},
+        {"speaker":"B","text":"A waffle maker. An electric one! And three kilos of flour. She'd promised her friends a birthday breakfast at the top."},
+        {"speaker":"A","text":"But you don't have any electricity here."},
+        {"speaker":"B","text":"Only enough for two lamps. But that wasn't the real problem. I asked her where her friends were, and she said, \"Here, of course. I booked months ago.\" Well, nobody had booked. The hut was empty."},
+        {"speaker":"A","text":"So what had happened?"},
+        {"speaker":"B","text":"In the morning the sky had cleared, and we saw some tiny people waving a blanket on the mountain opposite. She'd climbed the wrong one!"},
+        {"speaker":"A","text":"Oh no! And the breakfast?"},
+        {"speaker":"B","text":"I made pancakes with her flour, and we waved back. She left the waffle maker here. I keep my socks in it."}
+      ],
+      "glossary": [
+        {"word":"a mountain hut","translation":"un refugio de montaña"},
+        {"word":"the pouring rain","translation":"la lluvia a cántaros"},
+        {"word":"a rucksack","translation":"una mochila"},
+        {"word":"a waffle maker","translation":"una gofrera"},
+        {"word":"the flour","translation":"la harina"},
+        {"word":"clear","translation":"despejarse (el cielo)"},
+        {"word":"wave","translation":"agitar, saludar con la mano"},
+        {"word":"a blanket","translation":"una manta"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What was the weather like when the guest arrived?","options":["It was raining hard.","It was snowing.","The sky was clear."],"correct":0,"why":"Llegó *in the pouring rain*; el cielo no se despejó hasta la mañana."},
+        {"type":"choice","question":"Why had she brought such an unusual object?","options":["To sell it to the hut keeper","To keep her clothes dry","To cook for a celebration"],"correct":2,"why":"Había prometido a sus amistades un desayuno de cumpleaños en la cima."},
+        {"type":"choice","question":"What seemed strange to the man about her booking?","options":["She had booked for the following month.","There was no record of anyone coming.","Her friends had cancelled it that evening."],"correct":1,"why":"Ella decía que había reservado hacía meses, pero *nobody had booked*."},
+        {"type":"choice","question":"What did they discover in the morning?","options":["Her friends had gone home without her.","Her friends were on another mountain.","Her friends had slept outside the hut."],"correct":1,"why":"Vieron gente saludando desde la montaña de enfrente: se había equivocado de cima."},
+        {"type":"choice","question":"What does the man use the waffle maker for now?","options":["Storing things","Making breakfast","Heating the hut"],"correct":0,"why":"Dice que guarda en ella los calcetines: *I keep my socks in it*."}
+      ],
+      "dictation": [
+        "She'd promised her friends a birthday breakfast at the top.",
+        "But you don't have any electricity here.",
+        "I made pancakes with her flour, and we waved back."
+      ]
+    },
+    {
+      "id": "en-l30",
+      "level": "B2",
+      "topic": "family",
+      "title": "Who ate the cake?",
+      "situation": "Una madre y su hijo encuentran vacía la lata donde guardaban una tarta.",
+      "can": "Puedo entender cómo dos personas razonan y descartan posibilidades.",
+      "lines": [
+        {"speaker":"A","text":"Leo, the tin is empty! Grandpa's birthday cake has gone!"},
+        {"speaker":"B","text":"Don't look at me, Mum. I've been at school all day. It must have been the dog."},
+        {"speaker":"A","text":"The dog can't have opened a tin, eaten a cake and put the lid back on."},
+        {"speaker":"B","text":"True. What about Dad? He might have got hungry."},
+        {"speaker":"A","text":"He can't have. He was at the dentist's this morning. He can't even drink soup."},
+        {"speaker":"B","text":"Then it must be somebody tall, because the tin was on the top shelf. And look! There are crumbs all the way to the piano."},
+        {"speaker":"A","text":"The piano? Nobody here plays the piano except…"},
+        {"speaker":"B","text":"And whose glasses are these, next to the tin?"},
+        {"speaker":"A","text":"Oh, no. He must have thought it was a present."},
+        {"speaker":"B","text":"Well, it was a present, Mum. He just couldn't wait until five o'clock."},
+        {"speaker":"A","text":"But the guests will be here in an hour! What are we going to do?"},
+        {"speaker":"B","text":"Put the candles on the cheese. And don't say a word: he might feel guilty and wash the dishes."}
+      ],
+      "glossary": [
+        {"word":"a tin","translation":"una lata"},
+        {"word":"the lid","translation":"la tapa"},
+        {"word":"a shelf","translation":"un estante"},
+        {"word":"a crumb","translation":"una miga"},
+        {"word":"except","translation":"excepto, salvo"},
+        {"word":"a candle","translation":"una vela"},
+        {"word":"feel guilty","translation":"sentirse culpable"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why isn't the dog a serious suspect?","options":["The tin was closed again.","The dog was outside.","The cake was not touched."],"correct":0,"why":"Un perro no puede haber vuelto a poner la tapa: *put the lid back on*."},
+        {"type":"choice","question":"Why can't it have been the father?","options":["He was at work all day.","He doesn't like cake.","He is having trouble eating."],"correct":2,"why":"Fue al dentista por la mañana y *he can't even drink soup*."},
+        {"type":"choice","question":"What tells them that the thief is tall?","options":["How big the crumbs were","Where the tin was kept","Where the glasses were left"],"correct":1,"why":"La lata estaba en el estante más alto: *on the top shelf*."},
+        {"type":"choice","question":"Who do they decide ate the cake?","options":["One of the guests","Someone who came to repair the piano","The person whose birthday it is"],"correct":2,"why":"Las gafas y el piano señalan al abuelo, y la tarta era para su cumpleaños."},
+        {"type":"choice","question":"What does Leo suggest doing?","options":["Using other food instead of the cake","Buying another cake quickly","Asking Grandpa to say sorry"],"correct":0,"why":"Propone poner las velas en el queso: *Put the candles on the cheese*."}
+      ],
+      "dictation": [
+        "There are crumbs all the way to the piano.",
+        "He must have thought it was a present.",
+        "He just couldn't wait until five o'clock."
+      ]
+    },
+    {
+      "id": "en-l31",
+      "level": "B2",
+      "topic": "travel",
+      "title": "The lives we didn't live",
+      "situation": "Rosalind y Kofi, que se conocen desde hace muchos años, charlan en un banco del parque.",
+      "can": "Puedo entender a dos personas que comparan lo que hicieron con lo que podrían haber hecho.",
+      "lines": [
+        {"speaker":"A","text":"Do you know what I found yesterday, Kofi? My letter from the circus school in Montreal. They offered me a place when I was nineteen."},
+        {"speaker":"B","text":"You never told me that! Why didn't you go?"},
+        {"speaker":"A","text":"My mother cried for a week. If I'd gone, I would have seen the whole world."},
+        {"speaker":"B","text":"You'd have broken both legs, Rosalind."},
+        {"speaker":"A","text":"Maybe. And you? What should you have done?"},
+        {"speaker":"B","text":"I should have bought that lighthouse. It cost less than a car! If I'd bought it, I'd be sitting there now, looking at the waves."},
+        {"speaker":"A","text":"You feel sick when you look at a fountain."},
+        {"speaker":"B","text":"That's true. And I wouldn't have learnt to cook, because there wasn't a kitchen."},
+        {"speaker":"A","text":"Then I'm glad you didn't buy it. This sandwich is wonderful."},
+        {"speaker":"B","text":"Hey! That was mine!"},
+        {"speaker":"A","text":"You see? If I'd joined the circus and you'd moved to the lighthouse, you'd have eaten it all by yourself."},
+        {"speaker":"B","text":"Yes, Rosalind. I've just been thinking about that."}
+      ],
+      "glossary": [
+        {"word":"offer someone a place","translation":"ofrecer una plaza a alguien"},
+        {"word":"break a leg","translation":"romperse una pierna"},
+        {"word":"a lighthouse","translation":"un faro"},
+        {"word":"the waves","translation":"las olas"},
+        {"word":"feel sick","translation":"marearse, tener náuseas"},
+        {"word":"a fountain","translation":"una fuente"},
+        {"word":"I'm glad","translation":"me alegro"},
+        {"word":"by yourself","translation":"a solas, sin nadie"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What had Rosalind been offered as a young woman?","options":["The chance to train as a performer","A job on a ship","A house by the sea"],"correct":0,"why":"Le ofrecieron una plaza en una escuela de circo en Montreal."},
+        {"type":"choice","question":"Why did she turn it down?","options":["Her mother was very upset.","She had broken her leg.","It was too expensive."],"correct":0,"why":"Dice que su madre lloró durante una semana: *My mother cried for a week*."},
+        {"type":"choice","question":"What does Kofi regret?","options":["Selling his car too soon","Not going to Montreal","Not buying an unusual home"],"correct":2,"why":"Cree que tendría que haber comprado un faro: *I should have bought that lighthouse*."},
+        {"type":"choice","question":"Why does Rosalind mention a fountain?","options":["To suggest a better place to sit","To show that he couldn't live near the sea","To explain where she lost her letter"],"correct":1,"why":"Se marea hasta mirando una fuente, así que en un faro lo pasaría mal."},
+        {"type":"choice","question":"What is Kofi probably thinking at the end?","options":["He should have visited the circus.","In the other life, he would have more lunch.","Rosalind makes better sandwiches than he does."],"correct":1,"why":"Ella se come su bocadillo; en la otra vida se lo habría comido todo él."}
+      ],
+      "dictation": [
+        "If I'd gone, I would have seen the whole world.",
+        "It cost less than a car!",
+        "Then I'm glad you didn't buy it."
+      ]
+    },
+    {
+      "id": "en-l32",
+      "level": "B2",
+      "topic": "feelings",
+      "title": "A message for my younger self",
+      "situation": "Una mujer graba un mensaje de voz para la chica que fue a los dieciséis años.",
+      "can": "Puedo entender deseos y consejos en un mensaje personal.",
+      "lines": [
+        {"speaker":"A","text":"Hello, Imani. This is you, forty years later. Yes, we still have the same laugh. No, we never learnt to whistle."},
+        {"speaker":"A","text":"I wish I could tell you everything, but I'll keep it short. Stop worrying about your nose. Nobody has ever mentioned it. I wish you'd worried about your knees instead."},
+        {"speaker":"A","text":"I wish we'd kept in touch with Clara after school. We thought she'd call, and she thought we would. It took us eleven years to pick up the phone. Call her first, please."},
+        {"speaker":"A","text":"If only you'd learnt to swim when Uncle Joe offered! I had my first lesson last month, with six children and a plastic duck."},
+        {"speaker":"A","text":"Don't be sad about Daniel. One day you'll meet him in a supermarket, and you'll be very, very glad."},
+        {"speaker":"A","text":"And now, the real reason for this message. I'm standing in front of the blue box, the one with your diary in it. I wish you'd told somebody, anybody, where you put the key."}
+      ],
+      "glossary": [
+        {"word":"whistle","translation":"silbar"},
+        {"word":"mention","translation":"mencionar"},
+        {"word":"a knee","translation":"una rodilla"},
+        {"word":"keep in touch","translation":"mantener el contacto"},
+        {"word":"pick up the phone","translation":"coger el teléfono, llamar"},
+        {"word":"offer","translation":"ofrecerse"},
+        {"word":"a lesson","translation":"una clase"},
+        {"word":"a diary","translation":"un diario"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What does Imani say about her nose?","options":["It looks better than before.","It was never worth worrying about.","People often talk about it."],"correct":1,"why":"Nadie la ha mencionado nunca: *Nobody has ever mentioned it*."},
+        {"type":"choice","question":"Why did she lose contact with Clara?","options":["Each of them waited for the other to call.","They had a serious argument.","Clara moved to another country."],"correct":0,"why":"*We thought she'd call, and she thought we would*: ninguna dio el primer paso."},
+        {"type":"choice","question":"What do we learn about her swimming?","options":["Uncle Joe taught her as a child.","She teaches a group of children.","She has only just started."],"correct":2,"why":"Tuvo su primera clase el mes pasado, con seis niños."},
+        {"type":"choice","question":"What will Imani feel when she sees Daniel again?","options":["Sadness at losing him","Relief that they are not together","Surprise that he remembers her"],"correct":1,"why":"Le dice que no esté triste, porque al verlo se alegrará mucho de que terminara."},
+        {"type":"choice","question":"What does she really need from her younger self?","options":["To have her diary finished","To be forgiven for a mistake","To know where something is"],"correct":2,"why":"Quiere abrir la caja azul y no sabe dónde dejó la llave."}
+      ],
+      "dictation": [
+        "No, we never learnt to whistle.",
+        "It took us eleven years to pick up the phone.",
+        "I had my first lesson last month, with six children and a plastic duck."
+      ]
+    },
+    {
+      "id": "en-l33",
+      "level": "B2",
+      "topic": "shopping",
+      "title": "Seven minutes fast",
+      "situation": "Una clienta va a recoger un reloj de pared a un taller.",
+      "can": "Puedo entender una conversación sobre un encargo y sus detalles.",
+      "lines": [
+        {"speaker":"A","text":"Good morning. I'm here for my grandmother's clock. I left it to be cleaned."},
+        {"speaker":"B","text":"Ah, yes, the one with the painted birds. It's been cleaned, and I've had a new glass made for the front."},
+        {"speaker":"A","text":"It's beautiful! But wait. What time does it say?"},
+        {"speaker":"B","text":"The right time, of course. It was seven minutes fast, so I corrected it."},
+        {"speaker":"A","text":"Oh dear. I should have told you. It has to be seven minutes fast."},
+        {"speaker":"B","text":"You want to have a clock put wrong? In forty years, nobody has ever asked me for that."},
+        {"speaker":"A","text":"It was my grandmother's trick. She loved visitors, but she loved her bed more. At ten to eleven, she would point at the clock and say, \"Goodness, is it so late?\""},
+        {"speaker":"B","text":"Well, that explains something. I found this inside. It's a piece of paper, and it's been there for years."},
+        {"speaker":"A","text":"That's her writing! What does it say?"},
+        {"speaker":"B","text":"It says, \"To the clock mender: hands off. I know what I'm doing.\""}
+      ],
+      "glossary": [
+        {"word":"fast","translation":"adelantado (un reloj)"},
+        {"word":"correct","translation":"corregir, poner bien"},
+        {"word":"a trick","translation":"un truco"},
+        {"word":"point at","translation":"señalar"},
+        {"word":"goodness","translation":"madre mía"},
+        {"word":"a clock mender","translation":"una persona que arregla relojes"},
+        {"word":"hands off","translation":"no tocar, las manos quietas"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What has been done to the clock besides the cleaning?","options":["Its birds have been painted again.","It has been made to run faster.","It has a new piece of glass."],"correct":2,"why":"Ha encargado un cristal nuevo: *I've had a new glass made for the front*."},
+        {"type":"choice","question":"Why is the customer worried?","options":["The clock now shows the correct time.","The clock was not ready.","The work was too expensive."],"correct":0,"why":"Tiene que ir siete minutos adelantado y él lo ha puesto en hora."},
+        {"type":"choice","question":"How does the mender feel about her request?","options":["He finds it very unusual.","He thinks it can't be done.","He has often heard it before."],"correct":0,"why":"En cuarenta años nadie le había pedido algo así."},
+        {"type":"choice","question":"Why did the grandmother keep the clock like that?","options":["To arrive on time everywhere","To get up before her family","To make her guests leave earlier"],"correct":2,"why":"Le encantaban las visitas, pero más su cama; señalaba el reloj para que se fueran."},
+        {"type":"choice","question":"What does the note show?","options":["She did not trust her granddaughter.","She expected somebody to correct the clock.","She had tried to mend it herself."],"correct":1,"why":"El mensaje se dirige a quien lo arregle: *hands off*."}
+      ],
+      "dictation": [
+        "It's been cleaned, and I've had a new glass made for the front.",
+        "It has to be seven minutes fast.",
+        "She loved visitors, but she loved her bed more."
+      ]
+    },
+    {
+      "id": "en-l34",
+      "level": "B2",
+      "topic": "paperwork",
+      "title": "A swimming pool on the third floor",
+      "situation": "Una mujer llama a la compañía del agua por una factura.",
+      "can": "Puedo entender una reclamación por teléfono y la respuesta que recibe.",
+      "lines": [
+        {"speaker":"A","text":"Good afternoon. I'm calling about my water bill. You've charged me for filling a swimming pool."},
+        {"speaker":"B","text":"I see. And would you like to pay in two parts?"},
+        {"speaker":"A","text":"I'd like not to pay at all. I live in a flat on the third floor. I don't have a swimming pool."},
+        {"speaker":"B","text":"Are you quite sure, madam?"},
+        {"speaker":"A","text":"I think I'd have noticed. I wrote to you in March, and somebody promised to correct it. Then I got a leaflet that advised me to cover the pool in winter."},
+        {"speaker":"B","text":"I do apologise for that. Let me check. It seems there's another Mrs Romero, at number fifty. You're at number fifteen."},
+        {"speaker":"A","text":"So she's been receiving my bills?"},
+        {"speaker":"B","text":"Yes. She rang us last week. She refused to believe that she'd used so little water."},
+        {"speaker":"A","text":"And what did you suggest?"},
+        {"speaker":"B","text":"Well, my colleague advised her to wash more often."},
+        {"speaker":"A","text":"Oh, poor woman! Could you give her a message? I'll forgive everything if she invites me for a swim."}
+      ],
+      "glossary": [
+        {"word":"a bill","translation":"una factura"},
+        {"word":"charge","translation":"cobrar"},
+        {"word":"fill","translation":"llenar"},
+        {"word":"quite sure","translation":"del todo segura"},
+        {"word":"a leaflet","translation":"un folleto"},
+        {"word":"apologise","translation":"pedir disculpas"},
+        {"word":"a colleague","translation":"alguien del mismo trabajo"},
+        {"word":"forgive","translation":"perdonar"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What is wrong with the bill?","options":["It arrived several months late.","It includes water the caller never used.","It must be paid all at once."],"correct":1,"why":"Le cobran por llenar una piscina que no tiene."},
+        {"type":"choice","question":"What happened after she wrote in March?","options":["The mistake was put right.","She received useless advice.","Somebody visited her flat."],"correct":1,"why":"Le llegó un folleto que le aconsejaba cubrir la piscina en invierno."},
+        {"type":"choice","question":"What caused the mistake?","options":["Two similar addresses and the same surname","A broken machine in the building","A neighbour who gave a false name"],"correct":0,"why":"Hay otra señora Romero en el número cincuenta, y ella vive en el quince."},
+        {"type":"choice","question":"Why did the other Mrs Romero call?","options":["Her pool was losing water.","She had been told about the mistake.","Her bill seemed too low."],"correct":2,"why":"No podía creer que hubiera gastado tan poca agua."},
+        {"type":"choice","question":"What does the caller want in the end?","options":["To receive a letter of apology","To enjoy the other woman's pool","To speak to another employee"],"correct":1,"why":"Lo perdonará todo si la otra la invita a nadar."}
+      ],
+      "dictation": [
+        "You've charged me for filling a swimming pool.",
+        "I think I'd have noticed.",
+        "She refused to believe that she'd used so little water."
+      ]
+    },
+    {
+      "id": "en-l35",
+      "level": "B2",
+      "topic": "culture",
+      "title": "The audio guide",
+      "situation": "Un visitante escucha la audioguía de un palacio y le hace preguntas a la máquina.",
+      "can": "Puedo distinguir la información de las opiniones en una audioguía.",
+      "lines": [
+        {"speaker":"A","text":"Welcome to room four. On your left you can see a vase made in the eighteenth century, which I have now described eleven thousand times."},
+        {"speaker":"B","text":"Sorry, what did you say?"},
+        {"speaker":"A","text":"Nothing. Above the fireplace hangs a portrait of the duchess, who is holding a small dog. The dog looks more intelligent, which is not only my opinion."},
+        {"speaker":"B","text":"Are you supposed to say that?"},
+        {"speaker":"A","text":"I was recorded by an actor who dreamt of playing kings. Instead, he got vases. Please move on to the bed."},
+        {"speaker":"B","text":"It's enormous!"},
+        {"speaker":"A","text":"The duke, who was afraid of the dark, slept here with four servants holding candles. None of them ever slept, which explains the burnt curtains."},
+        {"speaker":"B","text":"That's much more interesting than the vase."},
+        {"speaker":"A","text":"Thank you. Nobody has ever told me that. The visitors standing behind you, for example, are listening to the French version, which is terribly serious."},
+        {"speaker":"B","text":"And what's in room five?"},
+        {"speaker":"A","text":"The gift shop, designed by somebody without a heart. I'd leave by the window."}
+      ],
+      "glossary": [
+        {"word":"a vase","translation":"un jarrón"},
+        {"word":"a fireplace","translation":"una chimenea"},
+        {"word":"a duchess","translation":"una duquesa"},
+        {"word":"record","translation":"grabar"},
+        {"word":"dream (dreamt) of","translation":"soñar con"},
+        {"word":"a servant","translation":"un criado, una criada"},
+        {"word":"burnt","translation":"quemado"},
+        {"word":"a gift shop","translation":"una tienda de regalos"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How does the guide feel about the vase?","options":["Proud of its great age","Bored with talking about it","Worried that it may be broken"],"correct":1,"why":"Lo ha descrito *eleven thousand times*: está harta de hacerlo."},
+        {"type":"choice","question":"What does the guide suggest about the duchess?","options":["She painted the picture herself.","She was cruel to her dog.","She did not look very clever."],"correct":2,"why":"Dice que el perro parece más inteligente que ella."},
+        {"type":"choice","question":"What do we learn about the actor?","options":["He had hoped for more important work.","He was related to the duke.","He also recorded the French version."],"correct":0,"why":"Soñaba con hacer de rey, pero le tocaron los jarrones."},
+        {"type":"choice","question":"Why were the curtains burnt?","options":["Tired people were holding candles near them.","The duke lit a fire in his bedroom.","A visitor had an accident."],"correct":0,"why":"El duque temía la oscuridad y cuatro criados que nunca dormían sostenían las velas."},
+        {"type":"choice","question":"What does the guide think of room five?","options":["It holds the best painting.","It is closed to the public.","It isn't worth visiting."],"correct":2,"why":"Dice que diseñó la tienda *somebody without a heart* y aconseja salir por la ventana."}
+      ],
+      "dictation": [
+        "The dog looks more intelligent, which is not only my opinion.",
+        "None of them ever slept, which explains the burnt curtains.",
+        "The gift shop, designed by somebody without a heart."
+      ]
+    },
+    {
+      "id": "en-l36",
+      "level": "B2",
+      "topic": "city",
+      "title": "A street without cars",
+      "situation": "En una radio local debaten el dueño de una ferretería y una vecina de la calle Mayor.",
+      "can": "Puedo seguir un debate e identificar los argumentos de cada parte.",
+      "lines": [
+        {"speaker":"A","text":"I've had my shop here for thirty years. If cars can't get in, nobody will buy a ladder from me. By Christmas I'll have closed."},
+        {"speaker":"B","text":"Or by Christmas you'll have sold two hundred bicycle locks, Mr Novak. People will still be buying things. They'll just be walking to your door."},
+        {"speaker":"A","text":"With a ladder on their backs?"},
+        {"speaker":"B","text":"We'll have deliveries every morning until ten. And think about the rest: in two years, children will be playing outside, and the trees will have grown."},
+        {"speaker":"A","text":"And the noise? They'll be shouting under my window at midnight."},
+        {"speaker":"B","text":"At the moment you've got four hundred cars under your window. Have you slept well this year?"},
+        {"speaker":"A","text":"Not since we moved here, to be honest."},
+        {"speaker":"B","text":"So, will you be voting against the plan on Sunday?"},
+        {"speaker":"A","text":"I haven't decided. Tell me one thing. Will there be benches?"},
+        {"speaker":"B","text":"Twenty of them."},
+        {"speaker":"A","text":"Then somebody will be putting them together, and that person will be needing screws. Let's talk after the programme."}
+      ],
+      "glossary": [
+        {"word":"a ladder","translation":"una escalera de mano"},
+        {"word":"a lock","translation":"un candado"},
+        {"word":"a delivery","translation":"una entrega, un reparto"},
+        {"word":"grow (grown)","translation":"crecer"},
+        {"word":"shout","translation":"gritar"},
+        {"word":"to be honest","translation":"para ser sincero"},
+        {"word":"vote against","translation":"votar en contra"},
+        {"word":"a bench","translation":"un banco"},
+        {"word":"a screw","translation":"un tornillo"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What is Mr Novak afraid of?","options":["Having to sell bicycles","Moving to another street","Losing his business"],"correct":2,"why":"Teme haber cerrado para Navidad: *By Christmas I'll have closed*."},
+        {"type":"choice","question":"What does the woman say about customers?","options":["They will only come in the morning.","They will arrive in a different way.","They will spend less money."],"correct":1,"why":"*They'll just be walking to your door*: seguirán comprando, pero irán a pie."},
+        {"type":"choice","question":"How does she answer the argument about noise?","options":["She says children will not be allowed at night.","She compares it with the present noise.","She promises that he will get new windows."],"correct":1,"why":"Le recuerda los cuatrocientos coches que ya pasan bajo su ventana."},
+        {"type":"choice","question":"What does Mr Novak admit?","options":["The street already keeps him awake.","He has already voted.","He prefers driving to walking."],"correct":0,"why":"No ha dormido bien desde que se mudaron allí."},
+        {"type":"choice","question":"Why does he ask about benches?","options":["He needs a place to rest.","He thinks they will bring more noise.","He sees a chance to sell something."],"correct":2,"why":"Alguien tendrá que montarlos y necesitará tornillos, que él vende."}
+      ],
+      "dictation": [
+        "By Christmas I'll have closed.",
+        "They'll just be walking to your door.",
+        "Then somebody will be putting them together, and that person will be needing screws."
+      ]
+    },
+    {
+      "id": "en-l37",
+      "level": "B2",
+      "topic": "sport",
+      "title": "Four minutes of cold water",
+      "situation": "En la orilla del mar, una persona nueva habla con una veterana de un grupo de natación en agua fría.",
+      "can": "Puedo entender una conversación con expresiones informales.",
+      "lines": [
+        {"speaker":"A","text":"Hello, is this the cold water swimming group? I'm Dev. I nearly turned round at the car park."},
+        {"speaker":"B","text":"Everybody does. I'm Marguerite. Take your coat off, but keep your hat on."},
+        {"speaker":"A","text":"How do you put up with the cold?"},
+        {"speaker":"B","text":"You don't. You scream. The trick is to breathe out slowly and go in little by little. Never jump, and never go in alone."},
+        {"speaker":"A","text":"And how long do you stay in?"},
+        {"speaker":"B","text":"In winter? About four minutes."},
+        {"speaker":"A","text":"Four minutes? I got up at five and drove for an hour!"},
+        {"speaker":"B","text":"Ah, but then we get out, warm up and have breakfast. That takes about two hours. Olek brings the soup, and I make a ginger cake."},
+        {"speaker":"A","text":"So it's really a breakfast club."},
+        {"speaker":"B","text":"Shh! We tried to cut out the swimming once. We met up in a nice warm café instead. But we ran out of things to say, and the cake didn't taste the same."},
+        {"speaker":"A","text":"All right. I'm going in. Will you look after my glasses?"},
+        {"speaker":"B","text":"Of course. And Dev, the sea's that way. You're walking towards the cake."}
+      ],
+      "glossary": [
+        {"word":"turn round","translation":"dar media vuelta"},
+        {"word":"scream","translation":"chillar"},
+        {"word":"breathe out","translation":"soltar el aire"},
+        {"word":"little by little","translation":"poco a poco"},
+        {"word":"warm up","translation":"entrar en calor"},
+        {"word":"ginger","translation":"jengibre"},
+        {"word":"meet up","translation":"quedar, reunirse"},
+        {"word":"taste","translation":"saber (a algo)"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How did Dev feel when he arrived?","options":["Sure that he would enjoy it","Annoyed because nobody was there","Tempted to go home"],"correct":2,"why":"*I nearly turned round at the car park*: estuvo a punto de volverse."},
+        {"type":"choice","question":"What does Marguerite advise him to do?","options":["To jump in without thinking","To enter the water slowly","To take off all his warm clothes at once"],"correct":1,"why":"*Go in little by little*, y nunca saltar."},
+        {"type":"choice","question":"What surprises Dev?","options":["The group meets in winter.","The breakfast isn't free.","The time in the water is very short."],"correct":2,"why":"Se levantó a las cinco y condujo una hora… para cuatro minutos."},
+        {"type":"choice","question":"What happened when the group stopped swimming?","options":["The meetings became less fun.","More people joined them.","They found a better cake."],"correct":0,"why":"Se quedaron sin temas de conversación y la tarta no sabía igual."},
+        {"type":"choice","question":"What does Marguerite notice at the end?","options":["Dev is going in the wrong direction.","Dev has forgotten his glasses.","Dev has already eaten the cake."],"correct":0,"why":"El mar está hacia el otro lado: *You're walking towards the cake*."}
+      ],
+      "dictation": [
+        "Take your coat off, but keep your hat on.",
+        "I got up at five and drove for an hour!",
+        "But we ran out of things to say, and the cake didn't taste the same."
+      ]
+    },
+    {
+      "id": "en-l38",
+      "level": "B2",
+      "topic": "society",
+      "title": "Four nights of accordions",
+      "situation": "Dos vecinos, el señor Lindholm y Rosa, hablan en el portal sobre el festival del barrio.",
+      "can": "Puedo entender un desacuerdo y ver en qué ceden las dos personas.",
+      "lines": [
+        {"speaker":"A","text":"Good morning, Mr Lindholm. Did you sleep well?"},
+        {"speaker":"B","text":"Sleep? Despite two pillows on my head, I heard every single accordion. Two nights, Rosa, and two more to come! I'm writing to the council."},
+        {"speaker":"A","text":"Although it's loud, it only happens once a year. And the bakery sells more in those four days than in the whole of March."},
+        {"speaker":"B","text":"The bakery closes at six, whereas the accordions start at eleven."},
+        {"speaker":"A","text":"That's true. They could finish earlier. But last night I danced with neighbours I'd never spoken to, even though I've lived here for ten years."},
+        {"speaker":"B","text":"Hmm. And did anyone ask about me?"},
+        {"speaker":"A","text":"Everybody! They were wondering who the man at the window was. The one clapping in time."},
+        {"speaker":"B","text":"I wasn't clapping. I was closing the shutters. Repeatedly."},
+        {"speaker":"A","text":"So shall I sign your letter?"},
+        {"speaker":"B","text":"Not yet. I'm changing one line. It said \"Stop the music.\" However, my grandson's playing on Saturday, so now it says \"Stop the music on Sunday.\""}
+      ],
+      "glossary": [
+        {"word":"a pillow","translation":"una almohada"},
+        {"word":"every single","translation":"todos y cada uno de"},
+        {"word":"the council","translation":"el ayuntamiento"},
+        {"word":"loud","translation":"ruidoso"},
+        {"word":"wonder","translation":"preguntarse"},
+        {"word":"clap","translation":"dar palmas"},
+        {"word":"in time","translation":"al compás"},
+        {"word":"the shutters","translation":"las contraventanas"},
+        {"word":"sign","translation":"firmar"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What is Mr Lindholm's main complaint?","options":["The hour at which the music is played","The number of visitors in the street","The quality of the musicians"],"correct":0,"why":"No puede dormir: los acordeones empiezan a las once."},
+        {"type":"choice","question":"Which argument does Rosa give in favour of the festival?","options":["It attracts famous artists.","It is paid for by the council.","It is good for a local business."],"correct":2,"why":"La panadería vende más en esos cuatro días que en todo marzo."},
+        {"type":"choice","question":"On what point does Rosa agree with him?","options":["The festival should move to March.","The music could end sooner.","There are too many accordions."],"correct":1,"why":"Dice *That's true. They could finish earlier.*"},
+        {"type":"choice","question":"What did the neighbours think about the man at the window?","options":["He was angry with them.","He was enjoying the music.","He was one of the performers."],"correct":1,"why":"Creían que daba palmas al compás."},
+        {"type":"choice","question":"Why does he change his letter?","options":["A member of his family is taking part.","Rosa refuses to sign it.","He enjoyed dancing with the neighbours."],"correct":0,"why":"Su nieto toca el sábado, así que ahora solo pide silencio el domingo."}
+      ],
+      "dictation": [
+        "Despite two pillows on my head, I heard every single accordion.",
+        "The bakery closes at six, whereas the accordions start at eleven.",
+        "They were wondering who the man at the window was."
+      ]
+    },
+    {
+      "id": "en-l39",
+      "level": "B2",
+      "topic": "food",
+      "title": "The night baker",
+      "situation": "Un periodista visita a una panadera a las tres de la madrugada.",
+      "can": "Puedo entender una entrevista sobre un horario poco común.",
+      "lines": [
+        {"speaker":"A","text":"It's three in the morning, Wilma. Are you used to getting up at this hour?"},
+        {"speaker":"B","text":"I don't get up, dear. I haven't been to bed. I sleep from noon until eight."},
+        {"speaker":"A","text":"Was it hard to get used to it?"},
+        {"speaker":"B","text":"The first year was awful. I used to fall asleep at parties. Once I fell asleep at my own wedding."},
+        {"speaker":"A","text":"Wouldn't you rather have a normal timetable?"},
+        {"speaker":"B","text":"I'd rather have this one. At night the town tells you its secrets. The mayor comes to the back door for a warm roll, because he's supposed to be on a diet. I'd better not say that on the radio."},
+        {"speaker":"A","text":"Er, we're recording."},
+        {"speaker":"B","text":"Oh, he's used to it. Everybody knows."},
+        {"speaker":"A","text":"And what happens when you go on holiday?"},
+        {"speaker":"B","text":"That's the funny part. Last summer we went to a lovely hotel by the sea. I couldn't sleep, so at two I went down to the kitchen. By the end of the week they were selling my bread at reception."},
+        {"speaker":"A","text":"And your husband?"},
+        {"speaker":"B","text":"He slept like a log. He's a night porter!"}
+      ],
+      "glossary": [
+        {"word":"noon","translation":"mediodía"},
+        {"word":"awful","translation":"horrible"},
+        {"word":"a timetable","translation":"un horario"},
+        {"word":"the mayor","translation":"el alcalde"},
+        {"word":"a roll","translation":"un panecillo"},
+        {"word":"be on a diet","translation":"estar a dieta"},
+        {"word":"sleep like a log","translation":"dormir como un tronco"},
+        {"word":"a night porter","translation":"un portero de noche"}
+      ],
+      "questions": [
+        {"type":"choice","question":"When does Wilma normally sleep?","options":["During the afternoon","From eight until noon","In two short parts"],"correct":0,"why":"*I sleep from noon until eight*: desde el mediodía hasta las ocho de la tarde."},
+        {"type":"choice","question":"What happened during her first year as a baker?","options":["She burnt the bread every night.","She nearly left her job.","Sleep caught her at the wrong moments."],"correct":2,"why":"Se quedaba dormida en las fiestas y hasta en su propia boda."},
+        {"type":"choice","question":"Why does the mayor use the back door?","options":["He likes to help in the kitchen.","He does not want to be seen eating.","The front door is locked at night."],"correct":1,"why":"En teoría está a dieta: *he's supposed to be on a diet*."},
+        {"type":"choice","question":"What did Wilma do on holiday?","options":["She learnt to sleep at night.","She opened a small bakery by the sea.","She went on working at night."],"correct":2,"why":"Como no podía dormir, bajaba a la cocina del hotel a hacer pan."},
+        {"type":"choice","question":"Why is it funny that her husband slept so well?","options":["He is used to being awake at night, too.","He had promised to help her.","He never sleeps in hotels."],"correct":0,"why":"Es portero de noche, así que lo normal sería que tampoco pudiera dormir."}
+      ],
+      "dictation": [
+        "Once I fell asleep at my own wedding.",
+        "At night the town tells you its secrets.",
+        "By the end of the week they were selling my bread at reception."
+      ]
+    },
+    {
+      "id": "en-l40",
+      "level": "B2",
+      "topic": "conversation",
+      "title": "A speech off the script",
+      "situation": "En la fiesta de despedida de una vecina, Gareth lee un discurso que ha preparado.",
+      "can": "Puedo entender un discurso informal con cambios sobre la marcha.",
+      "lines": [
+        {"speaker":"A","text":"Good evening, everybody. I've written a speech, so please sit down. \"Dear Mina. Never have we had a neighbour like you. Not only did you start our choir, but you also bought two onions and a light bulb.\" Sorry. That's my shopping list."},
+        {"speaker":"B","text":"Go on, Gareth, I like it!"},
+        {"speaker":"A","text":"Right. I'll do it without the paper. What I wanted to say is this. It was Mina who knocked on my door when I was new here and didn't know anyone. She said she needed some salt."},
+        {"speaker":"B","text":"I did need salt!"},
+        {"speaker":"A","text":"You had six packets, Mina. I saw them later. What you needed was to know if I was all right."},
+        {"speaker":"B","text":"Well. You did look a bit pale."},
+        {"speaker":"A","text":"So what I'll miss most isn't the choir. It's that knock. This building's going to be very quiet without you."},
+        {"speaker":"B","text":"Gareth, dear, I'm only moving across the road."},
+        {"speaker":"A","text":"I know! But it's a very wide road. So we've all bought you a present. It's a kilo of salt."}
+      ],
+      "glossary": [
+        {"word":"a choir","translation":"un coro"},
+        {"word":"a light bulb","translation":"una bombilla"},
+        {"word":"go on","translation":"sigue, continúa"},
+        {"word":"knock","translation":"llamar a la puerta (con los nudillos)"},
+        {"word":"a packet","translation":"un paquete"},
+        {"word":"pale","translation":"pálido"},
+        {"word":"across the road","translation":"al otro lado de la calle"},
+        {"word":"wide","translation":"ancho"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What goes wrong at the beginning of the speech?","options":["Gareth mixes up two texts.","Gareth forgets Mina's name.","The guests refuse to sit down."],"correct":0,"why":"Lee la lista de la compra en medio del discurso: cebollas y una bombilla."},
+        {"type":"choice","question":"How did Mina and Gareth first meet?","options":["She called at his flat with a small request.","He joined her choir.","They met while shopping."],"correct":0,"why":"Llamó a su puerta y le dijo que necesitaba sal."},
+        {"type":"choice","question":"What does Gareth think was her real reason?","options":["She wanted to hear him sing.","She wanted to complain about something.","She wanted to see how he was."],"correct":2,"why":"*What you needed was to know if I was all right*: tenía seis paquetes de sal."},
+        {"type":"choice","question":"What do we learn about Mina's new home?","options":["It is in another town.","It is very near.","It is too quiet for her."],"correct":1,"why":"*I'm only moving across the road*: solo cruza la calle."},
+        {"type":"choice","question":"Why is the present a good choice?","options":["It is something she has run out of.","It recalls the start of their friendship.","It is on Gareth's shopping list."],"correct":1,"why":"La sal fue la excusa con la que se conocieron."}
+      ],
+      "dictation": [
+        "It was Mina who knocked on my door when I was new here and didn't know anyone.",
+        "What you needed was to know if I was all right.",
+        "But it's a very wide road."
+      ]
     }
   ]
 }

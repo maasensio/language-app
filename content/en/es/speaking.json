@@ -155,6 +155,223 @@
         "¿Has explicado cuál prefieres y has dado un consejo?",
         "¿Has usado *-er* con las palabras cortas (*bigger*) y *more* con las largas (*more modern*)?"
       ]
+    },
+    {
+      "id": "en-s07",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "Una costumbre que ya no tengo",
+      "can": "Puedo hablar de lo que hacía antes y de cómo ha cambiado.",
+      "task": "Habla de una costumbre que tenías hace años y que has dejado. Puede ser un juego, una manía o una afición.",
+      "points": [
+        "Di qué hacías, cuándo y con quién.",
+        "Cuenta una anécdota de aquella época.",
+        "Explica por qué dejaste de hacerlo.",
+        "Di qué haces ahora en su lugar y si lo echas de menos."
+      ],
+      "useful": [
+        {"text":"I used to… every…","translation":"Antes… todos los…"},
+        {"text":"One day, while I was…","translation":"Un día, mientras yo…"},
+        {"text":"I stopped doing it because…","translation":"Dejé de hacerlo porque…"},
+        {"text":"These days, I… instead.","translation":"Ahora, en cambio, …"}
+      ],
+      "model": "When I was a child, I used to collect umbrellas. Other children collected stamps, but I didn't use to do normal things. People left them on buses, and my uncle, who was a bus driver, brought me the ones that nobody wanted. One day, while I was showing my collection to a neighbour, she recognised three of them! They were all hers. I stopped collecting them when we moved, because our new flat wasn't big enough. These days, I take photos of clouds instead. They're free, and nobody asks for them back. Do I miss my umbrellas? Yes, every time it rains!",
+      "checklist": [
+        "¿Has usado *used to* para las costumbres de antes y el pasado simple para lo que pasó una vez?",
+        "¿Has contado una anécdota con *while* y el pasado continuo?",
+        "¿Has dicho *I stopped* seguido de un verbo en *-ing*?",
+        "¿Has explicado qué haces ahora?"
+      ]
+    },
+    {
+      "id": "en-s08",
+      "level": "B1",
+      "topic": "society",
+      "title": "Si yo pusiera las normas",
+      "can": "Puedo imaginar una situación y explicar qué haría.",
+      "task": "Imagina que durante una semana puedes poner una norma en tu barrio o en tu ciudad. Explica cuál sería y qué pasaría.",
+      "points": [
+        "Di cuál sería tu norma.",
+        "Explica qué estaría prohibido, qué estaría permitido o qué habría que hacer.",
+        "Cuenta cómo cambiaría la vida de la gente.",
+        "Reconoce un problema y busca una solución."
+      ],
+      "useful": [
+        {"text":"If I could make one rule, …","translation":"Si pudiera poner una norma, …"},
+        {"text":"Everybody would have to…","translation":"Todo el mundo tendría que…"},
+        {"text":"People wouldn't be allowed to…","translation":"No se permitiría…"},
+        {"text":"The only problem would be…","translation":"El único problema sería…"},
+        {"text":"It would be worth it.","translation":"Merecería la pena."}
+      ],
+      "model": "If I could make one rule for my town, it would be this: every Sunday, everybody would have to have lunch with a neighbour they don't know. You wouldn't be allowed to bring your phone, but you'd be allowed to bring your dog. I think people would be friendlier. For example, I've lived in my building for six years, and I still don't know who plays the piano so badly at night. If we had lunch together, I'd find out! The only problem would be the washing-up. So there would be a second rule: the person who talks the most washes the dishes. I'd probably wash a lot of dishes!",
+      "checklist": [
+        "¿Has usado el pasado después de *if* y *would* en la otra parte?",
+        "¿Has explicado la norma con *have to* o *be allowed to*?",
+        "¿Has hablado de una consecuencia y de un problema?",
+        "¿Has puesto un ejemplo para que se entienda mejor?"
+      ]
+    },
+    {
+      "id": "en-s09",
+      "level": "B1",
+      "topic": "home",
+      "title": "Un objeto con historia",
+      "can": "Puedo describir un objeto y contar por qué es importante.",
+      "task": "Elige un objeto de tu casa que no venderías nunca. Descríbelo y cuenta su historia.",
+      "points": [
+        "Di qué es, cómo es y para qué sirve.",
+        "Explica de dónde viene o quién lo hizo.",
+        "Di desde cuándo lo tienes y dónde está.",
+        "Cuenta por qué no lo venderías."
+      ],
+      "useful": [
+        {"text":"It's a thing that you use to…","translation":"Es una cosa que se usa para…"},
+        {"text":"It was made by…","translation":"Lo hizo…"},
+        {"text":"I've had it since…","translation":"Lo tengo desde…"},
+        {"text":"I wouldn't sell it, even for…","translation":"No lo vendería ni por…"}
+      ],
+      "model": "I'd like to tell you about a clock that lives in my kitchen. It's blue, it's as big as a plate, and it was made by my grandfather, who wasn't a clockmaker. He was a baker! That's why the numbers are made of bread. Real bread! I've had it since I left home, and it's always worked perfectly, except for one summer, when a mouse ate the number four. For months, we didn't have a four o'clock. My friends say that it's too ugly for a modern kitchen, but I wouldn't sell it, even for a thousand pounds. And if I'm hungry one day, I can always eat half past six.",
+      "checklist": [
+        "¿Has descrito el objeto con frases con *that*, *which* o *who*?",
+        "¿Has dicho quién lo hizo o de dónde viene con la pasiva?",
+        "¿Has usado *I've had it since…* o *for…* para decir desde cuándo lo tienes?",
+        "¿Has explicado por qué no lo venderías?"
+      ]
+    },
+    {
+      "id": "en-s10",
+      "level": "B1",
+      "topic": "city",
+      "title": "El día en que todo salió al revés",
+      "can": "Puedo contar con detalle un día lleno de problemas.",
+      "task": "Cuenta un día en que todo te salió al revés en la ciudad. Puede ser real o inventado.",
+      "points": [
+        "Di adónde ibas y qué estabas haciendo cuando empezaron los problemas.",
+        "Cuenta al menos dos cosas que salieron mal.",
+        "Di qué te dijo alguien.",
+        "Explica cómo terminó el día."
+      ],
+      "useful": [
+        {"text":"I was …ing when…","translation":"Yo estaba … cuando…"},
+        {"text":"To make things worse, …","translation":"Para colmo, …"},
+        {"text":"She told me that…","translation":"Me dijo que…"},
+        {"text":"In the end, …","translation":"Al final, …"},
+        {"text":"It was so … that…","translation":"Fue tan … que…"}
+      ],
+      "model": "Last spring, I had an interview in the city centre. I was waiting for the bus when a pigeon stole my sandwich. I decided to run after it, and I missed the bus. To make things worse, it started to rain, and it rained so hard that my paper bag broke. I arrived late, wet and hungry. A woman at the door asked me if I was all right, so I told her the whole story. She said that she loved it, gave me half her sandwich and showed me the way. In the end, she was the person who interviewed me! I got the job, and I still say hello to that pigeon.",
+      "checklist": [
+        "¿Has usado el pasado continuo para la acción que estaba en marcha?",
+        "¿Has contado los problemas en orden, con expresiones como *to make things worse* o *in the end*?",
+        "¿Has contado lo que te dijo alguien con *said* o *told me*?",
+        "¿Has usado *so … that* para exagerar un poco?"
+      ]
+    },
+    {
+      "id": "en-s11",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Un lugar que merece la pena salvar",
+      "can": "Puedo defender un lugar o una tradición con razones y ejemplos.",
+      "task": "Van a cerrar un lugar que te gusta: un cine, un mercado, un parque… Habla durante uno o dos minutos para convencer a los demás de que hay que salvarlo.",
+      "points": [
+        "Di qué lugar es y qué lo hace especial.",
+        "Cuenta un recuerdo o una anécdota.",
+        "Responde a quienes quieren cerrarlo y propón una solución."
+      ],
+      "useful": [
+        {"text":"What makes it special is…","translation":"Lo que lo hace especial es…"},
+        {"text":"I'll never forget the time when…","translation":"Nunca olvidaré aquella vez en que…"},
+        {"text":"I know some people say that…, but…","translation":"Sé que hay quien dice que…, pero…"},
+        {"text":"It would be a real shame if…","translation":"Sería una verdadera pena que…"}
+      ],
+      "model": "I'd like to say a few words about our cinema, which has only forty seats and one very old projector. What makes it special is the people. I'll never forget the time when the film broke halfway through and the audience made up the ending together. It was much better than the real one! I know some people say that nobody goes to the cinema any more, but every Friday it's full. Although the roof does need repairing, we could have it done bit by bit, with the money from a few special evenings. It would be a real shame if it became just another car park. After all, nobody has ever fallen in love in a car park. Well, hardly anybody!",
+      "checklist": [
+        "¿Has explicado qué hace especial ese lugar?",
+        "¿Has contado una anécdota concreta?",
+        "¿Has respondido al menos a una razón contraria?",
+        "¿Has terminado con una propuesta clara?"
+      ]
+    },
+    {
+      "id": "en-s12",
+      "level": "B2",
+      "topic": "technology",
+      "title": "¿Teléfonos en la mesa?",
+      "can": "Puedo dar mi opinión sobre un tema cotidiano y tener en cuenta la contraria.",
+      "task": "En una comida con amigos, alguien propone dejar todos los teléfonos en una cesta. ¿Te parece buena idea? Habla durante uno o dos minutos.",
+      "points": [
+        "Da tu opinión con claridad.",
+        "Explica dos razones, con algún ejemplo de tu vida.",
+        "Reconoce una ventaja de la opinión contraria.",
+        "Termina con una regla que te parecería justa."
+      ],
+      "useful": [
+        {"text":"If you ask me, …","translation":"Si quieres saber mi opinión, …"},
+        {"text":"The main reason is that…","translation":"La razón principal es que…"},
+        {"text":"To be fair, …","translation":"Para ser justos, …"},
+        {"text":"On the other hand, …","translation":"Por otro lado, …"},
+        {"text":"So here's what I'd suggest: …","translation":"Así que esto es lo que yo propondría: …"}
+      ],
+      "model": "If you ask me, the basket is a brilliant idea. The main reason is that we listen better without a screen in front of us. Last month, I told my cousins some really important news, and one of them answered “Nice photo!” He'd been looking at somebody's lunch! Besides, when nobody can check the facts, conversations last much longer. We once spent an hour arguing about how long a giraffe sleeps, and I wouldn't have missed it for anything. To be fair, some people need their phone, because they've got small children or somebody ill at home. So here's what I'd suggest: phones go in the basket until dessert, and whoever picks theirs up first does the washing-up. Unless it's an emergency, of course!",
+      "checklist": [
+        "¿Queda clara tu opinión desde el principio?",
+        "¿Has dado dos razones y un ejemplo?",
+        "¿Has reconocido algo bueno de la opinión contraria?",
+        "¿Has propuesto una regla concreta?"
+      ]
+    },
+    {
+      "id": "en-s13",
+      "level": "B2",
+      "topic": "travel",
+      "title": "Un viaje para gustos distintos",
+      "can": "Puedo proponer un plan a un grupo y resolver los desacuerdos.",
+      "task": "Vas a pasar cuatro días de viaje con tres personas que no se ponen de acuerdo: una quiere playa, otra quiere museos y otra solo quiere dormir. Presenta tu plan durante uno o dos minutos.",
+      "points": [
+        "Presenta el destino y di por qué sirve para todos.",
+        "Explica qué hará cada persona y qué haréis juntos.",
+        "Adelántate a una queja y ofrece una solución."
+      ],
+      "useful": [
+        {"text":"I've come up with a plan that…","translation":"Se me ha ocurrido un plan que…"},
+        {"text":"While some of us are …ing, the others can…","translation":"Mientras una parte del grupo está…, el resto puede…"},
+        {"text":"I know what you're going to say: …","translation":"Ya sé lo que vais a decir: …"},
+        {"text":"If it doesn't work out, we can always…","translation":"Si no sale bien, siempre podemos…"}
+      ],
+      "model": "Right, listen, everybody! I've come up with a plan that should keep us all friends. We're going to a small town by the sea, which has a long beach, three museums and extremely quiet hotels. While some of us are swimming, the others can look at old ships, and Teo can stay in bed until noon. Nobody will be allowed to wake him up! In the evenings, we'll have dinner together, and each of us will choose the restaurant once. I know what you're going to say: it might rain. Well, one of the museums is about umbrellas, so we'd better start there. If it doesn't work out, we can always blame me. By Sunday, though, I promise you'll all be asking for a fifth day!",
+      "checklist": [
+        "¿Has explicado por qué el plan sirve para todos?",
+        "¿Has dicho qué hará cada persona?",
+        "¿Has previsto una queja y dado una solución?",
+        "¿Has usado el futuro y expresiones como *while* o *although*?"
+      ]
+    },
+    {
+      "id": "en-s14",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "El consejo que no seguí",
+      "can": "Puedo hablar de lo que habría pasado si hubiera hecho las cosas de otra manera.",
+      "task": "Cuenta durante uno o dos minutos un consejo que alguien te dio y que no seguiste. Puede ser real o inventado.",
+      "points": [
+        "Di quién te dio el consejo y en qué situación.",
+        "Cuenta qué hiciste en realidad y qué pasó.",
+        "Imagina qué habría pasado si hubieras hecho caso.",
+        "Di qué piensas ahora."
+      ],
+      "useful": [
+        {"text":"She warned me not to…","translation":"Me advirtió que no…"},
+        {"text":"Of course, I didn't listen.","translation":"Por supuesto, no hice caso."},
+        {"text":"If I had listened to her, …","translation":"Si le hubiera hecho caso, …"},
+        {"text":"Looking back, …","translation":"Ahora que lo pienso, …"}
+      ],
+      "model": "When I moved into my first flat, my aunt Carmen warned me not to buy a white sofa. “You eat like a pigeon,” she said. Of course, I didn't listen. It was the most elegant sofa I'd ever seen, and I had it delivered the same week. Three days later, I invited some friends round for beetroot soup. You can imagine the rest! If I had listened to her, I would have saved a lot of money and an awful lot of soap. But then I wouldn't have learnt to dye fabric, which is now my favourite hobby. Looking back, I'm glad I made that mistake. The sofa is dark purple these days, and my aunt says that it was her idea.",
+      "checklist": [
+        "¿Se entiende quién te dio el consejo y por qué?",
+        "¿Has contado lo que pasó en orden?",
+        "¿Has usado *if I had…, I would have…* para imaginar otro final?",
+        "¿Has dicho qué piensas ahora?"
+      ]
     }
   ]
 }

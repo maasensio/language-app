@@ -193,3 +193,10 @@ test("days in a row: any language counts, today is not lost until midnight and a
   expect(bestStreak(history(["2026-12-31", "2027-01-01"]))).toBe(2);
   expect([weekOf(DAY_30)[0], weekOf("2027-01-31")[6]]).toEqual(["2027-01-25", "2027-01-31"]);
 });
+
+test("American spelling is right in English, and other words are still different", async () => {
+  const { checkText } = await import("../js/check.js");
+  const ok = (typed, answer) => checkText(typed, [answer], "en").ok;
+  for (const [typed, answer] of [["rumor", "rumour"], ["apologized", "apologised"], ["memorizing", "memorising"], ["analyze", "analyse"], ["quarreling", "quarrelling"], ["fiber", "fibre"], ["organization", "organisation"]]) expect(ok(typed, answer), typed).toBe(true);
+  for (const [typed, answer] of [["for", "four"], ["filed", "filled"], ["wise", "wish"]]) expect(ok(typed, answer), typed).toBe(false);
+});

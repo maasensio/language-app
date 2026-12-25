@@ -9,7 +9,7 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 |---|---|---|---|---|---|---|---|---|
 | German A1-B2 | 1067 | 45 | 47 | 46 | 46 | 14 | 8 | 16 |
 | French A1-A2 | 410 | 16 | 16 | 16 | 17 | 6 | 4 | 8 |
-| English A1-A2 | 410 | 16 | 16 | 16 | 16 | 6 | 4 | 8 |
+| English A1-B2 | 820 | 40 | 40 | 40 | 40 | 14 | 8 | 16 |
 | Italian A1-A2 | 410 | 16 | 16 | 16 | 17 | 6 | 4 | 8 |
 | Portuguese A1-A2 | 410 | 16 | 16 | 16 | 16 | 6 | 4 | 8 |
 | Romanian A1-A2 | 410 | 16 | 16 | 16 | 16 | 6 | 4 | 7 |
@@ -97,8 +97,10 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Podcasts and channels are plain links to their own pages, chosen by level | Real language from outside, without loading anything or copying it |
 | Words of a unit do not hold back its lessons | They are learned a few each day |
 | The tests never open the installed Edge | Each hidden Edge causes a failed Windows sign-in, and ten of them lock the account |
+| New levels are written as short text files that `tools/course.mjs` checks and turns into JSON | It will be done many times: less to write and to review, and always the same checks |
+| `npm run release` tests, publishes, waits for the public site and visits it | The same steps each time, and nothing goes out if a test fails |
 
 ## Ideas for later
 
-- Add level B1 to French, English, Italian, Portuguese and Romanian.
+- Add level B1 to French, Italian, Portuguese and Romanian (see [docs/NEW_COURSE.md](docs/NEW_COURSE.md)).
 - Let learners choose the language they translate from, and translate the interface.

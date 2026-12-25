@@ -487,6 +487,796 @@
         {"type": "choice", "question": "¿Qué hizo Joe el viernes gracias al hervidor?", "options": ["Llevó el paraguas al trabajo", "Se quedó en casa", "Tomó menos café"], "correct": 0, "why": "El hervidor habló de la lluvia: *I took my umbrella to work.*"},
         {"type": "choice", "question": "Según el hervidor, ¿qué hará que Joe se quede más tiempo?", "options": ["Una casa más limpia", "Un café más fuerte", "Una tarta menos dulce"], "correct": 2, "why": "*If you use less sugar, he'll stay longer.*"}
       ]
+    },
+    {
+      "id": "en-r17",
+      "level": "B1",
+      "topic": "nature",
+      "title": "Something in the crisps",
+      "can": "Puedo seguir una historia con una escena de fondo y varias sorpresas.",
+      "text": [
+        "Last August, Priya and her cousin Tom spent a night in a tent on a hill in Wales. It was Tom's first time and he was nervous. \"Are there bears here?\" he asked. \"Not for a thousand years,\" said Priya.",
+        "At two in the morning, Priya was dreaming about breakfast when Tom took her arm. \"Listen,\" he whispered. Something was moving outside. It was breathing loudly and it was eating. While Priya was looking for the torch, the noise came closer.",
+        "\"It's a bear,\" said Tom. \"Then it's a bear with our shopping,\" said Priya, and she opened the tent.",
+        "A small hedgehog was standing in the light. It had a crisp packet on its head and it was walking in circles. Priya took the packet off very carefully. The hedgehog looked at them, went back to the shopping bag and started on the biscuits.",
+        "In the morning, while Priya was making coffee, she heard another shout. Tom was holding his left boot. It was warm, and somebody was sleeping in it."
+      ],
+      "glossary": [
+        {"word":"a tent","translation":"una tienda de campaña"},
+        {"word":"to whisper","translation":"susurrar"},
+        {"word":"to breathe","translation":"respirar"},
+        {"word":"a torch","translation":"una linterna"},
+        {"word":"closer","translation":"más cerca"},
+        {"word":"a hedgehog","translation":"un erizo"},
+        {"word":"a crisp packet","translation":"una bolsa de patatas fritas"},
+        {"word":"in circles","translation":"en círculos"},
+        {"word":"a shout","translation":"un grito"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why was Tom nervous?","options":["He saw a bear on the hill.","He didn't have any food.","He was in a tent for the first time."],"correct":2,"why":"El texto dice que era la primera vez de Tom: *It was Tom's first time*."},
+        {"type":"choice","question":"What was Priya doing when Tom took her arm?","options":["She was looking for the torch.","She was sleeping.","She was having breakfast."],"correct":1,"why":"*She was dreaming about breakfast*: soñaba, así que dormía. La linterna la buscó después."},
+        {"type":"choice","question":"What was the animal's problem?","options":["It was hungry and there was no food.","It was afraid of the torch.","It couldn't see because of a packet."],"correct":2,"why":"Tenía una bolsa de patatas en la cabeza y caminaba en círculos."},
+        {"type":"choice","question":"What did the hedgehog do when it was free?","options":["It ate some more.","It ran down the hill.","It went into the tent."],"correct":0,"why":"Volvió a la bolsa de la compra y empezó con las galletas."},
+        {"type":"choice","question":"Why did Tom shout in the morning?","options":["There was an animal in his boot.","His boots were wet.","Priya's coffee was very hot."],"correct":0,"why":"La bota estaba caliente y alguien dormía dentro: el erizo."}
+      ]
+    },
+    {
+      "id": "en-r18",
+      "level": "B1",
+      "topic": "family",
+      "title": "What the stars said",
+      "can": "Puedo entender una historia familiar sobre costumbres del pasado.",
+      "text": [
+        "My grandmother Odile used to work in an office before she got married. Everybody in the family knew that, and nobody asked any questions. But last month we were cleaning her cupboards when I found a box of old newspapers. In every one there was a red circle around the horoscope.",
+        "\"Ah,\" she said. \"That was me.\"",
+        "At nineteen, she used to write the horoscopes for the local paper. She didn't know anything about the stars. She used to sit at the office window, watch her neighbours and write advice for them. Mr Duval used to have cake for lunch every day, so one week Taurus read: \"Eat a vegetable.\" The woman from the bakery didn't use to speak to her sister. \"Call your family,\" said the stars, and she did.",
+        "\"Did Grandad use to read it?\" I asked.",
+        "\"Every morning. He was very shy. So one Friday I wrote: 'Pisces, talk to the girl with the green umbrella.'\"",
+        "\"And did he do it?\"",
+        "She smiled and looked at the door. The umbrella is still there."
+      ],
+      "glossary": [
+        {"word":"to get married","translation":"casarse"},
+        {"word":"a cupboard","translation":"un armario (de cocina o para guardar cosas)"},
+        {"word":"the local paper","translation":"el periódico local"},
+        {"word":"the stars","translation":"las estrellas, los astros"},
+        {"word":"advice","translation":"consejos (no tiene plural)"},
+        {"word":"Taurus, Pisces","translation":"Tauro, Piscis"},
+        {"word":"shy","translation":"tímido"},
+        {"word":"an umbrella","translation":"un paraguas"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What did the family know about Odile's past?","options":["She worked in an office.","She wrote for a newspaper.","She studied the stars."],"correct":0,"why":"Todos sabían lo de la oficina; lo del horóscopo era el secreto."},
+        {"type":"choice","question":"Where did her ideas come from?","options":["From the people around her","From a book about stars","From her sister's letters"],"correct":0,"why":"Miraba a los vecinos por la ventana y escribía consejos para ellos."},
+        {"type":"choice","question":"Why did Taurus read \"Eat a vegetable\"?","options":["Because Odile was on a diet","Because the paper was selling vegetables","Because of a neighbour's lunches"],"correct":2,"why":"Mr Duval comía tarta todos los días y el consejo era para él."},
+        {"type":"choice","question":"What happened after the advice about the family?","options":["Two sisters opened a bakery.","A woman phoned her sister.","Odile spoke to her own sister."],"correct":1,"why":"La mujer de la panadería no hablaba con su hermana, y la llamó: *and she did*."},
+        {"type":"choice","question":"Who was the girl with the green umbrella?","options":["The woman from the bakery","Odile herself","Mr Duval's daughter"],"correct":1,"why":"El paraguas sigue en su casa: Odile escribió ese mensaje para el futuro abuelo."}
+      ]
+    },
+    {
+      "id": "en-r19",
+      "level": "B1",
+      "topic": "home",
+      "title": "The last box",
+      "can": "Puedo entender qué ha cambiado y qué sigue igual en una casa.",
+      "text": [
+        "Marek and Lucy have lived in their house for six years. They have painted every wall, they have planted two apple trees and they have already changed the kitchen twice. But there is one thing they haven't done yet: they haven't opened the last box.",
+        "It has been in the hall since the day of the move. It is big and heavy, and it says IMPORTANT in red letters. In the first month they were busy. In the second year they put a plant on it. Since then, it has been a table, a chair and a bed for the cat.",
+        "\"What's in it?\" visitors ask. Marek thinks it is the good plates. Lucy has always hoped for her grandmother's clock.",
+        "Last Sunday the cat jumped, the plant fell and the box finally broke. Inside there were forty old magazines and a note in Marek's writing: \"If we haven't opened this box after a year, we don't need it. Throw it away!\"",
+        "They have just bought a real table for the hall. The cat hasn't forgiven them yet."
+      ],
+      "glossary": [
+        {"word":"the move","translation":"la mudanza"},
+        {"word":"to plant","translation":"plantar"},
+        {"word":"the hall","translation":"el recibidor, la entrada"},
+        {"word":"heavy","translation":"pesado"},
+        {"word":"since then","translation":"desde entonces"},
+        {"word":"a plate","translation":"un plato"},
+        {"word":"to jump","translation":"saltar"},
+        {"word":"to throw away","translation":"tirar (a la basura)"},
+        {"word":"to forgive","translation":"perdonar"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What have Marek and Lucy done in the house?","options":["They have bought two houses.","They have worked on the kitchen more than once.","They have left the walls as they were."],"correct":1,"why":"*They have already changed the kitchen twice*: dos veces."},
+        {"type":"choice","question":"How long has the box been in the hall?","options":["Since they moved in","Since last Sunday","For two years"],"correct":0,"why":"Está ahí *since the day of the move*, es decir, seis años."},
+        {"type":"choice","question":"What has the box been useful for?","options":["It has kept the plates clean.","It has closed the door.","It has been a piece of furniture."],"correct":2,"why":"Ha sido mesa, silla y cama del gato."},
+        {"type":"choice","question":"What did Lucy want to find?","options":["Some old magazines","Something from her family","The good plates"],"correct":1,"why":"Esperaba el reloj de su abuela; lo de los platos era idea de Marek."},
+        {"type":"choice","question":"Why is the note funny?","options":["It says that the box belongs to the cat.","It is from the people who sold the house.","It told them to throw the box away years ago."],"correct":2,"why":"El propio Marek escribió que, pasado un año, había que tirarla."}
+      ]
+    },
+    {
+      "id": "en-r20",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "The boat on the fourth floor",
+      "can": "Puedo entender un artículo sobre una afición poco común.",
+      "text": [
+        "For three years, the people in a quiet building in Leeds have been hearing strange noises from the fourth floor. Now they know the reason. Edmund Achebe, a retired postman, has been building a boat in his living room.",
+        "He has already used two hundred pieces of wood and he has read eleven books about the sea. He has been sleeping in the kitchen since the winter, because the boat now goes through the bedroom door. \"It's very comfortable,\" he says. \"The kitchen is warm.\"",
+        "His neighbours haven't complained. In fact, they have been helping him. Mrs Rossi from the second floor has made the sails, and the twins next door have been painting fish on both sides.",
+        "There is only one question. The boat is five metres long, and the window is one metre wide. How is he going to get it out?",
+        "Edmund laughs. \"People have been asking me that for months! Why do I need to get it out? I can't swim, and I've never liked water.\""
+      ],
+      "glossary": [
+        {"word":"quiet","translation":"tranquilo"},
+        {"word":"retired","translation":"jubilado"},
+        {"word":"a postman","translation":"un cartero"},
+        {"word":"wood","translation":"madera"},
+        {"word":"to complain","translation":"quejarse"},
+        {"word":"a sail","translation":"una vela (de barco)"},
+        {"word":"twins","translation":"gemelos"},
+        {"word":"five metres long","translation":"de cinco metros de largo"},
+        {"word":"wide","translation":"de ancho"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why did the neighbours hear noises?","options":["Edmund was moving house.","Edmund was learning an instrument.","Edmund was making something big."],"correct":2,"why":"Lleva tres años construyendo un barco en el salón."},
+        {"type":"choice","question":"Why has Edmund been sleeping in the kitchen?","options":["The boat has taken the space in his flat.","The bedroom window is broken.","He likes cooking at night."],"correct":0,"why":"El barco ya atraviesa la puerta del dormitorio."},
+        {"type":"choice","question":"How do the neighbours feel about the boat?","options":["They are happy to help.","They want him to stop.","They are afraid of it."],"correct":0,"why":"No se han quejado y además le han estado ayudando."},
+        {"type":"choice","question":"What has Mrs Rossi done?","options":["She has painted fish on it.","She has read books about the sea.","She has made part of the boat."],"correct":2,"why":"Ha hecho las velas; los peces los pintan los gemelos."},
+        {"type":"choice","question":"What is Edmund going to do with the boat?","options":["Sail to another country","Keep it at home","Sell it to the twins"],"correct":1,"why":"No piensa sacarlo: no sabe nadar y nunca le ha gustado el agua."}
+      ]
+    },
+    {
+      "id": "en-r21",
+      "level": "B1",
+      "topic": "work",
+      "title": "The library of good excuses",
+      "can": "Puedo entender las normas de un lugar y sus motivos.",
+      "text": [
+        "On my first day at the library in Port Annick, the director gave me a uniform, a cup of tea and a list of rules.",
+        "\"Visitors don't have to be quiet,\" she read. \"They are allowed to talk, eat soup and bring animals. But they mustn't tell anybody the end of a book. Last year we had to close for a day because of that.\"",
+        "\"And if somebody brings a book back late?\" I asked. \"Do they have to pay?\"",
+        "\"Never! They have to write an excuse. It must be original, and it mustn't be true.\"",
+        "She showed me a long shelf behind her desk. There were ninety thick notebooks on it, full of excuses. A man had to help a lost whale. A girl's book was afraid of the dark and didn't want to travel. One woman was eleven years late, and her excuse has three chapters.",
+        "\"People love them,\" said the director. \"They are our most popular books.\"",
+        "\"Are visitors allowed to take them home?\"",
+        "\"Of course,\" she said. \"But they always bring them back late.\""
+      ],
+      "glossary": [
+        {"word":"a rule","translation":"una norma"},
+        {"word":"a director","translation":"una directora, un director"},
+        {"word":"an excuse","translation":"una excusa"},
+        {"word":"true","translation":"verdadero, cierto"},
+        {"word":"a shelf","translation":"un estante"},
+        {"word":"thick","translation":"grueso"},
+        {"word":"a notebook","translation":"un cuaderno"},
+        {"word":"a whale","translation":"una ballena"},
+        {"word":"a chapter","translation":"un capítulo"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What are visitors allowed to do?","options":["Tell other visitors how a book ends","Talk and have some food","Go behind the director's desk"],"correct":1,"why":"Pueden hablar, comer sopa y llevar animales. Lo prohibido es contar el final."},
+        {"type":"choice","question":"Why did the library have to close for a day?","options":["There was soup on the books.","Somebody told the end of a book.","An animal was lost there."],"correct":1,"why":"*Because of that* se refiere a contar el final de un libro."},
+        {"type":"choice","question":"What happens when a book is late?","options":["The person has to invent a story.","The person has to pay.","The person has to buy a new book."],"correct":0,"why":"Hay que escribir una excusa original y que no sea verdad."},
+        {"type":"choice","question":"What is in the ninety notebooks?","options":["The rules of the library","Books for children","What people wrote when they were late"],"correct":2,"why":"Los cuadernos están llenos de excusas."},
+        {"type":"choice","question":"What is funny about the end?","options":["Nobody wants to read the excuses.","People are late with the excuses too.","The director has never read them."],"correct":1,"why":"Los libros de excusas también se devuelven siempre tarde."}
+      ]
+    },
+    {
+      "id": "en-r22",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Slowly to the sea",
+      "can": "Puedo entender un mensaje de viaje con planes y condiciones.",
+      "text": [
+        "Dear Bea,",
+        "I'm writing from the bus station in Tolva. My plan is to reach the coast on five local buses, and this is only the second. If everything goes well, I'll be at your house on Thursday. If it doesn't, I might arrive in the spring.",
+        "The buses here don't leave at a fixed time. They leave when they are full. This morning we waited until a man came with two chairs and a cake. As soon as he sat down, the driver said, \"Now we're a bus,\" and we left.",
+        "The driver won't go fast unless somebody is ill. He stops when he sees a friend, and he has a lot of friends. In every village people give us something: apples, news, a letter for a cousin.",
+        "I have to go now. We'll leave as soon as the driver's mother finishes her soup. She's sitting next to me, and she knows all about you. She might come too, so please make up another bed.",
+        "Love,",
+        "Dana"
+      ],
+      "glossary": [
+        {"word":"to reach","translation":"llegar a, alcanzar"},
+        {"word":"the coast","translation":"la costa"},
+        {"word":"local","translation":"local, de la zona"},
+        {"word":"a fixed time","translation":"una hora fija"},
+        {"word":"full","translation":"lleno"},
+        {"word":"ill","translation":"enfermo"},
+        {"word":"a village","translation":"un pueblo"},
+        {"word":"news","translation":"noticias (no tiene plural)"},
+        {"word":"to make up a bed","translation":"preparar una cama"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How sure is Dana about Thursday?","options":["Completely sure","Not very sure","She doesn't want to arrive on Thursday."],"correct":1,"why":"Llegará el jueves si todo va bien; si no, bromea con la primavera."},
+        {"type":"choice","question":"When do the buses leave?","options":["At nine every morning","When the driver's friends arrive","When there are enough people"],"correct":2,"why":"Salen cuando están llenos: *They leave when they are full*."},
+        {"type":"choice","question":"When will the driver go fast?","options":["Only if a passenger is not well","When the road is good","When he is late"],"correct":0,"why":"*He won't go fast unless somebody is ill.*"},
+        {"type":"choice","question":"What do people in the villages do?","options":["They give the passengers things.","They sell tickets for the bus.","They ask Dana for money."],"correct":0,"why":"Les dan manzanas, noticias y cartas."},
+        {"type":"choice","question":"What will Bea need to prepare?","options":["A soup for the driver","A cake for five people","A place for one more visitor"],"correct":2,"why":"La madre del conductor quizá vaya también, y Dana pide otra cama."}
+      ]
+    },
+    {
+      "id": "en-r23",
+      "level": "B1",
+      "topic": "feelings",
+      "title": "The jar at the launderette",
+      "can": "Puedo entender preguntas personales y los consejos que reciben.",
+      "text": [
+        "There is a big glass jar next to the third washing machine at Lola's launderette. On it, somebody has written: \"What would you do?\" Nobody knows who started it. You put in a question, you take out another one, and you write an answer while your clothes are going round.",
+        "Some questions are easy. \"If your best friend sang very badly, would you tell him?\" Under it there are nine answers. Eight say no. The other says: \"I would buy him a guitar and hope for the best.\"",
+        "Some are sad. \"If I called my brother after ten years, what would I say?\" Somebody answered: \"If I were you, I'd say hello. It worked for me.\"",
+        "Last Tuesday I took out a small blue note. \"If you liked the laugh of a person at the launderette, but you were shy, what would you do?\"",
+        "I thought about it for a whole wash. Then I wrote: \"I would sit next to that person.\"",
+        "When I looked up, a man with a blue pen was moving his chair."
+      ],
+      "glossary": [
+        {"word":"a jar","translation":"un tarro, un frasco"},
+        {"word":"a launderette","translation":"una lavandería (de autoservicio)"},
+        {"word":"a washing machine","translation":"una lavadora"},
+        {"word":"to go round","translation":"dar vueltas"},
+        {"word":"to hope for the best","translation":"confiar en que todo salga bien"},
+        {"word":"it worked","translation":"funcionó"},
+        {"word":"a laugh","translation":"una risa"},
+        {"word":"a whole wash","translation":"un lavado entero"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What do people do with the jar?","options":["They leave money for Lola.","They keep their pens in it.","They ask and answer questions."],"correct":2,"why":"Se mete una pregunta, se saca otra y se escribe una respuesta."},
+        {"type":"choice","question":"What would most people do about the friend's singing?","options":["They would buy him a guitar.","They wouldn't tell him the truth.","They would sing with him."],"correct":1,"why":"De nueve respuestas, ocho dicen que no se lo dirían."},
+        {"type":"choice","question":"What do we know about the person who wrote \"I'd say hello\"?","options":["They are the writer's brother.","They have had a similar problem.","They would never call."],"correct":1,"why":"*It worked for me*: esa persona ya pasó por algo parecido."},
+        {"type":"choice","question":"What advice does the narrator give on the blue note?","options":["Go and sit near the person","Write a long letter","Wait for another day"],"correct":0,"why":"*I would sit next to that person.*"},
+        {"type":"choice","question":"What do we understand at the end?","options":["The man is Lola's brother.","The man wants to leave quickly.","The man wrote the note about the narrator."],"correct":2,"why":"Lleva un bolígrafo azul y acerca su silla: sigue el consejo."}
+      ]
+    },
+    {
+      "id": "en-r24",
+      "level": "B1",
+      "topic": "shopping",
+      "title": "The coat with a story",
+      "can": "Puedo entender una historia sobre un objeto y las personas que lo tuvieron.",
+      "text": [
+        "Nadia only went into the second-hand shop because it was raining. She came out with a long green coat that cost nine pounds and had very deep pockets. On the bus, she found a piece of paper in one of them.",
+        "\"To the person who buys this coat,\" it said. \"I wore it on the day I met my husband. It brings luck. Rita.\"",
+        "Under it there was another message. \"I'm a nurse whose feet are always cold. I wore this coat in a town where it snowed until May. Thank you, Rita! Karl.\"",
+        "There were seven messages. A student wore it to an exam that she passed. A man wore it to a wedding which didn't happen, \"and that was lucky too\".",
+        "Nadia wore the coat all winter. In April she wrote her own message and took it back to the shop.",
+        "The old woman who worked there put her hand in the pocket, read the new lines and smiled. She was wearing a badge. It said \"Rita\"."
+      ],
+      "glossary": [
+        {"word":"second-hand","translation":"de segunda mano"},
+        {"word":"a coat","translation":"un abrigo"},
+        {"word":"deep","translation":"profundo"},
+        {"word":"a pocket","translation":"un bolsillo"},
+        {"word":"to bring luck","translation":"traer suerte"},
+        {"word":"a nurse","translation":"un enfermero, una enfermera"},
+        {"word":"to pass an exam","translation":"aprobar un examen"},
+        {"word":"a wedding","translation":"una boda"},
+        {"word":"a badge","translation":"una placa, una chapa (con el nombre)"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why did Nadia go into the shop?","options":["She was looking for a coat.","She didn't want to get wet.","She knew the woman who worked there."],"correct":1,"why":"Entró solo porque llovía."},
+        {"type":"choice","question":"What was in the pocket?","options":["A letter from Nadia's husband","A ticket for the bus","Notes from people who owned the coat"],"correct":2,"why":"Eran siete mensajes de las personas que habían llevado el abrigo."},
+        {"type":"choice","question":"What do we know about Karl?","options":["He lived in a cold place.","He was Rita's husband.","He bought the coat for an exam."],"correct":0,"why":"Llevó el abrigo en una ciudad donde nevaba hasta mayo."},
+        {"type":"choice","question":"What does the man think about the wedding?","options":["It was good that it didn't happen.","It was the best day of his life.","It was very expensive."],"correct":0,"why":"*And that was lucky too*: también eso fue una suerte."},
+        {"type":"choice","question":"What do we discover at the end?","options":["Rita wants to sell the shop.","Nadia keeps the coat for ever.","The first owner works in the shop."],"correct":2,"why":"La mujer de la tienda se llama Rita, como quien escribió el primer mensaje."}
+      ]
+    },
+    {
+      "id": "en-r25",
+      "level": "B1",
+      "topic": "culture",
+      "title": "Please do not mend",
+      "can": "Puedo entender un artículo sobre un museo poco común.",
+      "text": [
+        "In the village of Hollow Bridge there is a museum where nothing works. The Museum of Broken Things was opened by two sisters, Maud and Ivy Tan, after a very bad week with their kettle.",
+        "Today, more than six hundred objects are shown in an old school. Each one has a card that explains how it was broken, and by whom. A blue vase was dropped by a man who was dancing. A chair was destroyed by \"a perfectly normal uncle\". There is a piano which was left in the rain for a whole summer. It is played once a year, and visitors are given something for their ears.",
+        "The most famous object is a clock. It was stopped by a football many years ago, at twenty past four. It is right twice a day, and people come to see it at that time.",
+        "Last month there was a disaster. During the night, somebody came into the museum and the clock was repaired. \"We were shocked,\" says Maud. \"Luckily, it was broken again by lunchtime.\""
+      ],
+      "glossary": [
+        {"word":"to mend","translation":"arreglar"},
+        {"word":"a kettle","translation":"un hervidor de agua"},
+        {"word":"to show, shown","translation":"mostrar, mostrado"},
+        {"word":"by whom","translation":"por quién"},
+        {"word":"to drop","translation":"dejar caer"},
+        {"word":"to destroy","translation":"destrozar"},
+        {"word":"to repair","translation":"reparar"},
+        {"word":"shocked","translation":"horrorizado, impresionado"},
+        {"word":"luckily","translation":"por suerte"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Who started the museum?","options":["The teachers of a school","A man who mends kettles","Two women from the same family"],"correct":2,"why":"Lo abrieron dos hermanas, Maud e Ivy Tan."},
+        {"type":"choice","question":"What is written on the cards?","options":["The price of each object","The story of each accident","The name of each visitor"],"correct":1,"why":"Cada tarjeta explica cómo se rompió el objeto y quién lo rompió."},
+        {"type":"choice","question":"Why do visitors get something for their ears?","options":["The building is cold.","The piano sounds terrible.","The clock is very loud."],"correct":1,"why":"El piano pasó un verano bajo la lluvia y se toca una vez al año."},
+        {"type":"choice","question":"Why do people come at twenty past four?","options":["The clock shows the right time then.","The museum opens then.","The piano is played then."],"correct":0,"why":"El reloj está parado a las cuatro y veinte, así que a esa hora acierta."},
+        {"type":"choice","question":"What was the \"disaster\"?","options":["An object was stolen.","The school was closed.","An object was mended."],"correct":2,"why":"En un museo de cosas rotas, lo malo es que alguien arregle el reloj."}
+      ]
+    },
+    {
+      "id": "en-r26",
+      "level": "B1",
+      "topic": "sport",
+      "title": "The last runner",
+      "can": "Puedo entender una crónica sobre una carrera.",
+      "text": [
+        "Four hundred people decided to run the Green Valley race last Sunday. The winner needed fifty-one minutes. Teresa Oyelaran needed five hours and ten minutes, and everybody is talking about her.",
+        "\"I don't enjoy running,\" Teresa explains. \"I enjoy being outside. My doctor suggested doing some sport, and I promised to try.\"",
+        "She started slowly. After one kilometre she stopped to help a man who couldn't find his glasses. After three, she stopped to pick apples with a family. She remembers having lunch with some volunteers, but she doesn't remember seeing any other runners.",
+        "At the finish line, the workers were planning to go home. Then somebody phoned. \"Don't close! There's a woman coming, and she has got cake.\"",
+        "So they waited. The winner waited too. He finished without talking to anybody and felt a bit empty. When Teresa arrived, a hundred people were clapping.",
+        "\"Next year I hope to be faster,\" she said. \"Four and a half hours, perhaps.\" The winner is hoping to come second to last. He has already offered to carry the cake."
+      ],
+      "glossary": [
+        {"word":"a race","translation":"una carrera"},
+        {"word":"to suggest","translation":"sugerir"},
+        {"word":"to pick apples","translation":"coger manzanas"},
+        {"word":"a volunteer","translation":"un voluntario, una voluntaria"},
+        {"word":"the finish line","translation":"la línea de meta"},
+        {"word":"empty","translation":"vacío"},
+        {"word":"to clap","translation":"aplaudir"},
+        {"word":"second to last","translation":"penúltimo"},
+        {"word":"to offer","translation":"ofrecerse a"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why did Teresa run the race?","options":["Because she loves running","Because she wanted to win","Because of her doctor's idea"],"correct":2,"why":"Su médico le sugirió hacer deporte y ella prometió intentarlo."},
+        {"type":"choice","question":"Why was she so slow?","options":["She lost her glasses.","She spent time with people on the way.","She took the wrong road."],"correct":1,"why":"Se paró a ayudar, a coger manzanas y a comer con voluntarios."},
+        {"type":"choice","question":"Why didn't the workers go home?","options":["They wanted to run too.","The winner was lost.","Somebody told them to wait."],"correct":2,"why":"Alguien llamó: *Don't close!*"},
+        {"type":"choice","question":"How did the winner feel after his race?","options":["Not completely happy","Very proud","Angry with Teresa"],"correct":0,"why":"*Felt a bit empty*: había corrido sin hablar con nadie."},
+        {"type":"choice","question":"What does the winner want to do next year?","options":["Go slowly, like Teresa","Run faster than this year","Stop doing sport"],"correct":0,"why":"Quiere llegar penúltimo y llevar la tarta: ir con Teresa."}
+      ]
+    },
+    {
+      "id": "en-r27",
+      "level": "B1",
+      "topic": "society",
+      "title": "A man with a pipe",
+      "can": "Puedo seguir un mensaje que cambia al pasar de una persona a otra.",
+      "text": [
+        "On Monday morning, the caretaker told Mrs Okafor on the first floor that there would be no water on Tuesday at ten, because a man was coming to work on a pipe. He asked her if she could tell the others.",
+        "Mrs Okafor was in a hurry. She told Mr Singh on the second floor that a man with a pipe was coming at ten.",
+        "Mr Singh loves music. He told the twins on the third floor that a man was going to play the pipe on Tuesday. The twins asked where. He said he didn't know, but the garden was a nice place.",
+        "The twins told the whole fourth floor that there was a concert in the garden, that it was free and that people had to bring a chair.",
+        "On Tuesday at ten, a plumber came through the gate with his tools. Sixty people were sitting on the grass. Somebody asked him when he would start.",
+        "He said that he only knew one song. Then he put down his tools and sang it. Nobody noticed that there was no water until lunchtime."
+      ],
+      "glossary": [
+        {"word":"the caretaker","translation":"el conserje, la conserje"},
+        {"word":"a pipe","translation":"una tubería; también, una flauta sencilla"},
+        {"word":"to be in a hurry","translation":"tener prisa"},
+        {"word":"a plumber","translation":"un fontanero, una fontanera"},
+        {"word":"the gate","translation":"la puerta (de un jardín), la verja"},
+        {"word":"tools","translation":"herramientas"},
+        {"word":"the grass","translation":"la hierba, el césped"},
+        {"word":"to notice","translation":"darse cuenta"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What was the caretaker's message really about?","options":["A water problem","A free concert","A new neighbour"],"correct":0,"why":"No habría agua el martes a las diez por el trabajo en una tubería."},
+        {"type":"choice","question":"What did Mrs Okafor forget to say?","options":["That the man was coming at ten","That the man had a pipe","That there would be no water"],"correct":2,"why":"Solo habló de un hombre con una *pipe*, sin mencionar el agua."},
+        {"type":"choice","question":"Who first said that the man would play music?","options":["The caretaker","Mr Singh","The twins"],"correct":1,"why":"Mr Singh, a quien le encanta la música, entendió *pipe* como instrumento."},
+        {"type":"choice","question":"What did the fourth floor hear?","options":["They had to buy a ticket.","They needed to bring a chair.","The concert was in the street."],"correct":1,"why":"Los gemelos dijeron que era gratis y que había que llevar silla."},
+        {"type":"choice","question":"What did the plumber do?","options":["He sang for the neighbours.","He played the pipe.","He went home immediately."],"correct":0,"why":"Dijo que solo sabía una canción, y la cantó."}
+      ]
+    },
+    {
+      "id": "en-r28",
+      "level": "B1",
+      "topic": "food",
+      "title": "A restaurant with one table",
+      "can": "Puedo entender un artículo sobre un restaurante y las opiniones que recibe.",
+      "text": [
+        "The smallest restaurant in Lyon has one table, four chairs and no name. It is so narrow that the waiter has to go out into the street when somebody wants to stand up.",
+        "The cook, Samira Benali, says that a bigger place would be too much work. \"I have enough space for one good dinner a night,\" she explains. The kitchen isn't big enough for a fridge, so she keeps the vegetables in her neighbour's flat on the first floor. When she needs a tomato, she shouts, and it comes down in a basket.",
+        "The food is excellent. My fish was so fresh that I forgot to take notes, and it was such a good lemon tart that nobody at the table spoke for five minutes.",
+        "Then the basket came down again. There was nothing to eat in it, only a note. Samira read it and went red.",
+        "\"My neighbour tastes everything first,\" she told us. \"He says there's too much sugar in the tart, and that you are talking too loudly about it.\""
+      ],
+      "glossary": [
+        {"word":"narrow","translation":"estrecho"},
+        {"word":"a waiter","translation":"un camarero"},
+        {"word":"a fridge","translation":"una nevera"},
+        {"word":"to shout","translation":"gritar"},
+        {"word":"a basket","translation":"una cesta"},
+        {"word":"fresh","translation":"fresco"},
+        {"word":"to take notes","translation":"tomar notas"},
+        {"word":"a tart","translation":"una tarta (de masa fina)"},
+        {"word":"to go red","translation":"ponerse rojo"},
+        {"word":"to taste","translation":"probar (comida)"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why does the waiter go out into the street?","options":["To make space for the customers","To buy vegetables","To look for new customers"],"correct":0,"why":"El local es tan estrecho que nadie puede levantarse si él está dentro."},
+        {"type":"choice","question":"Why doesn't Samira want a bigger restaurant?","options":["She hasn't got enough money.","Her neighbour doesn't allow it.","She doesn't want more work."],"correct":2,"why":"Un sitio más grande sería *too much work*."},
+        {"type":"choice","question":"Where are the vegetables?","options":["In a big fridge in the kitchen","In another person's flat","In a shop in the same street"],"correct":1,"why":"En la cocina no cabe una nevera, así que los guarda en casa del vecino."},
+        {"type":"choice","question":"Why was the table silent for five minutes?","options":["Everybody was angry.","The writer was taking notes.","The dessert was very good."],"correct":2,"why":"La tarta de limón estaba tan buena que nadie habló."},
+        {"type":"choice","question":"What was in the basket at the end?","options":["A critical message","Another tart","Some sugar"],"correct":0,"why":"Era una nota del vecino: demasiado azúcar y demasiado ruido."}
+      ]
+    },
+    {
+      "id": "en-r29",
+      "level": "B2",
+      "topic": "nature",
+      "title": "A letter in the old bench",
+      "can": "Puedo seguir una historia que va y viene en el tiempo.",
+      "text": [
+        "Morag had been running the little ferry to the island for nineteen years when the oldest bench on the deck finally broke. As she was taking it apart, she found an envelope that had slipped between two boards. It had been there so long that the paper had turned the colour of tea.",
+        "\"To the woman in the yellow coat,\" it began. \"We have crossed together every Friday since March, and I have not found the courage to speak. If you like soup, I will be in the harbour café on Saturday at one.\"",
+        "There was no name. Morag guessed that the writer had put the letter on the bench beside the woman, and that the wind had done the rest. The woman had never read it.",
+        "That evening Morag read it aloud in the harbour café. People laughed, then sighed. Only Marek, who owned the place with his wife, went very quiet.",
+        "\"I sat at that table by the window until they closed,\" he said at last. \"I had been waiting for five hours, and I had eaten four bowls of soup because I was too embarrassed to leave.\"",
+        "Edie, his wife, put down the plate she had been drying. She had been the waitress that day. After the fourth bowl she had sat down opposite him, and they had been together ever since.",
+        "\"Thirty years,\" she said slowly. \"And you always told me you had come for my soup.\""
+      ],
+      "glossary": [
+        {"word":"run a ferry","translation":"llevar un ferri"},
+        {"word":"a deck","translation":"una cubierta (de barco)"},
+        {"word":"take something apart","translation":"desmontar algo"},
+        {"word":"slip","translation":"colarse, deslizarse"},
+        {"word":"a board","translation":"una tabla"},
+        {"word":"the courage","translation":"el valor, el coraje"},
+        {"word":"sigh","translation":"suspirar"},
+        {"word":"embarrassed","translation":"con vergüenza"},
+        {"word":"opposite him","translation":"enfrente de él"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How did Morag come across the letter?","options":["She was removing a broken seat.","A passenger handed it to her.","She was cleaning the café."],"correct":0,"why":"Lo encontró mientras desmontaba el banco roto: *As she was taking it apart, she found an envelope*."},
+        {"type":"choice","question":"What does Morag think happened to the letter years ago?","options":["The woman read it and hid it.","The writer changed his mind and hid it.","The wind blew it out of sight."],"correct":2,"why":"Morag supone que lo dejó en el banco y que *the wind had done the rest*."},
+        {"type":"choice","question":"What had the writer hoped to do?","options":["Say goodbye before leaving the island","Meet somebody he had never spoken to","Get a job in the café"],"correct":1,"why":"La veía todos los viernes, pero no se había atrevido a hablarle; la invitaba a un café a tomar sopa."},
+        {"type":"choice","question":"Why did Marek have so much soup that day?","options":["It was the best in the area.","The waitress kept giving it to him free.","He felt awkward about leaving."],"correct":2,"why":"Lo explica así: *because I was too embarrassed to leave*."},
+        {"type":"choice","question":"What does Edie find out at the end?","options":["Her soup was not the reason he came.","Her husband had known Morag for years.","She was the woman in the yellow coat."],"correct":0,"why":"Marek siempre le había dicho que fue por la sopa; en realidad esperaba a otra persona."}
+      ]
+    },
+    {
+      "id": "en-r30",
+      "level": "B2",
+      "topic": "home",
+      "title": "The flat that tidied itself",
+      "can": "Puedo seguir las hipótesis de alguien que intenta resolver un misterio.",
+      "text": [
+        "It began with the spoons. Priya had left them in the sink on Sunday night, and on Monday morning they were in the drawer, clean and in perfect lines. \"I must have washed them and forgotten,\" she thought.",
+        "On Tuesday, her shoes were standing by the door in order of size. On Wednesday, somebody had arranged her books by colour. Nothing was missing. Priya lived alone, on the fourth floor, with a goldfish.",
+        "She started a list of suspects. The goldfish couldn't have done it. The last tenant might have kept a key, but why would he come back to fold towels? Her mother must have been tempted many times, but she lived six hundred kilometres away.",
+        "Finally, Priya borrowed a camera and pointed it at the living room. The next morning she watched the film with a cup of coffee in her hand. At ten past three, a figure in striped pyjamas walked in, shook its head at the mess and began to clean. The figure was Priya. She was fast asleep.",
+        "Her first feeling was relief; her second was hope. That evening she left a polite note on the table: \"Thank you for everything. Could you please do the windows?\"",
+        "In the morning, the windows were as dirty as ever. But there was an answer under the note, in her own handwriting: \"Do them yourself.\""
+      ],
+      "glossary": [
+        {"word":"a drawer","translation":"un cajón"},
+        {"word":"a goldfish","translation":"un pez de colores"},
+        {"word":"a suspect","translation":"una persona sospechosa"},
+        {"word":"a tenant","translation":"un inquilino, una inquilina"},
+        {"word":"fold","translation":"doblar"},
+        {"word":"tempt","translation":"tentar"},
+        {"word":"striped","translation":"de rayas"},
+        {"word":"the mess","translation":"el desorden"},
+        {"word":"fast asleep","translation":"profundamente dormida"},
+        {"word":"the relief","translation":"el alivio"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What did Priya think at first about the spoons?","options":["She had cleaned them herself.","Her mother had been there.","Someone was playing a joke on her."],"correct":0,"why":"Pensó: *I must have washed them and forgotten*."},
+        {"type":"choice","question":"Why didn't she really suspect the last tenant?","options":["He had no reason to do housework there.","He had given back his key.","He lived too far away."],"correct":0,"why":"Quizá tenía llave, pero *why would he come back to fold towels?*"},
+        {"type":"choice","question":"What does the text suggest about her mother?","options":["She visits Priya every week.","She taught Priya to arrange books by colour.","She would like Priya's flat to be tidier."],"correct":2,"why":"*Must have been tempted many times*: seguro que tuvo ganas de ordenarlo."},
+        {"type":"choice","question":"What did the camera show?","options":["A stranger was wearing Priya's pyjamas.","Priya was walking in her sleep.","Priya was only pretending to sleep."],"correct":1,"why":"La figura era ella misma y estaba *fast asleep*."},
+        {"type":"choice","question":"How did the night-time Priya react to the note?","options":["She cleaned the windows.","She refused to do more work.","She did not notice it."],"correct":1,"why":"Contestó por escrito: *Do them yourself*."}
+      ]
+    },
+    {
+      "id": "en-r31",
+      "level": "B2",
+      "topic": "travel",
+      "title": "The wrong wedding",
+      "can": "Puedo entender un relato sobre lo que pasó y lo que pudo haber pasado.",
+      "text": [
+        "Eight years ago, Tomasz ran onto platform four in his best suit and jumped into a train as the doors were closing. He should have been on platform five.",
+        "He fell asleep at once. If he had stayed awake, he would have noticed that the sea was on the wrong side. Instead, he woke up in a town he had never heard of, saw a group of people in elegant hats, and followed them to a big white tent.",
+        "\"I hadn't met my cousin's new family,\" he explains, \"so I wasn't surprised that I didn't know anybody.\" He ate the soup. He danced with an aunt. When somebody handed him a microphone, he even made a speech about how much the bride had loved frogs as a child. There was a long silence. Then the bride, a complete stranger called Marisol, laughed until she cried. \"How did you know?\" she asked.",
+        "By the time he discovered the truth, the last train had gone, so the couple found him a sofa.",
+        "Today Tomasz lives five streets from that station. He is godfather to Marisol's daughter, who collects frogs, too.",
+        "And the right wedding? His cousin forgave him long ago. \"You should have come,\" she says, \"but you didn't miss much. We were divorced by Christmas.\" Tomasz still can't read a timetable. If he could, he would have a much smaller family."
+      ],
+      "glossary": [
+        {"word":"a suit","translation":"un traje"},
+        {"word":"a tent","translation":"una carpa, una tienda"},
+        {"word":"hand","translation":"dar, pasar en mano"},
+        {"word":"a speech","translation":"un discurso"},
+        {"word":"the bride","translation":"la novia (en la boda)"},
+        {"word":"a frog","translation":"una rana"},
+        {"word":"a stranger","translation":"una persona desconocida"},
+        {"word":"a godfather","translation":"un padrino"},
+        {"word":"forgive (forgave)","translation":"perdonar"},
+        {"word":"divorced","translation":"divorciado"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What could have shown Tomasz that he was on the wrong train?","options":["The other passengers' clothes","The view from the window","The time of departure"],"correct":1,"why":"Si no se hubiera dormido, habría notado que el mar estaba *on the wrong side*."},
+        {"type":"choice","question":"Why didn't he find it odd to be among unknown faces?","options":["He expected to meet new relatives.","He was used to going to strangers' parties.","He thought the guests had not arrived yet."],"correct":0,"why":"No conocía a la nueva familia de su prima: *I hadn't met my cousin's new family*."},
+        {"type":"choice","question":"What was surprising about his speech?","options":["He used the right name for the bride.","He told everyone about his mistake.","He said something true by chance."],"correct":2,"why":"A Marisol de verdad le gustaban las ranas: *How did you know?*"},
+        {"type":"choice","question":"Where did he spend that night?","options":["On a bench at the station","On a sofa that the couple found","On the last train home"],"correct":1,"why":"Ya no había trenes y *the couple found him a sofa*."},
+        {"type":"choice","question":"What does his cousin say about her own wedding?","options":["It was cancelled because he was absent.","She is still angry that he missed it.","It did not lead to a long marriage."],"correct":2,"why":"*We were divorced by Christmas*: el matrimonio duró muy poco, y ella ya lo perdonó."}
+      ]
+    },
+    {
+      "id": "en-r32",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "Dear Auntie Fridge",
+      "can": "Puedo entender quejas y consejos escritos con humor.",
+      "text": [
+        "There are four of us in the house, and we never argue. We write to the fridge instead. It started when somebody stuck a note on the door: \"Dear Auntie Fridge, I wish my housemate wouldn't sing at six in the morning. What should I do?\" The next day there was an answer in green ink: \"Dear Tired, buy earplugs, or learn the harmony. Love, Auntie Fridge.\"",
+        "Since then, the letters haven't stopped.",
+        "\"Dear Auntie Fridge, I wish I hadn't said that I loved Yusuf's lentils. Now he makes them every Monday.\" The reply was: \"Dear Full, honesty is best before the second plate. It is too late for you. Bon appétit.\"",
+        "\"Dear Auntie Fridge, if only I had a bigger room!\" Answer: \"Dear Squashed, you own nine guitars. Count again.\"",
+        "The advice is usually right, and always anonymous. For months each of us believed that one of the others was writing it. Then, last week, this message appeared: \"I wish somebody would ask me about love or the meaning of life. I am tired of dishes.\"",
+        "We all looked at each other. One by one, we swore that it wasn't us. Then Yusuf put the note next to our contract. It was the same green ink, the same round letters. Mrs Lindqvist, our landlady, comes every Thursday to check the heating. The heating, now I think of it, has never been broken."
+      ],
+      "glossary": [
+        {"word":"argue","translation":"discutir"},
+        {"word":"the ink","translation":"la tinta"},
+        {"word":"earplugs","translation":"tapones para los oídos"},
+        {"word":"lentils","translation":"lentejas"},
+        {"word":"the honesty","translation":"la sinceridad"},
+        {"word":"squashed","translation":"con poco espacio, como sardinas en lata"},
+        {"word":"swear (swore)","translation":"jurar"},
+        {"word":"a contract","translation":"un contrato"},
+        {"word":"a landlady","translation":"una casera"},
+        {"word":"the heating","translation":"la calefacción"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why do the housemates write to the fridge?","options":["To plan the week's shopping","To practise writing funny stories","To complain without a direct argument"],"correct":2,"why":"Dice que nunca discuten: escriben a la nevera en lugar de hacerlo."},
+        {"type":"choice","question":"What is the problem of the person called \"Full\"?","options":["A polite lie had consequences.","The fridge has no space left.","Yusuf never cooks for the others."],"correct":0,"why":"Dijo que le encantaban las lentejas y ahora las come todos los lunes."},
+        {"type":"choice","question":"What does Auntie Fridge suggest about the small room?","options":["There are too many things in it.","It is bigger than the others.","Its owner should move out."],"correct":0,"why":"*You own nine guitars. Count again*: el problema son las guitarras."},
+        {"type":"choice","question":"What does Auntie Fridge complain about?","options":["Nobody follows her advice.","People no longer write to her.","The questions are always about small matters."],"correct":2,"why":"Querría preguntas sobre el amor o el sentido de la vida: *I am tired of dishes*."},
+        {"type":"choice","question":"What does the last sentence suggest?","options":["The heating will soon need a repair.","The landlady had another reason for coming.","The housemates never pay on time."],"correct":1,"why":"La calefacción nunca ha estado estropeada: era una excusa para leer y contestar las notas."}
+      ]
+    },
+    {
+      "id": "en-r33",
+      "level": "B2",
+      "topic": "technology",
+      "title": "The radio that nobody could repair",
+      "can": "Puedo entender un artículo sobre cómo funciona un servicio del barrio.",
+      "text": [
+        "On the first Saturday of every month, the hall behind the library smells of coffee and hot metal. This is the repair café, where things are mended instead of being thrown away. You don't have your toaster repaired here while you go shopping: you sit down beside a volunteer, hold the screws and learn.",
+        "About sixty objects are brought in each time, and two out of three leave in working order. Lamps are easy. Printers are said to be possessed by evil spirits. The oddest patient so far has been a singing fish, which was cured, to the sorrow of its owner's family.",
+        "And then there was Mr Haddad's radio. He had it checked every month for a year. New parts were fitted, wires were changed, but it never played a note. The volunteers were ashamed. At last a girl of fifteen, Noor, looked inside and noticed that one wire had been cut. It had been cut very neatly, with scissors. It had been cut twelve times.",
+        "She said nothing. She looked at Mr Haddad, who was telling a joke to a woman with a broken kettle, and closed the radio again.",
+        "\"It's a difficult case,\" she announced. \"It will have to be brought back next month.\" Then she offered him a job. Tea is now served by Mr Haddad, and the radio stands on the counter. It has never been repaired."
+      ],
+      "glossary": [
+        {"word":"a screw","translation":"un tornillo"},
+        {"word":"in working order","translation":"en buen estado, funcionando"},
+        {"word":"possessed by evil spirits","translation":"poseídas por espíritus malignos"},
+        {"word":"odd","translation":"raro, extraño"},
+        {"word":"the sorrow","translation":"la pena"},
+        {"word":"fit","translation":"instalar, colocar"},
+        {"word":"a wire","translation":"un cable"},
+        {"word":"ashamed","translation":"con vergüenza"},
+        {"word":"neatly","translation":"con cuidado, limpiamente"},
+        {"word":"a counter","translation":"un mostrador"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How is the repair café different from a normal repair shop?","options":["Everything is repaired the same day.","Visitors take part in the work.","Customers collect their things later."],"correct":1,"why":"Te sientas junto a alguien del voluntariado, sujetas los tornillos y aprendes."},
+        {"type":"choice","question":"How did the family feel when the fish was mended?","options":["They were proud of the volunteers.","They would have preferred it broken.","They did not notice any difference."],"correct":1,"why":"*To the sorrow of its owner's family*: volvió a cantar y les dio pena."},
+        {"type":"choice","question":"What did Noor realise?","options":["Somebody was damaging the radio on purpose.","The volunteers had used the wrong parts.","The radio was too old to be mended."],"correct":0,"why":"El cable estaba cortado con tijeras, con cuidado, y doce veces: una por visita."},
+        {"type":"choice","question":"Why did Mr Haddad keep coming?","options":["He wanted to learn about radios.","He was waiting for his money back.","He enjoyed the company."],"correct":2,"why":"Noor lo ve contando chistes y lo entiende: iba por la compañía."},
+        {"type":"choice","question":"Why did Noor describe it as \"a difficult case\"?","options":["To ask for more help","To protect his secret","To make him buy another radio"],"correct":1,"why":"No contó lo que había visto y le dio un motivo para volver."}
+      ]
+    },
+    {
+      "id": "en-r34",
+      "level": "B2",
+      "topic": "paperwork",
+      "title": "Minutes of the meeting",
+      "can": "Puedo entender el acta de una reunión, también lo que no dice abiertamente.",
+      "text": [
+        "Residents' meeting, eleven Harbour Street. Present: nine residents and a parrot.",
+        "Mrs Kowalska opened the meeting at seven and apologised for the lack of chairs. Mr Bello, from the ground floor, denied having the missing ones. He was asked to stand up, and he admitted that he was sitting on one.",
+        "The first subject was the lift. Mr Adeyemi suggested repairing it. Everybody agreed to repair it. Nobody offered to pay.",
+        "The second subject was the smell on the stairs. The third floor accused the second floor of frying fish at midnight. The second floor blamed the third floor for keeping boots outside the door. Miss Tran encouraged them all to breathe through their mouths.",
+        "At this point the lights went out. Mrs Kowalska urged everyone to stay calm. Someone was heard eating the biscuits. When the light returned, all the residents denied touching them. The parrot refused to comment.",
+        "The final subject was the noise. Mr Bello complained about hearing a trumpet every evening, and threatened to call the police. Mr Adeyemi confessed that the trumpet was his, and promised to stop. The other residents begged him not to: it was, they insisted, the only thing in the building that worked.",
+        "The meeting ended at ten. It was agreed to meet again in June, in order to decide what had been decided. The secretary recommends bringing your own chair and your own biscuits."
+      ],
+      "glossary": [
+        {"word":"minutes","translation":"el acta (de una reunión)"},
+        {"word":"the lack of","translation":"la falta de"},
+        {"word":"the ground floor","translation":"la planta baja"},
+        {"word":"a parrot","translation":"un loro"},
+        {"word":"fry","translation":"freír"},
+        {"word":"urge","translation":"pedir con insistencia, instar"},
+        {"word":"confess","translation":"confesar"},
+        {"word":"threaten","translation":"amenazar"},
+        {"word":"beg","translation":"suplicar"},
+        {"word":"in order to","translation":"para"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What do we learn about Mr Bello's chair?","options":["He had brought it from home.","It was one of the missing ones.","He gave it to somebody else."],"correct":1,"why":"Negó tenerlas, pero estaba sentado en una y acabó admitiéndolo."},
+        {"type":"choice","question":"What was the problem with the decision about the lift?","options":["Some residents voted against it.","The lift was too old to be repaired.","It was not clear who would pay."],"correct":2,"why":"Todo el mundo aceptó arreglarlo, pero *nobody offered to pay*."},
+        {"type":"choice","question":"What did the second floor complain about?","options":["Footwear left outside a flat","Somebody cooking late at night","The noise made by the parrot"],"correct":0,"why":"Culpó al tercero de dejar las botas fuera: *keeping boots outside the door*."},
+        {"type":"choice","question":"How did most residents feel about the trumpet?","options":["They wanted it to continue.","They wanted the police to be called.","They had never noticed it."],"correct":0,"why":"Le suplicaron que no dejara de tocar: *begged him not to*."},
+        {"type":"choice","question":"Why does the secretary give the final advice?","options":["The next meeting will be in the garden.","Residents are not allowed to share food.","Neither chairs nor biscuits are safe there."],"correct":2,"why":"Faltaron sillas y alguien se comió las galletas a oscuras."}
+      ]
+    },
+    {
+      "id": "en-r35",
+      "level": "B2",
+      "topic": "culture",
+      "title": "The thirteenth hand",
+      "can": "Puedo seguir un artículo que explica el secreto de una obra de arte.",
+      "text": [
+        "The painting, which hangs above the stairs of a small museum in the north, shows six people having dinner. The merchant who ordered it sits in the middle, wearing a ridiculous collar. There are oysters, a sleepy dog and a bowl of lemons. For two centuries, nobody noticed anything strange.",
+        "Then a class of eight-year-olds came to visit. Their teacher, whose voice was tired, asked them to count things. Six plates. Five lemons. Thirteen hands.",
+        "The guard laughed. Then he counted, which took him some time, and stopped laughing. Beside the bread there was a hand belonging to nobody. It was a fine hand, painted with great care, and it was holding a glass.",
+        "The museum had the picture examined. X-rays revealed a seventh guest, hidden under a dark curtain, smiling. But why had he been covered? The answer lay in a letter kept in the town library. The merchant, who was famous for his love of money, had agreed to pay for each face. When the painting was finished, he refused to pay for the seventh, saying that he had never liked his brother-in-law anyway.",
+        "So the painter, whose patience had limits, painted out the brother-in-law. But he left him the hand, and he left him the wine.",
+        "Visitors now walk straight past the merchant. They all want to see the hand."
+      ],
+      "glossary": [
+        {"word":"a merchant","translation":"un comerciante"},
+        {"word":"order","translation":"encargar"},
+        {"word":"a collar","translation":"un cuello (de una prenda)"},
+        {"word":"an oyster","translation":"una ostra"},
+        {"word":"a guard","translation":"un vigilante"},
+        {"word":"X-rays","translation":"rayos X"},
+        {"word":"reveal","translation":"mostrar, revelar"},
+        {"word":"a brother-in-law","translation":"un cuñado"},
+        {"word":"paint out","translation":"tapar con pintura"}
+      ],
+      "questions": [
+        {"type":"choice","question":"How was the extra hand discovered?","options":["By an expert who was cleaning the picture","By a guard who counted it every day","By chance, during a school activity"],"correct":2,"why":"La maestra pidió a la clase que contara cosas, y salieron trece manos."},
+        {"type":"choice","question":"Why did the guard stop laughing?","options":["Counting made him feel tired.","He saw that the children were right.","The teacher was angry with him."],"correct":1,"why":"Las contó él también, y le salieron trece."},
+        {"type":"choice","question":"What did the X-rays show?","options":["The hand had been added a century later.","There was a person under the paint.","The painting was not an original."],"correct":1,"why":"Debajo de una cortina oscura había un séptimo invitado sonriendo."},
+        {"type":"choice","question":"Why didn't the merchant pay for the seventh guest?","options":["He was mean and disliked the man.","The face was not well painted.","The guest had not come to dinner."],"correct":0,"why":"Era famoso por su amor al dinero, y además nunca le había caído bien su cuñado."},
+        {"type":"choice","question":"What did the painter probably want by leaving the hand?","options":["To save time and paint","To please the merchant's family","To leave a small sign of protest"],"correct":2,"why":"Tapó la cara que no le pagaron, pero dejó la mano con el vino: una pequeña venganza."}
+      ]
+    },
+    {
+      "id": "en-r36",
+      "level": "B2",
+      "topic": "education",
+      "title": "Do not open for twenty years",
+      "can": "Puedo entender cómo distintas personas imaginan su futuro.",
+      "text": [
+        "Last week, class six of Mill Lane School buried a metal box under the apple tree. It will be opened in twenty years. Before it was closed, we were allowed to read some of the letters.",
+        "\"Dear me,\" writes Oskar, \"by now you will have become a vet, and you'll be living with eleven dogs. I hope you will have learnt to tie your shoes properly. If not, ask the dogs.\"",
+        "Zainab is more practical. \"By the time you read this, I'll have invented a machine that does homework. Teachers will be using it to correct homework, too, so everybody will be sleeping more. You're welcome.\"",
+        "Mateo, who doesn't like writing, has sent a single line: \"Will Granny's biscuits still be here?\" There was, indeed, a biscuit in the envelope.",
+        "The last letter comes from the teacher, Mrs Achterberg. \"My dears, when you open this box, I'll be eighty-one. I will have forgotten the date of every battle, but not your names. I won't be correcting anything any more. I'll be sitting in the sun with a large ice cream. Come and tell me how it all went.\"",
+        "Then, under her signature, in red: \"Oskar, you forgot the date at the top. Zainab, nice try, but I still want your homework on Monday. Mateo, the box has a hole in it: the ants will have finished your biscuit by Friday.\""
+      ],
+      "glossary": [
+        {"word":"bury","translation":"enterrar"},
+        {"word":"a vet","translation":"un veterinario, una veterinaria"},
+        {"word":"tie your shoes","translation":"atarse los zapatos"},
+        {"word":"properly","translation":"bien, como es debido"},
+        {"word":"indeed","translation":"en efecto"},
+        {"word":"a battle","translation":"una batalla"},
+        {"word":"a signature","translation":"una firma"},
+        {"word":"nice try","translation":"buen intento"},
+        {"word":"an ant","translation":"una hormiga"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What does Oskar still find difficult?","options":["Being near large animals","Choosing a future job","Something most children his age can do"],"correct":2,"why":"Espera haber aprendido por fin a atarse los zapatos: *tie your shoes properly*."},
+        {"type":"choice","question":"What is funny about Zainab's prediction?","options":["Teachers will be sleeping in class.","Machines will do both sides of the work.","She will have to invent more homework."],"correct":1,"why":"Una máquina hará los deberes y la misma máquina los corregirá."},
+        {"type":"choice","question":"What did Mateo put in the box?","options":["A recipe from his grandmother","A long letter about food","Something that would not last"],"correct":2,"why":"Metió una galleta en el sobre, y las hormigas darán cuenta de ella."},
+        {"type":"choice","question":"What does the teacher say she will still remember?","options":["Who her pupils were","When important battles happened","How to correct spelling"],"correct":0,"why":"Habrá olvidado las fechas, *but not your names*."},
+        {"type":"choice","question":"What do her last lines, in red, show?","options":["She has not stopped being a teacher.","She is angry with the class.","She did not have time to read the letters."],"correct":0,"why":"Dice que ya no corregirá nada, pero sigue corrigiendo a Oskar y pidiéndole los deberes a Zainab."}
+      ]
+    },
+    {
+      "id": "en-r37",
+      "level": "B2",
+      "topic": "health",
+      "title": "Giving up giving things up",
+      "can": "Puedo entender un artículo personal lleno de verbos con partícula.",
+      "text": [
+        "Every January, for twenty-two years, Ines gave something up. She gave up sugar, lifts, crisps, television and, for one terrible week, talking. She always set off full of energy. By the end of the month she had usually run out of it.",
+        "\"The trouble with giving things up,\" she says, \"is that you end up thinking about them all day. In the year without cheese, I dreamt that I was married to one.\"",
+        "Last winter she sat down to make the usual list, and came up with nothing. She had already given up everything she liked, several times. So she turned the idea round: instead of cutting something out, she would take something up. It had to be small, silly and free.",
+        "She took up dancing while the kettle boiled. That was all: three minutes, twice a day, in the kitchen. She didn't put it off, because there is always a next cup of tea. In February her daughter joined in. In March, the couple across the street, who had been watching through the window, asked them to turn the music up.",
+        "Ines sleeps better now, although she isn't sure why, and she no longer gets out of breath on the stairs. \"People ask me how I keep it up,\" she laughs. \"It's simple. I tried to give up tea once, too. Thank goodness I failed.\""
+      ],
+      "glossary": [
+        {"word":"crisps","translation":"patatas fritas de bolsa"},
+        {"word":"set off","translation":"ponerse en marcha"},
+        {"word":"end up","translation":"acabar (haciendo algo)"},
+        {"word":"come up with","translation":"ocurrírsele algo a alguien"},
+        {"word":"turn something round","translation":"darle la vuelta a algo"},
+        {"word":"cut something out","translation":"eliminar algo"},
+        {"word":"join in","translation":"unirse, participar"},
+        {"word":"out of breath","translation":"sin aliento"},
+        {"word":"keep something up","translation":"mantener algo, seguir con algo"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What usually happened to Ines's plans?","options":["They did not last long.","They made her healthier.","Her family laughed at them."],"correct":0,"why":"Empezaba con mucha energía y a finales de enero *had usually run out of it*."},
+        {"type":"choice","question":"What, in her opinion, is wrong with giving things up?","options":["You lose your friends.","You spend more money on other things.","You can't get them out of your mind."],"correct":2,"why":"*You end up thinking about them all day*: hasta soñó que estaba casada con un queso."},
+        {"type":"choice","question":"Why was last winter's list different?","options":["Her doctor had given her advice.","She had no ideas left.","Her daughter wrote it for her."],"correct":1,"why":"Ya había dejado todo lo que le gustaba, varias veces: *came up with nothing*."},
+        {"type":"choice","question":"What did the couple across the street do?","options":["They complained about the noise.","They showed that they were enjoying it too.","They invited Ines to their kitchen."],"correct":1,"why":"Pidieron que subiera la música, no que la bajara: *turn the music up*."},
+        {"type":"choice","question":"Why is she glad that she failed to give up tea?","options":["Tea gives her a regular moment to dance.","Tea helps her to sleep at night.","Tea is cheaper than sugar and crisps."],"correct":0,"why":"Baila mientras hierve el agua; sin té, no habría costumbre."}
+      ]
+    },
+    {
+      "id": "en-r38",
+      "level": "B2",
+      "topic": "society",
+      "title": "In praise of doing nothing",
+      "can": "Puedo seguir los argumentos de un artículo de opinión.",
+      "text": [
+        "Last month my phone fell into a fish tank, and for nine days I was bored. I recommend it, although not for the fish.",
+        "We treat boredom as if it were a disease. Nobody simply waits for a lift any more; we check the news between two floors. Children are taken from chess to judo to violin, whereas my generation spent whole summers looking at a wall. It was a good wall. My brother and I found forty-one animals in it.",
+        "Of course, not everyone agrees. My friend Delphine, who runs a busy nursery, says that boredom is a luxury. \"People with three jobs dream of being bored,\" she told me, and she is right. However, that seems to me an argument for more free time, not for more screens.",
+        "Despite what we are told, an empty hour is not a wasted one. During my nine days I wrote to an old friend, repaired a chair and finally understood a joke from two thousand and six. I also discovered that the man at my bus stop, even though he looks terribly serious, hums love songs.",
+        "My phone works again now, in spite of its adventure. I admit that I was happy to see it. Still, every evening I leave it in a drawer for an hour, and I look at the wall. Yesterday I found a camel."
+      ],
+      "glossary": [
+        {"word":"in praise of","translation":"elogio de"},
+        {"word":"a fish tank","translation":"una pecera"},
+        {"word":"the boredom","translation":"el aburrimiento"},
+        {"word":"a disease","translation":"una enfermedad"},
+        {"word":"a nursery","translation":"una escuela infantil"},
+        {"word":"a luxury","translation":"un lujo"},
+        {"word":"waste","translation":"malgastar, perder"},
+        {"word":"hum","translation":"tararear"},
+        {"word":"a camel","translation":"un camello"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What point does the writer make about lifts?","options":["We fill even the shortest wait.","We should use the stairs more.","We are afraid of being shut in."],"correct":0,"why":"Miramos las noticias entre dos pisos: ya no sabemos esperar ni un minuto."},
+        {"type":"choice","question":"How did the writer spend childhood summers?","options":["Doing a different activity each day","Learning the names of animals","With little to do and much to imagine"],"correct":2,"why":"Mirando una pared en la que encontraron cuarenta y un animales."},
+        {"type":"choice","question":"What is Delphine's objection?","options":["Children need more sport.","Many people have no time to be bored.","Bored people cause problems."],"correct":1,"why":"Quienes tienen tres trabajos sueñan con aburrirse: es *a luxury*."},
+        {"type":"choice","question":"How does the writer react to her objection?","options":["By rejecting it as untrue","By giving up the original opinion completely","By agreeing, but drawing another conclusion"],"correct":2,"why":"Le da la razón, pero la usa para pedir más tiempo libre."},
+        {"type":"choice","question":"What does the writer do now that the phone works?","options":["Keeps a daily moment without it","Uses it only at the bus stop","Has decided to sell it"],"correct":0,"why":"Cada noche lo deja una hora en un cajón y mira la pared."}
+      ]
+    },
+    {
+      "id": "en-r39",
+      "level": "B2",
+      "topic": "food",
+      "title": "A year in twelve pots",
+      "can": "Puedo entender cómo cambia la vida de alguien a través de la cocina.",
+      "text": [
+        "When Amara moved abroad for love, she packed one suitcase of clothes and one of spices. She was used to cooking for eleven people, with the radio on and somebody always tasting from the pot. Now there were two of them, a tiny cooker and a silent street.",
+        "In the first month she cooked as she had always done, and they ate the same stew for nine days. In the third month the spices ran out. The market sold beetroot, cabbage and a fish with an angry face. \"I'd rather starve,\" she told her mother on the phone. \"You'd better learn its name,\" her mother answered.",
+        "So she did. By spring, Amara had got used to eating at six, though never to calling it dinner. She put chilli in the cabbage soup. Her husband cried, drank a litre of milk and asked for more. The woman downstairs, who used to complain about the smell, began to come upstairs with an empty bowl.",
+        "After a year Amara flew home. She cooked for the eleven, with the radio on. They tasted the stew and went quiet. \"It's delicious,\" said her mother at last. \"But it tastes foreign. Is there beetroot in it?\"",
+        "Amara was offended for almost a minute. Then she noticed that the pot was empty, and that her mother was writing down the recipe."
+      ],
+      "glossary": [
+        {"word":"abroad","translation":"al extranjero"},
+        {"word":"a spice","translation":"una especia"},
+        {"word":"a cooker","translation":"una cocina (aparato)"},
+        {"word":"a stew","translation":"un guiso"},
+        {"word":"beetroot","translation":"remolacha"},
+        {"word":"a cabbage","translation":"una col"},
+        {"word":"starve","translation":"morirse de hambre"},
+        {"word":"offended","translation":"con el orgullo herido"},
+        {"word":"a recipe","translation":"una receta"}
+      ],
+      "questions": [
+        {"type":"choice","question":"Why did the couple eat the same dish for so many days?","options":["She was still making huge amounts.","She only knew one recipe.","They could not afford anything else."],"correct":0,"why":"Tenía costumbre de cocinar para once y siguió haciéndolo."},
+        {"type":"choice","question":"What did her mother mean about the fish?","options":["Amara should adapt to local food.","Amara should come home at once.","Amara should complain at the market."],"correct":0,"why":"*You'd better learn its name*: más vale que se acostumbre a lo que hay."},
+        {"type":"choice","question":"What did Amara never fully accept?","options":["The neighbour's visits","The taste of cabbage","That a meal at six was dinner"],"correct":2,"why":"Se acostumbró a comer a las seis, pero nunca a llamarlo cena."},
+        {"type":"choice","question":"How did the woman downstairs change?","options":["She began to cook for Amara.","She started to want Amara's food.","She complained more and more."],"correct":1,"why":"Antes se quejaba del olor y luego subía con un cuenco vacío."},
+        {"type":"choice","question":"How do we know that the family liked the new stew?","options":["They asked her to stay and open a restaurant.","They ate it all, and the mother noted it down.","They said it was the same as before."],"correct":1,"why":"La olla estaba vacía y su madre apuntaba la receta."}
+      ]
+    },
+    {
+      "id": "en-r40",
+      "level": "B2",
+      "topic": "conversation",
+      "title": "The listening bench",
+      "can": "Puedo entender un retrato que mezcla anécdotas y reflexión.",
+      "text": [
+        "On Saturdays, between the flower stall and the man who sells socks, Teodora puts out two folding chairs and a sign. \"I listen,\" it says. \"I don't give advice.\"",
+        "She was a hairdresser for forty-three years, and it was there that she learnt her trade. \"People think they came for their hair,\" she says. \"What they wanted was someone who couldn't walk away.\"",
+        "Not only does she listen without a phone on her knee, but she also does something far more difficult: she waits. When you stop, she says nothing. It is in that silence, she explains, that the real story comes out. The first story is about the noisy neighbour. The second one is about being lonely.",
+        "Rarely does she interrupt. Once a man talked for an hour about his bread oven, his bread and his father's bread. At the end he shook her hand and told everyone that she was the most interesting person he had ever met. Teodora had said eleven words. Three of them were \"And then what?\"",
+        "I did want to test her, I admit. I sat down to interview her, with twelve clever questions in my notebook. An hour later I had told her about my first dog, my brother's silence and the job I never took.",
+        "It was only at home that I opened the notebook again. There wasn't a single answer in it. What she had taught me, though, was already written."
+      ],
+      "glossary": [
+        {"word":"a stall","translation":"un puesto (de mercado)"},
+        {"word":"a folding chair","translation":"una silla plegable"},
+        {"word":"a trade","translation":"un oficio"},
+        {"word":"walk away","translation":"marcharse, dar la espalda"},
+        {"word":"interrupt","translation":"interrumpir"},
+        {"word":"rarely","translation":"rara vez"},
+        {"word":"an oven","translation":"un horno"},
+        {"word":"clever","translation":"ingenioso"}
+      ],
+      "questions": [
+        {"type":"choice","question":"What does Teodora believe about her former customers?","options":["They cared too much about their looks.","They needed to be heard.","They talked too much."],"correct":1,"why":"*What they wanted was someone who couldn't walk away*: buscaban a quien les escuchara."},
+        {"type":"choice","question":"Why is her silence so important?","options":["It leads people to say what really matters.","It gives her time to think of advice.","It makes people leave sooner."],"correct":0,"why":"*It is in that silence that the real story comes out*."},
+        {"type":"choice","question":"What is amusing about the man with the oven?","options":["He wanted to sell her his bread.","He forgot what he had come to say.","He found her fascinating, but she hardly spoke."],"correct":2,"why":"Dijo que era la persona más interesante que había conocido, y ella había dicho once palabras."},
+        {"type":"choice","question":"What happened to the writer's interview?","options":["It had to be repeated at home.","The roles were reversed.","Teodora refused to answer."],"correct":1,"why":"Llevaba doce preguntas, pero acabó contando su propia vida."},
+        {"type":"choice","question":"What does the end of the text suggest?","options":["The writer had lost the notebook.","Teodora had written in the notebook.","The lesson did not depend on notes."],"correct":2,"why":"No había apuntado nada, pero lo aprendido ya estaba «escrito» en su memoria."}
+      ]
     }
   ]
 }

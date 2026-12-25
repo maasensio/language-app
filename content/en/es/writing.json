@@ -431,6 +431,662 @@
         "¿Va el presente después de *if* (*if you forget*)?",
         "¿Va también el presente después de *when* (*when you finish*)?"
       ]
+    },
+    {
+      "id": "en-w17",
+      "level": "B1",
+      "topic": "conversation",
+      "title": "Un encuentro por casualidad",
+      "can": "Puedo contar un encuentro inesperado y describir la escena.",
+      "task": "Escribe a una amiga o a un amigo y cuéntale que te encontraste por casualidad con alguien a quien no veías desde hacía mucho (75-100 palabras).",
+      "points": [
+        "Dónde estabas y qué estabas haciendo",
+        "A quién viste y qué estaba haciendo esa persona",
+        "Qué pasó después"
+      ],
+      "useful": [
+        {"text":"You'll never guess who I saw …","translation":"No adivinas a quién vi…"},
+        {"text":"I was waiting for … when …","translation":"Estaba esperando… cuando…"},
+        {"text":"While we were talking, …","translation":"Mientras hablábamos, …"},
+        {"text":"In the end, we …","translation":"Al final, …"}
+      ],
+      "model": "Hi Ana, You'll never guess who I saw on Saturday! I was waiting for the train in Bristol when I heard a terrible trumpet. A tall man was playing in front of the ticket office, and people were putting coins in his hat. It was Mr Lund, our old music teacher! He was wearing the same yellow tie. While we were talking, my train left without me, but I didn't mind. In the end, we had a coffee and he played our school song. It was still terrible. Call me soon! Sam",
+      "checklist": [
+        "¿Has contado dónde estabas y qué hacías con *was -ing*?",
+        "¿Has usado el pasado simple para lo que ocurrió de repente?",
+        "¿Has escrito *were* con *we*, *you* y *they*?",
+        "¿Se entiende cómo terminó el encuentro?"
+      ]
+    },
+    {
+      "id": "en-w18",
+      "level": "B1",
+      "topic": "family",
+      "title": "Los domingos de antes",
+      "can": "Puedo describir costumbres familiares del pasado y compararlas con las de ahora.",
+      "task": "Escribe para el álbum de tu familia un texto sobre cómo eran los domingos en tu infancia (75-100 palabras).",
+      "points": [
+        "Dónde pasabais los domingos y con quién",
+        "Qué solíais hacer y qué no",
+        "Un domingo especial que recuerdas",
+        "Qué es distinto ahora"
+      ],
+      "useful": [
+        {"text":"When I was little, we used to …","translation":"En mi infancia solíamos…"},
+        {"text":"We didn't use to …","translation":"Antes no…"},
+        {"text":"One Sunday, …","translation":"Un domingo, …"},
+        {"text":"Nowadays we …","translation":"Hoy en día…"}
+      ],
+      "model": "When I was little, we used to spend every Sunday at my aunt Carmen's flat. There were fourteen of us and only nine chairs, so the children used to eat in the bath. We didn't use to have mobile phones, and after lunch everybody used to sing or sleep. One Sunday, my uncle did both at the same time. My aunt used to give us a bag of oranges when we left. Nowadays we live in four different cities and we meet twice a year. We have enough chairs now, but the children still ask for the bath.",
+      "checklist": [
+        "¿Has usado *used to* para las costumbres?",
+        "¿Has escrito *didn't use to*, sin *-d*, en las frases negativas?",
+        "¿Has contado el domingo especial en pasado simple?",
+        "¿Has explicado qué es distinto ahora?"
+      ]
+    },
+    {
+      "id": "en-w19",
+      "level": "B1",
+      "topic": "home",
+      "title": "Todo listo, o casi",
+      "can": "Puedo informar de lo que está hecho y de lo que falta.",
+      "task": "Tu amiga Julia y tú preparáis en tu casa una cena sorpresa para un amigo. Escribe a Julia para contarle cómo van los preparativos (75-100 palabras).",
+      "points": ["Qué has hecho ya","Qué falta todavía","Un problema que acaba de surgir","Qué necesitas de ella"],
+      "useful": [
+        {"text":"I've already …","translation":"Ya he…"},
+        {"text":"I haven't … yet.","translation":"Todavía no he…"},
+        {"text":"I've just …","translation":"Acabo de…"},
+        {"text":"Could you …, please?","translation":"¿Podrías…, por favor?"}
+      ],
+      "model": "Hi Julia, Good news: the surprise dinner is nearly ready! I've already cleaned the living room and I've made two big salads. I bought the candles yesterday. I haven't cooked the rice yet, and I haven't found enough glasses. There's one small problem. Kofi has just phoned. He's bored and he wants to come here now! I've told him a terrible story about a broken shower, so he's coming at eight. Everybody else has known the plan since Monday, and nobody has said anything. Could you bring six glasses and the cake, please? See you soon! Alex",
+      "checklist": [
+        "¿Has usado *already* para lo que está hecho y *yet* para lo que falta?",
+        "¿Has usado *just* para lo que acaba de pasar?",
+        "¿Has escrito en pasado simple lo que lleva *yesterday* u otro momento terminado?",
+        "¿Has pedido ayuda de manera amable?"
+      ]
+    },
+    {
+      "id": "en-w20",
+      "level": "B1",
+      "topic": "leisure",
+      "title": "¿Qué has estado haciendo?",
+      "can": "Puedo contar en qué he estado ocupando mi tiempo libre.",
+      "task": "Escribe a una amiga o a un amigo con quien no hablas desde hace meses. Cuéntale qué afición nueva tienes (75-100 palabras).",
+      "points": [
+        "Qué has estado haciendo y desde cuándo",
+        "Qué has conseguido hasta ahora",
+        "Qué es difícil o divertido",
+        "Una pregunta para la otra persona"
+      ],
+      "useful": [
+        {"text":"I've been … -ing since …","translation":"Llevo… desde…"},
+        {"text":"So far, I've …","translation":"Hasta ahora he…"},
+        {"text":"The hardest thing is …","translation":"Lo más difícil es…"},
+        {"text":"What have you been doing?","translation":"¿Qué has estado haciendo tú?"}
+      ],
+      "model": "Hi Yuki, Sorry for the long silence! I've been learning to juggle since September. I've been practising in the kitchen every evening, because the floor there is easy to clean. So far, I've broken six eggs and one lamp, but I can do three oranges for almost a minute! The hardest thing is my dog. He's been stealing the oranges, and he runs faster than me. My neighbour has been watching from her window, and yesterday she gave me a round of applause. What have you been doing? Write soon! Robin",
+      "checklist": [
+        "¿Has usado *have been -ing* para lo que llevas tiempo haciendo?",
+        "¿Has usado la forma simple para los resultados y las cantidades?",
+        "¿Has elegido bien entre *for* y *since*?",
+        "¿Has hecho una pregunta a la otra persona?"
+      ]
+    },
+    {
+      "id": "en-w21",
+      "level": "B1",
+      "topic": "work",
+      "title": "Consejos para tu primer día",
+      "can": "Puedo explicar las normas de un lugar a alguien que llega.",
+      "task": "Una persona empieza el lunes en tu trabajo o en tu centro de estudios. Escríbele un correo con lo que necesita saber (75-100 palabras).",
+      "points": [
+        "A qué hora y dónde tiene que presentarse",
+        "Qué está permitido y qué no",
+        "Algo que no hace falta",
+        "Una anécdota de tu propio primer día"
+      ],
+      "useful": [
+        {"text":"You have to be here at …","translation":"Tienes que estar aquí a las…"},
+        {"text":"You're allowed to …, but you mustn't …","translation":"Puedes…, pero no debes…"},
+        {"text":"You don't have to …","translation":"No hace falta que…"},
+        {"text":"On my first day, I had to …","translation":"En mi primer día tuve que…"}
+      ],
+      "model": "Dear Amina, Welcome to the team! On Monday you have to be at the main door at nine, and you have to bring your identity card. You don't have to wear a suit. Jeans are fine. You're allowed to have coffee at your desk, but you mustn't put the cup near the old printer. It has been angry since the spring. Lunch is at one, and you don't have to bring anything, because we always cook on Mondays. On my first day, I had to make soup for twenty people, so don't be late! Best wishes, Charlie",
+      "checklist": [
+        "¿Has usado *have to* o *must* para lo obligatorio?",
+        "¿Has distinguido entre *mustn't* y *don't have to*?",
+        "¿Has escrito el pasado con *had to*?",
+        "¿Es amable el tono del correo?"
+      ]
+    },
+    {
+      "id": "en-w22",
+      "level": "B1",
+      "topic": "travel",
+      "title": "Una excursión con plan B",
+      "can": "Puedo proponer un plan y explicar qué haremos si algo cambia.",
+      "task": "Organizas una excursión para el sábado. Escribe al grupo con el plan y las alternativas (75-100 palabras).",
+      "points": [
+        "Adónde vais y dónde os encontráis",
+        "Qué haréis en cuanto lleguéis",
+        "Qué haréis si cambia el tiempo",
+        "Qué tiene que llevar cada persona"
+      ],
+      "useful": [
+        {"text":"If the weather is good, we'll …","translation":"Si hace buen tiempo, …"},
+        {"text":"As soon as we arrive, …","translation":"En cuanto lleguemos, …"},
+        {"text":"We won't leave until …","translation":"No saldremos hasta que…"},
+        {"text":"It might …, so bring …","translation":"Puede que…, así que traed…"}
+      ],
+      "model": "Hello everybody! If the weather is good on Saturday, we'll walk to the old lighthouse. Let's meet at the station at nine. We won't leave until everybody is there, so please don't forget Matteo again. As soon as we arrive, we'll have a picnic on the rocks. It might be windy, so bring a warm jacket and hold your sandwich with both hands. If it rains, we'll go to the train museum. Unless somebody has a better idea, I'll buy the tickets tomorrow. Write to me when you read this. Noa",
+      "checklist": [
+        "¿Has usado el presente después de *if*, *when* y *as soon as*?",
+        "¿Has usado *might* para lo que no es seguro?",
+        "¿Has explicado qué haréis si cambia el tiempo?",
+        "¿Sabe cada persona dónde y a qué hora hay que estar?"
+      ]
+    },
+    {
+      "id": "en-w23",
+      "level": "B1",
+      "topic": "feelings",
+      "title": "Yo que tú",
+      "can": "Puedo aconsejar a alguien que tiene que tomar una decisión.",
+      "task": "Tu amiga Vera vive en la ciudad y duda si mudarse a un pueblo de treinta habitantes. Respóndele con tu opinión (75-100 palabras).",
+      "points": [
+        "Cómo entiendes su duda",
+        "Qué harías en su lugar",
+        "Qué sería bueno y qué sería difícil",
+        "Una idea para probar antes de decidir"
+      ],
+      "useful": [
+        {"text":"I understand why you …","translation":"Entiendo por qué…"},
+        {"text":"If I were you, I'd …","translation":"Yo que tú, …"},
+        {"text":"It would be …","translation":"Sería…"},
+        {"text":"If you didn't like it, you could …","translation":"Si no te gustara, podrías…"}
+      ],
+      "model": "Dear Vera, I understand why you can't decide. A village with thirty people! It would be quiet, and you would have space for your drums at last. But if you lived there, you would need a car, and everybody would know what you had for breakfast. If I were you, I'd rent a house there for a month, in winter. In summer every village is beautiful. If you didn't like it, you could come back, and your room would still be here. And if you loved it, I would visit you every weekend. Would they mind? A big hug, Jo",
+      "checklist": [
+        "¿Has usado el pasado detrás de *if* y *would* en la otra parte?",
+        "¿Has dado al menos un consejo con *If I were you*?",
+        "¿Has hablado de lo bueno y de lo difícil?",
+        "¿Suena cariñosa tu respuesta?"
+      ]
+    },
+    {
+      "id": "en-w24",
+      "level": "B1",
+      "topic": "relationships",
+      "title": "Alguien que me arregló el día",
+      "can": "Puedo describir a una persona y explicar por qué la recuerdo.",
+      "task": "Una revista local publica textos sobre personas desconocidas que hicieron algo bueno. Escribe el tuyo (75-100 palabras).",
+      "points": ["Dónde y cuándo ocurrió","Cómo era la persona","Qué hizo por ti","Qué le dirías hoy"],
+      "useful": [
+        {"text":"I'm looking for the person who …","translation":"Busco a la persona que…"},
+        {"text":"It was a day when everything …","translation":"Era un día en que todo…"},
+        {"text":"She was a woman whose …","translation":"Era una mujer cuyo…"},
+        {"text":"If you're the person who …, …","translation":"Si eres la persona que…, …"}
+      ],
+      "model": "I'm looking for the woman who saved my Monday. It was in March, at the bus stop where the big market is. It was a day when everything was going wrong: I had a shoe that was broken and a bag full of wet shopping. She was a tall woman whose hair was the colour of carrots. She took the ribbon that was in her hair and tied my shoe with it. Then she got on a bus and left. If you're the person who did that, thank you! I've still got the ribbon, and I'd love to buy you a coffee.",
+      "checklist": [
+        "¿Has usado *who* para la persona y *that* o *which* para las cosas?",
+        "¿Has usado *where* o *whose* alguna vez?",
+        "¿Has evitado repetir con *it* o *her* lo que ya dice *that* o *who*?",
+        "¿Se entiende por qué recuerdas a esa persona?"
+      ]
+    },
+    {
+      "id": "en-w25",
+      "level": "B1",
+      "topic": "culture",
+      "title": "La historia de un objeto",
+      "can": "Puedo describir un objeto y contar de dónde viene.",
+      "task": "Una exposición de tu barrio reúne objetos con historia. Escribe el texto que acompañará al tuyo (75-100 palabras).",
+      "points": [
+        "Qué es y de qué está hecho",
+        "Dónde, cuándo o por quién fue hecho",
+        "Cómo llegó a tu familia",
+        "Para qué se usa hoy"
+      ],
+      "useful": [
+        {"text":"It's made of …","translation":"Está hecho de…"},
+        {"text":"It was made by … in …","translation":"Lo hizo… en…"},
+        {"text":"It was given to …","translation":"Se lo regalaron a…"},
+        {"text":"Today it's used …","translation":"Hoy se usa…"}
+      ],
+      "model": "This wooden spoon is one metre long. It was made by my great-grandfather in a small village in Galicia. It was used every autumn, when soup was cooked for the whole street. One year the spoon was stolen, and the soup was stirred with an oar. Three months later it was found in a tree, and nobody ever explained why. It was given to my mother when she got married, and she was told to be careful with it. Today it isn't used in the kitchen. It's kept behind the door, and spiders are taken out to the garden on it.",
+      "checklist": [
+        "¿Has usado *is* o *was* y el participio?",
+        "¿Has revisado los participios irregulares?",
+        "¿Has presentado con *by* a quien hizo la acción?",
+        "¿Se entiende por qué el objeto es especial?"
+      ]
+    },
+    {
+      "id": "en-w26",
+      "level": "B1",
+      "topic": "health",
+      "title": "Un cambio pequeño",
+      "can": "Puedo contar un cambio de costumbres y mis planes.",
+      "task": "Escribe en el foro de un grupo que quiere vivir con más energía. Cuenta un cambio pequeño que has hecho (75-100 palabras).",
+      "points": [
+        "Qué decidiste cambiar y por qué",
+        "Qué has dejado de hacer",
+        "Qué te gusta y qué te cuesta",
+        "Qué esperas conseguir"
+      ],
+      "useful": [
+        {"text":"I decided to … because …","translation":"Decidí… porque…"},
+        {"text":"I've stopped … -ing","translation":"He dejado de…"},
+        {"text":"I don't mind …, but I can't stand …","translation":"No me importa…, pero no soporto…"},
+        {"text":"I hope to …","translation":"Espero…"}
+      ],
+      "model": "Hi everybody! Two months ago I decided to stop using the lift, because I live on the seventh floor and I was always tired. I don't mind going down, but I can't stand carrying potatoes up. I've stopped buying big bags, and I've learnt to make a list. The best thing is that I enjoy meeting my neighbours on the stairs. Mrs Haddad on the fifth floor always offers to share her tea, so I usually stop to talk. I hope to reach the seventh floor without stopping one day. But I'd miss the tea! Kim",
+      "checklist": [
+        "¿Has usado *-ing* después de *enjoy*, *don't mind* y *can't stand*?",
+        "¿Has usado *to* después de *decide* y *hope*?",
+        "¿Has distinguido entre *stop -ing* y *stop to*?",
+        "¿Has contado qué esperas conseguir?"
+      ]
+    },
+    {
+      "id": "en-w27",
+      "level": "B1",
+      "topic": "education",
+      "title": "Un consejo que no olvido",
+      "can": "Puedo contar una conversación y lo que aprendí de ella.",
+      "task": "Escribe en el blog de tu escuela de idiomas sobre un consejo que te dio alguien cuando aprendías algo (75-100 palabras).",
+      "points": [
+        "Qué estabas aprendiendo y qué te costaba",
+        "Qué te preguntó esa persona",
+        "Qué te dijo",
+        "Qué hiciste después"
+      ],
+      "useful": [
+        {"text":"I told her that I couldn't …","translation":"Le dije que no podía…"},
+        {"text":"He asked me if …","translation":"Me preguntó si…"},
+        {"text":"She said that …","translation":"Dijo que…"},
+        {"text":"Since then, I've …","translation":"Desde entonces, he…"}
+      ],
+      "model": "When I was learning to drive, I was afraid of everything, even of parking. One day I told my teacher, Mrs Quist, that I couldn't do it. She asked me if I could ride a bike. I said that I could. Then she asked me how many times I fell when I was learning. I told her that I didn't know, because nobody counted. \"Exactly,\" she said. She told me that she had only one rule: mistakes were free on Tuesdays. Since then, I've done all my difficult things on Tuesdays. I passed on a Tuesday too.",
+      "checklist": [
+        "¿Has usado *told* con una persona detrás y *said* sin ella?",
+        "¿Has dado un paso atrás en los verbos (*is* → *was*, *can* → *could*)?",
+        "¿Has contado las preguntas sin *do* ni *did*?",
+        "¿Se entiende cuál fue el consejo?"
+      ]
+    },
+    {
+      "id": "en-w28",
+      "level": "B1",
+      "topic": "city",
+      "title": "Una reseña sincera",
+      "can": "Puedo valorar un lugar de la ciudad y explicar sus ventajas y problemas.",
+      "task": "Has visitado un mercado, un parque o un barrio nuevo de tu ciudad. Escribe una reseña sincera (75-100 palabras).",
+      "points": [
+        "Qué lugar es y cuándo fuiste",
+        "Lo mejor",
+        "Lo que fue demasiado o no fue suficiente",
+        "A quién se lo recomiendas"
+      ],
+      "useful": [
+        {"text":"It's such a … place that …","translation":"Es un sitio tan… que…"},
+        {"text":"There were too many …, and not enough …","translation":"Había demasiados… y no suficientes…"},
+        {"text":"It isn't … enough for …","translation":"No es lo bastante… para…"},
+        {"text":"I'd recommend it to …","translation":"Se lo recomendaría a…"}
+      ],
+      "model": "I visited the new night market by the river last Friday. It's such a colourful place that I took fifty photos before I ate anything. The dumplings were so good that I went back three times, and the seller started calling me \"cousin\". However, there were too many people, and there weren't enough places to sit. I had my dinner on the steps of a bank. The music was too loud for a conversation, but it was perfect for dancing. I'd recommend it to anybody who is hungry and patient enough. Go early, and wear old shoes!",
+      "checklist": [
+        "¿Has usado *too much* o *too many* según la palabra que sigue?",
+        "¿Has puesto *enough* detrás del adjetivo y delante del nombre?",
+        "¿Has usado *so* o *such* para contar una consecuencia?",
+        "¿Has dicho a quién se lo recomiendas?"
+      ]
+    },
+    {
+      "id": "en-w29",
+      "level": "B2",
+      "topic": "leisure",
+      "title": "Un día que empezó torcido",
+      "can": "Puedo escribir una historia corta con un antes y un después.",
+      "task": "Una revista local publica historias breves que le envía la gente. Cuenta un día de ocio que empezó mal y acabó bien (115-145 palabras).",
+      "points": [
+        "Cuándo fue y qué plan tenías",
+        "Qué había salido mal antes de llegar o de empezar",
+        "Cómo cambió el día",
+        "Cómo terminó"
+      ],
+      "useful": [
+        {"text":"By the time I arrived, …","translation":"Para cuando llegué, …"},
+        {"text":"I had been … for … when …","translation":"Llevaba … (tiempo) … cuando …"},
+        {"text":"To make matters worse, …","translation":"Para colmo, …"},
+        {"text":"I realised that I had …","translation":"Me di cuenta de que había …"},
+        {"text":"In the end, …","translation":"Al final, …"}
+      ],
+      "model": "Last summer I decided to spend a whole Sunday alone at the lake with a good book. I had been looking forward to it all week.\n\nBy the time I arrived, however, the last bus back had been cancelled and somebody had taken the only shady place. To make matters worse, I opened my bag and realised that I had packed a dictionary instead of my novel.\n\nI had been reading the letter B for twenty minutes when an old man on the next towel began to laugh. He had left his glasses at home, so he asked me to read aloud. Soon we had invented a game: one person read a definition and the others guessed the word.\n\nBy sunset, nine strangers had joined us. In the end, somebody drove me home. I never found out how the novel finished, but I know what a badger is.",
+      "checklist": [
+        "¿Queda claro qué pasó primero y qué pasó después?",
+        "¿Has usado *had* + participio para lo que ya había ocurrido?",
+        "¿Hay al menos una frase con *had been* + *-ing*?",
+        "¿Cuentas los hechos principales en pasado simple?",
+        "¿Tiene la historia un final claro?"
+      ]
+    },
+    {
+      "id": "en-w30",
+      "level": "B2",
+      "topic": "home",
+      "title": "Un paquete misterioso",
+      "can": "Puedo explicar por escrito un misterio y mis hipótesis.",
+      "task": "Ha aparecido en tu puerta algo que no es tuyo. Escribe un correo a tu vecina Ingrid para averiguar de quién es (115-145 palabras).",
+      "points": [
+        "Qué has encontrado y dónde",
+        "De quién crees que puede ser y por qué",
+        "A quién descartas",
+        "Qué propones hacer"
+      ],
+      "useful": [
+        {"text":"It must belong to somebody who …","translation":"Debe de ser de alguien que …"},
+        {"text":"It can't be …, because …","translation":"No puede ser …, porque …"},
+        {"text":"Whoever left it might have …","translation":"Quien lo dejó puede que haya …"},
+        {"text":"Do you have any idea …?","translation":"¿Tienes idea de …?"},
+        {"text":"If nobody claims it, …","translation":"Si nadie lo reclama, …"}
+      ],
+      "model": "Hi Ingrid,\n\nI need your help with a small mystery. When I came home last night, there was a huge plant outside my door, with a red ribbon and no name. It's taller than I am.\n\nIt can't be for me, because it isn't my birthday and all my friends know that I kill plants. Whoever left it might have got the wrong floor. It must be a present for somebody who likes gardening, so I thought of you first. Or it might be for the new couple upstairs: they must have had some visitors this week, because I've heard a lot of laughing.\n\nDo you have any idea who could have brought it? The delivery company can't have done it, as there's no label.\n\nIf nobody claims it by Friday, please take it in. It must be frightened of me already.\n\nSee you soon,\n\nRobin",
+      "checklist": [
+        "¿Explicas qué has encontrado y dónde?",
+        "¿Usas *must* para lo casi seguro y *can't* para lo imposible?",
+        "¿Hay alguna deducción sobre el pasado con *have* + participio?",
+        "¿Das una razón para cada hipótesis?",
+        "¿Termina el correo con una propuesta clara?"
+      ]
+    },
+    {
+      "id": "en-w31",
+      "level": "B2",
+      "topic": "travel",
+      "title": "Aprende de mis errores",
+      "can": "Puedo contar un viaje con fallos y dar consejos a partir de ellos.",
+      "task": "Escribe una entrada para un foro de viajes sobre un viaje en el que cometiste errores (115-145 palabras).",
+      "points": [
+        "Adónde fuiste y qué salió mal",
+        "Qué tendrías que haber hecho",
+        "Qué habría pasado si lo hubieras hecho",
+        "Un consejo o algo bueno que salió de aquello"
+      ],
+      "useful": [
+        {"text":"I should have …","translation":"Tendría que haber …"},
+        {"text":"If I had …, I would have …","translation":"Si hubiera …, habría …"},
+        {"text":"My biggest mistake was …","translation":"Mi mayor error fue …"},
+        {"text":"Looking back, …","translation":"Visto ahora, …"},
+        {"text":"Learn from me: …","translation":"Aprende de mí: …"}
+      ],
+      "model": "Last April I spent four days in a pretty village in the mountains, and I did almost everything wrong.\n\nMy biggest mistake was the luggage. I took three novels and sandals, and it snowed on the first night. I should have looked at the forecast. If I had packed boots, I would have seen the famous waterfall. Instead, I saw it on a fridge magnet.\n\nI should also have learnt a few words of the language. I ordered what I thought was a salad, and they brought me a whole fish with a very sad face.\n\nLooking back, though, I don't regret everything. If it hadn't snowed, I wouldn't have spent two evenings playing cards with the owner of the guest house, and we wouldn't be friends now.\n\nLearn from me: check the weather, take a phrase book and leave some time for bad luck.",
+      "checklist": [
+        "¿Queda claro qué salió mal?",
+        "¿Usas *should have* + participio para lo que habría sido mejor hacer?",
+        "¿Hay una frase con *if* + *had* sin *would* en esa parte?",
+        "¿Das al menos un consejo útil?",
+        "¿Has evitado traducir «hubiera… hubiera» palabra por palabra?"
+      ]
+    },
+    {
+      "id": "en-w32",
+      "level": "B2",
+      "topic": "relationships",
+      "title": "Te echo de menos",
+      "can": "Puedo escribir a alguien que está lejos y decir qué me gustaría que fuera distinto.",
+      "task": "Alguien de tu confianza se mudó a otra ciudad hace unos meses. Escríbele un correo para contarle cómo van las cosas sin su compañía (115-145 palabras).",
+      "points": [
+        "Qué echas de menos",
+        "Qué lamentas haber hecho o no haber hecho",
+        "Qué te molesta un poco de la situación",
+        "Un deseo realista para los próximos meses"
+      ],
+      "useful": [
+        {"text":"I wish you were here to …","translation":"Ojalá estuvieras aquí para …"},
+        {"text":"If only we had …","translation":"Ojalá hubiéramos …"},
+        {"text":"I wish you would …","translation":"Me gustaría que … (tú, de una vez)"},
+        {"text":"It isn't the same without …","translation":"No es lo mismo sin …"},
+        {"text":"I hope we can …","translation":"Espero que podamos …"}
+      ],
+      "model": "Dear Sami,\n\nIt isn't the same without you. I wish you were here to laugh at the new café on the corner: they sell soup in flowerpots, and nobody dares to complain.\n\nI keep thinking about your last week. If only we had gone up to the castle at night, as we always said! I wish I hadn't spent those days worrying about boxes. I also wish I'd told you that you are the best listener I know. There, now you have it in writing.\n\nI have just one complaint: I wish you would answer my messages with more than a thumb. I want details! What can you see from your window? Who do you have breakfast with?\n\nI hope we can meet halfway in spring. I'll bring the cards, and you bring the excuses for losing.\n\nBig hug,\n\nAlex",
+      "checklist": [
+        "¿Usas el pasado después de *I wish* para hablar del presente?",
+        "¿Hay una frase con *had* para lamentar algo del pasado?",
+        "¿Expresas una pequeña queja con *would*?",
+        "¿Usas *I hope* para lo que sí puede ocurrir?",
+        "¿Suena cercano el correo?"
+      ]
+    },
+    {
+      "id": "en-w33",
+      "level": "B2",
+      "topic": "shopping",
+      "title": "Mi abrigo ha encogido",
+      "can": "Puedo reclamar por escrito con firmeza y educación.",
+      "task": "Llevaste una prenda a una tintorería para que la limpiaran o la arreglaran, y el resultado fue un desastre. Escribe un correo de reclamación (115-145 palabras).",
+      "points": [
+        "Qué encargaste y cuándo",
+        "Qué estaba mal al recogerla",
+        "Qué te dijeron",
+        "Qué solución pides y en qué plazo"
+      ],
+      "useful": [
+        {"text":"I am writing to complain about …","translation":"Escribo para reclamar por …"},
+        {"text":"I had my … cleaned at your shop …","translation":"Me limpiaron … en su tienda …"},
+        {"text":"I was told that …","translation":"Me dijeron que …"},
+        {"text":"I would like to have it …","translation":"Quisiera que me lo …"},
+        {"text":"I look forward to hearing from you.","translation":"Quedo a la espera de su respuesta."}
+      ],
+      "model": "Dear Sir or Madam,\n\nI am writing to complain about the service at your shop in Mill Road. On the third of May I had my winter coat cleaned there. I also asked to have two buttons replaced.\n\nWhen the coat was returned to me, I got a shock. It had been washed in hot water, and it would now be perfect for a child of six. In addition, the buttons had been replaced with green ones. The coat is blue.\n\nI was told that the label had not been read \"because it was very small\". It is certainly much smaller now.\n\nI would like to have the full price of the coat paid back within two weeks. Photographs are attached, and the coat can be examined at any time.\n\nI look forward to hearing from you.\n\nYours faithfully,\n\nSam Okoro",
+      "checklist": [
+        "¿Explicas desde el principio por qué escribes?",
+        "¿Usas *have* + objeto + participio para el encargo?",
+        "¿Hay alguna pasiva para contar qué se hizo mal?",
+        "¿Pides una solución concreta con un plazo?",
+        "¿Mantienes un tono educado y formal?"
+      ]
+    },
+    {
+      "id": "en-w34",
+      "level": "B2",
+      "topic": "work",
+      "title": "Resumen para quien no vino",
+      "can": "Puedo resumir por escrito una reunión para alguien que faltó.",
+      "task": "Tu grupo prepara la fiesta de fin de año del trabajo. Escribe un informe breve para una compañera que no pudo ir a la reunión (115-145 palabras).",
+      "points": [
+        "Para qué era la reunión y quién fue",
+        "Qué propusieron y qué rechazaron",
+        "Algún desacuerdo o disculpa",
+        "Qué se decidió y qué le toca hacer a ella"
+      ],
+      "useful": [
+        {"text":"The aim of the meeting was to …","translation":"El objetivo de la reunión era …"},
+        {"text":"… suggested …, but …","translation":"… propuso …, pero …"},
+        {"text":"… agreed to …","translation":"… aceptó …"},
+        {"text":"… refused to …","translation":"… se negó a …"},
+        {"text":"We would like to ask you to …","translation":"Queremos pedirte que …"}
+      ],
+      "model": "Summary of the meeting on the end-of-year party\n\nThe aim of the meeting was to choose a place and a menu. Six people attended, and one of them stayed awake throughout.\n\nPlace: Viktor suggested hiring a boat. Leila reminded him that half the team get seasick, so he offered to look for a restaurant instead. The manager agreed to pay for the food, but refused to pay for a magician.\n\nMenu: Last year there was nothing for vegetarians. Paul apologised for forgetting them and promised to check the list twice.\n\nMusic: Nobody admitted choosing last year's songs. Everyone insisted on having different ones.\n\nDecisions: The party will be on the twelfth of December. Leila is going to book a table, and Paul will send the invitations. We would like to ask you to prepare the music. Viktor has advised us not to let him sing.",
+      "checklist": [
+        "¿Se entiende el resumen sin haber ido a la reunión?",
+        "¿Usas al menos cuatro verbos distintos de *say* y *tell*?",
+        "¿Has comprobado qué construcción pide cada verbo?",
+        "¿Está organizado por temas?",
+        "¿Queda claro quién hace qué?"
+      ]
+    },
+    {
+      "id": "en-w35",
+      "level": "B2",
+      "topic": "culture",
+      "title": "Una reseña con sorpresa",
+      "can": "Puedo escribir una reseña que informe y tenga opinión.",
+      "task": "Escribe para una web una reseña de una obra de teatro, un concierto o una exposición con algún detalle inesperado (115-145 palabras).",
+      "points": [
+        "Qué viste y dónde",
+        "De qué trataba o qué se podía ver",
+        "Un detalle que te sorprendió",
+        "Tu opinión y a quién se lo recomiendas"
+      ],
+      "useful": [
+        {"text":"The play, which …, tells the story of …","translation":"La obra, que …, cuenta la historia de …"},
+        {"text":"…, which made it even …","translation":"…, lo que la hizo aún más …"},
+        {"text":"The best scene is …","translation":"La mejor escena es …"},
+        {"text":"My only complaint is …","translation":"Mi única queja es …"},
+        {"text":"I would recommend it to anyone …","translation":"La recomiendo a cualquiera …"}
+      ],
+      "model": "\"The Last Umbrella\", which is on at the Corner Theatre until Sunday, tells the story of two strangers waiting for a bus. It sounds dull, but it isn't.\n\nThe two actors, who are married in real life, argue so well that I began to worry about them. The music, played on a single accordion, is lovely, and so are the costumes made of old newspapers.\n\nOn Friday, a real pigeon flew onto the stage in the second act and refused to leave, which made the sad ending much funnier. The older actor, whose calm I admired, simply offered it a sandwich.\n\nMy only complaint is about the seats, which must have been designed for very small people.\n\nI would recommend the play to anyone looking for something short, warm and original. I can't promise the pigeon.",
+      "checklist": [
+        "¿Das los datos básicos: qué, dónde y cuándo?",
+        "¿Hay al menos dos oraciones con *who, which* o *whose* entre comas?",
+        "¿Usas *which* para comentar toda una idea?",
+        "¿Hay alguna forma corta con *-ing* o participio?",
+        "¿Se ve claramente tu opinión?"
+      ]
+    },
+    {
+      "id": "en-w36",
+      "level": "B2",
+      "topic": "city",
+      "title": "Mi barrio dentro de diez años",
+      "can": "Puedo presentar un proyecto y explicar sus resultados futuros.",
+      "task": "El ayuntamiento pide ideas para mejorar tu barrio. Escribe una propuesta breve y explica cómo será la vida allí dentro de diez años (115-145 palabras).",
+      "points": [
+        "Qué problema hay ahora",
+        "Qué propones",
+        "Qué se habrá conseguido en unos años",
+        "Qué estará haciendo la gente allí"
+      ],
+      "useful": [
+        {"text":"At the moment, …","translation":"En este momento, …"},
+        {"text":"I would like to propose …","translation":"Quisiera proponer …"},
+        {"text":"By the end of the first year, … will have …","translation":"Al final del primer año, … habrá …"},
+        {"text":"In ten years' time, people will be …","translation":"Dentro de diez años, la gente estará …"},
+        {"text":"All we need is …","translation":"Lo único que hace falta es …"}
+      ],
+      "model": "Proposal: a garden on the roof of the old market\n\nAt the moment, the market has a flat, grey roof as big as a football pitch. The only visitors are pigeons and lost balls.\n\nI would like to propose turning it into a public garden. Schools could look after the vegetables, and older residents could teach them how.\n\nBy the end of the first year, we will have planted fifty fruit trees and saved a lot of rainwater. The flats around the market will have become cooler in summer, too.\n\nIn ten years' time, children will be picking cherries there after class. Neighbours who have never spoken will be arguing happily about tomatoes. Somebody will be playing the guitar, probably badly.\n\nAll we need is some soil, a safe staircase and the permission of the pigeons.",
+      "checklist": [
+        "¿Explicas el problema antes de la propuesta?",
+        "¿Hay dos frases con *will have* + participio?",
+        "¿Hay dos frases con *will be* + *-ing*?",
+        "¿Usas *by* para el plazo?",
+        "¿Convence la propuesta a quien no conoce el barrio?"
+      ]
+    },
+    {
+      "id": "en-w37",
+      "level": "B2",
+      "topic": "health",
+      "title": "Un mes de prueba",
+      "can": "Puedo contar con sinceridad cómo me fue con una costumbre nueva.",
+      "task": "Durante un mes has probado una costumbre nueva. Escribe una entrada de blog para contar cómo fue (115-145 palabras).",
+      "points": [
+        "Qué costumbre empezaste o dejaste, y por qué",
+        "Lo más difícil",
+        "Cómo seguiste adelante",
+        "Si vas a continuar"
+      ],
+      "useful": [
+        {"text":"I decided to take up …","translation":"Decidí empezar a practicar …"},
+        {"text":"I nearly gave up when …","translation":"Estuve a punto de rendirme cuando …"},
+        {"text":"I ended up …","translation":"Acabé …"},
+        {"text":"I kept it up by …","translation":"Conseguí mantenerlo a base de …"},
+        {"text":"I'm looking forward to …","translation":"Tengo ganas de …"}
+      ],
+      "model": "A month ago I worked out how many hours I spent looking at my phone in bed. The answer frightened me, so I decided to take up reading on paper instead.\n\nThe first week was hard. I kept picking the phone up without thinking, as if it were calling me. On the fourth night I nearly gave up, because I had chosen a very boring novel about a lighthouse.\n\nThen I came up with a simple trick: I leave the phone in the kitchen and turn it off after dinner. When I run out of things to read, I borrow something from my neighbour, who has terrible taste and hundreds of detective stories.\n\nI've ended up going to sleep earlier and arguing less in the mornings. I'm going to keep it up, and I'm already looking forward to finding out who killed the gardener.",
+      "checklist": [
+        "¿Usas al menos cinco *phrasal verbs*?",
+        "¿Van los pronombres en medio (*turn it off*)?",
+        "¿Has puesto *-ing* detrás de *give up* y *look forward to*?",
+        "¿Cuentas una dificultad concreta?",
+        "¿Queda claro si vas a seguir?"
+      ]
+    },
+    {
+      "id": "en-w38",
+      "level": "B2",
+      "topic": "society",
+      "title": "A favor y en contra",
+      "can": "Puedo escribir un texto de opinión que tenga en cuenta otros puntos de vista.",
+      "task": "Una revista pregunta: «¿Deberían cerrar todas las tiendas los domingos?». Escribe un texto de opinión (115-145 palabras).",
+      "points": ["Presenta el tema","Un argumento a favor","Un argumento en contra","Tu conclusión"],
+      "useful": [
+        {"text":"Although many people …, …","translation":"Aunque mucha gente …, …"},
+        {"text":"On the one hand, …","translation":"Por un lado, …"},
+        {"text":"However, it is also true that …","translation":"Sin embargo, también es verdad que …"},
+        {"text":"Despite these problems, …","translation":"A pesar de estos problemas, …"},
+        {"text":"In my opinion, …","translation":"En mi opinión, …"}
+      ],
+      "model": "Should all shops close on Sundays? In my town they used to, and the only thing you could buy was a newspaper.\n\nOn the one hand, a common day of rest is good for everyone. People who work in shops have families too, whereas a new lamp can always wait until Monday. Streets are quieter, and friends can finally meet at the same time.\n\nHowever, it is also true that not everybody is free on Saturdays. For a nurse, Sunday may be the only chance to fill the fridge. In addition, some small shops survive thanks to visitors at the weekend.\n\nIn my opinion, there is a middle way. Although food shops could open in the morning, the rest should stay closed. Despite the small inconvenience, we would gain something that no shop sells: a slow afternoon.",
+      "checklist": [
+        "¿Presentas los dos puntos de vista?",
+        "¿Usas *although* con sujeto y verbo, y *despite* con un nombre o *-ing*?",
+        "¿Empieza *However* una frase nueva, seguido de coma?",
+        "¿Hay un ejemplo concreto para cada argumento?",
+        "¿Queda clara tu conclusión?"
+      ]
+    },
+    {
+      "id": "en-w39",
+      "level": "B2",
+      "topic": "food",
+      "title": "Lo que te espera en la mesa",
+      "can": "Puedo preparar a alguien para unas costumbres distintas de las suyas.",
+      "task": "Una estudiante de otro país, Mei, va a pasar tres meses en tu casa. Escríbele un correo sobre las comidas y las costumbres de la mesa (115-145 palabras).",
+      "points": [
+        "Horarios de las comidas",
+        "Algo que le puede sorprender",
+        "Un aviso",
+        "Una pregunta sobre sus costumbres o gustos"
+      ],
+      "useful": [
+        {"text":"You may not be used to …","translation":"Quizá no tengas costumbre de …"},
+        {"text":"You'll soon get used to …","translation":"Pronto te acostumbrarás a …"},
+        {"text":"You'd better …","translation":"Más vale que …"},
+        {"text":"Would you rather … or …?","translation":"¿Prefieres … o …?"},
+        {"text":"Let me know if …","translation":"Dime si …"}
+      ],
+      "model": "Dear Mei,\n\nWe're so happy that you're coming! Let me prepare you for our kitchen.\n\nWe have lunch at half past two and dinner at half past nine. You may not be used to eating so late, so there's always a box of biscuits on the fridge. Guests used to ask about it; now they just open it.\n\nYou'll soon get used to the noise. Everybody talks at once, and nobody is angry. After the meal we stay at the table for an hour, doing nothing useful.\n\nOne warning: you'd better not tell my grandmother that you're full. She isn't used to hearing it, and she'll bring you more.\n\nWould you rather have something sweet or salty for breakfast? And let me know if there's anything you can't eat.\n\nSee you very soon,\n\nAndrea",
+      "checklist": [
+        "¿Has distinguido bien *used to* y *be used to*?",
+        "¿Va *-ing* o un nombre detrás de *be used to* y *get used to*?",
+        "¿Usas *had better* y *would rather* sin *to*?",
+        "¿Incluyes un aviso y una pregunta?",
+        "¿Es amable y claro el correo?"
+      ]
+    },
+    {
+      "id": "en-w40",
+      "level": "B2",
+      "topic": "conversation",
+      "title": "Una carta de agradecimiento",
+      "can": "Puedo dar las gracias a alguien y explicar por qué fue importante.",
+      "task": "Escribe una carta a una persona que te ayudó con sus palabras o escuchándote en un momento importante (115-145 palabras).",
+      "points": [
+        "Por qué escribes ahora",
+        "Qué ocurrió",
+        "Qué hizo o dijo esa persona",
+        "Qué ha cambiado desde entonces"
+      ],
+      "useful": [
+        {"text":"What I remember best is …","translation":"Lo que mejor recuerdo es …"},
+        {"text":"It was you who …","translation":"Fuiste tú quien …"},
+        {"text":"Not only did you …, but you also …","translation":"No solo …, sino que además …"},
+        {"text":"I did … in the end!","translation":"¡Al final sí que …!"},
+        {"text":"What I really want to say is …","translation":"Lo que de verdad quiero decir es …"}
+      ],
+      "model": "Dear Mr Haile,\n\nYou probably don't remember me. I was the student who sat by the window and never said a word.\n\nWhat I remember best is a Thursday in November. I had decided to leave the course, and I had even written the letter. It was you who noticed. Not only did you stay for an hour after class, but you also shared your terrible sandwich with me. You didn't tell me what to do. What you said was: \"Sleep on it, and bring me a better sandwich tomorrow.\"\n\nI did sleep on it, and I did come back. Today I teach evening classes myself. Never have I left a quiet student alone by the window.\n\nWhat I really want to say is thank you. The sandwich I owe you is in the post.\n\nYours,\n\nNoa",
+      "checklist": [
+        "¿Explicas por qué escribes ahora?",
+        "¿Hay una frase que empiece por *What* para destacar algo?",
+        "¿Usas *It was… who* para señalar a la persona?",
+        "¿Hay una inversión correcta con *Not only* o *Never*?",
+        "¿Suena sincera la carta?"
+      ]
     }
   ]
 }

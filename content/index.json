@@ -59,7 +59,7 @@
         "an": { "es": "la palabra empieza por un sonido de vocal, y se puede contar." },
         "some": { "es": "en inglés no se suele contar, así que no lleva *a* ni *an*." }
       },
-      "levels": ["A1", "A2"],
+      "levels": ["A1", "A2", "B1", "B2"],
       "reviewedByNatives": false,
       "pictures": [
         { "file": "teapot", "name": "the teapot", "es": "la tetera" },

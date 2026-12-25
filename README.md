@@ -41,9 +41,7 @@ Then open <http://localhost:8000>. Opening `index.html` with a double click does
 
 ## Add a language
 
-1. Create its folder in `content/` following [docs/CONTENT.md](docs/CONTENT.md).
-2. Add it to `content/index.json`.
-3. Run `npm run build` and `npm test`.
+Follow [docs/NEW_COURSE.md](docs/NEW_COURSE.md): short text files in, checked JSON out.
 
 ## Tests
 

@@ -15,19 +15,49 @@
     {"id": "en-u13", "level": "A2", "title": "Comparar", "topics": ["city", "nature", "sport"], "lessons": ["en-g13", "en-r13", "en-l13", "en-w13"]},
     {"id": "en-u14", "level": "A2", "title": "Consejos y normas", "topics": ["health", "work", "paperwork"], "lessons": ["en-g14", "en-r14", "en-l14", "en-w14"]},
     {"id": "en-u15", "level": "A2", "title": "¿Alguna vez has...?", "topics": ["education", "society"], "lessons": ["en-g15", "en-r15", "en-l15", "en-w15"]},
-    {"id": "en-u16", "level": "A2", "title": "Mañana y después", "topics": ["home", "technology", "feelings"], "lessons": ["en-g16", "en-r16", "en-l16", "en-w16"]}
+    {"id": "en-u16", "level": "A2", "title": "Mañana y después", "topics": ["home", "technology", "feelings"], "lessons": ["en-g16", "en-r16", "en-l16", "en-w16"]},
+    {"id":"en-u17","level":"B1","title":"Una noche con sorpresa","topics":["conversation","nature"],"lessons":["en-g17","en-r17","en-l17","en-w17"]},
+    {"id":"en-u18","level":"B1","title":"Lo que antes hacíamos","topics":["family"],"lessons":["en-g18","en-r18","en-l18","en-w18"]},
+    {"id":"en-u19","level":"B1","title":"Todavía no, ya, desde entonces","topics":["home"],"lessons":["en-g19","en-r19","en-l19","en-w19"]},
+    {"id":"en-u20","level":"B1","title":"¿Cuánto tiempo llevas…?","topics":["leisure"],"lessons":["en-g20","en-r20","en-l20","en-w20"]},
+    {"id":"en-u21","level":"B1","title":"Se puede y no se puede","topics":["paperwork","work"],"lessons":["en-g21","en-r21","en-l21","en-w21"]},
+    {"id":"en-u22","level":"B1","title":"Si todo va bien","topics":["travel"],"lessons":["en-g22","en-r22","en-l22","en-w22"]},
+    {"id":"en-u23","level":"B1","title":"Si pudiera","topics":["feelings"],"lessons":["en-g23","en-r23","en-l23","en-w23"]},
+    {"id":"en-u24","level":"B1","title":"La persona que buscabas","topics":["relationships","shopping"],"lessons":["en-g24","en-r24","en-l24","en-w24"]},
+    {"id":"en-u25","level":"B1","title":"Hecho a mano, hecho por alguien","topics":["culture","technology"],"lessons":["en-g25","en-r25","en-l25","en-w25"]},
+    {"id":"en-u26","level":"B1","title":"Ganas de moverse","topics":["sport","health"],"lessons":["en-g26","en-r26","en-l26","en-w26"]},
+    {"id":"en-u27","level":"B1","title":"Me dijo que…","topics":["education","society"],"lessons":["en-g27","en-r27","en-l27","en-w27"]},
+    {"id":"en-u28","level":"B1","title":"Demasiado bueno","topics":["food","city"],"lessons":["en-g28","en-r28","en-l28","en-w28"]},
+    {"id":"en-u29","level":"B2","title":"Cuando ya era tarde","topics":["leisure","nature"],"lessons":["en-g29","en-r29","en-l29","en-w29"]},
+    {"id":"en-u30","level":"B2","title":"Seguro que fue el gato","topics":["home","family"],"lessons":["en-g30","en-r30","en-l30","en-w30"]},
+    {"id":"en-u31","level":"B2","title":"De haberlo sabido","topics":["travel"],"lessons":["en-g31","en-r31","en-l31","en-w31"]},
+    {"id":"en-u32","level":"B2","title":"Ojalá","topics":["feelings","relationships"],"lessons":["en-g32","en-r32","en-l32","en-w32"]},
+    {"id":"en-u33","level":"B2","title":"Que lo haga otra persona","topics":["shopping","technology"],"lessons":["en-g33","en-r33","en-l33","en-w33"]},
+    {"id":"en-u34","level":"B2","title":"Negar, sugerir, disculparse","topics":["work","paperwork"],"lessons":["en-g34","en-r34","en-l34","en-w34"]},
+    {"id":"en-u35","level":"B2","title":"Un detalle que lo cambia todo","topics":["culture"],"lessons":["en-g35","en-r35","en-l35","en-w35"]},
+    {"id":"en-u36","level":"B2","title":"Dentro de diez años","topics":["education","city"],"lessons":["en-g36","en-r36","en-l36","en-w36"]},
+    {"id":"en-u37","level":"B2","title":"Salir adelante","topics":["health","sport"],"lessons":["en-g37","en-r37","en-l37","en-w37"]},
+    {"id":"en-u38","level":"B2","title":"Sin embargo","topics":["society"],"lessons":["en-g38","en-r38","en-l38","en-w38"]},
+    {"id":"en-u39","level":"B2","title":"Acostumbrarse","topics":["food"],"lessons":["en-g39","en-r39","en-l39","en-w39"]},
+    {"id":"en-u40","level":"B2","title":"Lo que de verdad importa","topics":["conversation"],"lessons":["en-g40","en-r40","en-l40","en-w40"]}
   ],
   "media": [
     {"level": "A1", "title": "Aprende inglés con Coffee Break English", "by": "Coffee Break Languages", "url": "https://shows.acast.com/coffee-break-english-espanol", "kind": "Pódcast", "use": "Clases de unos 15 minutos desde cero, con explicaciones en español. La lista de vocabulario pide registrarse; para escuchar no hace falta.", "start": {"title": "I'm very well, thanks", "url": "https://shows.acast.com/coffee-break-english-espanol/episodes/cbe1.01-imverywell-thanks-estoymuybien-gracias"}},
     {"level": "A1", "title": "A1 listening", "by": "British Council", "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a1", "kind": "Audio con ejercicios", "use": "Doce audios de situaciones cotidianas y de trabajo, con transcripción y ejercicios. Las instrucciones son en inglés.", "start": {"title": "Ordering in a café", "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a1/ordering-cafe"}},
     {"level": "A2", "title": "Coffee Break English", "by": "Coffee Break Languages", "url": "https://coffeebreaklanguages.com/english/", "kind": "Pódcast", "use": "El primer nivel (A2) tiene diez lecciones, con explicaciones en inglés sencillo. El pódcast es gratis; el curso con vídeos, apuntes y ejercicios es de pago.", "start": {"title": "Catriona's holiday and the present tenses", "url": "https://coffeebreaklanguages.com/2021/04/cbe-1-01-rain-in-england-sun-in-italy-catrionas-holiday-and-the-present-tenses/"}},
     {"level": "A2", "title": "LearnEnglish Podcasts", "by": "British Council", "url": "https://learnenglish.britishcouncil.org/general-english/audio-series/podcasts", "kind": "Pódcast", "use": "Charlas, concursos, chistes y la historia de una estudiante que llega al Reino Unido, con transcripción y ejercicios. Este episodio es de A2, pero otros son de B1. Escúchalo por partes.", "start": {"title": "Series 1, Episode 01", "url": "https://learnenglish.britishcouncil.org/free-resources/general/audio-series/podcasts/s1/episode-01"}},
-    {"level": "A2", "title": "The Easy English Podcast", "by": "Easy English", "url": "https://www.easyenglish.fm/", "kind": "Pódcast", "use": "Conversaciones cotidianas sobre la vida británica. No indica nivel y es un reto para A2: escucha para captar la idea. La transcripción interactiva es de pago; escuchar es gratis.", "start": {"title": "10 Different Ways to Say 'SORRY'", "url": "https://www.easyenglish.fm/95"}}
+    {"level": "A2", "title": "The Easy English Podcast", "by": "Easy English", "url": "https://www.easyenglish.fm/", "kind": "Pódcast", "use": "Conversaciones cotidianas sobre la vida británica. No indica nivel y es un reto para A2: escucha para captar la idea. La transcripción interactiva es de pago; escuchar es gratis.", "start": {"title": "10 Different Ways to Say 'SORRY'", "url": "https://www.easyenglish.fm/95"}},
+    {"level":"B1","title":"6 Minute English","by":"BBC Learning English","url":"https://www.bbc.co.uk/learningenglish/english/features/6-minute-english","kind":"Pódcast","use":"Dos personas charlan seis minutos sobre un tema curioso y explican seis palabras. Es de nivel intermedio, con transcripción y sin registro.","start":{"title":"Are you drinking enough water?","url":"https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2025/ep-250102"}},
+    {"level":"B1","title":"The English We Speak","by":"BBC Learning English","url":"https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak","kind":"Pódcast","use":"Episodios muy cortos: cada uno explica en inglés una expresión coloquial con una pequeña escena. Alguna es más propia de B2.","start":{"title":"That old chestnut","url":"https://www.bbc.co.uk/learningenglish/english/features/the-english-we-speak_2026/ep-261221"}},
+    {"level":"B2","title":"Luke's ENGLISH Podcast","by":"Luke Thompson","url":"https://teacherluke.co.uk/","kind":"Pódcast","use":"Charlas largas y con humor de un profesor británico, a velocidad natural. Escúchalas por partes. Los episodios son gratis; hay una suscripción de pago con clases extra.","start":{"title":"A Big Talk about Small Talk","url":"https://teacherluke.co.uk/2026/10/20/a-big-talk-about-small-talk-%f0%9f%97%a3%ef%b8%8f-with-ray-addam-improve-your-speaking-skills-in-english-1007/"}},
+    {"level":"B2","title":"In Our Time","by":"BBC Radio 4","url":"https://www.bbc.co.uk/programmes/b006qykl","kind":"Pódcast","use":"Conversaciones entre especialistas sobre historia, ciencia y arte. Es para público nativo y más difícil que B2: elige un tema que ya conozcas y escucha diez minutos."}
   ],
   "sources": [
     {"title": "Marco Común Europeo de Referencia (Consejo de Europa)", "url": "https://www.coe.int/en/web/common-european-framework-reference-languages", "use": "Define los niveles y lo que una persona sabe hacer en cada uno."},
     {"title": "Core Inventory for General English (British Council y EAQUALS, 2.ª edición, 2015)", "url": "https://www.teachingenglish.org.uk/publications/case-studies-insights-and-research/british-council-eaquals-core-inventory-general", "use": "Situaciones, vocabulario y gramática de cada nivel."},
-    {"title": "A2 Key Vocabulary List (Cambridge English, 2025)", "url": "https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf", "use": "Palabras que conviene conocer al terminar A2, por orden alfabético y por temas."}
+    {"title": "A2 Key Vocabulary List (Cambridge English, 2025)", "url": "https://www.cambridgeenglish.org/images/506886-a2-key-2020-vocabulary-list.pdf", "use": "Palabras que conviene conocer al terminar A2, por orden alfabético y por temas."},
+    {"title":"B1 Preliminary Vocabulary List (Cambridge English)","url":"https://www.cambridgeenglish.org/images/506887-b1-preliminary-vocabulary-list.pdf","use":"Palabras que conviene conocer al terminar B1."},
+    {"title":"B2 First Handbook (Cambridge English)","url":"https://www.cambridgeenglish.org/images/167791-b2-first-handbook.pdf","use":"Tipos de texto y de tareas que se esperan en B2."}
   ],
-  "note": "El inventario presenta ya en A1 el pasado simple, los comparativos y el futuro con «going to»: aquí empiezan en A2. También sitúa en A2 el pasado continuo y «used to», que aquí dejamos para B1."
+  "note": "El inventario presenta ya en A1 el pasado simple, los comparativos y el futuro con «going to»: aquí empiezan en A2. También sitúa en A2 el pasado continuo y «used to», que aquí abren B1. Desde B1, el reparto de la gramática entre las unidades es nuestro."
 }

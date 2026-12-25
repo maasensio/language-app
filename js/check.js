@@ -17,8 +17,8 @@ const SAME_SHORT = { "'s": ["is", "has"], "'d": ["would", "had"] };
 // Without its apostrophe none of these is another word, unlike "its" or "well". Accepted with a note.
 const NO_APOSTROPHE = /^((do|does|did|is|are|was|were|ca|could|should|would|wo|have|has|had|must|need)nt|im|ive|youre|theyre|youve|theyve|weve|thats|whats|lets)$/;
 // American spelling, also right.
-const american = (word) => word.replace(/^(col|fav|flav|neighb|behavi|hum|harb)our/, "$1or").replace(/^(cent|theat|lit|met|kilomet)re(s?)$/, "$1er$2")
-  .replace(/^(travel|cancel)l/, "$1").replace(/^grey/, "gray").replace(/^(organ|real|recogn|apolog)is/, "$1iz");
+const american = (word) => word.replace(/^(col|fav|flav|neighb|behavi|hum|harb|rum|hon|lab|sav|vap|arm|endeav|glam)our/, "$1or").replace(/^(cent|theat|lit|met|kilomet|fib|somb)re(s?)$/, "$1er$2")
+  .replace(/^(travel|cancel|label|model|signal|quarrel|marvel|counsel|level|fuel|jewel)l/, "$1").replace(/^grey/, "gray").replace(/^(\w{3,})is(e[ds]?|ing|ation)$/, "$1iz$2").replace(/^(anal|paral)ys(e[ds]?|ing)$/, "$1yz$2");
 
 function sameEnglish(a, b, strict) {
   const [x, y] = [a, b].map((word) => american(word.toLowerCase()));

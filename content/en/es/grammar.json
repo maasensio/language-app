@@ -479,6 +479,717 @@
         {"type": "transform", "prompt": "Pon la frase en futuro con *will*. Empieza por *Tomorrow*.", "source": "The house is quiet.", "answers": ["Tomorrow the house will be quiet."], "why": "Después de *will* va el infinitivo sin *to*: *is* pasa a *be*."},
         {"type": "transform", "prompt": "Convierte la frase en una pregunta.", "source": "They will like the new flat.", "answers": ["Will they like the new flat?"], "why": "Para preguntar, *will* pasa delante de *they*. No hace falta *do*."}
       ]
+    },
+    {
+      "id": "en-g17",
+      "level": "B1",
+      "title": "El pasado con *was -ing*",
+      "can": "Puedo contar qué estaba pasando cuando ocurrió algo.",
+      "explanation": [
+        "El pasado continuo se forma con *was* o *were* y el verbo en *-ing*: *I was reading*, *they were sleeping*. Equivale a «estaba leyendo» y, muchas veces, también a nuestro imperfecto: «leía».",
+        "Describe la escena, lo que ya estaba en marcha. Para lo que ocurre de repente, y para los hechos que van uno detrás de otro, usa el pasado simple: *I was reading when the phone rang*.",
+        "*When* suele ir delante de la acción corta y *while* («mientras»), delante de la larga: *While I was cooking, somebody knocked*. Si empiezas por esa parte, escribe una coma en medio.",
+        "Verbos como *know*, *want*, *like* o *need* no describen una acción y no llevan *-ing*: «yo sabía» es *I knew*, nunca *I was knowing*."
+      ],
+      "table": {"head":["Escena en marcha","Lo que ocurre"],"rows":[["I was having a shower","when the water stopped."],["We were walking home","when it started to rain."],["While they were talking,","the dog ate the cake."]]},
+      "examples": [
+        {"text":"I was reading when the lights went out.","translation":"Estaba leyendo cuando se fue la luz."},
+        {"text":"While we were having lunch, a goat came into the kitchen.","translation":"Mientras comíamos, una cabra entró en la cocina."},
+        {"text":"What were you doing at midnight?","translation":"¿Qué estabas haciendo a medianoche?"},
+        {"text":"She wasn't listening, so I told the story again.","translation":"No estaba escuchando, así que conté la historia otra vez."}
+      ],
+      "tip": "Si en español puedes decir «estaba» y el verbo en «-ando» o «-iendo», en inglés va *was* o *were* con *-ing*.",
+      "exercises": [
+        {"type":"choice","question":"I ___ a bath when the phone rang.","options":["were having","was having","am having"],"correct":1,"why":"Con *I*, en pasado, se usa *was* y el verbo en *-ing*: la acción estaba en marcha."},
+        {"type":"choice","question":"While we ___ dinner, a bird came in through the window.","options":["were having","was having","are having"],"correct":0,"why":"*We* lleva *were*, y la frase habla del pasado porque sigue *came*."},
+        {"type":"gap","text":"What ___ at ten o'clock last night?","answers":["were you doing"],"hint":"you / do, en pasado continuo","why":"En la pregunta, *were* va delante de la persona: *were you doing*."},
+        {"type":"gap","text":"They were crossing the road when they ___ a strange noise.","answers":["heard"],"hint":"hear","why":"El ruido llega de repente y corta la escena: pasado simple, *heard*."},
+        {"type":"transform","prompt":"Une las dos frases con *when* en el centro.","source":"I was cooking. The lights went out.","answers":["I was cooking when the lights went out."],"why":"La escena larga va primero y *when* presenta lo que ocurrió de repente."},
+        {"type":"fix","text":"We was walking home when it started to rain.","answers":["We were walking home when it started to rain.","We were walking home when it started raining."],"why":"Con *we* se dice *were*, no *was*."},
+        {"type":"fix","text":"I was knowing the answer, but I didn't say anything.","answers":["I knew the answer, but I didn't say anything."],"why":"*Know* no describe una acción y no se usa con *-ing*: «sabía» es *knew*."},
+        {"type":"order","answer":"My neighbour was singing when I opened the window.","also":["When I opened the window, my neighbour was singing."],"translation":"Mi vecina estaba cantando cuando abrí la ventana.","why":"Lo que ya estaba pasando lleva *was* y *-ing*; lo que ocurre en ese momento, pasado simple."}
+      ]
+    },
+    {
+      "id": "en-g18",
+      "level": "B1",
+      "title": "Costumbres de antes: *used to*",
+      "can": "Puedo hablar de costumbres y situaciones del pasado que ya no existen.",
+      "explanation": [
+        "*Used to* y el verbo sin cambios cuentan lo que antes era habitual o verdad y ahora no: *I used to play the violin* = «antes tocaba el violín». Es igual con todas las personas.",
+        "En español basta el imperfecto («vivía», «íbamos») o el verbo «soler» en pasado. En inglés, *used to* deja claro que eso ya terminó.",
+        "Con *did* desaparece la *-d*, como en cualquier pasado: *I didn't use to like fish*. *Did you use to live here?*",
+        "Si algo ocurrió una vez, o dices cuántas veces, va el pasado simple: *We went to Greece twice*. Y *used to* no tiene presente: «suelo madrugar» es *I usually get up early*."
+      ],
+      "table": {"head":["Tipo","Forma"],"rows":[["Afirmación","She used to sing."],["Negación","She didn't use to sing."],["Pregunta","Did she use to sing?"]]},
+      "examples": [
+        {"text":"We used to have a parrot with a very bad temper.","translation":"Antes teníamos un loro con muy mal carácter."},
+        {"text":"I didn't use to drink coffee, but then I had children.","translation":"Antes no tomaba café, pero luego tuve hijos."},
+        {"text":"Did your parents use to read to you?","translation":"¿Tus padres te leían?"},
+        {"text":"One summer we slept on the roof.","translation":"Un verano dormimos en la azotea."}
+      ],
+      "tip": "¿Puedes añadir «antes, pero ya no»? Entonces va bien *used to*.",
+      "exercises": [
+        {"type":"choice","question":"My aunt ___ a motorbike, but she sold it last year.","options":["use to have","used to have","was used to have"],"correct":1,"why":"En afirmativo se escribe *used to* y el verbo sin cambios, y no lleva *was*."},
+        {"type":"choice","question":"Last year we ___ to Rome twice.","options":["used to go","use to go","went"],"correct":2,"why":"Si dices cuántas veces ocurrió, va el pasado simple."},
+        {"type":"gap","text":"I ___ like olives, but now I love them.","answers":["didn't use to","never used to"],"hint":"use to, en negativo","why":"Después de *didn't* se pierde la *-d*: *didn't use to*."},
+        {"type":"transform","prompt":"Di lo mismo con *used to*.","source":"When I was a child, I played chess with my uncle every week.","answers":["When I was a child, I used to play chess with my uncle every week.","I used to play chess with my uncle every week when I was a child.","When I was a child, I used to play chess every week with my uncle."],"why":"Era una costumbre: *used to* y el verbo sin cambios, *play*."},
+        {"type":"transform","prompt":"Convierte la frase en pregunta.","source":"She used to work at night.","answers":["Did she use to work at night?"],"why":"La pregunta se hace con *did*, y entonces *use* pierde la *-d*."},
+        {"type":"fix","text":"My brother didn't used to eat fish.","answers":["My brother didn't use to eat fish.","My brother never used to eat fish."],"why":"*Didn't* ya marca el pasado, así que se escribe *use*."},
+        {"type":"fix","text":"Nowadays I use to get up early.","answers":["Nowadays I usually get up early.","I usually get up early nowadays.","Nowadays I normally get up early.","Nowadays I get up early.","I get up early nowadays."],"why":"*Used to* solo habla del pasado. En presente, «suelo» se dice con *usually*."},
+        {"type":"order","answer":"There used to be a cinema in this street.","also":["In this street there used to be a cinema."],"translation":"Antes había un cine en esta calle.","why":"«Antes había» es *there used to be*."}
+      ]
+    },
+    {
+      "id": "en-g19",
+      "level": "B1",
+      "title": "*Just, already, yet, for* y *since*",
+      "can": "Puedo decir qué he hecho ya, qué falta y desde cuándo dura algo.",
+      "explanation": [
+        "El presente perfecto (*have* o *has* y el participio) une el pasado con ahora. *Just* es «acabar de»: *I've just arrived* = «acabo de llegar».",
+        "*Already* es «ya» en afirmativo y va delante del participio. *Yet* va al final: en preguntas es «ya» y en negativo, «todavía»: *Have you eaten yet? Not yet.*",
+        "Lo que empezó antes y sigue lleva perfecto en inglés, aunque en español vaya en presente: «vivo aquí desde mayo» es *I've lived here since May*. *Since* marca el comienzo; *for*, la duración: *for two years*.",
+        "Con un momento terminado (*yesterday*, *last week*, *two days ago*) no se usa el perfecto: *I painted it yesterday*."
+      ],
+      "table": {"head":["Palabra","Ejemplo","Idea"],"rows":[["just","I've just cleaned it.","acabo de"],["already","We've already moved.","ya"],["yet","She hasn't called yet.","todavía no"],["since","since Monday","desde el lunes"],["for","for three days","desde hace tres días"]]},
+      "examples": [
+        {"text":"I've just broken your favourite cup.","translation":"Acabo de romper tu taza favorita."},
+        {"text":"Have you opened the boxes yet?","translation":"¿Ya has abierto las cajas?"},
+        {"text":"We've had this sofa for twenty years.","translation":"Tenemos este sofá desde hace veinte años."},
+        {"text":"They moved here in March.","translation":"Se mudaron aquí en marzo."}
+      ],
+      "tip": "*Since* responde a «¿desde cuándo?»; *for*, a «¿cuánto tiempo?».",
+      "exercises": [
+        {"type":"choice","question":"I've lived in this flat ___ Easter.","options":["since","for","from"],"correct":0,"why":"*Easter* es el momento en que empezó: *since*."},
+        {"type":"choice","question":"She has ___ gone out: you can still hear her on the stairs.","options":["yet","since","just"],"correct":2,"why":"Acaba de salir: *has just gone out*."},
+        {"type":"choice","question":"We ___ the sofa last Saturday.","options":["have bought","bought","have just bought"],"correct":1,"why":"*Last Saturday* es un momento terminado y pide pasado simple."},
+        {"type":"gap","text":"I haven't painted the door ___.","answers":["yet"],"hint":"todavía","why":"En una frase negativa, «todavía» es *yet* y va al final."},
+        {"type":"gap","text":"I ___ my neighbours for ten years.","answers":["have known"],"hint":"know, en presente perfecto","why":"Los conozco todavía: en inglés va el perfecto, *have known*."},
+        {"type":"transform","prompt":"Añade *already*.","source":"They have washed the curtains.","answers":["They have already washed the curtains.","They have washed the curtains already."],"why":"*Already* va normalmente entre *have* y el participio."},
+        {"type":"fix","text":"I am living here since January.","answers":["I have lived here since January.","I have been living here since January."],"why":"Con *since* y algo que sigue ahora se usa el perfecto, no el presente."},
+        {"type":"order","answer":"I have just found your keys under the sofa.","translation":"Acabo de encontrar tus llaves debajo del sofá.","why":"«Acabar de» se dice con *have just* y el participio."}
+      ]
+    },
+    {
+      "id": "en-g20",
+      "level": "B1",
+      "title": "*I have been -ing*: llevar haciendo algo",
+      "can": "Puedo decir cuánto tiempo lleva pasando algo y preguntar por ello.",
+      "explanation": [
+        "*Have been* o *has been* y el verbo en *-ing* sirven para lo que empezó antes y sigue ahora. Es nuestro «llevar» con gerundio: «llevo una hora esperando» = *I've been waiting for an hour*.",
+        "La pregunta es *How long have you been …ing?* No uses el presente: *How long are you waiting?* es un error típico.",
+        "También explica lo que se nota ahora: *You're wet! Have you been swimming?* La acción es reciente y ha dejado señales.",
+        "La forma simple mira el resultado o la cantidad: *I've written three letters*. La continua mira la actividad y su duración: *I've been writing all morning*. *Know*, *be*, *have* («tener») y *want* van en la simple: *I've known her for years*."
+      ],
+      "table": {"head":["Actividad y duración","Resultado o cantidad"],"rows":[["I've been reading all day.","I've read two books."],["She's been cooking since six.","She's cooked ten dishes."],["It's been snowing.","The snow has covered the car."]]},
+      "examples": [
+        {"text":"I've been learning the drums for a month.","translation":"Llevo un mes aprendiendo a tocar la batería."},
+        {"text":"How long have you been living here?","translation":"¿Cuánto tiempo llevas viviendo aquí?"},
+        {"text":"Your hands are green. Have you been painting?","translation":"Tienes las manos verdes. ¿Has estado pintando?"},
+        {"text":"I've known Hugo since we were six.","translation":"Conozco a Hugo desde que teníamos seis años."}
+      ],
+      "tip": "Si en español dirías «llevo» y un gerundio, piensa en *I've been … -ing*.",
+      "exercises": [
+        {"type":"choice","question":"She ___ the piano since breakfast, and the neighbours are tired.","options":["has been playing","is playing","plays"],"correct":0,"why":"Empezó en el desayuno y sigue: con *since* no va el presente."},
+        {"type":"choice","question":"I ___ three letters this morning.","options":["have been writing","am writing","have written"],"correct":2,"why":"Dices cuántas cartas, es decir, el resultado: forma simple."},
+        {"type":"choice","question":"How long ___ Italian?","options":["are you learning","have you been learning","do you learn"],"correct":1,"why":"«¿Cuánto tiempo llevas aprendiendo…?» pide *have you been learning*."},
+        {"type":"gap","text":"It ___ all day, and the garden is full of water.","answers":["has been raining"],"hint":"rain, en presente perfecto continuo","why":"Con *it* se usa *has been* y el verbo en *-ing*."},
+        {"type":"gap","text":"We've been waiting here ___ forty minutes.","answers":["for |"],"why":"*Forty minutes* es la duración, así que va *for*."},
+        {"type":"transform","prompt":"Haz la pregunta con *How long*.","source":"He has been collecting stamps for twenty years.","answers":["How long has he been collecting stamps?","For how long has he been collecting stamps?"],"why":"*Has* va delante de *he*, y después sigue *been collecting*."},
+        {"type":"fix","text":"I've been knowing her since school.","answers":["I've known her since school."],"why":"*Know* no lleva *-ing*: «la conozco desde» es *I've known her since*."},
+        {"type":"order","answer":"My sister has been learning to swim since March.","also":["Since March, my sister has been learning to swim."],"translation":"Mi hermana lleva aprendiendo a nadar desde marzo.","why":"*Has been learning* une el comienzo, en marzo, con ahora."}
+      ]
+    },
+    {
+      "id": "en-g21",
+      "level": "B1",
+      "title": "Obligación, prohibición y permiso",
+      "can": "Puedo explicar qué es obligatorio, qué está prohibido y qué no hace falta.",
+      "explanation": [
+        "*Must* y *have to* expresan obligación. *Have to* es lo más normal para normas y situaciones que vienen de fuera; *must* suena más fuerte o personal y es frecuente en carteles.",
+        "En negativo cambian por completo: *you mustn't* = «está prohibido, no debes»; *you don't have to* = «no hace falta». «No tienes que pagar», si es gratis, es *you don't have to pay*.",
+        "*Be allowed to* es «tener permiso»: *You're allowed to sit here*. *Dogs aren't allowed* significa que no se admiten perros.",
+        "*Must* no tiene pasado con este sentido. «Tuve que» es *I had to*, y «no tuve que», *I didn't have to*. Tras *must* no se escribe *to*."
+      ],
+      "table": {"head":["Idea","Inglés"],"rows":[["obligatorio","You have to sign. / You must sign."],["prohibido","You mustn't sign. / You aren't allowed to sign."],["no hace falta","You don't have to sign."],["obligatorio, en pasado","You had to sign."]]},
+      "examples": [
+        {"text":"You mustn't open that door: there's a goose behind it.","translation":"No abras esa puerta: hay una oca detrás."},
+        {"text":"You don't have to come if you don't want to.","translation":"No hace falta que vengas si no quieres."},
+        {"text":"Are we allowed to take photos?","translation":"¿Se pueden hacer fotos?"},
+        {"text":"I had to fill in the form three times.","translation":"Tuve que rellenar el formulario tres veces."}
+      ],
+      "tip": "*Mustn't* = prohibido. *Don't have to* = si quieres, sí; si no, no.",
+      "exercises": [
+        {"type":"choice","question":"The museum is free on Sundays, so you ___ pay.","options":["don't have to","mustn't","haven't to"],"correct":0,"why":"Es gratis: no hace falta pagar, pero no está prohibido."},
+        {"type":"choice","question":"You ___ touch that wall: the paint is wet.","options":["mustn't","don't have to","have to"],"correct":0,"why":"Es una prohibición: si la tocas, la estropeas."},
+        {"type":"choice","question":"Visitors are not ___ to feed the ducks.","options":["let","must","allowed"],"correct":2,"why":"«No tener permiso para» es *not be allowed to*."},
+        {"type":"gap","text":"Yesterday the lift was broken and we ___ walk up six floors.","answers":["had to"],"hint":"have to, en el tiempo adecuado","why":"*Yesterday* pide pasado: «tuvimos que» es *had to*."},
+        {"type":"gap","text":"___ I have to sign this page now?","answers":["Do |"],"why":"*Have to* hace la pregunta con *do*, como un verbo normal."},
+        {"type":"transform","prompt":"Di lo mismo con *allowed*.","source":"You can park here.","answers":["You are allowed to park here.","Parking is allowed here."],"why":"«Poder», en el sentido de tener permiso, es *be allowed to*."},
+        {"type":"fix","text":"She must to sign the form.","answers":["She must sign the form.","She has to sign the form."],"why":"Después de *must* va el verbo sin *to*."},
+        {"type":"fix","text":"You haven't to bring a photo: we have one.","answers":["You don't have to bring a photo: we have one.","You do not need to bring a photo: we have one.","You needn't bring a photo: we have one.","You haven't got to bring a photo: we have one."],"why":"«No hace falta que» es *don't have to*."}
+      ]
+    },
+    {
+      "id": "en-g22",
+      "level": "B1",
+      "title": "El futuro después de *when, until, unless*",
+      "can": "Puedo hablar de planes que dependen de algo.",
+      "explanation": [
+        "Ya conoces *If it rains, we'll stay*. Con *when* («cuando»), *as soon as* («en cuanto») y *until* («hasta que») ocurre lo mismo: detrás va el presente, aunque hables del futuro.",
+        "En español usamos el subjuntivo: «cuando llegue», «en cuanto pueda». En inglés, presente normal: *when I arrive*, *as soon as I can*. Nunca *when I will arrive*.",
+        "*Unless* es «a no ser que» y ya contiene la negación: *Unless you hurry…* = *If you don't hurry…*.",
+        "*Might* es «puede que»: *It might snow*. Es igual con todas las personas, y el verbo va detrás sin *to*."
+      ],
+      "table": {"head":["Inglés","Español"],"rows":[["when I get home","cuando llegue a casa"],["as soon as she calls","en cuanto llame"],["until they come","hasta que vengan"],["unless it rains","a no ser que llueva"]]},
+      "examples": [
+        {"text":"I'll write to you as soon as I arrive.","translation":"Te escribiré en cuanto llegue."},
+        {"text":"We won't eat until everybody is here.","translation":"No comeremos hasta que haya llegado todo el mundo."},
+        {"text":"You won't find the hotel unless you ask.","translation":"No encontrarás el hotel a no ser que preguntes."},
+        {"text":"Take a jumper. It might be cold.","translation":"Llévate un jersey. Puede que haga frío."}
+      ],
+      "tip": "*When* se usa si es seguro que ocurrirá; *if*, si no se sabe.",
+      "exercises": [
+        {"type":"choice","question":"I'll call you as soon as I ___.","options":["will arrive","arrive","arrived"],"correct":1,"why":"Después de *as soon as* va el presente, aunque se hable del futuro."},
+        {"type":"choice","question":"We won't leave ___ the rain stops.","options":["until","while","during"],"correct":0,"why":"«No saldremos hasta que pare»: *until*."},
+        {"type":"choice","question":"You'll miss the bus ___ you run.","options":["if","when","unless"],"correct":2,"why":"Si no corres, lo pierdes: *unless* significa «a no ser que»."},
+        {"type":"gap","text":"When she ___ back, we'll have dinner.","answers":["comes","gets"],"hint":"come","why":"Tras *when*, para el futuro, va el presente: *comes*, con *-s*."},
+        {"type":"gap","text":"Take a coat. It ___ be cold on the boat.","answers":["might","may"],"hint":"puede que: empieza por *m*","why":"«Puede que» es *might*, seguido del verbo sin *to*."},
+        {"type":"transform","prompt":"Di lo mismo con *unless*.","source":"If you don't book a seat, you'll stand for five hours.","answers":["Unless you book a seat, you'll stand for five hours.","You'll stand for five hours unless you book a seat."],"why":"*Unless* sustituye a *if … not*, así que el verbo queda en afirmativo."},
+        {"type":"fix","text":"I'll wait here until you will finish.","answers":["I'll wait here until you finish.","I'll wait here until you have finished.","I'll wait here until you are finished."],"why":"Después de *until* no se usa *will*."},
+        {"type":"order","answer":"If we miss the last train, we might sleep at the station.","also":["We might sleep at the station if we miss the last train."],"translation":"Si perdemos el último tren, puede que durmamos en la estación.","why":"Con *if* va el presente; en la otra parte, *might* y el verbo sin *to*."}
+      ]
+    },
+    {
+      "id": "en-g23",
+      "level": "B1",
+      "title": "Situaciones imaginarias: *If I had…, I would…*",
+      "can": "Puedo imaginar situaciones y dar consejos.",
+      "explanation": [
+        "Para imaginar algo que no es real o es poco probable: *if* y pasado, y en la otra parte *would* y el verbo sin *to*. *If I had a garden, I would grow tomatoes* = «si tuviera jardín, cultivaría tomates».",
+        "El pasado inglés hace aquí el trabajo de nuestro subjuntivo («tuviera», «pudiera»). No habla del pasado, sino de algo imaginario.",
+        "No pongas *would* detrás de *if*: *If I would have* es un error. Con *be* se usa *were* con todas las personas; *was* también es normal con *I*, *he*, *she* e *it* al hablar.",
+        "Para dar consejo: *If I were you, I'd talk to her* = «yo que tú, hablaría con ella». *Could* es «podría» y también «pudiera»."
+      ],
+      "table": {"head":["Posible","Imaginario"],"rows":[["If I have time, I'll come.","If I had time, I would come."],["If it's cheap, I'll buy it.","If it were cheap, I'd buy it."],["If she asks, I'll help.","If she asked, I'd help."]]},
+      "examples": [
+        {"text":"If I could fly, I would never take the bus again.","translation":"Si pudiera volar, no volvería a coger el autobús."},
+        {"text":"What would you do if you were invisible?","translation":"¿Qué harías si nadie pudiera verte?"},
+        {"text":"If I were you, I'd say sorry.","translation":"Yo que tú, pediría perdón."},
+        {"text":"I wouldn't change anything.","translation":"No cambiaría nada."}
+      ],
+      "tip": "*Would* nunca va en la parte de *if*: allí va el pasado.",
+      "exercises": [
+        {"type":"choice","question":"If I ___ more time, I'd learn to sail.","options":["would have","have","had"],"correct":2,"why":"En la parte de *if* va el pasado, *had*, y no *would*."},
+        {"type":"choice","question":"What ___ if you found a purse in the street?","options":["would you do","will you do","did you do"],"correct":0,"why":"Es una situación imaginaria: *would* y el verbo."},
+        {"type":"choice","question":"If I were you, I ___ him the truth.","options":["would tell","will tell","told"],"correct":0,"why":"El consejo con *If I were you* sigue con *would*."},
+        {"type":"gap","text":"She ___ happier if she lived near her friends.","answers":["would be"],"hint":"be, en condicional","why":"«Sería» es *would be*."},
+        {"type":"gap","text":"If my flat ___ bigger, I'd have a piano.","answers":["were","was"],"hint":"be","why":"Con *be* se usa *were*; *was* también es normal al hablar."},
+        {"type":"transform","prompt":"Da el mismo consejo con *If I were you*.","source":"You should talk to her.","answers":["If I were you, I would talk to her.","I would talk to her if I were you."],"why":"*Should* desaparece y en su lugar va *would*."},
+        {"type":"fix","text":"If I would know the answer, I would tell you.","answers":["If I knew the answer, I would tell you."],"why":"Detrás de *if* no va *would*, sino el pasado: *knew*."},
+        {"type":"order","answer":"I wouldn't say anything if I were you.","also":["If I were you, I wouldn't say anything."],"translation":"Yo que tú, no diría nada.","why":"«Yo que tú» es *if I were you*."}
+      ]
+    },
+    {
+      "id": "en-g24",
+      "level": "B1",
+      "title": "*Who, which, that, where, whose*",
+      "can": "Puedo explicar de qué persona, cosa o lugar hablo.",
+      "explanation": [
+        "Nuestro «que» se reparte: *who* para personas, *which* para cosas y animales, y *that* para todo, sobre todo al hablar. *The man who called*; *the bag that I lost*.",
+        "*Where* es «donde»: *the shop where I work*. *Whose* es «cuyo», pero en inglés es de uso diario: *a friend whose brother is a clown* = «una amiga que tiene un hermano payaso».",
+        "Puedes quitar *who*, *which* o *that* si después viene otra persona que hace la acción: *the book (that) I bought*. Si después viene el verbo, no se quita: *the book that won*.",
+        "No repitas con *it* o *him* lo que ya has dicho: *the film that I saw it* es un error; es *the film that I saw*."
+      ],
+      "table": {"head":["Para","Palabra","Ejemplo"],"rows":[["personas","who / that","the girl who sings"],["cosas","which / that","the key that opens this door"],["lugares","where","the town where I was born"],["posesión","whose","the boy whose bike is red"]]},
+      "examples": [
+        {"text":"The woman who sold me this hat was wearing the same one.","translation":"La mujer que me vendió este sombrero llevaba el mismo."},
+        {"text":"I still have the letter you sent me.","translation":"Todavía tengo la carta que me enviaste."},
+        {"text":"Is this the café where you met?","translation":"¿Es este el café donde os conocisteis?"},
+        {"text":"I know a man whose parrot speaks Latin.","translation":"Conozco a un hombre que tiene un loro que habla latín."}
+      ],
+      "tip": "Mira la palabra que sigue. Si es un verbo, no puedes quitar *who*, *which* ni *that*.",
+      "exercises": [
+        {"type":"choice","question":"The woman ___ lives upstairs has a parrot.","options":["which","who","whose"],"correct":1,"why":"Es una persona y hace la acción de vivir: *who*."},
+        {"type":"choice","question":"That's the man ___ dog ate my sandwich.","options":["who","whose","which"],"correct":1,"why":"El perro es suyo: la posesión se expresa con *whose*."},
+        {"type":"choice","question":"This is the shop ___ I bought my boots.","options":["where","which","who"],"correct":0,"why":"Es el lugar en el que compré las botas: *where*."},
+        {"type":"choice","question":"¿En cuál de estas frases puedes quitar *that*?","options":["The book that won is funny.","The dog that bit me is small.","The book that I bought is funny."],"correct":2,"why":"Después de *that* viene otra persona, *I*. En las demás sigue el verbo y hace falta."},
+        {"type":"gap","text":"I need a bag ___ has a lot of pockets.","answers":["that","which |"],"why":"Es una cosa y después viene el verbo: hace falta *that* o *which*."},
+        {"type":"transform","prompt":"Une las dos frases con *who*.","source":"I have a friend. She makes violins.","answers":["I have a friend who makes violins."],"why":"*Who* ocupa el lugar de *she*, que desaparece."},
+        {"type":"fix","text":"The people which work here are kind.","answers":["The people who work here are kind.","The people that work here are kind."],"why":"Para personas se usa *who* o *that*."},
+        {"type":"fix","text":"The film that I saw it was very long.","answers":["The film that I saw was very long.","The film I saw was very long.","The film which I saw was very long."],"why":"*That* ya representa la película: sobra *it*."}
+      ]
+    },
+    {
+      "id": "en-g25",
+      "level": "B1",
+      "title": "La pasiva: *is made, was made*",
+      "can": "Puedo decir qué se hace o se hizo sin nombrar a quien lo hace.",
+      "explanation": [
+        "La pasiva se forma con *be* y el participio: *It is made of wood*, *It was found in a field*. El tiempo lo marca *be*: *is* y *are* para el presente, *was* y *were* para el pasado.",
+        "Se usa mucho más que en español. Donde decimos «se hace», «se vendieron» o «me robaron la bici», el inglés prefiere la pasiva: *My bike was stolen*.",
+        "Si importa quién lo hizo, se añade con *by*: *It was painted by a child*. Si no se sabe o da igual, no se dice.",
+        "El participio no cambia nunca: *the letter was written*, *the letters were written*. Recuerda los irregulares: *made, built, found, broken, stolen, written, taken*."
+      ],
+      "table": {"head":["Tiempo","Activa","Pasiva"],"rows":[["Presente","They clean the rooms.","The rooms are cleaned."],["Pasado","Somebody stole my hat.","My hat was stolen."],["Pregunta","When did they make it?","When was it made?"]]},
+      "examples": [
+        {"text":"This cheese is made in my village.","translation":"Este queso se hace en mi pueblo."},
+        {"text":"The keys were found in the fridge.","translation":"Encontraron las llaves en la nevera."},
+        {"text":"The song was written by two brothers.","translation":"La canción la escribieron dos hermanos."},
+        {"text":"Where are these shoes made?","translation":"¿Dónde se fabrican estos zapatos?"}
+      ],
+      "tip": "Si en español dirías «se» o «alguien», prueba la pasiva.",
+      "exercises": [
+        {"type":"choice","question":"The bridge ___ two hundred years ago.","options":["is built","built","was built"],"correct":2,"why":"El puente no construyó nada: es pasiva, y en pasado por *ago*."},
+        {"type":"choice","question":"These cakes ___ every morning by my uncle.","options":["are made","make","is made"],"correct":0,"why":"*Cakes* es plural y la costumbre es presente: *are made*."},
+        {"type":"choice","question":"The window was broken ___ a football.","options":["by","from","of"],"correct":0,"why":"Lo que causa la acción se presenta con *by*."},
+        {"type":"gap","text":"My bike ___ last night.","answers":["was stolen"],"hint":"steal, en pasiva","why":"«Me robaron la bici»: *was* y el participio *stolen*."},
+        {"type":"gap","text":"In Switzerland, four languages ___.","answers":["are spoken"],"hint":"speak, en pasiva","why":"«Se hablan»: *are*, por el plural, y el participio *spoken*."},
+        {"type":"transform","prompt":"Di lo mismo en pasiva, sin nombrar a nadie.","source":"Somebody cleans the rooms every day.","answers":["The rooms are cleaned every day.","Every day the rooms are cleaned."],"why":"*Rooms* pasa al principio y es plural: *are cleaned*."},
+        {"type":"fix","text":"The house was build by two sisters.","answers":["The house was built by two sisters.","Two sisters built the house."],"why":"En la pasiva va el participio: el de *build* es *built*."},
+        {"type":"order","answer":"The museum is visited by thousands of people every year.","also":["Every year, the museum is visited by thousands of people."],"translation":"Miles de personas visitan el museo cada año.","why":"*Is visited* y, después, quienes lo hacen, con *by*."}
+      ]
+    },
+    {
+      "id": "en-g26",
+      "level": "B1",
+      "title": "¿*-ing* o *to*?",
+      "can": "Puedo unir dos verbos para hablar de gustos, decisiones y planes.",
+      "explanation": [
+        "En español el segundo verbo va casi siempre en infinitivo: «evito correr», «decido correr». En inglés depende del primero: *I avoid running*, pero *I decide to run*.",
+        "Llevan *-ing*: *enjoy, avoid, finish, keep, suggest, don't mind, can't stand*. También va *-ing* después de una preposición: *without stopping*, *good at dancing*.",
+        "Llevan *to*: *decide, hope, want, plan, promise, learn, offer, refuse, would like*. El negativo es *not to*: *I decided not to go*.",
+        "*Stop* y *remember* cambian de sentido: *I stopped eating* = «dejé de comer»; *I stopped to eat* = «paré para comer». *Remember to lock* es no olvidarse de hacerlo; *remember locking*, tener el recuerdo de haberlo hecho."
+      ],
+      "table": {"head":["Con *-ing*","Con *to*"],"rows":[["I enjoy swimming.","I hope to swim."],["She finished reading.","She decided to read."],["He stopped smoking. (ya no fuma)","He stopped to smoke. (paró para fumar)"],["I remember calling. (lo recuerdo)","Remember to call! (no lo olvides)"]]},
+      "examples": [
+        {"text":"I don't mind getting up early.","translation":"No me importa madrugar."},
+        {"text":"We decided to walk home.","translation":"Decidimos volver a casa a pie."},
+        {"text":"She stopped to look at a cat.","translation":"Se paró a mirar un gato."},
+        {"text":"They left without saying goodbye.","translation":"Se fueron sin despedirse."}
+      ],
+      "tip": "*To* suele mirar hacia delante: esperar, decidir, prometer algo que todavía no ha ocurrido.",
+      "exercises": [
+        {"type":"choice","question":"I enjoy ___ in the rain.","options":["to walk","walking","walk"],"correct":1,"why":"Después de *enjoy* va siempre *-ing*."},
+        {"type":"choice","question":"We decided ___ the stairs.","options":["taking","to take","take"],"correct":1,"why":"*Decide* lleva *to*."},
+        {"type":"choice","question":"She stopped ___ coffee last year, and now she sleeps better.","options":["drinking","to drink","drink"],"correct":0,"why":"Dejó de tomar café: *stop* y *-ing*."},
+        {"type":"gap","text":"Remember ___ the door when you leave!","answers":["to lock"],"hint":"lock","why":"Es algo que no hay que olvidar: *remember to*."},
+        {"type":"gap","text":"He always avoids ___ to strangers at parties.","answers":["talking"],"hint":"talk","why":"Después de *avoid* va *-ing*."},
+        {"type":"transform","prompt":"Di lo mismo empezando por *I don't mind*.","source":"It isn't a problem for me to wait.","answers":["I don't mind waiting."],"why":"*Don't mind* significa «no me importa» y lleva *-ing*."},
+        {"type":"fix","text":"I hope seeing you soon.","answers":["I hope to see you soon.","I hope I see you soon.","I hope I will see you soon."],"why":"*Hope* lleva *to*: *I hope to see*."},
+        {"type":"order","answer":"She finished reading the book on the train.","also":["On the train, she finished reading the book."],"translation":"Terminó de leer el libro en el tren.","why":"*Finish* lleva *-ing*, sin nada que traduzca «de»."}
+      ]
+    },
+    {
+      "id": "en-g27",
+      "level": "B1",
+      "title": "Contar lo que alguien dijo",
+      "can": "Puedo contar lo que otra persona dijo o preguntó.",
+      "explanation": [
+        "Al contar lo que alguien dijo, el verbo suele dar un paso atrás, como en español: «Estoy bien» → «dijo que estaba bien»; *\"I'm fine\"* → *She said she was fine*. *That* se puede quitar.",
+        "*Tell* lleva siempre la persona detrás: *He told me that…*. *Say* no: *He said that…*. *He said me* es un error muy común entre hispanohablantes.",
+        "Preguntas de sí o no: *asked* e *if* o *whether*. *She asked if I was hungry* = «preguntó si tenía hambre».",
+        "Con *where*, *what*, *why*…, la pregunta contada vuelve al orden de una frase normal, sin *do* ni *did*: *He asked where I lived*, no *where did I live*."
+      ],
+      "table": {"head":["Palabras exactas","Lo que se cuenta"],"rows":[["\"I am tired.\"","She said she was tired."],["\"I don't know.\"","He said he didn't know."],["\"We will come.\"","They said they would come."],["\"I can help.\"","She said she could help."],["\"Do you smoke?\"","He asked me if I smoked."]]},
+      "examples": [
+        {"text":"He told me that the shop was closed.","translation":"Me dijo que la tienda estaba cerrada."},
+        {"text":"She said she would be late.","translation":"Dijo que llegaría tarde."},
+        {"text":"They asked us if we could sing.","translation":"Nos preguntaron si sabíamos cantar."},
+        {"text":"I asked him what he wanted.","translation":"Le pregunté qué quería."}
+      ],
+      "tip": "¿Hay una persona justo detrás? *Told*. ¿No la hay? *Said*.",
+      "exercises": [
+        {"type":"choice","question":"He ___ me that the shop was closed.","options":["said","told","asked"],"correct":1,"why":"Detrás viene la persona, *me*, sin *to*: *told*."},
+        {"type":"choice","question":"She asked me where I ___.","options":["did live","do live","lived"],"correct":2,"why":"En la pregunta contada no hay *do* ni *did*: *where I lived*."},
+        {"type":"choice","question":"\"I'm busy.\" – Marta said that she ___ busy.","options":["was","were","be"],"correct":0,"why":"*I am* da un paso atrás: *she was*."},
+        {"type":"gap","text":"They asked me ___ I could swim.","answers":["if","whether"],"hint":"si","why":"En una pregunta de sí o no, «si» es *if* o *whether*."},
+        {"type":"gap","text":"\"I'll call you.\" – He said that he ___ call me.","answers":["would"],"hint":"will, un paso atrás","why":"*Will* pasa a *would* cuando se cuenta después."},
+        {"type":"transform","prompt":"Cuenta lo que dijo. Empieza por *She said*.","source":"\"I don't like parties.\"","answers":["She said that she didn't like parties.","She said she didn't like parties.","She said that she doesn't like parties.","She said she doesn't like parties."],"why":"*I* pasa a *she* y *don't*, a *didn't*. Si sigue siendo verdad, también vale el presente."},
+        {"type":"transform","prompt":"Cuenta la pregunta. Empieza por *He asked me*.","source":"\"Do you have a pen?\"","answers":["He asked me if I had a pen.","He asked me whether I had a pen."],"why":"Pregunta de sí o no: *if*, orden normal y sin *do*."},
+        {"type":"fix","text":"She said me that it was easy.","answers":["She told me that it was easy.","She told me it was easy.","She said that it was easy.","She said it was easy.","She said to me that it was easy."],"why":"*Say* no lleva la persona justo detrás: *She told me* o *She said*."}
+      ]
+    },
+    {
+      "id": "en-g28",
+      "level": "B1",
+      "title": "*Too, enough, so* y *such*",
+      "can": "Puedo decir que algo es demasiado, suficiente o tan especial que tiene consecuencias.",
+      "explanation": [
+        "*Too* es «demasiado» y va delante del adjetivo: *too hot*. Con cosas se usa *too much* (lo que no se cuenta) o *too many* (plural): *too much salt*, *too many people*. No es lo mismo que *very*: *too* indica un problema.",
+        "*Enough* es «suficiente». Va delante de un nombre, *enough chairs*, pero detrás de un adjetivo: *big enough*, no *enough big*.",
+        "Para decir para qué o para quién, usa *to* y *for*: *It's too hot to drink*; *It's big enough for two*.",
+        "«Tan… que» es *so* con adjetivo: *so good that I cried*. Si hay un nombre, es *such*: *such a good soup that I cried*, *such good people*. *That* se puede quitar al hablar."
+      ],
+      "table": {"head":["Con adjetivo","Con nombre"],"rows":[["too small","too many tables, too much noise"],["warm enough","enough bread"],["so nice (that…)","such a nice place (that…)"]]},
+      "examples": [
+        {"text":"This suitcase is too heavy to carry.","translation":"Esta maleta pesa demasiado para llevarla en la mano."},
+        {"text":"Is the water warm enough for you?","translation":"¿Está el agua lo bastante caliente para ti?"},
+        {"text":"I was so hungry that I ate the decoration.","translation":"Tenía tanta hambre que me comí el adorno."},
+        {"text":"It was such a long film that I slept twice.","translation":"Era una película tan larga que me dormí dos veces."}
+      ],
+      "tip": "*So* va con un adjetivo solo; *such*, cuando después hay un nombre.",
+      "exercises": [
+        {"type":"choice","question":"I can't eat this soup: it's ___ salty.","options":["enough","too much","too"],"correct":2,"why":"Delante de un adjetivo, «demasiado» es *too*, sin *much*."},
+        {"type":"choice","question":"The table isn't ___ for six people.","options":["enough big","big enough","big too"],"correct":1,"why":"*Enough* va detrás del adjetivo."},
+        {"type":"choice","question":"It was ___ good film that we watched it twice.","options":["so","such a","so a"],"correct":1,"why":"Hay un nombre, *film*: *such a* y el adjetivo."},
+        {"type":"gap","text":"The bus was ___ full that nobody could move.","answers":["so"],"hint":"tan","why":"Con un adjetivo solo, «tan… que» es *so … that*."},
+        {"type":"gap","text":"There are too ___ cars in this street.","answers":["many"],"hint":"demasiados","why":"*Cars* es plural y se cuenta: *too many*."},
+        {"type":"transform","prompt":"Di lo mismo con *too* y *small*.","source":"The kitchen isn't big enough for two cooks.","answers":["The kitchen is too small for two cooks."],"why":"No ser lo bastante grande es ser demasiado pequeño: *too small*."},
+        {"type":"fix","text":"We don't have chairs enough.","answers":["We don't have enough chairs.","We haven't got enough chairs."],"why":"Con un nombre, *enough* va delante."},
+        {"type":"order","answer":"The cake was so good that I asked for the recipe.","translation":"La tarta estaba tan buena que pedí la receta.","why":"*So*, el adjetivo y *that* con la consecuencia."}
+      ]
+    },
+    {
+      "id": "en-g29",
+      "level": "B2",
+      "title": "El pasado anterior: *had done* y *had been doing*",
+      "can": "Puedo contar una historia y dejar claro qué había pasado antes.",
+      "explanation": [
+        "El pasado perfecto se forma con *had* + participio, igual para todas las personas, y equivale a «había hecho»: *The train had left*, «el tren había salido». Sirve para mirar atrás desde otro momento del pasado.",
+        "La forma continua, *had been* + *-ing*, pone el foco en la duración o en algo cuyos efectos aún se notaban: *Her hair was wet because she had been swimming*. En español solemos decir «había estado nadando» o «llevaba un rato nadando».",
+        "Con «llevaba dos horas esperando» el español usa el imperfecto, pero el inglés no: se dice *I had been waiting for two hours*, nunca *I was waiting for two hours when he came*. Los verbos de estado (*know, be, have*) no van en forma continua: *I had known her for years*.",
+        "Si cuentas los hechos en orden, basta con el pasado simple. *By the time* («para cuando») suele pedir *had* en la otra parte: *By the time we arrived, they had eaten everything*."
+      ],
+      "table": {"head":["Forma","Ejemplo","Idea"],"rows":[["had + participio","She had written the letter.","acción terminada antes"],["had been + -ing","She had been writing all day.","duración antes de ese momento"]]},
+      "examples": [
+        {"text":"When I got to the beach, everyone had gone home.","translation":"Cuando llegué a la playa, todo el mundo se había ido a casa."},
+        {"text":"They had been walking for an hour when it began to snow.","translation":"Llevaban una hora caminando cuando empezó a nevar."},
+        {"text":"I didn't recognise him because he had shaved off his beard.","translation":"No lo reconocí porque se había afeitado la barba."},
+        {"text":"Had you ever seen a whale before that day?","translation":"¿Habías visto alguna vez una ballena antes de ese día?"}
+      ],
+      "tip": "Pregúntate: ¿qué pasó primero? Eso es lo que lleva *had*.",
+      "exercises": [
+        {"type":"choice","question":"When we reached the cinema, the film ___, so we missed the first scene.","options":["has already started","had already started","would already start"],"correct":1,"why":"La película empezó antes de que llegáramos: acción anterior a otra del pasado."},
+        {"type":"choice","question":"Her hands were black because she ___ in the garden all morning.","options":["has been digging","had been digging","had been dug"],"correct":1,"why":"El efecto se veía en el pasado (*were black*), así que la actividad anterior va con *had been* + *-ing*."},
+        {"type":"gap","text":"The plate was empty: somebody ___ the last biscuit.","answers":["had eaten"],"hint":"eat, en pasado perfecto simple","why":"Se comieron la galleta antes de que viéramos el plato vacío. El participio de *eat* es *eaten*."},
+        {"type":"gap","text":"We ___ for two hours when the bus finally appeared.","answers":["had been waiting"],"hint":"wait, en pasado perfecto continuo","why":"«Llevábamos dos horas esperando» se dice con *had been waiting*, no con *were waiting*."},
+        {"type":"transform","prompt":"Une las dos frases con *because* y el pasado perfecto. Empieza por *I couldn't*.","source":"First I lost my keys. Then I couldn't open the door.","answers":["I couldn't open the door because I had lost my keys."],"why":"Perder las llaves pasó primero, por eso lleva *had lost*."},
+        {"type":"fix","text":"The match had already began when I found my seat.","answers":["The match had already begun when I found my seat.","The match had begun already when I found my seat."],"why":"Después de *had* va el participio: *begin, began, begun*."},
+        {"type":"fix","text":"I had been knowing Lena for years before we travelled together.","answers":["I had known Lena for years before we travelled together."],"why":"*Know* es un verbo de estado y no se usa en forma continua."},
+        {"type":"order","answer":"By the time the doctor called, I had forgotten my question.","also":["I had forgotten my question by the time the doctor called."],"translation":"Para cuando llamó la doctora, se me había olvidado la pregunta.","why":"*By the time* introduce el momento de referencia; lo que ya había pasado lleva *had*."}
+      ]
+    },
+    {
+      "id": "en-g30",
+      "level": "B2",
+      "title": "Deducir: *must be, can't be, must have done, might have done*",
+      "can": "Puedo decir si algo me parece seguro, posible o imposible.",
+      "explanation": [
+        "Para sacar conclusiones sobre el presente se usa un verbo modal + infinitivo sin *to*: *She must be at home* («debe de estar en casa»), *She might be at home* («puede que esté»), *She can't be at home* («no puede estar, es imposible»).",
+        "Sobre el pasado, el modal no cambia: se añade *have* + participio. *She must have left* es «debe de haberse ido» y *He might have forgotten* es «puede que se haya olvidado». *Have* nunca cambia a *has* ni a *had*: *He must have gone*.",
+        "Lo contrario de *must* en una deducción es *can't*, no *mustn't*. *It can't be true* significa «no puede ser verdad»; *mustn't* solo sirve para prohibir. En pasado se dice *can't have* o *couldn't have*.",
+        "Para «quizá» puedes elegir entre *might, may* y *could*. Pero «quizá no» es *might not* o *may not*, porque *couldn't* quiere decir que es imposible."
+      ],
+      "table": {"head":["Seguridad","Ahora","Antes"],"rows":[["casi seguro que sí","It must be the dog.","It must have been the dog."],["quizá","It might be the dog.","It might have been the dog."],["casi seguro que no","It can't be the dog.","It can't have been the dog."]]},
+      "examples": [
+        {"text":"You've been driving all night. You must be exhausted.","translation":"Llevas toda la noche conduciendo. Debes de estar que te caes."},
+        {"text":"That can't be your uncle. He's in Peru!","translation":"Ese no puede ser tu tío. ¡Está en Perú!"},
+        {"text":"The floor is wet. Somebody must have had a shower.","translation":"El suelo está mojado. Alguien debe de haberse duchado."},
+        {"text":"I might have left my phone on the bus.","translation":"Puede que me haya dejado el móvil en el autobús."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"All the lights are on and I can hear music. They ___ at home.","options":["can't be","must have","must be"],"correct":2,"why":"Hay pruebas de que están en casa: *must be*. Falta *be* en *must have*."},
+        {"type":"choice","question":"Nadia is in Japan this week, so that ___ her at the bus stop.","options":["mustn't be","can't be","must be"],"correct":1,"why":"Es imposible que sea ella: *can't be*. *Mustn't* solo expresa prohibición."},
+        {"type":"choice","question":"I don't know where my umbrella is. I ___ it on the train, but I'm not sure.","options":["must leave","can't have left","might have left"],"correct":2,"why":"No hay seguridad (*I'm not sure*) y se habla del pasado: *might have* + participio."},
+        {"type":"gap","text":"The street is wet. It must ___ during the night.","answers":["have rained","have been raining"],"hint":"rain, referido al pasado","why":"Una deducción sobre el pasado: *must have* + participio."},
+        {"type":"transform","prompt":"Di lo mismo con *can't have*.","source":"I'm sure Omar didn't break the vase.","answers":["Omar can't have broken the vase."],"why":"«Seguro que no lo rompió»: *can't have* + participio (*broken*)."},
+        {"type":"transform","prompt":"Di lo mismo con *might*.","source":"Perhaps the neighbours are asleep.","answers":["The neighbours might be asleep."],"why":"*Perhaps* expresa posibilidad: *might* + infinitivo sin *to*."},
+        {"type":"fix","text":"She must has forgotten our appointment.","answers":["She must have forgotten our appointment."],"why":"Después de un modal, *have* no cambia, tampoco con *she*."},
+        {"type":"order","answer":"The dog can't have opened the fridge by itself.","translation":"El perro no puede haber abierto la nevera por sí solo.","why":"Orden: sujeto, *can't have*, participio y complementos."}
+      ]
+    },
+    {
+      "id": "en-g31",
+      "level": "B2",
+      "title": "El tercer condicional y *should have*",
+      "can": "Puedo imaginar un pasado distinto y hablar de lo que habría que haber hecho.",
+      "explanation": [
+        "Para imaginar un pasado que ya no se puede cambiar: *if* + *had* + participio, y en la otra parte *would have* + participio. *If I had known, I would have called you* es «si lo hubiera sabido, te habría llamado».",
+        "En español decimos también «si lo hubiera sabido, te hubiera llamado». En inglés, *would* no va en la parte de *if*: nada de *if I would have known*. Si no hay seguridad en el resultado, usa *might have* o *could have*.",
+        "El resultado puede estar en el presente. Entonces se mezcla: *if* + *had* + participio, y *would* + infinitivo: *If we had bought a map, we wouldn't be lost now*.",
+        "*Should have* + participio es «debería haber» o «tendría que haber»: *You should have asked*. La negación, *shouldn't have*, critica algo que sí se hizo: *We shouldn't have come*."
+      ],
+      "table": {"head":["Si… (pasado irreal)","Resultado"],"rows":[["If I had left earlier,","I would have caught the train. (antes)"],["If I had left earlier,","I would be there now. (ahora)"]]},
+      "examples": [
+        {"text":"If you had told me, I would have picked you up at the airport.","translation":"Si me lo hubieras dicho, te habría recogido en el aeropuerto."},
+        {"text":"We wouldn't have met if it hadn't rained.","translation":"No nos habríamos conocido si no hubiera llovido."},
+        {"text":"If I had learnt to drive, I wouldn't be waiting for a bus now.","translation":"Si hubiera aprendido a conducir, ahora no estaría esperando un autobús."},
+        {"text":"They should have booked a room.","translation":"Tendrían que haber reservado una habitación."}
+      ],
+      "tip": "*'d* puede ser *had* o *would*. Delante de un participio es *had*: *if I'd known*. Delante de *have* es *would*: *I'd have called*.",
+      "exercises": [
+        {"type":"choice","question":"If we ___ the timetable, we wouldn't have missed the boat.","options":["had checked","would have checked","have checked"],"correct":0,"why":"En la parte de *if* va *had* + participio, nunca *would*."},
+        {"type":"choice","question":"If you had brought a coat, you ___ so cold now.","options":["wouldn't have been","won't be","wouldn't be"],"correct":2,"why":"La causa es pasada, pero el resultado es de ahora (*now*): *would* + infinitivo."},
+        {"type":"choice","question":"This hotel is awful. We ___ the reviews before we booked.","options":["should read","should have read","must have read"],"correct":1,"why":"Es un reproche sobre algo que no se hizo: *should have* + participio."},
+        {"type":"gap","text":"If the taxi had come on time, I would ___ my flight.","answers":["have caught"],"hint":"catch, resultado en el pasado","why":"El resultado también es pasado: *would have* + participio (*caught*)."},
+        {"type":"transform","prompt":"Escribe una frase con *if* que imagine lo contrario. Empieza por *If*.","source":"The road was closed, so we arrived late.","answers":["If the road hadn't been closed, we wouldn't have arrived late.","If the road had been open, we wouldn't have arrived late.","If the road hadn't been closed, we would have arrived on time.","If the road had been open, we would have arrived on time."],"why":"Lo que fue verdad se niega: *hadn't been* y *wouldn't have arrived*."},
+        {"type":"transform","prompt":"Expresa el reproche con *shouldn't have*.","source":"It was a mistake to leave the map at home. (we)","answers":["We shouldn't have left the map at home."],"why":"*Shouldn't have* + participio critica algo que sí se hizo."},
+        {"type":"fix","text":"If I would have known the way, I would have walked.","answers":["If I had known the way, I would have walked."],"why":"Detrás de *if* no va *would*: *If I had known*."},
+        {"type":"order","answer":"I would have waved if I had seen you.","also":["If I had seen you, I would have waved."],"translation":"Te habría saludado si te hubiera visto.","why":"Las dos partes pueden ir en cualquier orden; *had* acompaña siempre a *if*."}
+      ]
+    },
+    {
+      "id": "en-g32",
+      "level": "B2",
+      "title": "*I wish* y *if only*",
+      "can": "Puedo expresar deseos, quejas y arrepentimiento.",
+      "explanation": [
+        "*I wish* y *if only* equivalen a «ojalá»; *if only* suena más intenso. El verbo da un paso atrás en el tiempo: para el presente se usa el pasado simple. *I wish I had a garden* es «ojalá tuviera jardín».",
+        "Para lamentar algo del pasado se usa *had* + participio: *I wish I had listened to you*, «ojalá te hubiera hecho caso».",
+        "Con *would* nos quejamos de lo que hace otra persona o pedimos un cambio: *I wish you would close the door*, «a ver si cierras la puerta». No se dice *I wish I would*; para lo que uno mismo no puede hacer, usa *could*: *I wish I could sing*.",
+        "Para un deseo que sí puede cumplirse no sirve *wish*: «ojalá apruebes» o «espero que vengas» es *I hope you pass, I hope you come*. Con *be* se acepta *were* en todas las personas: *I wish it were Friday*; *was* es más informal."
+      ],
+      "table": {"head":["Hablo de…","Forma","Ejemplo"],"rows":[["ahora","pasado simple","I wish I knew."],["antes","had + participio","I wish I had known."],["una queja","would + infinitivo","I wish he would call."]]},
+      "examples": [
+        {"text":"I wish we lived closer to my sister.","translation":"Ojalá viviéramos más cerca de mi hermana."},
+        {"text":"If only I hadn't sent that message!","translation":"¡Ojalá no hubiera enviado ese mensaje!"},
+        {"text":"I wish they would stop shouting.","translation":"A ver si dejan de gritar."},
+        {"text":"I wish I could stay longer.","translation":"Ojalá pudiera quedarme más tiempo."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"My flat is tiny. I wish I ___ more space.","options":["had","have","would have"],"correct":0,"why":"Deseo sobre el presente: el verbo pasa a pasado simple."},
+        {"type":"choice","question":"I feel terrible. If only I ___ all those cherries last night!","options":["didn't eat","wouldn't eat","hadn't eaten"],"correct":2,"why":"Se lamenta algo de anoche: *had* + participio."},
+        {"type":"choice","question":"The exam is tomorrow. I ___ you pass it!","options":["wish","hope","want"],"correct":1,"why":"Es posible que ocurra, así que se usa *hope*. *Want* pediría *want you to pass*."},
+        {"type":"gap","text":"I wish my brother ___ me more often. He never does!","answers":["would call","called","would phone","phoned","would ring","rang"],"hint":"call, para quejarte o pedir un cambio","why":"Una queja sobre lo que otra persona no hace: *would* + infinitivo; también se puede usar el pasado simple."},
+        {"type":"transform","prompt":"Expresa lo mismo con *I wish*.","source":"I'm sorry that I didn't apologise to Hana.","answers":["I wish I had apologised to Hana.","I wish that I had apologised to Hana."],"why":"Arrepentimiento por algo pasado: *I wish I had* + participio."},
+        {"type":"transform","prompt":"Expresa lo mismo con *I wish*.","source":"It's a pity that I can't dance.","answers":["I wish I could dance.","I wish that I could dance.","I wish I knew how to dance."],"why":"*Can't* en la realidad se convierte en *could* en el deseo."},
+        {"type":"fix","text":"I wish I would be taller.","answers":["I wish I were taller.","I wish I was taller.","I wish I could be taller."],"why":"No se dice *I wish I would*. Un estado presente pide el pasado: *were* o *was*."},
+        {"type":"order","answer":"If only we had taken a photo of his face!","translation":"¡Ojalá hubiéramos hecho una foto de su cara!","why":"*If only* va seguido del sujeto y de *had* + participio, sin inversión."}
+      ]
+    },
+    {
+      "id": "en-g33",
+      "level": "B2",
+      "title": "*Have something done* y la pasiva: *it is said that…*",
+      "can": "Puedo hablar de encargos y servicios, y contar lo que se dice o se cree.",
+      "explanation": [
+        "En español decimos «me he cortado el pelo» aunque lo haya hecho alguien de la peluquería. En inglés, *I have cut my hair* significa que lo hiciste tú. Si se lo encargas a otra persona, usa *have* + objeto + participio: *I have had my hair cut*.",
+        "El objeto va siempre en medio y solo cambia *have*: *We are having the kitchen painted* («nos están pintando la cocina»), *She had her phone repaired* («le arreglaron el móvil»). En la lengua informal se oye también *get*: *I must get this watch mended*.",
+        "La pasiva funciona en todos los tiempos: conjuga *be* y añade el participio. *It is being repaired* (lo están arreglando), *It has been sold* (se ha vendido), *It will be cleaned* (se limpiará), *It can be changed* (se puede cambiar).",
+        "Para «se dice que» o «se cree que» hay dos caminos: *It is said that he is rich*, o empezar por la persona: *He is said to be rich*. Si se refiere al pasado: *He is thought to have left*. Con *it*, nunca se omite el sujeto: nada de *Is said that*."
+      ],
+      "table": {"head":["Tiempo","Encargo","Pasiva"],"rows":[["presente continuo","I'm having it cleaned.","It is being cleaned."],["pasado simple","I had it cleaned.","It was cleaned."],["presente perfecto","I've had it cleaned.","It has been cleaned."],["futuro","I'll have it cleaned.","It will be cleaned."]]},
+      "examples": [
+        {"text":"Where do you have your shoes mended?","translation":"¿Dónde te arreglan los zapatos?"},
+        {"text":"My laptop is being repaired, so I'm writing by hand.","translation":"Me están arreglando el portátil, así que escribo a mano."},
+        {"text":"It is believed that the ring belonged to a queen.","translation":"Se cree que el anillo perteneció a una reina."},
+        {"text":"The new model is said to be much quieter.","translation":"Dicen que el modelo nuevo es mucho más silencioso."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"I don't cut my own hair. I ___ by a friend of my mother's.","options":["have it cut","have cut it","am cutting it"],"correct":0,"why":"Lo hace otra persona: *have* + objeto + participio."},
+        {"type":"choice","question":"You can't use the lift today because it ___.","options":["is being repaired","is repairing","has repaired"],"correct":0,"why":"La reparación está en marcha y el ascensor la recibe: *is being* + participio."},
+        {"type":"choice","question":"The painting is said ___ more than the whole museum.","options":["that it is worth","being worth","to be worth"],"correct":2,"why":"Con la persona o la cosa como sujeto: *is said to* + infinitivo."},
+        {"type":"gap","text":"We're having the living room ___ this week, so we're sleeping in the kitchen.","answers":["painted"],"hint":"paint","why":"*Have* + objeto + participio: nos la están pintando."},
+        {"type":"transform","prompt":"Di que lo hizo otra persona. Usa *have* y no digas quién.","source":"An optician tested my eyes yesterday.","answers":["I had my eyes tested yesterday.","Yesterday I had my eyes tested."],"why":"Encargo en pasado: *had* + objeto + participio."},
+        {"type":"transform","prompt":"Pasa la frase a la pasiva, sin decir quién lo hizo.","source":"Somebody has stolen the garden gnome.","answers":["The garden gnome has been stolen."],"why":"Presente perfecto en pasiva: *has been* + participio."},
+        {"type":"fix","text":"Is said that the house has a secret room.","answers":["It is said that the house has a secret room.","It is said the house has a secret room.","The house is said to have a secret room."],"why":"En inglés hace falta sujeto: *It is said that…*"},
+        {"type":"order","answer":"She is having her bike repaired before the trip.","also":["Before the trip she is having her bike repaired."],"translation":"Le están arreglando la bici antes del viaje.","why":"El objeto (*her bike*) va entre *having* y el participio."}
+      ]
+    },
+    {
+      "id": "en-g34",
+      "level": "B2",
+      "title": "Verbos para contar lo que alguien dijo: *suggest, deny, refuse, advise*",
+      "can": "Puedo resumir una conversación sin repetir *said* todo el rato.",
+      "explanation": [
+        "En lugar de *said that*, a menudo basta un verbo que ya dice la intención: negar, sugerir, prometer… Lo difícil es que cada uno pide su propia construcción, y conviene aprenderla con el verbo.",
+        "Con *to*: *agree, offer, promise, refuse, threaten* → *He refused to pay* («se negó a pagar»). Con persona + *to*: *advise, ask, encourage, invite, persuade, remind, warn* → *She reminded me to call*. En negativo, *not* va delante de *to*: *He warned us not to touch it*.",
+        "Con *-ing*: *admit, deny, suggest, recommend* → *She denied breaking it* («negó haberlo roto»). Con preposición + *-ing*: *apologise for, insist on, complain about, accuse somebody of, blame somebody for*.",
+        "Ojo con *suggest*: no se dice *suggest me to go*. «Me sugirió que fuera» es *She suggested that I go*, *She suggested that I should go* o *She suggested going*, si la idea incluye también a quien la propone."
+      ],
+      "table": {"head":["Construcción","Verbos","Ejemplo"],"rows":[["+ to","agree, offer, promise, refuse","They offered to help."],["+ persona + to","advise, remind, warn, ask","He advised me to wait."],["+ -ing","admit, deny, suggest","I suggested walking."],["+ preposición + -ing","apologise for, insist on","She insisted on paying."]]},
+      "examples": [
+        {"text":"Marta apologised for being late.","translation":"Marta se disculpó por llegar tarde."},
+        {"text":"They accused him of hiding the keys.","translation":"Lo acusaron de esconder las llaves."},
+        {"text":"The doctor advised me not to carry heavy bags.","translation":"El médico me aconsejó no llevar bolsas pesadas."},
+        {"text":"Who suggested having a meeting on a Sunday?","translation":"¿Quién propuso hacer una reunión en domingo?"}
+      ],
+      "exercises": [
+        {"type":"choice","question":"The boy denied ___ the window.","options":["to break","breaking","break"],"correct":1,"why":"*Deny* va seguido de *-ing*."},
+        {"type":"choice","question":"My colleague insisted ___ for lunch.","options":["on paying","to pay","for paying"],"correct":0,"why":"La construcción es *insist on* + *-ing*."},
+        {"type":"choice","question":"The guide warned us ___ too close to the edge.","options":["to not going","don't go","not to go"],"correct":2,"why":"*Warn* + persona + *not to* + infinitivo."},
+        {"type":"gap","text":"Carla apologised ___ forgetting my name.","answers":["for"],"hint":"preposición","why":"«Disculparse por» es *apologise for* + *-ing*."},
+        {"type":"gap","text":"The clerk refused ___ my form because I had used a green pen.","answers":["to accept"],"hint":"accept","why":"*Refuse* va con *to* + infinitivo: «se negó a aceptar»."},
+        {"type":"transform","prompt":"Resume lo que dijo con *offer*. Empieza por *He*.","source":"\"I'll carry your suitcase,\" he said to me.","answers":["He offered to carry my suitcase."],"why":"*Offer to* + infinitivo; el posesivo cambia: *your* pasa a *my*."},
+        {"type":"fix","text":"Paula suggested me to take the earlier train.","answers":["Paula suggested that I take the earlier train.","Paula suggested that I should take the earlier train.","Paula suggested that I took the earlier train.","Paula suggested taking the earlier train.","Paula suggested I take the earlier train.","Paula suggested I should take the earlier train.","Paula suggested I took the earlier train.","Paula advised me to take the earlier train."],"why":"*Suggest* no admite persona + *to*: usa *that* + sujeto + verbo, o *-ing*."},
+        {"type":"order","answer":"My boss reminded everyone to turn off the lights.","also":["My boss reminded everyone to turn the lights off."],"translation":"Mi jefa recordó a todo el mundo que apagara las luces.","why":"*Remind* + persona + *to* + infinitivo."}
+      ]
+    },
+    {
+      "id": "en-g35",
+      "level": "B2",
+      "title": "Oraciones entre comas, *which* para toda una idea y formas cortas con *-ing* y *-ed*",
+      "can": "Puedo añadir información a una frase con naturalidad.",
+      "explanation": [
+        "Una oración de relativo entre comas añade un dato que se puede quitar: *My aunt, who lives in Oslo, paints horses*. Ahí no se puede usar *that* ni omitir el relativo, aunque en español sí digamos «que»: solo valen *who, which, whose, where* o *when*.",
+        "Sin comas, el dato sirve para saber de quién o de qué hablas: *The aunt who lives in Oslo paints horses* (tengo varias tías). Las comas cambian el significado, igual que en español.",
+        "«Lo que» o «lo cual», cuando resume toda la idea anterior, es *which* tras una coma: *He arrived on time, which surprised everybody*. No se usa *what* ni *that*.",
+        "Las oraciones de relativo se pueden acortar. Con sentido activo, *-ing*: *the man standing by the door* (= *who is standing*). Con sentido pasivo, participio: *a portrait painted in Rome* (= *which was painted*)."
+      ],
+      "table": {"head":["Completa","Corta"],"rows":[["the people who are waiting outside","the people waiting outside"],["the pictures which were stolen last year","the pictures stolen last year"]]},
+      "examples": [
+        {"text":"This statue, which weighs two tonnes, was moved by bicycle.","translation":"Esta estatua, que pesa dos toneladas, se trasladó en bicicleta."},
+        {"text":"She forgot the tickets, which meant we had to go home.","translation":"Se olvidó las entradas, lo que nos obligó a volver a casa."},
+        {"text":"The girl playing the violin is my niece.","translation":"La chica que toca el violín es mi sobrina."},
+        {"text":"We stayed in a house built in the sixteenth century.","translation":"Nos alojamos en una casa construida en el siglo dieciséis."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"My piano teacher, ___ is ninety, still gives concerts.","options":["that","which","who"],"correct":2,"why":"Entre comas y para personas: *who*. *That* no se usa entre comas."},
+        {"type":"choice","question":"It rained during the whole concert, ___ didn't bother anyone.","options":["which","what","that"],"correct":0,"why":"*Which* tras una coma resume toda la idea: «lo que no molestó a nadie»."},
+        {"type":"choice","question":"The sculpture ___ in the lake last week is now in the museum.","options":["found","finding","was found"],"correct":0,"why":"Forma corta con sentido pasivo: *found* = *which was found*."},
+        {"type":"gap","text":"The novel, ___ author was only seventeen, became a great success.","answers":["whose"],"hint":"relativo que expresa posesión","why":"«Cuyo autor» es *whose author*."},
+        {"type":"transform","prompt":"Une las frases en una sola con *which* y comas. Empieza por *The theatre*.","source":"The theatre has two hundred seats. It was once a stable.","answers":["The theatre, which was once a stable, has two hundred seats.","The theatre, which has two hundred seats, was once a stable."],"why":"El dato añadido va entre comas, con *which* y no con *that*."},
+        {"type":"transform","prompt":"Acorta la frase con una forma en *-ing*.","source":"The woman who is talking to the actor is a journalist.","answers":["The woman talking to the actor is a journalist."],"why":"*Who is talking* se reduce a *talking*."},
+        {"type":"fix","text":"Our cat, that hates music, sleeps inside the drum.","answers":["Our cat, which hates music, sleeps inside the drum.","Our cat, who hates music, sleeps inside the drum."],"why":"*That* no puede ir entre comas. Con un animal de la familia se usa también *who*."},
+        {"type":"order","answer":"He forgot his lines, which made the audience laugh.","translation":"Se le olvidó el texto, lo que hizo reír al público.","why":"*Which* se refiere a toda la idea anterior y va justo después de ella."}
+      ]
+    },
+    {
+      "id": "en-g36",
+      "level": "B2",
+      "title": "*Will be doing* y *will have done*",
+      "can": "Puedo situarme en el futuro y contar qué estará pasando y qué habrá terminado.",
+      "explanation": [
+        "El futuro continuo, *will be* + *-ing*, describe algo que estará en marcha en un momento del futuro: *This time tomorrow I'll be flying to Quito*, «mañana a esta hora estaré volando a Quito».",
+        "El futuro perfecto, *will have* + participio, dice que algo habrá terminado antes de un momento: *By June we'll have finished the course*, «para junio habremos terminado el curso». La palabra clave es *by* («para, no más tarde de»). *Until* es «hasta»: *I'll be working until six*.",
+        "*Will* y *have* no cambian con la persona: *she will have left*. Los verbos de estado prefieren el futuro simple: *I'll know the answer tomorrow*.",
+        "Igual que con *will*, detrás de *when, before, by the time* o *as soon as* se usa el presente: *By the time you read this, I will have gone*."
+      ],
+      "table": {"head":["Momento","En marcha","Ya terminado"],"rows":[["a las ocho","At eight I'll be having dinner.","By eight I'll have had dinner."],["en 2050","In 2050 we'll be living in space.","By 2050 we'll have learnt a lot."]]},
+      "examples": [
+        {"text":"Don't call at nine: we'll be watching the match.","translation":"No llames a las nueve: estaremos viendo el partido."},
+        {"text":"The bakery will have closed by the time we get there.","translation":"La panadería ya habrá cerrado cuando lleguemos."},
+        {"text":"Will you be using the car tonight?","translation":"¿Vas a usar el coche esta noche?"},
+        {"text":"In ten years, she'll have visited every country in Africa.","translation":"Dentro de diez años habrá visitado todos los países de África."}
+      ],
+      "tip": "*Will you be using…?* es también una manera muy educada de preguntar por los planes de alguien.",
+      "exercises": [
+        {"type":"choice","question":"This time next week we ___ on a beach. I can't wait!","options":["will have lain","will be lying","are lying"],"correct":1,"why":"Acción en marcha en un momento futuro (*this time next week*): *will be* + *-ing*."},
+        {"type":"choice","question":"The builders ___ the bridge by the end of the year, so the festival can use it.","options":["will be finishing","will have finished","have finished"],"correct":1,"why":"*By* + momento futuro: algo habrá terminado antes, *will have* + participio."},
+        {"type":"choice","question":"By the time you ___ home, the soup will have gone cold.","options":["get","will get","will have got"],"correct":0,"why":"Detrás de *by the time* se usa el presente aunque hable del futuro."},
+        {"type":"gap","text":"Don't ring me at midnight: I'll be ___.","answers":["sleeping"],"hint":"sleep","why":"*Will be* + *-ing* para algo que estará en marcha a esa hora."},
+        {"type":"gap","text":"I'm on the last chapter, so I will ___ the book by tonight.","answers":["have finished","have read"],"hint":"finish, algo ya terminado para entonces","why":"*Will have* + participio con *by tonight*."},
+        {"type":"transform","prompt":"Di qué habrá pasado ya a las cinco. Usa *by* y empieza por *She will*.","source":"She is leaving at half past four. At five she won't be here.","answers":["She will have left by five.","She will have left by five o'clock.","She will already have left by five.","She will have already left by five.","She will be gone by five.","She will have gone by five."],"why":"*By five* es el límite: para entonces ya habrá salido, *will have left*."},
+        {"type":"fix","text":"They will have finish the park by May.","answers":["They will have finished the park by May.","They will finish the park by May."],"why":"Después de *will have* va el participio: *finished*."},
+        {"type":"order","answer":"In ten years, children will be learning in parks.","also":["Children will be learning in parks in ten years."],"translation":"Dentro de diez años, los niños estarán aprendiendo en los parques.","why":"*In ten years* es «dentro de diez años»; la acción estará en marcha."}
+      ]
+    },
+    {
+      "id": "en-g37",
+      "level": "B2",
+      "title": "*Phrasal verbs*: con objeto en medio, sin objeto y de tres partes",
+      "can": "Puedo usar los verbos con partícula y poner cada palabra en su sitio.",
+      "explanation": [
+        "Un *phrasal verb* es un verbo con una partícula (*up, off, out…*) que cambia su significado: *give* es «dar», pero *give up* es «dejar, rendirse». En español solemos usar un verbo distinto, así que conviene aprender el conjunto como una sola palabra.",
+        "Muchos llevan objeto y se pueden separar: *put off the race* o *put the race off* («aplazar»). Pero si el objeto es un pronombre, va siempre en medio: *put it off*, nunca *put off it*.",
+        "Otros no llevan objeto: *I grew up in Lima* («me crie»), *Don't give up!* («¡no te rindas!»). Otros tienen objeto, pero no se separan: *look after the baby, look after him*.",
+        "Los de tres partes no suelen separarse: *run out of water* («quedarse sin agua»), *put up with noise* («aguantar»), *look forward to it*. Si sigue un verbo, va en *-ing*: *give up smoking, look forward to seeing you*."
+      ],
+      "table": {"head":["Tipo","Con nombre","Con pronombre"],"rows":[["se separa","take off your shoes / take your shoes off","take them off"],["no se separa","look after the dog","look after it"],["tres partes","put up with the cold","put up with it"]]},
+      "examples": [
+        {"text":"I took up climbing when I was fifty.","translation":"Empecé a escalar a los cincuenta años."},
+        {"text":"They called the match off because of the fog.","translation":"Suspendieron el partido por la niebla."},
+        {"text":"If you don't know the rule, look it up.","translation":"Si no sabes la regla, búscala."},
+        {"text":"We've run out of bandages.","translation":"Nos hemos quedado sin vendas."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"The race has been ___ until Sunday because of the storm.","options":["put up","put off","put on"],"correct":1,"why":"*Put off* es «aplazar»."},
+        {"type":"choice","question":"It's a new word for me, so I'm going to ___.","options":["look up it","look it for","look it up"],"correct":2,"why":"*Look up* («buscar en un diccionario») se separa, y el pronombre va en medio."},
+        {"type":"choice","question":"I'm really looking forward to ___ you at the finish line.","options":["seeing","see","have seen"],"correct":0,"why":"En *look forward to*, *to* es preposición y va seguido de *-ing*."},
+        {"type":"gap","text":"We can't make pancakes: we've run ___ of eggs.","answers":["out"],"hint":"partícula","why":"*Run out of* es «quedarse sin»."},
+        {"type":"gap","text":"She ___ up yoga last winter, and now she teaches it.","answers":["took"],"hint":"verbo que con *up* significa «empezar a practicar»","why":"*Take up* es «empezar a practicar» una afición o un deporte."},
+        {"type":"transform","prompt":"Cambia el objeto por un pronombre.","source":"Please turn off the music.","answers":["Please turn it off."],"why":"Con pronombre, la partícula va al final: *turn it off*."},
+        {"type":"fix","text":"I can't put up this noise any longer.","answers":["I can't put up with this noise any longer."],"why":"«Aguantar» es *put up with*, con sus tres partes."},
+        {"type":"order","answer":"Could you pick me up after the match?","also":["After the match, could you pick me up?"],"translation":"¿Podrías recogerme después del partido?","why":"El pronombre *me* va entre *pick* y *up*."}
+      ]
+    },
+    {
+      "id": "en-g38",
+      "level": "B2",
+      "title": "*Although, even though, despite, in spite of, whereas, however*",
+      "can": "Puedo expresar contrastes y matizar una opinión.",
+      "explanation": [
+        "*Although* y *even though* significan «aunque» y van con sujeto y verbo: *Although it was late, we stayed*. *Even though* es más fuerte: «a pesar de que». La otra parte no lleva *but*: es una cosa o la otra.",
+        "*Despite* e *in spite of* son «a pesar de» y van con un nombre o con *-ing*: *despite the rain, in spite of being tired*. Atención: *despite* nunca lleva *of*. Si necesitas un verbo con sujeto, di *despite the fact that…*",
+        "*Whereas* es «mientras que» y compara dos cosas distintas: *I love crowds, whereas my wife hates them*.",
+        "*However* es «sin embargo» y empieza una frase nueva, seguido de una coma: *It was expensive. However, we bought it*. No une dos oraciones con una simple coma."
+      ],
+      "table": {"head":["Va con…","Palabras"],"rows":[["sujeto + verbo","although, even though, whereas"],["nombre o -ing","despite, in spite of"],["una frase nueva","However, …"]]},
+      "examples": [
+        {"text":"Although we disagree about everything, we are good friends.","translation":"Aunque no estamos de acuerdo en nada, tenemos una buena amistad."},
+        {"text":"In spite of the queue, everyone was smiling.","translation":"A pesar de la cola, todo el mundo sonreía."},
+        {"text":"Even though he had a map, he asked for directions.","translation":"A pesar de que tenía un mapa, preguntó el camino."},
+        {"text":"The north is rainy, whereas the south is dry.","translation":"El norte es lluvioso, mientras que el sur es seco."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"___ it was raining, nobody opened an umbrella.","options":["Despite","However","Although"],"correct":2,"why":"Sigue una oración con sujeto y verbo: *although*."},
+        {"type":"choice","question":"We enjoyed the parade ___ the cold.","options":["even though","in spite of","whereas"],"correct":1,"why":"Delante de un nombre: *in spite of* o *despite*."},
+        {"type":"choice","question":"My sister loves big cities, ___ I prefer villages.","options":["despite","whereas","in spite of"],"correct":1,"why":"*Whereas* contrasta dos gustos y va con sujeto y verbo."},
+        {"type":"gap","text":"Despite ___ the smallest team, they won the cup.","answers":["being"],"hint":"be","why":"Detrás de *despite*, el verbo va en *-ing*."},
+        {"type":"transform","prompt":"Di lo mismo empezando por *Despite the bad*.","source":"Although the weather was bad, the festival was a success.","answers":["Despite the bad weather, the festival was a success."],"why":"*Despite* + nombre: *the weather was bad* se convierte en *the bad weather*."},
+        {"type":"transform","prompt":"Une las dos frases en una. Empieza por *Although*.","source":"The tickets were expensive. However, they sold out in an hour.","answers":["Although the tickets were expensive, they sold out in an hour.","Although they were expensive, the tickets sold out in an hour."],"why":"*Although* une las dos ideas en una sola frase, sin *but* ni *however*."},
+        {"type":"fix","text":"Despite of the noise, the baby slept all night.","answers":["Despite the noise, the baby slept all night.","In spite of the noise, the baby slept all night."],"why":"*Despite* va sin *of*; *in spite of* sí lo lleva."},
+        {"type":"order","answer":"Even though he lives next door, we have never met.","also":["We have never met even though he lives next door."],"translation":"Aunque vive en la puerta de al lado, no nos conocemos.","why":"*Even though* + sujeto + verbo, sin *but* en la otra parte."}
+      ]
+    },
+    {
+      "id": "en-g39",
+      "level": "B2",
+      "title": "*Be used to, get used to, used to*; *would rather* y *had better*",
+      "can": "Puedo hablar de costumbres nuevas y viejas, de preferencias y de avisos.",
+      "explanation": [
+        "Se parecen mucho, pero no son lo mismo. *I used to cook* es «antes cocinaba» y ya no. *I am used to cooking* es «tengo costumbre de cocinar», y *I'm getting used to cooking* es «me estoy acostumbrando a cocinar».",
+        "En *be used to* y *get used to*, *to* es una preposición: detrás va un nombre o *-ing*, nunca el infinitivo. *She is used to the heat; she is used to working at night*. *Be* y *get* cambian según el tiempo: *I'll get used to it*.",
+        "*Would rather* es «preferir» en una situación concreta y va con infinitivo sin *to*: *I'd rather have soup than salad*. Si quien actúa es otra persona, se usa el pasado: *I'd rather you didn't smoke*, «preferiría que no fumaras».",
+        "*Had better* es «más vale que» y avisa de una consecuencia. Aunque lleva *had*, habla de ahora, y va sin *to*: *We'd better hurry*. La negación es *had better not*."
+      ],
+      "table": {"head":["Forma","Significado","Ejemplo"],"rows":[["used to + infinitivo","antes, ya no","I used to eat late."],["be used to + -ing","tener costumbre","I'm used to eating late."],["get used to + -ing","acostumbrarse","I'm getting used to eating early."]]},
+      "examples": [
+        {"text":"He isn't used to spicy food.","translation":"No tiene costumbre de comer picante."},
+        {"text":"You'll soon get used to the smell.","translation":"Pronto te acostumbrarás al olor."},
+        {"text":"I'd rather cook than wash up.","translation":"Prefiero cocinar a fregar los platos."},
+        {"text":"You'd better not touch that pan.","translation":"Más vale que no toques esa sartén."}
+      ],
+      "exercises": [
+        {"type":"choice","question":"I've lived beside the airport for years, so I ___ the noise.","options":["used to","use to","am used to"],"correct":2,"why":"«Tengo costumbre» del ruido: *be used to* + nombre."},
+        {"type":"choice","question":"When I was little, I ___ hate garlic, but now I love it.","options":["was used to","used to","got used to"],"correct":1,"why":"Algo que era verdad antes y ya no: *used to* + infinitivo."},
+        {"type":"choice","question":"That knife is very sharp. You ___ be careful.","options":["would rather","are used to","had better"],"correct":2,"why":"Es un aviso: *had better* + infinitivo sin *to*."},
+        {"type":"gap","text":"It took me months to get used to ___ dinner at six.","answers":["having","eating"],"hint":"have","why":"En *get used to*, *to* es preposición y pide *-ing*."},
+        {"type":"gap","text":"I'm tired. I'd rather ___ at home tonight.","answers":["stay"],"hint":"stay","why":"*Would rather* va con infinitivo sin *to*."},
+        {"type":"transform","prompt":"Di lo mismo con *be used to*. Empieza por *Ken*.","source":"Working at night isn't strange for Ken any more.","answers":["Ken is used to working at night.","Ken is now used to working at night.","Ken is used to working at night now."],"why":"*Be used to* + *-ing*: ya tiene costumbre."},
+        {"type":"fix","text":"You had better to put the fish in the fridge.","answers":["You had better put the fish in the fridge."],"why":"*Had better* va seguido del infinitivo sin *to*."},
+        {"type":"order","answer":"I am getting used to drinking coffee without sugar.","translation":"Me estoy acostumbrando a beber el café sin azúcar.","why":"*Get used to* en presente continuo + *-ing*."}
+      ]
+    },
+    {
+      "id": "en-g40",
+      "level": "B2",
+      "title": "Dar énfasis: *What I like is…, It was… who…, Never have I…*",
+      "can": "Puedo destacar lo importante de una frase.",
+      "explanation": [
+        "En español decimos «lo que me gusta es…». En inglés, ese «lo que» es *what*, no *that*: *What I like is the silence*. También sirve para resumir una acción: *What he did was call everyone*.",
+        "Para señalar una parte concreta: *It is/was* + lo destacado + *who* o *that*. *It was Ana who called*, «fue Ana quien llamó»; *It was yesterday that I found out*. El verbo es siempre singular y nunca falta *it*.",
+        "Si una frase empieza por una expresión negativa (*never, not only, rarely*), el auxiliar va delante del sujeto, como en una pregunta: *Never have I laughed so much. Not only did he forget, but he also blamed me*. Es un estilo enfático, propio de discursos y textos.",
+        "Para insistir en una afirmación se añade *do, does* o *did* + infinitivo: *I do like it!* («¡sí que me gusta!»), *She did call*. Al hablar, se pronuncia con fuerza."
+      ],
+      "table": {"head":["Normal","Con énfasis"],"rows":[["I miss the sea.","What I miss is the sea."],["Joe told me.","It was Joe who told me."],["I have never seen it.","Never have I seen it."],["I believe you.","I do believe you."]]},
+      "examples": [
+        {"text":"What matters is the way you say it.","translation":"Lo que importa es cómo lo dices."},
+        {"text":"It was in the kitchen that they had their best talks.","translation":"Fue en la cocina donde tuvieron sus mejores conversaciones."},
+        {"text":"Not only did she listen, but she also remembered everything.","translation":"No solo escuchó, sino que además lo recordó todo."},
+        {"text":"I did lock the door, I promise!","translation":"¡Sí que cerré la puerta con llave, te lo prometo!"}
+      ],
+      "exercises": [
+        {"type":"choice","question":"___ I need is a quiet evening.","options":["What","That","Which"],"correct":0,"why":"«Lo que necesito» es *what I need*."},
+        {"type":"choice","question":"It was my neighbour ___ found the keys, not me.","options":["what","whose","who"],"correct":2,"why":"*It was* + persona + *who* (o *that*)."},
+        {"type":"choice","question":"Never ___ such a strange conversation.","options":["I have heard","have I heard","I heard"],"correct":1,"why":"Tras *never* al principio, el auxiliar va delante del sujeto."},
+        {"type":"gap","text":"Not only ___ she forget my name last night, but she also called me Kevin.","answers":["did"],"hint":"auxiliar en pasado","why":"*Not only* al principio invierte el orden: *did* + sujeto + infinitivo."},
+        {"type":"gap","text":"You're wrong: I ___ like your hat! It's just very big.","answers":["do"],"hint":"auxiliar para insistir","why":"*Do* + infinitivo da fuerza a una afirmación."},
+        {"type":"transform","prompt":"Da énfasis a la frase. Empieza por *What I*.","source":"I admire her patience.","answers":["What I admire is her patience.","What I admire in her is her patience.","What I admire about her is her patience."],"why":"«Lo que admiro» es *What I admire*, y después *is*."},
+        {"type":"fix","text":"Was Tom who broke the silence.","answers":["It was Tom who broke the silence.","It was Tom that broke the silence.","Tom broke the silence."],"why":"En inglés no puede faltar el sujeto *it*."},
+        {"type":"order","answer":"What he did next surprised us all.","translation":"Lo que hizo después nos sorprendió a todos.","why":"*What* + sujeto + verbo forma el sujeto de toda la frase: «lo que hizo después»."}
+      ]
     }
   ]
 }

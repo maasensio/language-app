@@ -4,7 +4,8 @@
   "scripts": {
     "build": "node tools/build.mjs",
     "test": "playwright test",
-    "test:fast": "node tools/test-parallel.mjs"
+    "test:fast": "node tools/test-parallel.mjs",
+    "release": "node tools/release.mjs"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.14.1",
