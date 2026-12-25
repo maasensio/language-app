@@ -1,4 +1,5 @@
 // Vocabulary: spaced cards, writing the word, articles, plurals and the list of words.
+import { addDay } from "../progress.js";
 import { SOURCE, topicName } from "../content.js";
 import { player, runExercises } from "../exercises.js";
 import { cardMode, clozeOf, paceOf, withGap, wordOf } from "../session.js";
@@ -46,6 +47,7 @@ export function runCards(app, cards, { onEnd, onCard, day = app.today() }) {
     stop();
     app.save((progress) => {
       progress.cards[item.card.id] = schedule(progress.cards[item.card.id], result, day);
+      addDay(progress, day);
     });
     if (!item.again) onCard?.(item.card, result);
     queue = queue.slice(1);
@@ -218,6 +220,7 @@ export function words(app, id) {
   const box = h("div", {});
   box.append(heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
     runExercises(cards.map((card) => ({ key: card.id, exercise: make(card, course) })), course, {
+      onAnswer: () => app.practised(),
       onEnd: (score) => showEnd(box,
         heading(title, { back: "#/vocabulario", backText: "Vocabulario" }),
         h("section", { class: "panel done" },

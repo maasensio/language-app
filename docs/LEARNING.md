@@ -102,9 +102,11 @@ Schools order a course in units: a situation, the language it needs, practice an
 - **Limit:** none of these institutions has reviewed or endorsed the plans. The order of the grammar of German up to B1
   is our own. Where a plan differs from its source, the screen says so.
 
-## No points, streaks or rankings
+## No points or rankings, and a calm streak
 
 This is a product decision, not a scientific claim. Interest comes from variety, topics and visible progress.
+The calendar and the days in a row show a habit, because practice spread over days is what helps memory. They do not press:
+a day counts with any practice, a missed day can be recovered with one activity, and nothing is lost or announced.
 
 ## Sources
 

@@ -159,7 +159,7 @@ test("free vocabulary practice does not change the reviews", async ({ page }) =>
     await next(page).click();
   }
   await expect(page.locator(".panel")).toContainText("de 10");
-  expect(await saved(page)).toBeNull();
+  expect(await saved(page)).toMatchObject({ cards: {}, results: {}, mistakes: {} });
   await page.goto("/#/vocabulario/plurales");
   await button(page, "No lo sé").click();
   await expect(page.locator(".feedback.ko")).toContainText("Respuesta correcta");
@@ -704,4 +704,69 @@ test("the check of a unit mixes ten questions and saves its result", async ({ pa
   expect(data.results["de-u01"].times).toBe(1);
   // Words of the check are not mistakes of a lesson.
   expect(Object.keys(data.mistakes).every((key) => /^de-[glr]\d+:/.test(key))).toBe(true);
+});
+
+test("the week shows the days practised, the calendar their languages, and an extra activity recovers a day", async ({ page }) => {
+  // Progress saved before the days existed: they come from the cards and the results.
+  const old = { cards: { [cards[0].id]: { step: 0, due: "2027-01-29", started: "2027-01-27" } }, results: { [grammar[0].id]: { best: 1, last: 1, day: TODAY, times: 1 } } };
+  await open(page, "#/hoy", { progress: { ...old, today: { day: TODAY, finished: true } } });
+  await page.evaluate((day) => localStorage.setItem("language-app:progress:it", JSON.stringify({ version: 2, days: [day], recovered: {} })), TODAY);
+  await page.reload();
+  await expect(page.locator(".week .stamp.on")).toHaveCount(3);
+  await expect(page.locator(".week strong")).toHaveText("Hoy has practicado");
+  await page.locator(".week").click();
+  await expect(page.locator(".days td.now img")).toHaveCount(2);
+  await expect(page.locator(".days")).toContainText("Puedes recuperar el viernes");
+  await page.getByRole("button", { name: "Mes siguiente" }).isDisabled();
+  await page.getByRole("button", { name: "Cerrar" }).click();
+
+  await page.getByRole("link", { name: "Recuperar el viernes" }).click();
+  await expect(page.locator("h1")).toHaveText("Recuperar el viernes");
+  await page.evaluate(() => { location.hash = "#/hoy"; });
+  expect((await saved(page)).recovered ?? {}, "leaving it does not count").toEqual({});
+  await page.evaluate(({ key, day }) => {
+    const data = JSON.parse(localStorage.getItem(key));
+    localStorage.setItem(key, JSON.stringify({ ...data, recovered: { "2027-01-29": day } }));
+  }, { key: KEY, day: TODAY });
+  await page.reload();
+  await expect(page.locator(".week strong")).toHaveText("4 días seguidos");
+  await expect(page.locator(".week .stamp.recovered")).toHaveCount(1);
+  await expect(page.getByRole("link", { name: /Recuperar/ })).toHaveCount(0);
+});
+
+test("practising marks the day, and an extra activity done to the end recovers the missed one", async ({ page }) => {
+  const guided = grammar.find(({ level }) => level === "B1");
+  await open(page, "#/vocabulario/articulos", { progress: { cards: { [cards[0].id]: { step: 0, due: TODAY, started: "2027-01-01" } }, days: ["2027-01-28"], recovered: {}, today: { day: TODAY, finished: true } } });
+  await page.locator(".exercise input").first().check();
+  await button(page, "Comprobar").click();
+  expect((await saved(page)).days).toEqual(["2027-01-28", TODAY]);
+  await page.goto("/#/recuperar");
+  await expect(page.locator("h1")).toHaveText("Recuperar el viernes");
+  await button(page, /Practicar con/).click();
+  for (const exercise of guided.exercises) {
+    await answer(page, exercise);
+    await next(page).click();
+  }
+  await expect(page.locator("h1")).toHaveText("Día recuperado");
+  expect((await saved(page)).recovered).toEqual({ "2027-01-29": TODAY });
+});
+
+test("Hoy fits in one screen of a phone in every language, with everything on it", async ({ page }) => {
+  test.setTimeout(90_000);
+  const { languages } = require("../content/index.json");
+  await page.setViewportSize({ width: 375, height: 667 });
+  for (const { id, levels } of languages) {
+    const lessons = require(`../content/${id}/es/grammar.json`);
+    const [topic] = Object.values(lessons).find(Array.isArray);
+    const list = require(`../content/${id}/cards.json`).cards.slice(0, 20);
+    const progress = {
+      cards: Object.fromEntries(list.map((card) => [card.id, { step: 0, due: "2027-01-29", started: "2027-01-28" }])),
+      mistakes: { [`${topic.id}:0`]: "2027-01-28", [`${topic.id}:1`]: "2027-01-28" },
+    };
+    for (const level of levels) {
+      await open(page, "#/hoy", { language: id, level, progress });
+      const over = await page.evaluate(() => document.querySelector(".today").getBoundingClientRect().bottom - document.getElementById("nav").getBoundingClientRect().top);
+      expect.soft(over, `${id} ${level}`).toBeLessThanOrEqual(0);
+    }
+  }
 });

@@ -1,7 +1,7 @@
 # Language App
 
 A free web app to learn languages with short daily sessions, on desktop and mobile.
-No accounts, no paid services, no points or streaks. Progress never leaves the device.
+No accounts, no paid services, no points or rankings. Progress never leaves the device.
 
 Try it: <https://maasensio.github.io/language-app/>
 

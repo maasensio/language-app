@@ -84,7 +84,10 @@ reading, writing, speaking, videos, practice exams, a study plan by units, progr
 | Themes change colours, titles, shapes and pictures, never the position of anything | Nothing has to be learned again when changing language |
 | Pictures show their name in the language | They teach too |
 | Blue, red and green labels with different shapes for the genders | A habit of German schools; the shape helps those who do not tell colours apart |
-| No points, streaks, lives or rankings | Interest comes from variety, topics and visible progress |
+| No points, lives or rankings | Interest comes from variety, topics and visible progress |
+| "Hoy" shows the week with the days practised and the days in a row; it opens a month with the languages of each day | Requested to motivate, not to hook: any language counts, there are no notices or messages of loss, and the best streak stays |
+| One missed day of the last week can be recovered with one activity after the session of the day, once a day | A bad day should not spoil a habit, and what recovers it is learning, not paying or waiting |
+| The days are kept in the progress of each language without a new format version; older progress gets the days that can still be worked out | A tab with the previous version of the app can still read it |
 | Automatic tests with Playwright and axe, only for development | They cover Chromium (the engine of Edge and Chrome), WebKit and accessibility |
 | Language and level are changed with the flag, always in sight, and no longer in "Ajustes" | One tap from any screen, and a single place to do it |
 | Beginners of German start at A1, but whoever had no level saved stays in B1 | Adding lower levels must not move anybody |

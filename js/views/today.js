@@ -1,10 +1,12 @@
 // "Hoy" and the guided session: reviews, earlier mistakes, new sentences and one activity.
 import { findExercise, pendingMistakes } from "../content.js";
 import { recordAnswer, runExercises } from "../exercises.js";
-import { PASS, planToday } from "../session.js";
+import { PASS, pickActivity, planToday } from "../session.js";
+import { missedDay } from "../days.js";
 import { daysBetween, nextSessionDay } from "../schedule.js";
 import { h, heading, icon, lessonTitle, link, plural, scene } from "../ui.js";
 import { contextOf, lessonFor } from "./lessons.js";
+import { week, weekday } from "./days.js";
 import { runCards } from "./vocabulary.js";
 
 const KINDS = { grammar: "Un tema de gramática", listening: "Una escucha", reading: "Una lectura", writing: "Un texto tuyo", test: "La prueba de la unidad" };
@@ -31,6 +33,15 @@ function nextText(app) {
   return days === 1 ? "Mañana habrá otra sesión." : `Los próximos repasos llegan en ${days} días.`;
 }
 
+// The landscape takes the space that is left, so that everything fits in one screen of a phone.
+const view = (app) => h("div", { class: "view" }, scene(app.course));
+
+// Only offered after the session of the day.
+function recoverLink(app) {
+  const missed = missedDay(app.history(), app.today());
+  return missed && link(`Recuperar el ${weekday(missed)}`, "#/recuperar", { kind: "ghost" });
+}
+
 export function today(app) {
   const plan = planFor(app);
   const activity = activityOf(app, plan);
@@ -39,12 +50,12 @@ export function today(app) {
 
   if (plan.finished) {
     return h("div", { class: "today" },
-      heading("Hoy"),
-      h("section", { class: "panel pictured done" }, scene(app.course), h("div", { class: "inside" },
+      heading("Hoy"), week(app),
+      h("section", { class: "panel pictured done" }, view(app), h("div", { class: "inside" },
         h("h2", {}, "Sesión de hoy terminada"),
         activity && lessonTitle(app.course, activity, "p", "display"),
         h("p", {}, `${workedText(learned, activity)} ${nextText(app)}`),
-        link("Seguir practicando", "#/practicar", { kind: "light" }))),
+        h("div", { class: "row" }, link("Seguir practicando", "#/practicar", { kind: "light" }), recoverLink(app)))),
       extras(app, plan));
   }
 
@@ -56,8 +67,8 @@ export function today(app) {
   ].filter(([needed]) => needed);
 
   return h("div", { class: "today" },
-    heading("Hoy", { lead: app.guide && `Siguiendo el plan: ${app.guide.unit.title}` }),
-    h("section", { class: "panel pictured" }, scene(app.course), h("div", { class: "inside" },
+    heading("Hoy", { lead: app.guide && `Siguiendo el plan: ${app.guide.unit.title}` }), week(app),
+    h("section", { class: "panel pictured" }, view(app), h("div", { class: "inside" },
       activity && !plan.activityDone && h("p", { class: "theme" }, KINDS[plan.activity.kind]),
       activity && !plan.activityDone && lessonTitle(app.course, activity, "p", "display"),
       h("ol", { class: "steps" }, steps.map(([, verb, what]) => h("li", {}, h("strong", {}, verb), " ", what))),
@@ -72,7 +83,7 @@ function extras(app, plan) {
   const due = plan.finished ? plan.reviews.length + plan.moreReviews : plan.moreReviews;
   const items = [
     due > 0 && ["#/repaso", "vocabulary", "Repasos pendientes", plural(due, "frase", "frases")],
-    mistakes > 0 && ["#/errores", "mistakes", "Mis errores", plural(mistakes, "ejercicio para repetir", "ejercicios para repetir")],
+    mistakes > 0 && ["#/errores", "mistakes", "Mis errores", plural(mistakes, "ejercicio", "ejercicios")],
   ].filter(Boolean);
   if (items.length === 0) return null;
   return h("ul", { class: "index" }, items.map(([href, name, title, detail]) =>
@@ -145,9 +156,33 @@ export function session(app) {
       can && h("p", {}, "Hoy has demostrado esto: ", h("strong", {}, `${can.replace(/\.$/, "")}.`)),
       h("p", {}, nextText(app)),
       h("div", { class: "row" },
-        link("Seguir practicando", "#/practicar", { kind: "light" }), link("Volver a Hoy", "#/hoy", { kind: "ghost" }))));
+        link("Seguir practicando", "#/practicar", { kind: "light" }), recoverLink(app), link("Volver a Hoy", "#/hoy", { kind: "ghost" }))));
   };
 
   next();
+  return box;
+}
+
+// One more activity, after the session of the day, makes up for a missed day.
+export function recover(app) {
+  const day = app.today();
+  const missed = missedDay(app.history(), day);
+  if (!missed || !planFor(app).finished) return today(app);
+  const { kind, id } = app.guide?.activity ?? pickActivity(app.course, app.progress.results, app.level);
+  const lesson = app.course[kind].find((item) => item.id === id);
+  const box = h("div", { class: "session" });
+  const back = () => h("a", { class: "back", href: "#/hoy" }, icon("back"), "Salir");
+  box.append(h("header", { class: "heading" }, back(), h("h1", { tabindex: "-1" }, `Recuperar el ${weekday(missed)}`)),
+    lessonFor(app, kind, lesson, {
+      onEnd: () => {
+        app.save((progress) => { progress.recovered[missed] = day; });
+        const title = h("h1", { tabindex: "-1" }, "Día recuperado");
+        box.replaceChildren(h("header", { class: "heading" }, title), h("section", { class: "panel done" },
+          h("p", {}, `El ${weekday(missed)} ya cuenta en tu calendario.`),
+          h("div", { class: "row" }, link("Volver a Hoy", "#/hoy", { kind: "light" }))));
+        window.scrollTo(0, 0);
+        title.focus({ preventScroll: true });
+      },
+    }));
   return box;
 }

@@ -6,8 +6,12 @@
 //   mistakes: { "de-g01:3": "2027-01-30" }                   exercises to repeat
 //   today:    { day, activity, reviewed, finished }          guided session of that day
 //   drafts:   { "de-w01": "text" }                           writing tasks
+//   days:     ["2027-01-30"]                                 days with practice, see days.js
+//   recovered: { "2027-01-29": "2027-01-30" }                missed day and day of the extra session
+// "days" was added later without a new version: migrate() works them out from the rest.
 // Version 1 only had "cards".
-import { INTERVALS } from "./schedule.js";
+import { joinDays } from "./days.js";
+import { INTERVALS, addDays } from "./schedule.js";
 import { PACES } from "./session.js";
 
 export const VERSION = 2;
@@ -25,20 +29,30 @@ const isCard = (record) =>
 const isResult = (result) =>
   isObject(result) && isScore(result.best) && isScore(result.last) && isDay(result.day) && Number.isInteger(result.times);
 
-const empty = () => ({ version: VERSION, cards: {}, results: {}, mistakes: {}, today: null, drafts: {} });
+const empty = () => ({ version: VERSION, cards: {}, results: {}, mistakes: {}, today: null, drafts: {}, days: [], recovered: {} });
+
+// The days that can still be known from progress saved before "days" existed: the last answer of each card,
+// the day it was started and the last time of each lesson and mistake.
+function knownDays({ cards, results, mistakes }) {
+  const days = Object.values(cards).flatMap(({ step, due, started }) => [started, addDays(due, -(INTERVALS[step] ?? 0))]);
+  return [...new Set([...days, ...Object.values(results).map(({ day }) => day), ...Object.values(mistakes)])].sort();
+}
 
 // Turns saved data of any known version into the current one. Throws if it is not valid.
 export function migrate(data) {
   if (!isObject(data) || ![1, VERSION].includes(data.version)) throw new Error("Unknown progress format");
   const progress = { ...empty(), ...data, version: VERSION };
   const valid =
-    ["cards", "results", "mistakes", "drafts"].every((part) => isObject(progress[part])) &&
+    ["cards", "results", "mistakes", "drafts", "recovered"].every((part) => isObject(progress[part])) &&
     Object.values(progress.cards).every(isCard) &&
     Object.values(progress.results).every(isResult) &&
     Object.values(progress.mistakes).every(isDay) &&
     Object.values(progress.drafts).every((draft) => typeof draft === "string") &&
+    Array.isArray(progress.days) && progress.days.every(isDay) &&
+    Object.entries(progress.recovered).flat().every(isDay) &&
     (progress.today === null || (isObject(progress.today) && isDay(progress.today.day)));
   if (!valid) throw new Error("Unknown progress format");
+  if (!data.days) progress.days = knownDays(progress);
   return progress;
 }
 
@@ -78,7 +92,12 @@ export function updateProgress(language, change) {
   }
 }
 
+export function addDay(progress, day) {
+  if (!progress.days.includes(day)) progress.days.push(day);
+}
+
 export function addResult(progress, id, score, day) {
+  addDay(progress, day);
   const before = progress.results[id];
   progress.results[id] = { best: Math.max(score, before?.best ?? 0), last: score, day, times: (before?.times ?? 0) + 1 };
 }
@@ -113,6 +132,10 @@ const savedLanguages = () =>
   Object.keys(localStorage)
     .map((key) => key.match(/^language-app:progress:([a-z]{2})$/)?.[1])
     .filter(Boolean);
+
+// Days with practice in any language. "current" is the progress on screen, in case it could not be saved.
+export const loadHistory = (language, current) =>
+  joinDays({ ...Object.fromEntries(savedLanguages().map((id) => [id, loadProgress(id)])), [language]: current });
 
 export function createBackup(day) {
   const progress = Object.fromEntries(savedLanguages().map((language) => [language, loadProgress(language)]));

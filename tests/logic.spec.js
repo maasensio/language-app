@@ -176,3 +176,20 @@ test("questions are in Spanish for beginners and in German from B1 on", async ()
   }
   expect(exams.exams.length).toBeGreaterThan(2);
 });
+
+test("days in a row: any language counts, today is not lost until midnight and a missed day can be recovered", async () => {
+  const { bestStreak, joinDays, missedDay, streak, weekOf } = await import("../js/days.js");
+  const history = (days, recovered = {}, others = []) => joinDays({ de: { days, recovered }, it: { days: others, recovered: {} } });
+  const DAY_30 = "2027-01-30";
+  expect(joinDays({ de: { days: [DAY_30], recovered: {} }, it: { days: [DAY_30], recovered: {} } }).practised).toEqual({ [DAY_30]: ["de", "it"] });
+  expect(streak(history(["2027-01-28"], {}, ["2027-01-29"]), DAY_30), "not practised yet today").toBe(2);
+  expect(streak(history(["2027-01-28"]), DAY_30)).toBe(0);
+  const gap = history(["2027-01-27", "2027-01-28", DAY_30]);
+  expect([streak(gap, DAY_30), bestStreak(gap), missedDay(gap, DAY_30)]).toEqual([1, 2, "2027-01-29"]);
+  const healed = history(["2027-01-27", "2027-01-28", DAY_30], { "2027-01-29": DAY_30 });
+  expect([streak(healed, DAY_30), bestStreak(healed), missedDay(healed, DAY_30)]).toEqual([4, 4, null]);
+  expect(missedDay(history(["2027-01-27", DAY_30]), DAY_30), "two days missed").toBeNull();
+  expect(missedDay(history([]), DAY_30)).toBeNull();
+  expect(bestStreak(history(["2026-12-31", "2027-01-01"]))).toBe(2);
+  expect([weekOf(DAY_30)[0], weekOf("2027-01-31")[6]]).toEqual(["2027-01-25", "2027-01-31"]);
+});

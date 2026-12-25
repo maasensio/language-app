@@ -20,7 +20,7 @@
 }
 :root[data-language] h1 { font-size: 2.125rem; overflow-wrap: anywhere; }
 :root[data-language] body[data-screen="bienvenida"]::before { display: none; }
-@media (max-width: 55.99rem) { :root[data-language] main { padding-top: 1.25rem; } }
+@media (max-width: 55.99rem) { :root[data-language] body:not([data-screen="hoy"]) main { padding-top: 1.25rem; } }
 
 /* Germany: Bauhaus. Basic shapes, straight edges, black, yellow and red. */
 :root[data-language="de"] {
@@ -130,3 +130,14 @@
 }
 :root[data-language="ro"] .steps li::before { rotate: 45deg; }
 :root[data-language="ro"] .panel:not(.pictured), :root[data-language="ro"] .inside { outline: 2px dashed #ffffffb3; outline-offset: -0.625rem; }
+
+/* How each country marks a day with practice in "Hoy". */
+:root[data-language="de"] { --stamp: #ffcc00; --stamp-ink: #16181c; }
+:root[data-language="de"] .week-days > :nth-child(3n + 1) { --stamp-shape: 0; }
+:root[data-language="de"] .week-days > :nth-child(3n) { --stamp-shape: 0 100% 0 0; --stamp: #d4281c; --stamp-ink: #ffffff; }
+:root[data-language="fr"] { --stamp: #1c3f8f; --stamp-ink: #ffffff; --stamp-shape: 0.3125rem; --stamp-edge: inset 0 0 0 2px #2f7d5b, inset 0 0 0 3.5px #ffffff; }
+:root[data-language="en"] { --stamp: #0f4a38; --stamp-ink: #ffffff; --stamp-edge: inset 0 0 0 2px #0f4a38, inset 0 0 0 3.5px #e2b04a; }
+:root[data-language="it"] { --stamp: #ffd83d; --stamp-ink: #10306a; --stamp-shape: 50% 0; }
+:root[data-language="pt"] { --stamp: radial-gradient(circle, #f6faff 0.6875rem, transparent 0.75rem), url("../themes/pt/frieze.svg") center / 2rem; --stamp-ink: #17294d; --stamp-shape: 0; }
+:root[data-language="ro"] { --stamp: #9c1630; --stamp-ink: #ffffff; --stamp-shape: 0; }
+:root[data-language="ro"] .week .stamp.on { width: calc(min(2rem, 9vw) + 0.5rem); margin: -0.25rem; clip-path: polygon(50% 0, 62% 12%, 62% 24%, 76% 24%, 76% 38%, 88% 38%, 100% 50%, 88% 62%, 76% 62%, 76% 76%, 62% 76%, 62% 88%, 50% 100%, 38% 88%, 38% 76%, 24% 76%, 24% 62%, 12% 62%, 0 50%, 12% 38%, 24% 38%, 24% 24%, 38% 24%, 38% 12%); }

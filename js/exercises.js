@@ -233,6 +233,7 @@ export function runExercises(items, course, { onAnswer, onEnd, endText = "Termin
 
 // Saves an answer: mistakes stay in the list until they are answered well.
 export function recordAnswer(app, key, ok) {
+  app.practised();
   if (ok && !app.progress.mistakes[key]) return;
   app.save((progress) => {
     if (ok) delete progress.mistakes[key];

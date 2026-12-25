@@ -74,6 +74,7 @@ function recording(listenText = "Escúchate y compara con el modelo.") {
 }
 
 const finish = (app, box, text) => {
+  app.practised();
   const panel = h("div", { class: "panel done", tabindex: "-1" }, h("p", { class: "display" }, text),
     h("div", { class: "row" }, button("Repetir", () => app.show(), { kind: "light" }), link("Volver a Voz", "#/voz", { kind: "ghost" })));
   fill(box, panel);
@@ -121,6 +122,7 @@ function talk(app, { title, task, points, useful, model, checklist: questions })
     checklist(questions, course.id, "Piensa en lo que has dicho y marca lo que cumple").element,
     h("div", { class: "row actions" }, button("Hablar otra vez", () => app.show(), { kind: "light" }), link("Otros temas", "#/voz/temas", { kind: "ghost" })));
   const compare = button("Ya he hablado: ver un ejemplo", () => {
+    app.practised();
     compare.remove();
     example.hidden = false;
     example.querySelector("h2").focus();

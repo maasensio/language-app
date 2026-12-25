@@ -1,6 +1,6 @@
 // Starts the app: loads the course, shows the screen of each address and keeps the menu.
 import { loadCourse, loadLanguages } from "./content.js";
-import { loadProgress, loadSettings, requestPersistence, saveSettings, updateProgress } from "./progress.js";
+import { addDay, loadHistory, loadProgress, loadSettings, requestPersistence, saveSettings, updateProgress } from "./progress.js";
 import { forget } from "./recorder.js";
 import { daysBetween, toDay } from "./schedule.js";
 import { stop } from "./speech.js";
@@ -14,7 +14,7 @@ import { plan, unit } from "./views/plan.js";
 import { practice } from "./views/practice.js";
 import { progress } from "./views/progress.js";
 import { settings } from "./views/settings.js";
-import { session, today } from "./views/today.js";
+import { recover, session, today } from "./views/today.js";
 import { video, videos } from "./views/videos.js";
 import { review, vocabulary, words } from "./views/vocabulary.js";
 import { welcome } from "./views/welcome.js";
@@ -23,14 +23,14 @@ import { task, writing } from "./views/writing.js";
 
 // Address of each screen: "#/gramatica/de-g01" opens topic(app, "de-g01").
 const SCREENS = {
-  hoy: [today], sesion: [session], plan: [plan, unit], practicar: [practice], progreso: [progress], ajustes: [settings],
+  hoy: [today], sesion: [session], recuperar: [recover], plan: [plan, unit], practicar: [practice], progreso: [progress], ajustes: [settings],
   vocabulario: [vocabulary, words], repaso: [review], gramatica: [grammar, topic], escucha: [listening, audio],
   lectura: [reading, text], escritura: [writing, task], voz: [speaking, speakingTask], examenes: [exams, exam],
   videos: [videos, video], errores: [mistakes], bienvenida: [welcome],
 };
 
 const MENU = [["hoy", "Hoy", "today"], ["plan", "Plan", "plan"], ["practicar", "Practicar", "practice"], ["progreso", "Progreso", "progress"], ["ajustes", "Ajustes", "settings"]];
-const IN_MENU = { sesion: "hoy", hoy: "hoy", plan: "plan", progreso: "progreso", ajustes: "ajustes" };
+const IN_MENU = { sesion: "hoy", recuperar: "hoy", hoy: "hoy", plan: "plan", progreso: "progreso", ajustes: "ajustes" };
 
 // Screens with a picture of the country next to the title. Each day they show a different one.
 const WITH_ART = ["plan", "practicar", "vocabulario", "gramatica", "escucha", "lectura", "escritura", "voz", "videos", "examenes", "progreso", "errores", "ajustes"];
@@ -75,6 +75,13 @@ export const app = {
     if (saved) requestPersistence();
     else this.warn("Este navegador no permite guardar tu progreso. Se perderá al cerrar la página.");
   },
+  // Marks today as a day with practice. What is saved with addResult() is already marked.
+  practised() {
+    if (!this.progress.days.includes(this.today())) this.save((progress) => addDay(progress, this.today()));
+  },
+  history() {
+    return loadHistory(this.course.id, this.progress);
+  },
   canSave: true,
   settingsSaved: true,
 
@@ -108,7 +115,7 @@ export const app = {
   show: () => show(),
   // After changing the language: the same section, or "Hoy" if the address belongs to the other course.
   restart() {
-    if (/^#\/(sesion|[a-z]+\/.+)$/.test(location.hash)) this.go("#/hoy");
+    if (/^#\/(sesion|recuperar|[a-z]+\/.+)$/.test(location.hash)) this.go("#/hoy");
     else show();
   },
 };
